@@ -79,6 +79,7 @@
 
   function reviewTag(c) {
     if (c.example) return `<span class="tag tag--example">Example</span>`;
+    if (c.archived && !c.reviewed) return `<span class="tag" title="Found by comparing copies saved by the Internet Archive">Found in web archive</span>`;
     return c.reviewed ? `<span class="tag tag--reviewed">Reviewed</span>`
       : `<span class="tag tag--unreviewed" title="Found automatically; no person has checked it yet">Automated, not yet reviewed</span>`;
   }
@@ -421,15 +422,17 @@
           <div class="change-head__meta">${sevHTML(c.severity)}<span class="tag">${esc(c.direction || "")}</span>${reviewTag(c)}</div>
         </header>
         ${c.example ? `<p class="notice">This is a made-up example so you can see how a detected change looks. It isn't a real company or policy.</p>` : ""}
+        ${c.archived ? `<p class="notice notice--info">This change was found by comparing two copies of the page saved by the Internet Archive, on ${fmtDate(c.previous_check)} and ${fmtDate(c.detected_at)}. The edit happened somewhere between those dates.</p>` : ""}
         ${!c.reviewed && !c.example ? `<p class="notice notice--info">This flag was produced automatically and hasn't been checked by a person yet. Automated flags can be wrong; read the live page before drawing conclusions.</p>` : ""}
         <div class="summary-box">
           <p>${esc(c.summary)}</p>
           ${c.reviewer_note ? `<p class="small"><b>Reviewer note:</b> ${esc(c.reviewer_note)}</p>` : ""}
           <div class="linkrow">
             ${url ? `<a href="${esc(url)}" rel="noopener noreferrer" target="_blank">Read the live page</a>` : ""}
-            ${safeUrl(c.wayback_url) ? `<a href="${esc(c.wayback_url)}" rel="noopener noreferrer" target="_blank">Archived copy from this day</a>` : ""}
+            ${c.archived && safeUrl(c.previous_wayback_url) ? `<a href="${esc(c.previous_wayback_url)}" rel="noopener noreferrer" target="_blank">Archived copy before (${fmtDate(c.previous_check)})</a>` : ""}
+            ${safeUrl(c.wayback_url) ? `<a href="${esc(c.wayback_url)}" rel="noopener noreferrer" target="_blank">${c.archived ? `Archived copy after (${fmtDate(c.detected_at)})` : "Archived copy from this day"}</a>` : ""}
             ${url && !c.example ? `<a href="https://web.archive.org/web/*/${esc(url)}" rel="noopener noreferrer" target="_blank">All archived versions</a>` : ""}
-            ${c.previous_check ? `<span class="muted">Compared with the copy from ${fmtDate(c.previous_check)}</span>` : ""}
+            ${c.previous_check && !c.archived ? `<span class="muted">Compared with the copy from ${fmtDate(c.previous_check)}</span>` : ""}
           </div>
         </div>
         <div class="${app ? "split" : ""}">
@@ -506,7 +509,7 @@
             <div class="tl-item__date">${fmtDate(e.date)}</div><div class="tl-item__dot" aria-hidden="true"></div>
             <div class="tl-item__body">
               <h3>${esc(e.headline)}</h3>
-              <div class="tl-item__meta"><span>${esc(e.company)}</span><span class="tag">${esc(CAT[e.category] || e.category)}</span>${sevHTML(e.impact)}${e.direction === "restricts" ? `<span class="tag tag--dir-restricts">Protects users</span>` : ""}<span class="tag">Historical</span>${e.verified ? "" : `<span class="tag tag--unreviewed" title="Researched from news reports; not yet double-checked by the site owner">Unverified</span>`}</div>
+              <div class="tl-item__meta"><span>${esc(e.company)}</span><span class="tag">${esc(CAT[e.category] || e.category)}</span>${sevHTML(e.impact)}${e.direction === "restricts" ? `<span class="tag tag--dir-restricts">Protects users</span>` : ""}<span class="tag">Historical</span></div>
               <p class="tl-item__summary">${esc(e.summary)}</p>
               <p class="tl-item__facts"><b>What changed:</b> ${esc(e.what_changed)}<br><b>Outcome:</b> ${esc(e.outcome)}</p>
               <ul class="tl-item__sources">${(e.sources || []).filter((s) => safeUrl(s.url)).map((s) => `<li><a href="${esc(s.url)}" rel="noopener noreferrer" target="_blank">${esc(s.title)}</a></li>`).join("")}</ul>
@@ -518,7 +521,7 @@
           <div class="tl-item__date">${fmtDate(c.detected_at)}</div><div class="tl-item__dot" aria-hidden="true"></div>
           <div class="tl-item__body">
             <h3><a href="change.html?id=${encodeURIComponent(c.id)}">${esc(c.app_name)}: ${esc(c.doc_label)} changed</a></h3>
-            <div class="tl-item__meta"><span>Detected by PolicyWatch</span>${sevHTML(c.severity)}${reviewTag(c)}</div>
+            <div class="tl-item__meta"><span>${c.archived ? "Found in archived copies" : "Detected by PolicyWatch"}</span>${sevHTML(c.severity)}${reviewTag(c)}</div>
             <p class="tl-item__summary">${esc(c.summary)}</p>
             ${c.also && c.also.length ? `<p class="small muted">The same page also covers ${esc(c.also.join(", "))}.</p>` : ""}
             ${c.excerpt ? `<p class="docket__excerpt" style="margin-bottom:0.5rem">${hl(c.excerpt)}</p>` : ""}
