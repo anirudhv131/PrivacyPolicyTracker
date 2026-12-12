@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PolicyWatch: catch AI training changes in privacy policies</title>
+<meta name="description" content="PolicyWatch tracks privacy policies and terms of service for AI training changes, shows the exact text diff, and rates how hard it is to opt out.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  document.documentElement.classList.add("js");
+  try { var t = localStorage.getItem("pw-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<noscript><p class="notice">This site needs JavaScript to load its data.</p></noscript>
+<section class="hero" aria-labelledby="hero-h">
+  <div>
+    <h1 id="hero-h">Know when the fine print starts feeding AI.</h1>
+    <p class="hero__lede">Apps quietly rewrite their privacy policies and terms so that what you post, upload and type can train AI models. PolicyWatch reads those pages for 100+ consumer, workplace and school apps every day, shows you exactly what changed, and tells you how to opt out.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#recent">See recent changes</a>
+      <a class="btn btn--quiet" href="apps.html">Find an app</a>
+    </div>
+    <p class="hero__status" id="hero-status">Loading the latest check…</p>
+  </div>
+  <figure class="sheet" style="margin:0" aria-label="Example of a marked-up policy edit">
+    <p class="sheet__ref">Privacy Policy, section 3, as edited</p>
+    <p class="sheet__clause">We use the content you upload to provide the Service<span class="redline-del">.</span><span class="redline-ins"> and to <mark>train</mark> our <mark>artificial intelligence models</mark> and those of our partners.</span></p>
+    <figcaption class="sheet__note">An example of the kind of one-line edit that's easy to miss in a 9,000-word policy.</figcaption>
+  </figure>
+</section>
+
+<div class="split section" id="recent">
+  <section aria-labelledby="recent-h">
+    <div class="section__head">
+      <h2 id="recent-h">Recent changes</h2>
+      <label class="check small"><input type="checkbox" id="show-all"> Include changes without AI wording</label>
+    </div>
+    <div id="recent-list"><p class="muted">Loading…</p></div>
+  </section>
+  <aside>
+    <section class="aside-block" aria-labelledby="hard-h">
+      <h2 id="hard-h">Hardest to opt out of</h2>
+      <div id="hardest"></div>
+      <p class="small" style="margin-top:0.75rem"><a href="leaderboard.html">Full opt-out ranking</a></p>
+    </section>
+    <section class="aside-block" aria-labelledby="past-h">
+      <h2 id="past-h">Before we started watching</h2>
+      <div id="history-teaser"></div>
+      <p class="small" style="margin-top:0.75rem"><a href="timeline.html">Open the timeline</a></p>
+    </section>
+  </aside>
+</div>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>

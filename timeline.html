@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline of AI policy changes | PolicyWatch</title>
+<meta name="description" content="PolicyWatch tracks privacy policies and terms of service for AI training changes, shows the exact text diff, and rates how hard it is to opt out.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  document.documentElement.classList.add("js");
+  try { var t = localStorage.getItem("pw-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="timeline">
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<noscript><p class="notice">This site needs JavaScript to load its data.</p></noscript>
+<header class="page-head">
+  <h1>Timeline</h1>
+  <p>Major AI and data-training policy changes, newest first. Entries above the red line were found by PolicyWatch's daily check. Entries below it are earlier events, researched from news reports and company statements, each with sources.</p>
+</header>
+<div class="controls">
+  <div class="field"><span id="kind-l">Show</span>
+    <div class="segmented" id="tl-kind" role="group" aria-labelledby="kind-l">
+      <button type="button" data-kind="all" aria-pressed="true">All</button>
+      <button type="button" data-kind="historical" aria-pressed="false">Historical</button>
+      <button type="button" data-kind="detected" aria-pressed="false">Detected</button>
+    </div>
+  </div>
+  <label class="field">Category
+    <select class="select" id="tl-cat">
+      <option value="">All categories</option>
+      <option value="consumer">Consumer</option>
+      <option value="workplace">Workplace</option>
+      <option value="edtech">EdTech</option>
+    </select>
+  </label>
+  <label class="field">Company
+    <select class="select" id="tl-company"><option value="">All companies</option></select>
+  </label>
+  <label class="check"><input type="checkbox" id="tl-major"> Major changes only</label>
+</div>
+<p class="count-line" id="tl-count" aria-live="polite"></p>
+<div class="timeline" id="timeline-out"><p class="muted">Loading…</p></div>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>

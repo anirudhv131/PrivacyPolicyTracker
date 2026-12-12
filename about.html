@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How PolicyWatch works</title>
+<meta name="description" content="PolicyWatch tracks privacy policies and terms of service for AI training changes, shows the exact text diff, and rates how hard it is to opt out.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  document.documentElement.classList.add("js");
+  try { var t = localStorage.getItem("pw-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="about">
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<noscript><p class="notice">This site needs JavaScript to load its data.</p></noscript>
+<header class="page-head">
+  <h1>How PolicyWatch works</h1>
+  <p>A plain explanation of what's checked, how changes get flagged, and what the site can't tell you.</p>
+</header>
+<div class="prose">
+  <h2 style="font-size:var(--step-2);margin:2rem 0 0.75rem">The daily check</h2>
+  <ol class="steps">
+    <li>Once a day, a script on GitHub opens each tracked Privacy Policy, Terms of Service and AI policy page. It follows each site's robots.txt rules and waits at least five seconds between visits to the same site.</li>
+    <li>It strips menus, cookie banners and footers, keeping only the policy text. It ignores "last updated" dates and copyright lines so they don't count as changes.</li>
+    <li>It compares the text with the previous day's copy, paragraph by paragraph and word by word.</li>
+    <li>If something changed, it saves the exact difference and looks for AI and model-training wording, such as machine learning, training models, generative AI, large language models and third-party AI partners.</li>
+    <li>It asks the Internet Archive's Wayback Machine to save a copy of the changed page, so there's an independent record.</li>
+  </ol>
+
+  <h2 style="font-size:var(--step-2);margin:2rem 0 0.75rem">How severity is decided</h2>
+  <p><span class="sev sev--High">High</span> New wording connects training or machine learning with your content or data, or a sentence that limited AI training was removed or weakened.</p>
+  <p><span class="sev sev--Medium">Medium</span> New wording mentions AI or models, but not clearly training on user content.</p>
+  <p><span class="sev sev--Low">Low</span> AI wording was removed, which can be good or bad, so read it.</p>
+  <p><span class="sev sev--Info">Info</span> The page changed, but not in a way that mentions AI.</p>
+  <p>Every automated flag is labeled "not yet reviewed" until a person checks it.</p>
+
+  <h2 style="font-size:var(--step-2);margin:2rem 0 0.75rem">Opt-out difficulty</h2>
+  <p>Scores run from 1 (a clear one-click toggle) to 5 (no real opt-out). They're entered by hand, never guessed by software, and each lists its source. See the <a href="leaderboard.html">ranking</a> for the full scale.</p>
+
+  <h2 style="font-size:var(--step-2);margin:2rem 0 0.75rem">What it can't do</h2>
+  <ul>
+    <li>It reads public pages only. Changes inside an app's settings, emails, pop-ups or business contracts aren't visible to it.</li>
+    <li>Some sites block automated visitors or only show text after JavaScript runs. These appear in the status list below and are never forced through.</li>
+    <li>Keyword matching can't understand meaning. A flag means "worth reading", not "proof of wrongdoing".</li>
+    <li>Nothing here is legal advice.</li>
+  </ul>
+
+  <h2 style="font-size:var(--step-2);margin:2rem 0 0.75rem">Privacy on this site</h2>
+  <p>This site has no trackers, ads, analytics, cookies or outside fonts. It's a set of static files on GitHub Pages. The only thing saved in your browser is your light or dark mode choice.</p>
+
+  <h2 id="help" style="font-size:var(--step-2);margin:2rem 0 0.75rem">Report a missed change or fix an entry</h2>
+  <p>The site's data lives in plain files in its GitHub repository. To report a change PolicyWatch missed, or to correct opt-out steps, open an issue on the repository or edit <code>data/apps.json</code> and <code>data/history.json</code> directly.</p>
+</div>
+<section class="section" aria-labelledby="status">
+  <h2 id="status" style="font-size:var(--step-2);margin-bottom:0.75rem">Checker status</h2>
+  <div id="status-out"><p class="muted">Loading…</p></div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>

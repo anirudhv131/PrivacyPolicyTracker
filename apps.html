@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All tracked apps | PolicyWatch</title>
+<meta name="description" content="PolicyWatch tracks privacy policies and terms of service for AI training changes, shows the exact text diff, and rates how hard it is to opt out.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  document.documentElement.classList.add("js");
+  try { var t = localStorage.getItem("pw-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="apps">
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<noscript><p class="notice">This site needs JavaScript to load its data.</p></noscript>
+<header class="page-head">
+  <h1>Tracked apps</h1>
+  <p>Every app PolicyWatch checks daily, with how hard it is to stop it using your data for AI. Pick one to see its policy changes and opt-out steps.</p>
+</header>
+<div class="controls" role="search">
+  <label class="field field--grow">Search by app or company
+    <input class="input" type="search" id="q" placeholder="e.g. Slack, Google, Turnitin" autocomplete="off">
+  </label>
+  <div class="field"><span id="cat-l">Category</span>
+    <div class="segmented" id="cat" role="group" aria-labelledby="cat-l">
+      <button type="button" data-cat="all" aria-pressed="true">All</button>
+      <button type="button" data-cat="consumer" aria-pressed="false">Consumer</button>
+      <button type="button" data-cat="workplace" aria-pressed="false">Workplace</button>
+      <button type="button" data-cat="edtech" aria-pressed="false">EdTech</button>
+    </div>
+  </div>
+  <label class="field">Opt-out difficulty
+    <select class="select" id="friction">
+      <option value="">Any</option>
+      <option value="1">1 – One click</option>
+      <option value="2">2 – Buried setting</option>
+      <option value="3">3 – Form or ticket</option>
+      <option value="4">4 – Email or manual request</option>
+      <option value="5">5 – No real opt-out</option>
+      <option value="none">Not rated yet</option>
+    </select>
+  </label>
+  <label class="field">Sort
+    <select class="select" id="sort">
+      <option value="name">Name</option>
+      <option value="hardest">Hardest to opt out first</option>
+      <option value="recent">Most recently changed</option>
+    </select>
+  </label>
+</div>
+<p class="count-line" id="count" aria-live="polite"></p>
+<div id="apps-out"><p class="muted">Loading…</p></div>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>

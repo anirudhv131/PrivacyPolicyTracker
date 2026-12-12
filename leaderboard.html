@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opt-out difficulty ranking | PolicyWatch</title>
+<meta name="description" content="PolicyWatch tracks privacy policies and terms of service for AI training changes, shows the exact text diff, and rates how hard it is to opt out.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  document.documentElement.classList.add("js");
+  try { var t = localStorage.getItem("pw-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script src="assets/app.js" defer></script>
+</head>
+<body data-page="leaderboard">
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main" class="wrap">
+<noscript><p class="notice">This site needs JavaScript to load its data.</p></noscript>
+<header class="page-head">
+  <h1>How hard is it to opt out?</h1>
+  <p>Apps ranked from hardest to easiest to stop using your data for AI. Scores are entered by hand from each company's own settings and help pages, so only checked apps appear in the ranking.</p>
+</header>
+<section aria-labelledby="rub-h" style="max-width:48rem">
+  <h2 id="rub-h" style="font-size:var(--step-2)">What the scores mean</h2>
+  <ul class="rubric" id="rubric"></ul>
+</section>
+<section class="section" aria-labelledby="rank-h">
+  <div class="section__head"><h2 id="rank-h">Ranking</h2></div>
+  <div id="board-out"><p class="muted">Loading…</p></div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+</body>
+</html>
