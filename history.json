@@ -1,0 +1,1533 @@
+{
+  "_readme": "Past AI and data-training policy events, written by hand. Every entry needs at least one source link. Set \"verified\": true after you've checked an entry yourself. See README for a template.",
+  "entries": [
+    {
+      "id": "myq-2026-12",
+      "date": "2026-12-04",
+      "company": "Chamberlain Group",
+      "app_ids": [
+        "myq"
+      ],
+      "category": "consumer",
+      "headline": "myQ terms claim a perpetual license to home camera video for AI training",
+      "summary": "Chamberlain posted myQ terms dated January 6, 2027 that claimed a perpetual, irrevocable license to content captured by its garage devices, including video, with an express AI training license. After a week of backlash, it rewrote the terms on December 11, 2026 so that AI training on video is opt-in.",
+      "what_changed": "Perpetual license plus AI training on device video",
+      "outcome": "Reversed to opt-in (Dec 11, 2026)",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "The Verge: Chamberlain's new myQ terms and AI training",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+        },
+        {
+          "title": "Technobezz: Chamberlain's new myQ terms grant a permanent data license and allow AI training",
+          "url": "https://www.technobezz.com/news/chamberlain-myq-permanent-data-license-ai-training"
+        },
+        {
+          "title": "Daily AI Report: Chamberlain revises myQ terms after AI data backlash",
+          "url": "https://dailyai.report/story/d895df7f-c7c8-4091-8c50-fdf3b004844d"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "google-2026-10",
+      "date": "2026-10-16",
+      "company": "Google",
+      "app_ids": [
+        "google",
+        "gemini"
+      ],
+      "category": "consumer",
+      "headline": "Google's privacy policy lets connected Gmail, Drive and Photos data shape ads",
+      "summary": "Google's privacy policy used to say flatly that it doesn't personalize ads from Gmail, Drive or Photos content. It now makes an exception when users connect those apps to AI features such as Gemini or AI Mode in Search. Google says connecting apps is opt-in.",
+      "what_changed": "Exception to the no-ads-from-personal-content promise for connected AI features",
+      "outcome": "In effect",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "9to5Google: Google will target ads based on Gmail, Photos data if Personal Intelligence is enabled",
+          "url": "https://9to5google.com/2026/10/23/google-will-target-ads-based-on-gmail-photos-data-if-personal-intelligence-is-enabled/"
+        },
+        {
+          "title": "The Hacker News: Google says Gmail and Photos data can inform ads",
+          "url": "https://thehackernews.com/2026/10/google-says-gmail-and-photos-data.html"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meta-commercial-2026-10",
+      "date": "2026-10-16",
+      "company": "Meta",
+      "app_ids": [
+        "facebook",
+        "instagram"
+      ],
+      "category": "workplace",
+      "headline": "Meta drops 'train' from new business terms after publisher backlash",
+      "summary": "Proposed commercial terms, due October 30, 2026, would have let Meta use content from business accounts' websites to 'train' its products. After criticism from publishers, Meta removed the word, then postponed the update and paused it on November 5, 2026.",
+      "what_changed": "Web content from business-account domains usable for training",
+      "outcome": "Wording removed; update paused",
+      "impact": "Medium",
+      "direction": "clarifies",
+      "major": false,
+      "sources": [
+        {
+          "title": "Engadget: Meta tweaks its new terms of service after backlash against scraping",
+          "url": "https://www.engadget.com/2291188/meta-tweaks-its-new-terms-of-service-after-backlash-against-scraping/"
+        },
+        {
+          "title": "Digital Watch: Meta changes commercial terms on AI training after backlash",
+          "url": "https://dig.watch/updates/meta-commercial-terms-ai-training-scraping"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "microsoft-aft-2026-09",
+      "date": "2026-09-09",
+      "company": "Microsoft",
+      "app_ids": [
+        "microsoft-education"
+      ],
+      "category": "edtech",
+      "headline": "Microsoft signs a binding standard barring AI training on school data",
+      "summary": "Microsoft and the American Federation of Teachers announced a National AI Safety & Privacy Standard. It bars using student and educator data to train AI, apart from narrow safety exceptions, and districts can write it into their contracts. Google, the largest school provider, had not made a similar commitment at the time.",
+      "what_changed": "Contractual ban on training AI with student and educator data",
+      "outcome": "In effect from Nov 1, 2026 for contracting schools",
+      "impact": "Medium",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "Microsoft: AFT, UFT and Microsoft announce National AI Safety & Privacy Standard for schools",
+          "url": "https://news.microsoft.com/source/2026/09/09/aft-uft-and-microsoft-announce-national-ai-safety-privacy-standard-for-schools-to-protect-students-families-and-educators/"
+        },
+        {
+          "title": "Education Week: Microsoft agrees to new student privacy protections for AI",
+          "url": "https://edweek.org/technology/microsoft-agrees-to-new-student-privacy-protections-for-ai-how-ironclad-are-they/2026/09"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "gemini-classroom-2026-08",
+      "date": "2026-08-10",
+      "company": "Google",
+      "app_ids": [
+        "google-classroom"
+      ],
+      "category": "edtech",
+      "headline": "Gemini in Google Classroom opens to students of all ages",
+      "summary": "Before August 2026, Gemini in Classroom was available only to students 18 and older. Google opened it to K-12 students of all ages in schools where admins had already granted Gemini access. This isn't a training change, but many schools were caught off guard.",
+      "what_changed": "AI tools turned on for minors where schools already allowed Gemini",
+      "outcome": "In effect",
+      "impact": "Info",
+      "direction": "expands",
+      "major": false,
+      "sources": [
+        {
+          "title": "Google Workspace Updates: Gemini in Google Classroom is expanding to users of all ages",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/gemini-in-google-classroom-is-expanding-to-users-of-all-ages-with-contextualized-Gemini-starter-prompts-for-students.html"
+        },
+        {
+          "title": "Education Week: Schools caught flat-footed after Google makes Gemini available to all students",
+          "url": "https://www.edweek.org/technology/schools-caught-flat-footed-after-google-makes-gemini-chatbot-available-to-all-students/2026/09"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "turnitin-2026-07",
+      "date": "2026-07",
+      "company": "Turnitin",
+      "app_ids": [
+        "turnitin"
+      ],
+      "category": "edtech",
+      "headline": "Turnitin proposes using student submissions to develop AI tools",
+      "summary": "A new End-User License Agreement, due in July 2026, said Turnitin could use student submissions (in de-identified form) and instructor inputs to improve or develop AI tools. UK universities objected, and Turnitin paused the change until 2027. Southampton, UCL and others have since scaled back their use of Turnitin.",
+      "what_changed": "Student work and instructor feedback usable for AI development",
+      "outcome": "Paused until 2027",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "UC Berkeley RTL: Clarifications to Turnitin's updated End-User License Agreement",
+          "url": "https://rtl.berkeley.edu/news/clarifications-turnitins-updated-end-user-license-agreement"
+        },
+        {
+          "title": "UCL: Update on how Turnitin is used at UCL",
+          "url": "https://www.ucl.ac.uk/news/2026/nov/update-how-turnitin-used-ucl"
+        },
+        {
+          "title": "Times Higher Education: UCL rethinks Turnitin use amid AI training concerns",
+          "url": "https://www.timeshighereducation.com/node/746226"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "clarity-2026-04",
+      "date": "2026-04-29",
+      "company": "Microsoft",
+      "app_ids": [
+        "microsoft-clarity"
+      ],
+      "category": "workplace",
+      "headline": "Microsoft Clarity terms allow AI training on non-personal data",
+      "summary": "Microsoft Clarity, a website analytics tool, changed its terms of use to allow visitors' non-personal data to be used for research, development and AI model training. Websites that use Clarity, such as the Québec government site, updated their own privacy notices as a result.",
+      "what_changed": "Analytics data from website visitors usable for AI training",
+      "outcome": "In effect",
+      "impact": "Low",
+      "direction": "expands",
+      "major": false,
+      "sources": [
+        {
+          "title": "Québec.ca: Privacy policy update notice",
+          "url": "https://www.quebec.ca/en/privacy-policy/privacy-policy-update-notice"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "gmail-2025-11",
+      "date": "2025-11-21",
+      "company": "Google",
+      "app_ids": [
+        "google"
+      ],
+      "category": "consumer",
+      "headline": "Google denies training Gemini on Gmail as a class action is filed",
+      "summary": "Viral posts and a security blog said Gmail's 'smart features' setting let Google train AI on emails. Google said it had not changed anyone's settings and doesn't use Gmail content to train Gemini. A class action separately alleges Gemini access was switched on for Gmail, Chat and Meet around October 10, 2025.",
+      "what_changed": "Disputed default-on AI access to email",
+      "outcome": "Disputed; lawsuit pending",
+      "impact": "Medium",
+      "direction": "clarifies",
+      "major": false,
+      "sources": [
+        {
+          "title": "Vice: Google says Gmail doesn't use emails to train AI",
+          "url": "https://www.vice.com/en/article/google-says-gmail-doesnt-use-emails-to-train-ai/"
+        },
+        {
+          "title": "National Law Review: New lawsuit alleges Google uses Gemini to secretly read Gmail",
+          "url": "https://natlawreview.com/article/silent-switch-new-lawsuit-alleges-google-uses-gemini-ai-secretly-read-gmail-chat"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "linkedin-eu-2025-11",
+      "date": "2025-11-03",
+      "company": "LinkedIn",
+      "app_ids": [
+        "linkedin"
+      ],
+      "category": "workplace",
+      "headline": "LinkedIn extends AI training to member data in the EU",
+      "summary": "LinkedIn began using member profile data and content from the EU and other regions for AI training on November 3, 2025. The setting is on by default.",
+      "what_changed": "Regional expansion of default-on AI training",
+      "outcome": "In effect, with opt-out toggle",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": false,
+      "sources": [
+        {
+          "title": "AOL: LinkedIn is expanding its AI training to member profiles in the EU",
+          "url": "https://www.aol.com/articles/linkedin-expanding-ai-training-member-211234520.html"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meta-ads-2025-10",
+      "date": "2025-10-01",
+      "company": "Meta",
+      "app_ids": [
+        "facebook",
+        "instagram"
+      ],
+      "category": "consumer",
+      "headline": "Meta will use AI chat interactions to target ads, with no opt-out",
+      "summary": "Meta announced that from December 16, 2025 it would use people's text and voice interactions with Meta AI to personalize content and ads. There is no opt-out, except for users in the EU, UK and South Korea.",
+      "what_changed": "AI conversations become an ad-targeting signal",
+      "outcome": "In effect since Dec 16, 2025",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "TechCrunch: Meta plans to sell targeted ads based on data in your AI chats",
+          "url": "https://techcrunch.com/2025/10/01/meta-plans-to-sell-targeted-ads-based-on-data-in-your-ai-chats"
+        },
+        {
+          "title": "The Register: Meta will listen into AI conversations to personalize ads",
+          "url": "https://www.theregister.com/2025/10/01/meta_ai_use_informs_ads/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "gemini-uploads-2025-09",
+      "date": "2025-09-02",
+      "company": "Google",
+      "app_ids": [
+        "gemini"
+      ],
+      "category": "consumer",
+      "headline": "Gemini starts sampling uploaded files and photos to improve Google services",
+      "summary": "Google renamed 'Gemini Apps Activity' to 'Keep Activity'. When it's on, a sample of files and photos uploaded from September 2, 2025 can be used to improve Google services. Users who want to avoid this can turn it off or use the new Temporary Chats.",
+      "what_changed": "Uploads added to data used for improvement",
+      "outcome": "In effect",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Google: Gemini adds Temporary Chats and new personalization features",
+          "url": "https://blog.google/products/gemini/temporary-chats-privacy-controls/"
+        },
+        {
+          "title": "9to5Google: Gemini app rolling out Temporary Chat and personal context",
+          "url": "https://9to5google.com/2025/08/13/gemini-personal-context/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "anthropic-2025-08",
+      "date": "2025-08-28",
+      "company": "Anthropic",
+      "app_ids": [
+        "claude"
+      ],
+      "category": "consumer",
+      "headline": "Anthropic asks Claude users to decide on chat training, with the toggle on",
+      "summary": "Anthropic updated its consumer terms so that consumer chats and coding sessions can be used for training unless users opt out, with data kept for five years if allowed. Existing users saw a pop-up with the training toggle switched on. Anthropic later extended the deadline to October 8, 2025.",
+      "what_changed": "Consumer chats used for training by choice, with the toggle defaulting to on; longer retention",
+      "outcome": "In effect, with opt-out toggle",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Anthropic: Updates to Consumer Terms and Privacy Policy",
+          "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+        },
+        {
+          "title": "TechCrunch: Anthropic users face a new choice – opt out or share your chats for AI training",
+          "url": "https://www.techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "otter-2025-08",
+      "date": "2025-08-15",
+      "company": "Otter.ai",
+      "app_ids": [
+        "otter"
+      ],
+      "category": "workplace",
+      "headline": "Otter.ai sued for recording meetings and training AI without consent",
+      "summary": "A proposed class action alleges Otter's meeting notetaker joins calls and records participants who never agreed, including people without Otter accounts, and uses the recordings to train its speech recognition models. Otter's privacy policy discloses AI training, but the suit says other participants never see it.",
+      "what_changed": "Training on recordings of non-consenting meeting participants",
+      "outcome": "Lawsuit pending",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "NPR: Class-action suit claims Otter AI secretly records private work conversations",
+          "url": "https://www.npr.org/2025/08/15/g-s1-83087/otter-ai-transcription-class-action-lawsuit"
+        },
+        {
+          "title": "Gizmodo: Otter.ai sued for allegedly recording work calls without consent",
+          "url": "https://gizmodo.com/otter-ai-sued-for-allegedly-recording-work-calls-without-consent-2000644569"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "canvas-openai-2025-07",
+      "date": "2025-07-23",
+      "company": "Instructure (Canvas)",
+      "app_ids": [
+        "canvas"
+      ],
+      "category": "edtech",
+      "headline": "Canvas partners with OpenAI, saying student data stays inside Canvas",
+      "summary": "Instructure announced a partnership bringing OpenAI-powered assignment tools into the Canvas learning platform used by thousands of schools. It said student data stays within Canvas, is not shared with OpenAI, and is not used to train its AI models.",
+      "what_changed": "AI embedded in a major LMS with a no-sharing commitment",
+      "outcome": "In effect",
+      "impact": "Info",
+      "direction": "clarifies",
+      "major": false,
+      "sources": [
+        {
+          "title": "Axios: OpenAI's new Canvas deal pushes AI deeper into schools",
+          "url": "https://www.axios.com/2025/07/23/openai-chatgpt-schools-canvas-instructure"
+        },
+        {
+          "title": "GovTech: Instructure partners with OpenAI",
+          "url": "https://www.govtech.com/education/instructure-partners-with-openai-launches-embedded-ai-features"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "slack-api-2025",
+      "date": "2025-07",
+      "company": "Salesforce (Slack)",
+      "app_ids": [
+        "slack"
+      ],
+      "category": "workplace",
+      "headline": "Slack's new API terms bar using Slack data to train large language models",
+      "summary": "Salesforce changed Slack's API terms, as reported in early July 2025, to prohibit bulk exports of Slack data, persistent copies, and use of API data in LLMs. Third-party enterprise AI tools that indexed Slack were affected.",
+      "what_changed": "Third parties barred from LLM use of Slack data",
+      "outcome": "In effect",
+      "impact": "Low",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "Hunton: Salesforce locks down Slack data",
+          "url": "https://www.hunton.com/privacy-and-information-security-law/salesforce-locks-down-slack-data-time-to-review-your-slack-api-terms"
+        },
+        {
+          "title": "Cloud Wars: Slack API terms update restricts data exports and LLM usage",
+          "url": "https://cloudwars.com/cloud-wars-minute/slack-api-terms-update-restricts-data-exports-and-llm-usage/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "wetransfer-2025-07",
+      "date": "2025-07-14",
+      "company": "WeTransfer",
+      "app_ids": [
+        "wetransfer"
+      ],
+      "category": "consumer",
+      "headline": "WeTransfer's new terms mention machine learning, then get rewritten",
+      "summary": "Clause 6.3 of terms due August 8, 2025 granted WeTransfer a perpetual license to uploaded content, including to improve machine learning models. Creative professionals objected, and WeTransfer rewrote the clause within a day and removed the machine learning references.",
+      "what_changed": "Perpetual, sublicensable content license mentioning ML models",
+      "outcome": "Reversed (July 15, 2025)",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Malwarebytes: WeTransfer walks back clause that said it would train AI on your files",
+          "url": "https://www.malwarebytes.com/blog/news/2025/07/wetransfer-walks-back-clause-that-said-it-would-train-ai-on-your-files"
+        },
+        {
+          "title": "The Next Web: How WeTransfer reignited fears about training AI on user data",
+          "url": "https://thenextweb.com/news/how-wetransfer-reignited-fears-about-training-ai-on-user-data"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "gemini-apps-2025-07",
+      "date": "2025-07-07",
+      "company": "Google",
+      "app_ids": [
+        "gemini"
+      ],
+      "category": "consumer",
+      "headline": "Gemini gets access to phone apps even with activity history turned off",
+      "summary": "Google emailed users that from July 7, 2025, Gemini could use Phone, Messages, WhatsApp and Utilities on Android whether Gemini Apps Activity was on or off. After confusion, Google clarified that chats aren't used for training when activity is off and that users can disconnect apps.",
+      "what_changed": "AI assistant access to messaging apps decoupled from the activity setting",
+      "outcome": "In effect; clarified",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": false,
+      "sources": [
+        {
+          "title": "Android Authority: Gemini Apps Activity email, July 7",
+          "url": "https://www.androidauthority.com/gemini-apps-activity-email-july-7-3570651"
+        },
+        {
+          "title": "9to5Google: Gemini will work as your Android assistant even with Activity disabled",
+          "url": "https://9to5google.com/2025/06/25/gemini-activity-email/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "capcut-2025-06",
+      "date": "2025-06-12",
+      "company": "ByteDance (CapCut)",
+      "app_ids": [
+        "capcut"
+      ],
+      "category": "consumer",
+      "headline": "CapCut terms update renews alarm over a perpetual license to users' videos and likeness",
+      "summary": "CapCut updated its terms on June 12, 2025. Creators noticed that the terms grant a perpetual, irrevocable, sublicensable license to uploaded content and allow use of a user's name, face and voice, including in sponsored content. CapCut said the license section itself hadn't changed.",
+      "what_changed": "Broad perpetual license including likeness",
+      "outcome": "In effect; CapCut says license unchanged",
+      "impact": "Medium",
+      "direction": "clarifies",
+      "major": false,
+      "sources": [
+        {
+          "title": "CapCut: About CapCut's Terms of Service",
+          "url": "https://capcut.com/resource/about-capcut-terms-of-service"
+        },
+        {
+          "title": "TechRadar: CapCut made changes to its T&C, here's what you should know",
+          "url": "https://www.techradar.com/pro/popular-video-editing-app-capcut-wants-to-use-any-content-you-produce-for-free-forever-heres-what-you-should-know"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meta-eu-2025-05",
+      "date": "2025-05-27",
+      "company": "Meta",
+      "app_ids": [
+        "facebook",
+        "instagram"
+      ],
+      "category": "consumer",
+      "headline": "Meta starts training AI on EU users' public posts",
+      "summary": "After making changes the Irish regulator asked for, including clearer notices and an easier in-app objection form, Meta began using adults' public posts and Meta AI interactions in the EU to train its models. An objection only covers future training.",
+      "what_changed": "AI training on public content and AI chats; objection-based opt-out",
+      "outcome": "In effect",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Meta: Making AI work harder for Europeans",
+          "url": "https://about.fb.com/news/2025/04/making-ai-work-harder-for-europeans/"
+        },
+        {
+          "title": "Irish Data Protection Commission: DPC statement on Meta AI",
+          "url": "https://www.dataprotection.ie/news-media/latest-news/dpc-statement-meta-ai"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "openai-preservation-2025-05",
+      "date": "2025-05-13",
+      "company": "OpenAI",
+      "app_ids": [
+        "chatgpt"
+      ],
+      "category": "consumer",
+      "headline": "Court orders OpenAI to keep ChatGPT chats users had deleted",
+      "summary": "In the New York Times copyright case, a federal magistrate judge ordered OpenAI to preserve output logs that would otherwise be deleted, including deleted and temporary chats. OpenAI said this forced it to drop its user deletion commitments. The order was lifted on October 9, 2025.",
+      "what_changed": "Deleted chats retained under court order",
+      "outcome": "Lifted (Oct 9, 2025)",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": false,
+      "sources": [
+        {
+          "title": "Malwarebytes: OpenAI forced to preserve ChatGPT chats",
+          "url": "https://www.malwarebytes.com/blog/news/2025/06/openai-forced-to-preserve-chatgpt-chats"
+        },
+        {
+          "title": "Simon Willison: OpenAI slams court order to save all ChatGPT logs",
+          "url": "https://simonwillison.net/2025/Jun/5/openai-court-order"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "soundcloud-2025-05",
+      "date": "2025-05-09",
+      "company": "SoundCloud",
+      "app_ids": [],
+      "category": "consumer",
+      "headline": "Musicians discover SoundCloud's terms allow AI training on uploads",
+      "summary": "A clause added to SoundCloud's terms in February 2024 said uploads could be used to train AI. It went unnoticed until May 2025. SoundCloud said it had never trained AI on artists' content, and on May 14 revised the terms to rule out generative AI that replicates artists without consent. Critics said the fix didn't go far enough.",
+      "what_changed": "Content license for AI training, unnoticed for 15 months",
+      "outcome": "Revised (May 14, 2025)",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "TechCrunch: SoundCloud backtracks on AI-related terms of use updates",
+          "url": "https://techcrunch.com/2025/05/14/soundcloud-backtracks-on-ai-related-terms-of-use-updates/"
+        },
+        {
+          "title": "The FADER: SoundCloud addresses AI policy in new statement",
+          "url": "https://www.thefader.com/2025/05/14/soundcloud-update-ai-clause-terms-of-use"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "alexa-2025-03",
+      "date": "2025-03-14",
+      "company": "Amazon",
+      "app_ids": [
+        "amazon"
+      ],
+      "category": "consumer",
+      "headline": "Amazon removes the Echo setting that kept voice recordings on the device",
+      "summary": "Ahead of its AI-powered Alexa+, Amazon told users that the 'Do Not Send Voice Recordings' option on some Echo devices would end on March 28, 2025. All voice requests now go to Amazon's cloud. Users can still choose not to save recordings, but that disables voice ID.",
+      "what_changed": "Local-only voice processing option removed",
+      "outcome": "In effect from Mar 28, 2025",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "TechCrunch: Amazon's Echo is ending its 'Do Not Send Voice Recordings' feature",
+          "url": "https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28"
+        },
+        {
+          "title": "The Register: Amazon to kill off local Alexa processing",
+          "url": "https://www.theregister.com/2025/03/17/amazon_kills_on_device_alexa/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "firefox-2025-02",
+      "date": "2025-02-26",
+      "company": "Mozilla",
+      "app_ids": [
+        "firefox"
+      ],
+      "category": "consumer",
+      "headline": "Firefox's first Terms of Use spark backlash; 'we never sell your data' removed",
+      "summary": "Mozilla introduced Terms of Use for Firefox with a broad license over information users enter, and removed the line 'we never sell your data' from its FAQ. After criticism, it rewrote the license language within days, saying it needed narrower rights only to operate the browser.",
+      "what_changed": "Broad content license and removal of a no-sale promise",
+      "outcome": "Partly revised",
+      "impact": "Medium",
+      "direction": "clarifies",
+      "major": false,
+      "sources": [
+        {
+          "title": "Mozilla: An update on our terms of use",
+          "url": "https://connect.mozilla.org/t5/discussions/an-update-on-our-terms-of-use/m-p/88544"
+        },
+        {
+          "title": "Mozilla Connect: Information about the new Terms of Use",
+          "url": "https://connect.mozilla.org/t5/discussions/information-about-the-new-terms-of-use-and-updated-privacy/td-p/87735"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "italy-fine-2024-12",
+      "date": "2024-12-20",
+      "company": "OpenAI",
+      "app_ids": [
+        "chatgpt"
+      ],
+      "category": "consumer",
+      "headline": "Italy fines OpenAI €15 million over ChatGPT training data",
+      "summary": "Italy's Garante concluded that OpenAI processed users' personal data to train ChatGPT without an adequate legal basis and failed to report a March 2023 breach. Besides the fine, it ordered a six-month public information campaign. OpenAI said it would appeal.",
+      "what_changed": "Fine for training without a legal basis",
+      "outcome": "Fined; under appeal",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "Garante privacy: ChatGPT, the Italian DPA closes its investigation",
+          "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10085432"
+        },
+        {
+          "title": "Euronews: Italy's privacy watchdog fines OpenAI €15 million",
+          "url": "https://www.euronews.com/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "microsoft-2024-11",
+      "date": "2024-11-27",
+      "company": "Microsoft",
+      "app_ids": [
+        "microsoft-365"
+      ],
+      "category": "workplace",
+      "headline": "Microsoft denies using Word and Excel files to train AI",
+      "summary": "A viral post claimed that Office's 'Connected Experiences' setting fed documents into AI training. Microsoft said Microsoft 365 customer data isn't used to train large language models and that the setting is unrelated. Critics said the privacy statement's wording was still broad.",
+      "what_changed": "No policy change; a dispute over how existing wording should be read",
+      "outcome": "Clarified by Microsoft",
+      "impact": "Info",
+      "direction": "clarifies",
+      "major": false,
+      "sources": [
+        {
+          "title": "The Register: Microsoft hits back at claims it slurps your Word, Excel files to train AI models",
+          "url": "https://www.theregister.com/2024/11/27/microsoft_word_excel_ai/"
+        },
+        {
+          "title": "Notebookcheck: Microsoft says it won't train AI models on Office data without permission",
+          "url": "https://www.notebookcheck.net/Microsoft-says-it-won-t-train-AI-models-on-Office-data-without-permission.924809.0.html"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "strava-2024-11",
+      "date": "2024-11",
+      "company": "Strava",
+      "app_ids": [
+        "strava"
+      ],
+      "category": "consumer",
+      "headline": "Strava bans third-party apps from using its data for AI",
+      "summary": "Strava updated its API agreement so that apps connected to Strava can only show a user's data to that user, and can't use data from the API in AI models. Developers of AI coaching apps objected.",
+      "what_changed": "Third parties barred from AI use of Strava data",
+      "outcome": "In effect",
+      "impact": "Low",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "DC Rainmaker: Strava's changes to kill off apps",
+          "url": "https://dcrainmaker.com/2024/11/stravas-changes-to-kill-off-apps.html"
+        },
+        {
+          "title": "Cycling News: Strava plan to restrict third-party apps has users in an uproar",
+          "url": "https://www.cyclingnews.com/news/strava-plan-to-restrict-third-party-apps-has-users-in-an-uproar"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "x-2024-10",
+      "date": "2024-10-16",
+      "company": "X Corp.",
+      "app_ids": [
+        "x"
+      ],
+      "category": "consumer",
+      "headline": "X lets third-party 'collaborators' train AI on posts unless you opt out",
+      "summary": "X added a paragraph to the sharing section of its privacy policy, effective November 15, 2024. It allows outside 'collaborators' to train their AI models on X data unless users opt out.",
+      "what_changed": "New third-party AI training use, opt-out",
+      "outcome": "In effect",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "TechCrunch: Elon Musk's X is changing its privacy policy to allow third parties to train AI on your posts",
+          "url": "https://techcrunch.com/2024/10/17/elon-musks-x-is-changing-its-privacy-policy-to-allow-third-parties-to-train-ai-on-your-posts"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "linkedin-uk-2024-09",
+      "date": "2024-09-20",
+      "company": "LinkedIn",
+      "app_ids": [
+        "linkedin"
+      ],
+      "category": "workplace",
+      "headline": "LinkedIn pauses AI training on UK members after regulator concerns",
+      "summary": "Two days after its default-on AI training setting appeared, LinkedIn told the UK ICO it had suspended training on UK users' data, adding the UK to the EEA and Switzerland as excluded regions.",
+      "what_changed": "Regional pause of default-on AI training",
+      "outcome": "Paused for UK (later resumed)",
+      "impact": "Medium",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "ICO: Statement on changes to LinkedIn AI data policy",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/09/our-statement-on-changes-to-linkedin-ai-data-policy/"
+        },
+        {
+          "title": "TechCrunch: LinkedIn has stopped grabbing UK users' data for AI",
+          "url": "https://techcrunch.com/2024/09/20/linkedin-has-stopped-grabbing-u-k-users-data-for-ai/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "linkedin-2024-09",
+      "date": "2024-09-18",
+      "company": "LinkedIn",
+      "app_ids": [
+        "linkedin"
+      ],
+      "category": "workplace",
+      "headline": "LinkedIn switches on generative AI training by default",
+      "summary": "Users found a new 'Data for Generative AI Improvement' setting that was already on, and LinkedIn updated its privacy policy after the setting appeared. Members in the EEA and Switzerland were excluded at first. Turning the setting off doesn't undo training that has already happened.",
+      "what_changed": "Default-on setting for training content-creation AI models",
+      "outcome": "In effect, with opt-out toggle",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "The Register: LinkedIn started harvesting people's posts for training AI without asking",
+          "url": "https://www.theregister.com/2024/09/19/linkedin_ai_data_access/"
+        },
+        {
+          "title": "TechRadar: LinkedIn already started training its AI on user data before updating ToS",
+          "url": "https://www.techradar.com/pro/linkedin-is-already-training-its-ai-on-user-data-says-it-will-update-tos-soon"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meta-uk-2024-09",
+      "date": "2024-09-13",
+      "company": "Meta",
+      "app_ids": [
+        "facebook",
+        "instagram"
+      ],
+      "category": "consumer",
+      "headline": "Meta resumes AI training on UK users' posts",
+      "summary": "Meta had paused training on UK data in June 2024 at the UK regulator's request. It announced it would resume with an objection-based opt-out. The ICO said it had not given regulatory approval and would monitor the processing.",
+      "what_changed": "Opt-out AI training on UK public content",
+      "outcome": "In effect",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": false,
+      "sources": [
+        {
+          "title": "ICO: Statement in response to Meta's announcement on user data to train AI",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/09/ico-statement-in-response-to-metas-announcement-on-user-data-to-train-ai/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "x-grok-dpc-2024-08",
+      "date": "2024-08-08",
+      "company": "X Corp.",
+      "app_ids": [
+        "x"
+      ],
+      "category": "consumer",
+      "headline": "X stops training Grok on EU users' posts after Irish court action",
+      "summary": "Ireland's Data Protection Commission went to court over X using public posts from EU users to train Grok. X agreed to suspend processing of data collected between May 7 and August 1, 2024, and in September agreed to make that commitment permanent.",
+      "what_changed": "AI training on EU posts without consent",
+      "outcome": "Suspended permanently for EU/EEA data",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "Irish DPC: DPC welcomes X's agreement to suspend processing for Grok",
+          "url": "https://dataprotection.ie/en/news-media/press-releases/dpc-welcomes-xs-agreement-suspend-its-processing-personal-data-purpose-training-ai-tool-grok"
+        },
+        {
+          "title": "TechCrunch: X agrees to pause EU data processing for training Grok",
+          "url": "https://techcrunch.com/2024/08/08/elon-musks-x-agrees-to-pause-eu-data-processing-for-training-grok/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meta-brazil-2024-07",
+      "date": "2024-07",
+      "company": "Meta",
+      "app_ids": [
+        "facebook",
+        "instagram"
+      ],
+      "category": "consumer",
+      "headline": "Brazil's regulator suspends Meta's AI training on Brazilian users' data",
+      "summary": "Brazil's data protection authority (ANPD) suspended a Meta privacy policy change that allowed public Facebook and Instagram posts to be used for AI training, citing a risk of serious harm. Meta then paused its generative AI features in Brazil.",
+      "what_changed": "AI training on public posts in Brazil",
+      "outcome": "Suspended by regulator",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "The Register: Meta training AI on citizen data gets a hard não from Brazil",
+          "url": "https://www.theregister.com/2024/07/03/brazil_meta_ai_training"
+        },
+        {
+          "title": "TechCrunch: Meta suspends generative AI tools in Brazil",
+          "url": "https://techcrunch.com/2024/07/18/meta-suspends-generative-ai-tools-in-brazil"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "figma-2024-06",
+      "date": "2024-06-26",
+      "company": "Figma",
+      "app_ids": [
+        "figma"
+      ],
+      "category": "workplace",
+      "headline": "Figma sets AI training on customer designs to 'on' for smaller plans",
+      "summary": "Figma announced it would start training AI models on customer content from August 15, 2024. Training was on by default for Starter and Professional teams and off for Organization and Enterprise plans. Only admins can switch it off, and turning it off only covers new content.",
+      "what_changed": "Default-on content training for individual and small-team plans",
+      "outcome": "In effect, admin opt-out",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Figma: Building Figma AI / our approach",
+          "url": "https://www.figma.com/ai/our-approach/"
+        },
+        {
+          "title": "Figma Help: Control AI features and content training settings",
+          "url": "https://help.figma.com/hc/en-us/articles/17725942479127"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "gemini-teens-edu-2024-06",
+      "date": "2024-06-24",
+      "company": "Google",
+      "app_ids": [
+        "google-classroom"
+      ],
+      "category": "edtech",
+      "headline": "Gemini comes to teens' school accounts, with no training on their chats",
+      "summary": "Google brought Gemini to students 13 and older through Workspace for Education accounts. It is off by default until a school admin turns it on, and Google said student chats would not be used to train its models.",
+      "what_changed": "AI for teen school accounts with a no-training commitment",
+      "outcome": "In effect",
+      "impact": "Info",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "TechCrunch: Google is bringing Gemini access to teens using their school accounts",
+          "url": "https://techcrunch.com/2024/06/24/google-is-bringing-gemini-access-to-teens-using-their-school-accounts/"
+        },
+        {
+          "title": "Google: Bringing Gemini to Google Workspace for Education",
+          "url": "https://blog.google/outreach-initiatives/education/google-ai-gemini-workspace-for-education"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "grammarly-2024-06",
+      "date": "2024-06-20",
+      "company": "Grammarly",
+      "app_ids": [
+        "grammarly",
+        "grammarly-edu"
+      ],
+      "category": "consumer",
+      "headline": "Grammarly gives individual users a training opt-out",
+      "summary": "In 2023, Grammarly faced criticism after support staff said only very large business customers could opt out of AI training. A privacy policy posted in June 2024 (effective August 20, 2024) added a 'Product Improvement and Training' control for individual accounts. Education accounts fall under the school's agreement instead.",
+      "what_changed": "New individual opt-out from training on user content",
+      "outcome": "In effect",
+      "impact": "Medium",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "WebProNews: Grammarly sets the record straight regarding AI training",
+          "url": "https://www.webpronews.com/grammarly-sets-the-record-straight-regarding-ai-training"
+        },
+        {
+          "title": "Grammarly: Privacy Policy (effective Aug 20, 2024)",
+          "url": "https://grammarly.com/privacy-policy-summer-2024"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meta-eu-2024-06",
+      "date": "2024-06-14",
+      "company": "Meta",
+      "app_ids": [
+        "facebook",
+        "instagram"
+      ],
+      "category": "consumer",
+      "headline": "Meta pauses plan to train AI on European users' posts",
+      "summary": "A privacy policy update due June 26, 2024 would have let Meta train AI on public Facebook and Instagram content in the EU and UK, with an objection form instead of asking for consent. After complaints from the advocacy group noyb and pressure from Ireland's Data Protection Commission, Meta paused the plan.",
+      "what_changed": "AI training on public posts, opt-out via objection form",
+      "outcome": "Paused (resumed May 2025)",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Irish Data Protection Commission: The DPC's engagement with Meta on AI",
+          "url": "https://www.dataprotection.ie/news-media/latest-news/dpcs-engagement-meta-ai"
+        },
+        {
+          "title": "TechCrunch: Meta pauses plans to train AI using European users' data",
+          "url": "https://techcrunch.com/2024/06/14/meta-pauses-plans-to-train-ai-using-european-users-data-bowing-to-regulatory-pressure"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "adobe-2024-06",
+      "date": "2024-06-06",
+      "company": "Adobe",
+      "app_ids": [
+        "adobe"
+      ],
+      "category": "workplace",
+      "headline": "Adobe's terms re-acceptance prompt sparks AI training fears",
+      "summary": "Creative Cloud users were asked to re-accept terms that described access to their content, and many read this as permission for AI training. Adobe said it had never trained generative AI on customer content and promised clearer terms by June 18, 2024.",
+      "what_changed": "Content-access and review language in the Terms of Use",
+      "outcome": "Clarified: Adobe added a statement that it doesn't train generative AI on customer content",
+      "impact": "Medium",
+      "direction": "clarifies",
+      "major": true,
+      "sources": [
+        {
+          "title": "Adobe: A clarification on Adobe Terms of Use",
+          "url": "https://blog.adobe.com/en/publish/2024/06/06/clarification-adobe-terms-of-use"
+        },
+        {
+          "title": "Adobe: Updating Adobe's Terms of Use",
+          "url": "https://blog.adobe.com/en/publish/2024/06/10/updating-adobes-terms-of-use"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "slack-2024-05",
+      "date": "2024-05-16",
+      "company": "Salesforce (Slack)",
+      "app_ids": [
+        "slack"
+      ],
+      "category": "workplace",
+      "headline": "Slack's AI principles reveal default model training with an email-only opt-out",
+      "summary": "Users found that Slack's privacy principles let it analyze customer messages, content and files to develop AI/ML models. Opting out required a workspace owner to email Slack. Slack rewrote the page days later to say generative AI models aren't trained on customer data, but other machine-learning use stayed opt-out.",
+      "what_changed": "Default opt-in to ML training; opt-out by admin email only",
+      "outcome": "Clarified; opt-out process unchanged at the time",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "TechCrunch: Slack under attack over sneaky AI training policy",
+          "url": "https://techcrunch.com/2024/05/17/slack-under-attack-over-sneaky-ai-training-policy/"
+        },
+        {
+          "title": "The Register: Slack tweaks its principles in response to user outrage",
+          "url": "https://www.theregister.com/2024/05/20/slack_ts_and_cs_update/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "reddit-openai-2024-05",
+      "date": "2024-05-16",
+      "company": "Reddit",
+      "app_ids": [
+        "reddit"
+      ],
+      "category": "consumer",
+      "headline": "Reddit signs a second AI data deal, this time with OpenAI",
+      "summary": "Three months after its Google deal, Reddit announced a partnership giving OpenAI access to its Data API. Reports said this would let OpenAI train on Reddit content. Users still have no individual opt-out.",
+      "what_changed": "Second licensing deal for user posts",
+      "outcome": "In effect",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": false,
+      "sources": [
+        {
+          "title": "TechCrunch: OpenAI inks deal to train AI on Reddit data",
+          "url": "https://techcrunch.com/2024/05/16/openai-inks-deal-to-train-ai-on-reddit-data"
+        },
+        {
+          "title": "The Register: Reddit signs data training deal with OpenAI",
+          "url": "https://www.theregister.com/2024/05/17/reddit_signs_ai_deal/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "stackoverflow-2024-05",
+      "date": "2024-05-06",
+      "company": "Stack Overflow",
+      "app_ids": [],
+      "category": "workplace",
+      "headline": "Stack Overflow partners with OpenAI; users who delete answers in protest are banned",
+      "summary": "Stack Overflow announced a partnership giving OpenAI access to its community's answers. Some contributors tried to delete or deface their posts in protest and received temporary bans. The site's terms let it keep contributed content.",
+      "what_changed": "Community answers licensed for AI use; no individual opt-out",
+      "outcome": "In effect",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": false,
+      "sources": [
+        {
+          "title": "The Register: Stack Overflow banning users who protest OpenAI deal",
+          "url": "https://www.theregister.com/2024/05/09/stack_overflow_banning_users_who/"
+        },
+        {
+          "title": "TechRadar: Stack Overflow bans users for altering answers",
+          "url": "https://techradar.com/pro/stack-overflow-bans-users-for-altering-answers-to-protest-openai-deal"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "automattic-2024-02",
+      "date": "2024-02-27",
+      "company": "Automattic",
+      "app_ids": [
+        "tumblr",
+        "wordpress-com"
+      ],
+      "category": "consumer",
+      "headline": "Tumblr and WordPress.com prepare to share user content with AI companies",
+      "summary": "404 Media reported that Automattic, which owns Tumblr and WordPress.com, was preparing data deals with OpenAI and Midjourney. Automattic responded with a new setting that lets users opt out of third-party sharing. Critics noted that sharing stayed on by default.",
+      "what_changed": "Third-party sharing of public content for AI training, with an opt-out setting",
+      "outcome": "In effect, with opt-out",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "404 Media: Tumblr and WordPress to sell users' data to train AI tools",
+          "url": "https://404media.co/tumblr-and-wordpress-to-sell-users-data-to-train-ai-tools"
+        },
+        {
+          "title": "WP Tavern: Automattic faces scrutiny over AI access policy",
+          "url": "https://wptavern.com/automattic-faces-scrutiny-over-ai-access-policy"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "reddit-2024-02",
+      "date": "2024-02-22",
+      "company": "Reddit",
+      "app_ids": [
+        "reddit"
+      ],
+      "category": "consumer",
+      "headline": "Reddit licenses user posts to Google for AI training",
+      "summary": "Reddit and Google confirmed a deal that gives Google access to Reddit's Data API, including to train AI models. Bloomberg reported it was worth about $60 million a year. Reddit users have no individual opt-out.",
+      "what_changed": "Commercial licensing of public user content for model training",
+      "outcome": "In effect",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "The Register: Reddit signs AI training deal with Google",
+          "url": "https://www.theregister.com/2024/02/22/reddit_google_license_ipo_altman/"
+        },
+        {
+          "title": "Engadget: Reddit is licensing its content to Google to help train its AI models",
+          "url": "https://engadget.com/reddit-is-licensing-its-content-to-google-to-help-train-its-ai-models-200013007.html"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ftc-quiet-terms-2024-02",
+      "date": "2024-02-13",
+      "company": "U.S. Federal Trade Commission",
+      "app_ids": [],
+      "category": "consumer",
+      "headline": "FTC warns that quietly changing terms for AI training may be illegal",
+      "summary": "The FTC warned companies that adopting more permissive data practices, such as starting to use customer data for AI training, and announcing it only through a quiet, retroactive terms or privacy policy change could be unfair or deceptive. It is the clearest regulatory statement on the problem this site tracks.",
+      "what_changed": "Regulator guidance against retroactive AI-training changes",
+      "outcome": "Guidance in force",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "FTC: AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive",
+          "url": "https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/02/ai-other-companies-quietly-changing-your-terms-service-could-be-unfair-or-deceptive"
+        },
+        {
+          "title": "The Record: FTC says it will go after companies that quietly change privacy policies",
+          "url": "https://therecord.media/ftc-says-it-will-go-after-companies-that-change-privacy-policy-ai"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "dropbox-2023-12",
+      "date": "2023-12-13",
+      "company": "Dropbox",
+      "app_ids": [
+        "dropbox"
+      ],
+      "category": "consumer",
+      "headline": "Users find a 'third-party AI' setting switched on in Dropbox",
+      "summary": "A Dropbox setting allowing files to be sent to OpenAI for its AI features was on for many users, including people who hadn't joined the AI test. Dropbox's CEO apologized for the confusion and said nothing is sent unless someone actively uses an AI feature, and that partners don't train on the data.",
+      "what_changed": "Default-on third-party AI data sharing toggle",
+      "outcome": "Clarified; setting remained",
+      "impact": "Medium",
+      "direction": "clarifies",
+      "major": false,
+      "sources": [
+        {
+          "title": "The Register: Dropbox AI training row",
+          "url": "https://www.theregister.com/2023/12/15/dropbox_ai_training/"
+        },
+        {
+          "title": "Computing: Dropbox faces backlash over OpenAI data sharing",
+          "url": "https://computing.co.uk/news/4157118/dropbox-backlash-openai-sharing"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "photobucket-2023-10",
+      "date": "2023-10",
+      "company": "Photobucket",
+      "app_ids": [],
+      "category": "consumer",
+      "headline": "Photobucket gives itself the right to license old photos for AI training",
+      "summary": "Photobucket's CEO said an October 2023 terms update gave the company the right to sell uploaded content for AI training, and that it was negotiating to license about 13 billion images. A July 2024 policy added biometric data. In December 2024 users filed a class action saying they never consented.",
+      "what_changed": "License to sell user uploads (incl. biometrics) for AI training",
+      "outcome": "Challenged in court (class action filed Dec 2024)",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "PetaPixel: Photobucket in negotiations to license 13 billion images",
+          "url": "https://petapixel.com/2024/04/08/photobucket-is-in-negotiations-with-ai-companies-to-licence-13-billion-images"
+        },
+        {
+          "title": "PetaPixel: Photobucket sued for licensing users' images to train AI",
+          "url": "https://petapixel.com/2024/12/13/photobucket-sued-for-licensing-billions-of-users-images-to-train-ai"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "snapchat-ico-2023-10",
+      "date": "2023-10-06",
+      "company": "Snap",
+      "app_ids": [
+        "snapchat"
+      ],
+      "category": "consumer",
+      "headline": "UK regulator issues a preliminary notice over Snapchat's 'My AI' and teen privacy",
+      "summary": "The UK Information Commissioner's Office provisionally found that Snap hadn't properly assessed the privacy risks of its My AI chatbot before launch, including for users aged 13 to 17. This was the ICO's first action involving generative AI.",
+      "what_changed": "AI chatbot launched to teens without adequate risk assessment",
+      "outcome": "Preliminary (findings provisional)",
+      "impact": "Medium",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "ICO: Preliminary enforcement notice against Snap",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2023/10/uk-information-commissioner-issues-preliminary-enforcement-notice-against-snap"
+        },
+        {
+          "title": "TechCrunch: Snap's AI chatbot draws scrutiny in UK over kids' privacy",
+          "url": "https://techcrunch.com/2023/10/06/snap-ico-notice/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "medium-2023-09",
+      "date": "2023-09-28",
+      "company": "Medium",
+      "app_ids": [
+        "medium"
+      ],
+      "category": "consumer",
+      "headline": "Medium sets its default to 'no' on AI training",
+      "summary": "Medium's CEO said AI companies had taken value from writers without consent, credit or compensation. Medium updated its terms to disallow scraping without written consent and began blocking AI crawlers in robots.txt.",
+      "what_changed": "Default block on AI training crawlers",
+      "outcome": "In effect",
+      "impact": "Medium",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "Medium: Default No to AI Training on Your Stories",
+          "url": "https://blog.medium.com/default-no-to-ai-training-on-your-stories-abb5b4589c8"
+        },
+        {
+          "title": "The Register: Medium asks AI bot crawlers not to scrape",
+          "url": "https://www.theregister.com/2023/09/29/medium_ai_crawlers/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "x-2023-09",
+      "date": "2023-08-31",
+      "company": "X Corp.",
+      "app_ids": [
+        "x"
+      ],
+      "category": "consumer",
+      "headline": "X's new privacy policy adds AI training on user and public data",
+      "summary": "X published a privacy policy, effective September 29, 2023, saying it may use the information it collects, together with public information, to train its machine learning and AI models. It did not add a dedicated opt-out.",
+      "what_changed": "New AI/ML training purpose for collected data",
+      "outcome": "In effect",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "TechCrunch: X's privacy policy confirms it will use public data to train AI models",
+          "url": "https://techcrunch.com/2023/09/01/xs-privacy-policy-confirms-it-will-use-public-data-to-train-ai-models"
+        },
+        {
+          "title": "Bloomberg Law: X Corp.'s new privacy policy is latest to put AI in spotlight",
+          "url": "https://news.bloomberglaw.com/privacy-and-data-security/x-corp-s-new-privacy-policy-is-latest-to-put-ai-in-spotlight"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "zoom-2023-08",
+      "date": "2023-08-07",
+      "company": "Zoom",
+      "app_ids": [
+        "zoom"
+      ],
+      "category": "workplace",
+      "headline": "Zoom's terms appear to allow AI training on customer data",
+      "summary": "Clauses Zoom added to its terms in March 2023 went unnoticed until early August, when a blog post and a Hacker News thread said they gave Zoom broad rights over service data, including for AI training. After a week of criticism, Zoom rewrote the section on August 11.",
+      "what_changed": "Broad license over 'service generated data', including for machine learning and AI",
+      "outcome": "Reversed: Zoom now says it does not use audio, video, chat or other customer content to train its own or third-party AI models",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Axios: Zoom CEO admits mistake as terms-of-service changes raise AI fears",
+          "url": "https://www.axios.com/2023/08/09/zooms-terms-service-changes-ai-fears"
+        },
+        {
+          "title": "Axios: Zoom clarifies terms of service after customer outcry",
+          "url": "https://www.axios.com/2023/08/11/zoom-clarifies-terms-service-customer-outcry"
+        },
+        {
+          "title": "Legal Dive: Zoom AI policy change",
+          "url": "https://www.legaldive.com/news/Zoom-AI-policy-change-terms-of-service-generated-data/690578/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "nyt-microsoft-terms-2023-08",
+      "date": "2023-08-03",
+      "company": "The New York Times / Microsoft",
+      "app_ids": [
+        "microsoft"
+      ],
+      "category": "consumer",
+      "headline": "Publishers and platforms rewrite terms around AI training",
+      "summary": "The New York Times updated its terms to forbid using its content to train AI systems. Around the same time, Microsoft updated its services agreement, effective September 30, 2023, to assert rights around AI use of data while barring others from scraping it for AI.",
+      "what_changed": "Terms that restrict others from training on content",
+      "outcome": "In effect",
+      "impact": "Low",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "Axios: Terms-of-service land grab: tech firms seek private data to train AI",
+          "url": "https://www.axios.com/2023/08/18/ai-legal-user-data"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "google-2023-07",
+      "date": "2023-07-01",
+      "company": "Google",
+      "app_ids": [
+        "google",
+        "gemini"
+      ],
+      "category": "consumer",
+      "headline": "Google's privacy policy expands public-data training to 'AI models' and Bard",
+      "summary": "Google's privacy policy used to say public information helped train its 'language models' for Google Translate. The July 1, 2023 update changed this to 'AI models' and named Bard and Cloud AI. Google described it as a clarification.",
+      "what_changed": "Wider description of which AI products are trained on publicly available information",
+      "outcome": "In effect",
+      "impact": "Medium",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "9to5Google: Google's updated privacy policy doubles down on using your data for training AI",
+          "url": "https://9to5google.com/2023/07/03/google-privacy-policy-ai-training-data/"
+        },
+        {
+          "title": "The Register: Google confirms it scrapes public data to train AI",
+          "url": "https://www.theregister.com/2023/07/06/google_ai_models_internet_scraping/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "amazon-ftc-2023-05",
+      "date": "2023-05-31",
+      "company": "Amazon",
+      "app_ids": [
+        "amazon",
+        "ring"
+      ],
+      "category": "consumer",
+      "headline": "Amazon pays over $30 million to settle FTC cases over Alexa and Ring data",
+      "summary": "The FTC said Amazon kept children's Alexa voice recordings and used them to improve its algorithms despite deletion requests, and that Ring let staff and contractors view customers' videos, including to train algorithms. Amazon was barred from using the improperly kept data to train algorithms and had to delete some data and models.",
+      "what_changed": "Voice and video data used to train algorithms without proper consent",
+      "outcome": "Settled ($25M Alexa, $5.8M Ring)",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "NPR: Amazon must pay over $30 million over claims it invaded privacy with Ring and Alexa",
+          "url": "https://www.npr.org/2023/06/01/1179381126/amazon-alexa-ring-settlement"
+        },
+        {
+          "title": "SC Media: Amazon $30.8M Alexa, Ring privacy violations",
+          "url": "https://scmagazine.com/news/amazon-30-8m-alexa-ring-privacy-violations"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "chatgpt-history-2023-04",
+      "date": "2023-04-25",
+      "company": "OpenAI",
+      "app_ids": [
+        "chatgpt"
+      ],
+      "category": "consumer",
+      "headline": "ChatGPT adds a way to keep chats out of training",
+      "summary": "OpenAI introduced a setting to turn off chat history. Conversations started with it off are not used to train models, though they are still kept for 30 days for abuse monitoring. Training stays on by default for consumer accounts.",
+      "what_changed": "First user-facing opt-out from ChatGPT training",
+      "outcome": "In effect (later became a separate 'Improve the model' toggle)",
+      "impact": "Medium",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "OpenAI: New ways to manage your data in ChatGPT",
+          "url": "https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt"
+        },
+        {
+          "title": "The Register: Stop OpenAI training on your chats by turning off history",
+          "url": "https://www.theregister.com/2023/04/26/turn_off_chatgpt_history/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "italy-chatgpt-2023-03",
+      "date": "2023-03-31",
+      "company": "OpenAI",
+      "app_ids": [
+        "chatgpt"
+      ],
+      "category": "consumer",
+      "headline": "Italy temporarily blocks ChatGPT over data protection concerns",
+      "summary": "Italy's data protection authority, the Garante, ordered an immediate temporary limit on ChatGPT's processing of Italian users' data, the first Western country to do so. Service returned about a month later after OpenAI made changes.",
+      "what_changed": "Regulator questions legal basis for training on personal data",
+      "outcome": "Lifted after about a month",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "Lewis Silkin: OpenAI faces €15 million fine as the Italian Garante strikes again",
+          "url": "https://www.lewissilkin.com/en/insights/2025/01/14/openai-faces-15-million-fine-as-the-italian-garante-strikes-again-102jtqc"
+        },
+        {
+          "title": "The Hacker News: Italy fines OpenAI €15 million",
+          "url": "https://thehackernews.com/2024/12/italy-fines-openai-15-million-for.html"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "openai-api-2023-03",
+      "date": "2023-03-01",
+      "company": "OpenAI",
+      "app_ids": [
+        "chatgpt"
+      ],
+      "category": "workplace",
+      "headline": "OpenAI stops training on API customer data by default",
+      "summary": "After criticism from developers, OpenAI changed its API terms so that data sent through the API is not used for model training unless the customer opts in.",
+      "what_changed": "Training on business/API data switched to opt-in",
+      "outcome": "In effect",
+      "impact": "Medium",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "TechCrunch: OpenAI will no longer use customer data to train its models by default",
+          "url": "https://techcrunch.com/2023/03/01/addressing-criticism-openai-will-no-longer-use-customer-data-to-train-its-models-by-default/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "deviantart-2022-11",
+      "date": "2022-11-11",
+      "company": "DeviantArt",
+      "app_ids": [
+        "deviantart"
+      ],
+      "category": "consumer",
+      "headline": "DeviantArt launches an AI generator with artists opted in by default, then reverses",
+      "summary": "DeviantArt launched its DreamUp image generator along with a 'noai' flag that artists had to switch on work by work to keep their art out of AI datasets. After a day of backlash, the company flipped the default so that all work is flagged as not authorized for AI datasets.",
+      "what_changed": "Opt-out (per artwork) from AI datasets",
+      "outcome": "Reversed within a day to opted-out by default",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Creative Bloq: DeviantArt's DreamUp AI backlash",
+          "url": "https://www.creativebloq.com/news/deviantart-dreamup-ai"
+        },
+        {
+          "title": "DeviantArt: All deviations are opted out of AI datasets",
+          "url": "https://www.deviantart.com/team/journal/A-New-Standard-for-Opting-Out-of-AI-Datasets-934500371"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "everalbum-2021-01",
+      "date": "2021-01-11",
+      "company": "Everalbum (Ever app)",
+      "app_ids": [],
+      "category": "consumer",
+      "headline": "FTC orders photo app to delete AI models built from users' photos",
+      "summary": "The FTC said the Ever photo app had applied facial recognition to users' photos by default despite saying it wouldn't, and had kept deactivated users' photos. As part of the settlement, the company had to delete the face-recognition models it built from those photos. It became a key precedent for 'algorithm deletion'.",
+      "what_changed": "Undisclosed use of uploaded photos to train facial recognition",
+      "outcome": "Settled; models ordered deleted",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "FTC: Everalbum case summary",
+          "url": "https://www.ftc.gov/enforcement/cases-proceedings/1923172/everalbum-inc-matter"
+        },
+        {
+          "title": "Harvard JOLT Digest: FTC requires destruction of algorithms",
+          "url": "https://jolt.law.harvard.edu/digest/everalbum-inc-in-first-facial-recognition-misuse-settlement-ftc-requires-destruction-of-algorithms-trained-on-deceptively-obtained-photos"
+        }
+      ],
+      "verified": false
+    }
+  ]
+}
