@@ -1,0 +1,50 @@
+name: Archive backfill
+
+on:
+  workflow_dispatch:
+    inputs:
+      from_year:
+        description: "Look for changes starting from this year"
+        required: false
+        default: "2023"
+      only:
+        description: "Optional: only these app ids (comma-separated, e.g. slack,zoom)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: policy-check
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: Compare archived copies of every policy page
+        env:
+          FROM_YEAR: ${{ github.event.inputs.from_year }}
+          ONLY: ${{ github.event.inputs.only }}
+        run: |
+          ARGS="--from-year ${FROM_YEAR:-2023} --minutes 320"
+          if [ -n "$ONLY" ]; then ARGS="$ARGS --only $ONLY"; fi
+          python scripts/backfill.py $ARGS
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "policywatch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new."; else
+            git commit -m "Archive backfill $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash
+            git push
+          fi
