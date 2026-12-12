@@ -1,1 +1,323 @@
-null
+{
+  "started": "2026-12-12T21:09:05Z",
+  "checked": 181,
+  "unchanged": 0,
+  "changed": 0,
+  "ai_flagged": 0,
+  "baseline": 142,
+  "problems": [
+    {
+      "app_id": "youtube",
+      "app_name": "YouTube",
+      "doc": "Terms of Service",
+      "url": "https://www.youtube.com/t/terms",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "facebook",
+      "app_name": "Facebook",
+      "doc": "Privacy Policy",
+      "url": "https://www.facebook.com/privacy/policy/",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "x",
+      "app_name": "X (Twitter)",
+      "doc": "Privacy Policy",
+      "url": "https://x.com/en/privacy",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "reddit",
+      "app_name": "Reddit",
+      "doc": "Privacy Policy",
+      "url": "https://www.reddit.com/policies/privacy-policy",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "medium",
+      "app_name": "Medium",
+      "doc": "Privacy Policy",
+      "url": "https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "substack",
+      "app_name": "Substack",
+      "doc": "Privacy Policy",
+      "url": "https://substack.com/privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "quora",
+      "app_name": "Quora",
+      "doc": "Privacy Policy",
+      "url": "https://www.quora.com/about/privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "deviantart",
+      "app_name": "DeviantArt",
+      "doc": "Privacy Policy",
+      "url": "https://www.deviantart.com/about/policy/privacy/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "amazon",
+      "app_name": "Amazon",
+      "doc": "Privacy Policy",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "perplexity",
+      "app_name": "Perplexity",
+      "doc": "Privacy Policy",
+      "url": "https://www.perplexity.ai/hub/legal/privacy-policy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "character-ai",
+      "app_name": "Character.AI",
+      "doc": "Privacy Policy",
+      "url": "https://character.ai/privacy",
+      "status": "too_short",
+      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "linkedin",
+      "app_name": "LinkedIn",
+      "doc": "Privacy Policy",
+      "url": "https://www.linkedin.com/legal/privacy-policy",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "asana",
+      "app_name": "Asana",
+      "doc": "Privacy Policy",
+      "url": "https://asana.com/terms/privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "powerschool",
+      "app_name": "PowerSchool",
+      "doc": "Privacy Policy",
+      "url": "https://www.powerschool.com/privacy/",
+      "status": "too_short",
+      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "quizlet",
+      "app_name": "Quizlet",
+      "doc": "Privacy Policy",
+      "url": "https://quizlet.com/privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "duolingo",
+      "app_name": "Duolingo",
+      "doc": "Privacy Policy",
+      "url": "https://www.duolingo.com/privacy",
+      "status": "bot_check",
+      "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
+    },
+    {
+      "app_id": "udemy",
+      "app_name": "Udemy",
+      "doc": "Privacy Policy",
+      "url": "https://www.udemy.com/terms/privacy/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "course-hero",
+      "app_name": "Course Hero",
+      "doc": "Privacy Policy",
+      "url": "https://www.coursehero.com/privacy/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "edpuzzle",
+      "app_name": "Edpuzzle",
+      "doc": "Privacy Policy",
+      "url": "https://edpuzzle.com/privacy",
+      "status": "bot_check",
+      "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
+    },
+    {
+      "app_id": "brainly",
+      "app_name": "Brainly",
+      "doc": "Privacy Policy",
+      "url": "https://brainly.com/pages/privacy_policy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "seesaw",
+      "app_name": "Seesaw",
+      "doc": "Privacy Policy",
+      "url": "https://web.seesaw.me/privacy-policy",
+      "status": "too_short",
+      "detail": "Only 299 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "newsela",
+      "app_name": "Newsela",
+      "doc": "Privacy Policy",
+      "url": "https://newsela.com/about/privacy/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "facebook",
+      "app_name": "Facebook",
+      "doc": "Terms of Service",
+      "url": "https://www.facebook.com/terms.php",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "x",
+      "app_name": "X (Twitter)",
+      "doc": "Terms of Service",
+      "url": "https://x.com/en/tos",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "medium",
+      "app_name": "Medium",
+      "doc": "Terms of Service",
+      "url": "https://policy.medium.com/medium-terms-of-service-9db0094a1e0f",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "substack",
+      "app_name": "Substack",
+      "doc": "Terms of Service",
+      "url": "https://substack.com/tos",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "quora",
+      "app_name": "Quora",
+      "doc": "Terms of Service",
+      "url": "https://www.quora.com/about/tos",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "deviantart",
+      "app_name": "DeviantArt",
+      "doc": "Terms of Service",
+      "url": "https://www.deviantart.com/about/policy/service/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "amazon",
+      "app_name": "Amazon",
+      "doc": "Terms of Service",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "canva",
+      "app_name": "Canva",
+      "doc": "Terms of Service",
+      "url": "https://www.canva.com/policies/terms-of-use/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "perplexity",
+      "app_name": "Perplexity",
+      "doc": "Terms of Service",
+      "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "character-ai",
+      "app_name": "Character.AI",
+      "doc": "Terms of Service",
+      "url": "https://character.ai/tos",
+      "status": "too_short",
+      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "linkedin",
+      "app_name": "LinkedIn",
+      "doc": "Terms of Service",
+      "url": "https://www.linkedin.com/legal/user-agreement",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "adobe",
+      "app_name": "Adobe Creative Cloud",
+      "doc": "Terms of Service",
+      "url": "https://www.adobe.com/legal/terms.html",
+      "status": "too_short",
+      "detail": "Only 79 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "calendly",
+      "app_name": "Calendly",
+      "doc": "Terms of Service",
+      "url": "https://calendly.com/legal/customer-terms",
+      "status": "http_error",
+      "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "quizlet",
+      "app_name": "Quizlet",
+      "doc": "Terms of Service",
+      "url": "https://quizlet.com/tos",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "duolingo",
+      "app_name": "Duolingo",
+      "doc": "Terms of Service",
+      "url": "https://www.duolingo.com/terms",
+      "status": "bot_check",
+      "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
+    },
+    {
+      "app_id": "udemy",
+      "app_name": "Udemy",
+      "doc": "Terms of Service",
+      "url": "https://www.udemy.com/terms/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "edpuzzle",
+      "app_name": "Edpuzzle",
+      "doc": "Terms of Service",
+      "url": "https://edpuzzle.com/terms",
+      "status": "bot_check",
+      "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
+    }
+  ],
+  "finished": "2026-12-12T21:20:11Z"
+}
