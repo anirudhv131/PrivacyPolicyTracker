@@ -1,0 +1,156 @@
+{
+  "id": "a-20241102-canva--privacy",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "detected_at": "2024-11-02T22:05:11Z",
+  "previous_check": "2024-10-01",
+  "wayback_url": "https://web.archive.org/web/20241102220511/https://www.canva.com/policies/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20241001114341/https://www.canva.com/policies/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "improve our services",
+    "machine learning",
+    "model training"
+  ],
+  "summary": "2 paragraphs edited, 4 paragraphs removed. Changed wording mentions “AI”, “algorithm”, “improve our services”, “machine learning”, “model training”. It appears to cover training on user content.",
+  "excerpt": "For Service improvement (including analytics and machine learning) : We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 4,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "For data analytics: We use information about you to help us improve the Canva Service and our users' experience, including by monitoring aggregate metrics such as total number of visitors, traffic, and demographic patterns."
+    },
+    {
+      "kind": "change",
+      "before": "For Service improvement (including analytics and machine learning) : We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy settings page under your account settings ⁠ (opens in a new tab or window) .",
+      "after": "For Service improvement (including analytics and machine learning) : We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy settings page under your privacy settings ⁠ (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "For Service improvement (including analytics and machine learning) : We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy settings page under your "
+        ],
+        [
+          "-",
+          "account"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          " settings ⁠ (opens in a new tab or window) ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "algorithm",
+        "improve our services",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "These activities include, but are not limited to:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legal obligations: It is necessary for compliance with our legal obligations - for example, to disclose your information in response to law enforcement requests and to retain your information for our record keeping purposes."
+    },
+    {
+      "kind": "change",
+      "before": "If you consented to our use of your information, you can withdraw that consent at any time. Depending on the situation you can either withdraw your consent by emailing privacy@canva.com ⁠ (opens in a new tab or window) , or through your account settings page ⁠ (opens in a new tab or window) .",
+      "after": "If you consented to our use of your information, you can withdraw that consent at any time. Depending on the situation you can either withdraw your consent by emailing privacy@canva.com ⁠ (opens in a new tab or window) , or through your privacy settings page ⁠ (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "If you consented to our use of your information, you can withdraw that consent at any time. Depending on the situation you can either withdraw your consent by emailing privacy@canva.com ⁠ (opens in a new tab or window) , or through your "
+        ],
+        [
+          "-",
+          "account"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          " settings page ⁠ (opens in a new tab or window) ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Where we use your information for our legitimate interest, you have the right to object to that use by contacting privacy@canva.com ⁠ (opens in a new tab or window) . However, if you do, it may diminish the quality of the Service you receive or prevent you from using the Service."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "remove",
+      "before": "Cookies Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva for Education Additional Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contributor Agreement"
+    },
+    {
+      "kind": "remove",
+      "before": "Canva's Content License Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Affinity Additional Terms"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "AI Product Terms"
+    },
+    {
+      "kind": "remove",
+      "before": "Data Processing Addendum",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canva Enterprise Subscription Agreement"
+    }
+  ]
+}

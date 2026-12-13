@@ -1,0 +1,112 @@
+{
+  "id": "a-20240301-youtube--privacy",
+  "app_id": "youtube",
+  "app_name": "YouTube",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://policies.google.com/privacy",
+  "detected_at": "2024-03-01T00:00:36Z",
+  "previous_check": "2024-02-01",
+  "wayback_url": "https://web.archive.org/web/20240301000036/https://policies.google.com/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20240201000519/https://policies.google.com/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "improve our services",
+    "model training",
+    "models"
+  ],
+  "summary": "2 paragraphs edited. Changed wording mentions “AI”, “improve our services”, “model training”, “models”.",
+  "excerpt": "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's AI models and build products and features like Google Translate, Gemini…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Maintaining our services : Google uses information to ensure our services are working as intended, such as tracking outages or troubleshooting bugs and other issues that you report to us."
+    },
+    {
+      "kind": "change",
+      "before": "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's AI models and build products and features like Google Translate, Bard, and Cloud AI capabilities.",
+      "after": "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's AI models and build products and features like Google Translate, Gemini Apps, and Cloud AI capabilities.",
+      "words": [
+        [
+          "=",
+          "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's AI models and build products and features like Google Translate, "
+        ],
+        [
+          "-",
+          "Bard"
+        ],
+        [
+          "+",
+          "Gemini Apps"
+        ],
+        [
+          "=",
+          ", and Cloud AI capabilities."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Use of service providers : Google shares information with service providers to perform services on our behalf, in compliance with our Privacy Policy and other appropriate confidentiality and security measures. For example, we may rely on service providers to help provide customer support."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "publicly accessible sources"
+    },
+    {
+      "kind": "change",
+      "before": "For example, we may collect information that's publicly available online or from other public sources to help train Google's AI models and build products and features like Google Translate, Bard, and Cloud AI capabilities. Or, if your business's information appears on a website, we may index and display it on Google services.",
+      "after": "For example, we may collect information that's publicly available online or from other public sources to help train Google's AI models and build products and features like Google Translate, Gemini Apps, and Cloud AI capabilities. Or, if your business's information appears on a website, we may index and display it on Google services.",
+      "words": [
+        [
+          "=",
+          "For example, we may collect information that's publicly available online or from other public sources to help train Google's AI models and build products and features like Google Translate, "
+        ],
+        [
+          "-",
+          "Bard"
+        ],
+        [
+          "+",
+          "Gemini Apps"
+        ],
+        [
+          "=",
+          ", and Cloud AI capabilities. Or, if your business's information appears on a website, we may index and display it on Google services."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "For example, we use a cookie called 'lbcs' that makes it possible for you to open many Google Docs in one browser. Blocking this cookie would prevent Google Docs from working as expected. Learn more"
+    }
+  ]
+}

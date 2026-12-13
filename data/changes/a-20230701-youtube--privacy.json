@@ -1,0 +1,671 @@
+{
+  "id": "a-20230701-youtube--privacy",
+  "app_id": "youtube",
+  "app_name": "YouTube",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://policies.google.com/privacy",
+  "detected_at": "2023-07-01T00:40:51Z",
+  "previous_check": "2023-06-01",
+  "wayback_url": "https://web.archive.org/web/20230701004051/https://policies.google.com/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20230601001959/https://policies.google.com/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "improve our services",
+    "model training",
+    "models"
+  ],
+  "summary": "7 paragraphs added, 11 paragraphs edited. Changed wording mentions “AI”, “improve our services”, “model training”, “models”.",
+  "excerpt": "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's AI models and build products and features like Google Translate, Bard,…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 7,
+    "removed": 0,
+    "edited": 11
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "We use the information we collect to customize our services for you, including providing recommendations, personalized content, and customized search results . For example, Security Checkup provides security tips adapted to how you use Google products. And Google Play uses information like apps you've already installed and videos you've watched on YouTube to suggest new apps you might like."
+    },
+    {
+      "kind": "change",
+      "before": "Depending on your settings, we may also show you personalized ads based on your interests. For example, if you search for \"mountain bikes,\" you may see an ad for sports equipment when you're browsing a site that shows ads served by Google. You can control what information we use to show you ads by visiting your ad settings in My Ad Center .",
+      "after": "Depending on your settings, we may also show you personalized ads based on your interests. For example, if you search for \"mountain bikes,\" you may see ads for sports equipment on YouTube. You can control what information we use to show you ads by visiting your ad settings in My Ad Center .",
+      "words": [
+        [
+          "=",
+          "Depending on your settings, we may also show you personalized ads based on your interests. For example, if you search for \"mountain bikes,\" you may see "
+        ],
+        [
+          "-",
+          "an ad"
+        ],
+        [
+          "+",
+          "ads"
+        ],
+        [
+          "=",
+          " for sports equipment "
+        ],
+        [
+          "-",
+          "when"
+        ],
+        [
+          "+",
+          "on"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you're browsing a site that shows ads served by Google"
+        ],
+        [
+          "+",
+          "YouTube"
+        ],
+        [
+          "=",
+          ". You can control what information we use to show you ads by visiting your ad settings in My Ad Center ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We don't show you personalized ads based on sensitive categories , such as race, religion, sexual orientation, or health."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "U.S. state law requirements"
+    },
+    {
+      "kind": "change",
+      "before": "Some U.S. state privacy laws like the California Consumer Privacy Act (CCPA) and Virginia Consumer Data Protection Act (VCDPA) require specific disclosures for state residents.",
+      "after": "Some U.S. state privacy laws require specific disclosures.",
+      "words": [
+        [
+          "=",
+          "Some U.S. state privacy laws "
+        ],
+        [
+          "-",
+          "like the California Consumer Privacy Act (CCPA) and Virginia Consumer Data Protection Act (VCDPA) "
+        ],
+        [
+          "=",
+          "require specific disclosures"
+        ],
+        [
+          "-",
+          " for state residents"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Policy is designed to help you understand how Google handles your information:"
+    },
+    {
+      "kind": "same",
+      "text": "We explain the categories of information Google collects and the sources of that information in Information Google collects ."
+    },
+    {
+      "kind": "change",
+      "before": "We explain how Google uses information in Why Google collects data .",
+      "after": "We explain the purposes for which Google collects and uses information in Why Google collects data .",
+      "words": [
+        [
+          "=",
+          "We explain "
+        ],
+        [
+          "-",
+          "how"
+        ],
+        [
+          "+",
+          "the purposes for which"
+        ],
+        [
+          "=",
+          " Google"
+        ],
+        [
+          "+",
+          " collects and"
+        ],
+        [
+          "=",
+          " uses information in Why Google collects data ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We explain when Google may disclose information in Sharing your information . Google does not sell your personal information. Google also does not \"share\" your personal information as that term is defined in the CCPA.",
+      "after": "We explain when Google may disclose information in Sharing your information . Google does not sell your personal information. Google also does not \"share\" your personal information as that term is defined in the California Consumer Privacy Act (CCPA).",
+      "words": [
+        [
+          "=",
+          "We explain when Google may disclose information in Sharing your information . Google does not sell your personal information. Google also does not \"share\" your personal information as that term is defined in the "
+        ],
+        [
+          "+",
+          "California Consumer Privacy Act ("
+        ],
+        [
+          "=",
+          "CCPA"
+        ],
+        [
+          "+",
+          ")"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We explain how Google retains information in Retaining your information . You can also learn more about how Google anonymizes data . As described there, when Google anonymizes data to protect your privacy, we maintain policies and technical measures to avoid re-identifying that information."
+    },
+    {
+      "kind": "change",
+      "before": "State laws like the CCPA and VCDPA also provide the right to request information about how Google collects, uses, and discloses your information. And they give you the right to access and correct your information, and to request that Google delete that information. The VCDPA also provides the right to opt out of certain forms of profiling and targeted advertising. Finally, the CCPA and VCDPA provide the right to not be discriminated against for exercising these privacy rights.",
+      "after": "U.S. state privacy laws also provide the right to request information about how Google collects, uses, and discloses your information. And they give you the right to access your information, sometimes in a portable format; correct your information; and to request that Google delete that information. Many of these laws also provide the right to opt out of certain forms of profiling and targeted advertising. They also provide the right to not be discriminated against for exercising these privacy rights. Finally, the CCPA treats certain kinds of information, like health data, as sensitive; when users provide this information, Google only uses it for purposes permitted by the CCPA, like to provide services that are requested and expected by our users.",
+      "words": [
+        [
+          "-",
+          "State"
+        ],
+        [
+          "+",
+          "U.S. state privacy"
+        ],
+        [
+          "=",
+          " laws"
+        ],
+        [
+          "-",
+          " like the CCPA and VCDPA"
+        ],
+        [
+          "=",
+          " also provide the right to request information about how Google collects, uses, and discloses your information. And they give you the right to access "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "your information, sometimes in a portable format;"
+        ],
+        [
+          "=",
+          " correct your information"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          ";"
+        ],
+        [
+          "=",
+          " and to request that Google delete that information. "
+        ],
+        [
+          "-",
+          "The"
+        ],
+        [
+          "+",
+          "Many"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "VCDPA"
+        ],
+        [
+          "+",
+          "of these laws"
+        ],
+        [
+          "=",
+          " also "
+        ],
+        [
+          "-",
+          "provides"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " the right to opt out of certain forms of profiling and targeted advertising. "
+        ],
+        [
+          "-",
+          "Finally,"
+        ],
+        [
+          "+",
+          "They"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the CCPA and VCDPA"
+        ],
+        [
+          "+",
+          "also"
+        ],
+        [
+          "=",
+          " provide the right to not be discriminated against for exercising these privacy rights."
+        ],
+        [
+          "+",
+          " Finally, the CCPA treats certain kinds of information, like health data, as sensitive; when users provide this information, Google only uses it for purposes permitted by the CCPA, like to provide services that are requested and expected by our users."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We describe the choices you have to manage your privacy and data across Google's services in Your privacy controls . These tools allow you to access, review, update and delete your information, as well as export and download a copy of it. You can also control what information we use to show you ads, or turn off personalized ads, by visiting My Ad Center ."
+    },
+    {
+      "kind": "change",
+      "before": "When you use these tools, we'll validate your request by verifying that you're signed in to your Google Account. If you have questions or requests related to your rights under the CCPA or VCDPA, you (or your authorized agent) can also contact Google . And if you disagree with the decision on your request, you can ask Google to reconsider it by responding to the team's email.",
+      "after": "When you use these tools, we'll validate your request by verifying that you're signed in to your Google Account. If you have questions or requests related to your rights under U.S. state privacy laws, you (or your authorized agent) can also contact Google . And if you disagree with the decision on your request, you can ask Google to reconsider it by responding to our email.",
+      "words": [
+        [
+          "=",
+          "When you use these tools, we'll validate your request by verifying that you're signed in to your Google Account. If you have questions or requests related to your rights under "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "U.S."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "CCPA"
+        ],
+        [
+          "+",
+          "state"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "VCDPA"
+        ],
+        [
+          "+",
+          "laws"
+        ],
+        [
+          "=",
+          ", you (or your authorized agent) can also contact Google . And if you disagree with the decision on your request, you can ask Google to reconsider it by responding to "
+        ],
+        [
+          "-",
+          "the team's"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " email."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can find more information on Google's handling of CCPA requests.",
+      "after": "We also provide more information on Google's handling of CCPA requests.",
+      "words": [
+        [
+          "-",
+          "You"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "can"
+        ],
+        [
+          "+",
+          "also"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "find"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " more information on Google's handling of CCPA requests."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The CCPA also requires a description of data practices using specific categories. This table uses these categories to organize the information in this Privacy Policy.",
+      "after": "Some U.S. state privacy laws also require a description of data practices using specific categories. This table uses these categories to organize the information in this Privacy Policy.",
+      "words": [
+        [
+          "-",
+          "The"
+        ],
+        [
+          "+",
+          "Some"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "CCPA"
+        ],
+        [
+          "+",
+          "U.S. state privacy laws"
+        ],
+        [
+          "=",
+          " also "
+        ],
+        [
+          "-",
+          "requires"
+        ],
+        [
+          "+",
+          "require"
+        ],
+        [
+          "=",
+          " a description of data practices using specific categories. This table uses these categories to organize the information in this Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Categories of information we collect"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Maintaining our services : Google uses information to ensure our services are working as intended, such as tracking outages or troubleshooting bugs and other issues that you report to us."
+    },
+    {
+      "kind": "change",
+      "before": "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's language models and build features like Google Translate.",
+      "after": "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's AI models and build products and features like Google Translate, Bard, and Cloud AI capabilities.",
+      "words": [
+        [
+          "=",
+          "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's "
+        ],
+        [
+          "-",
+          "language"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " models and build"
+        ],
+        [
+          "+",
+          " products and"
+        ],
+        [
+          "=",
+          " features like Google Translate"
+        ],
+        [
+          "+",
+          ", Bard, and Cloud AI capabilities"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Use of service providers : Google shares information with service providers to perform services on our behalf, in compliance with our Privacy Policy and other appropriate confidentiality and security measures. For example, we may rely on service providers to help provide customer support."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Third parties with your consent , such as services that integrate with Google's services. You can review and manage third party apps and sites with access to data in your Google Account."
+    },
+    {
+      "kind": "change",
+      "before": "Service providers , trusted businesses or persons that process information on Google's behalf, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.",
+      "after": "Service providers , trusted businesses, or persons that process information on Google's behalf, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.",
+      "words": [
+        [
+          "=",
+          "Service providers , trusted businesses"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or persons that process information on Google's behalf, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Domain administrators , if you work or study at an organization that uses Google services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "publicly accessible sources"
+    },
+    {
+      "kind": "change",
+      "before": "For example, we may collect information that's publicly available online or from other public sources to help train Google's language models and build features like Google Translate. Or, if your business's information appears on a website, we may index and display it on Google services.",
+      "after": "For example, we may collect information that's publicly available online or from other public sources to help train Google's AI models and build products and features like Google Translate, Bard, and Cloud AI capabilities. Or, if your business's information appears on a website, we may index and display it on Google services.",
+      "words": [
+        [
+          "=",
+          "For example, we may collect information that's publicly available online or from other public sources to help train Google's "
+        ],
+        [
+          "-",
+          "language"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " models and build"
+        ],
+        [
+          "+",
+          " products and"
+        ],
+        [
+          "=",
+          " features like Google Translate"
+        ],
+        [
+          "+",
+          ", Bard, and Cloud AI capabilities"
+        ],
+        [
+          "=",
+          ". Or, if your business's information appears on a website, we may index and display it on Google services."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "For example, we use a cookie called 'lbcs' that makes it possible for you to open many Google Docs in one browser. Blocking this cookie would prevent Google Docs from working as expected. Learn more"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For example, we process your information to report use statistics to rights holders about how their content was used in our services. We may also process your information if people search for your name and we display search results for sites containing publicly available information about you."
+    },
+    {
+      "kind": "add",
+      "after": "U.S. state privacy laws",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "These laws include:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "California Consumer Privacy Act (CCPA);",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Virginia Consumer Data Protection Act (VCDPA);",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Colorado Privacy Act (CPA);",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Connecticut Act Concerning Personal Data Privacy and Online Monitoring (CTDPA); and",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Utah Consumer Privacy Act (UCPA)",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Views and interactions with content and ads"
+    }
+  ]
+}

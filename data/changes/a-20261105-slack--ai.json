@@ -1,0 +1,147 @@
+{
+  "id": "a-20261105-slack--ai",
+  "app_id": "slack",
+  "app_name": "Slack",
+  "category": "workplace",
+  "doc_type": "ai",
+  "doc_label": "Privacy Principles (AI/ML)",
+  "url": "https://slack.com/trust/data-management/privacy-principles",
+  "detected_at": "2026-11-05T08:00:00Z",
+  "previous_check": "2026-10-02",
+  "wayback_url": "https://web.archive.org/web/20261105080000/https://slack.com/trust/data-management/privacy-principles",
+  "previous_wayback_url": "https://web.archive.org/web/20261002192122/https://slack.com/trust/data-management/privacy-principles",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI",
+    "large language model",
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph edited. Changed wording mentions “AI”, “generative AI”, “large language model”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "Slack will not use Customer Data to train generative AI models unless Customer provides affirmative opt-in consent. AI in Slack uses off-the-shelf LLMs where the models are not updated by and don't in other ways retain Customer Data after a request to them. AI in Slack uses LLMs hosted within our secure cloud…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Generative AI is a category of AI systems that can generate content, such as text, in response to prompts a user enters. This AI category includes Large Language Models (LLMs). AI in Slack uses generative AI, leveraging third-party LLMs."
+    },
+    {
+      "kind": "change",
+      "before": "Slack will not use Customer Data to train generative AI models unless Customer provides affirmative opt-in consent. AI in Slack uses off-the-shelf LLMs where the models are not updated by and don't in other ways retain Customer Data after a request to them. AI in Slack hosts these models on its cloud provider (e.g., AWS) infrastructure, Customer Data stays in Slack's trust boundary, and the providers of the LLM don't have access to Customer Data. To be notified of changes to subprocessors, please sign up for updates on the Trust and Compliance webpage .",
+      "after": "Slack will not use Customer Data to train generative AI models unless Customer provides affirmative opt-in consent. AI in Slack uses off-the-shelf LLMs where the models are not updated by and don't in other ways retain Customer Data after a request to them. AI in Slack uses LLMs hosted within our secure cloud infrastructure (e.g., AWS) or uses them directly through their APIs. Customer Data stays in Slack's trust boundary, and the providers of the LLM don't have access to Customer Data. To be notified of changes to subprocessors, please sign up for updates on the Trust and Compliance webpage .",
+      "words": [
+        [
+          "=",
+          "Slack will not use Customer Data to train generative AI models unless Customer provides affirmative opt-in consent. AI in Slack uses off-the-shelf LLMs where the models are not updated by and don't in other ways retain Customer Data after a request to them. AI in Slack "
+        ],
+        [
+          "-",
+          "hosts"
+        ],
+        [
+          "+",
+          "uses"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "these"
+        ],
+        [
+          "+",
+          "LLMs"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "models"
+        ],
+        [
+          "+",
+          "hosted"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "within"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "its"
+        ],
+        [
+          "+",
+          "our secure"
+        ],
+        [
+          "=",
+          " cloud "
+        ],
+        [
+          "-",
+          "provider"
+        ],
+        [
+          "+",
+          "infrastructure"
+        ],
+        [
+          "=",
+          " (e.g., AWS) "
+        ],
+        [
+          "-",
+          "infrastructure,"
+        ],
+        [
+          "+",
+          "or uses them directly through their APIs."
+        ],
+        [
+          "=",
+          " Customer Data stays in Slack's trust boundary, and the providers of the LLM don't have access to Customer Data. To be notified of changes to subprocessors, please sign up for updates on the Trust and Compliance webpage ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "large language model",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "AI in Slack Generative Search Answers"
+    }
+  ]
+}

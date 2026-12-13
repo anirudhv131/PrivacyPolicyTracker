@@ -1,0 +1,433 @@
+{
+  "id": "a-20251107-hubspot--tos",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://legal.hubspot.com/terms-of-service",
+  "detected_at": "2025-11-07T13:05:42Z",
+  "previous_check": "2025-10-02",
+  "wayback_url": "https://web.archive.org/web/20251107130542/https://legal.hubspot.com/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20251002214313/https://legal.hubspot.com/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "artificial intelligence",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph added, 7 paragraphs edited. Changed wording mentions “AI”, “algorithm”, “artificial intelligence”, “machine learning”, “model training”. It appears to cover training on user content.",
+  "excerpt": "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our AI models and similar products and services that rely on machine learning. You instruct us to use Customer Data to train HubSpot AI models. You may…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 7
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "\"Jurisdiction-Specific Terms\" means the additional terms that apply to your subscription, depending on your location. These terms form part of the Agreement and are available in the Jurisdiction Specific Terms Appendix included in this Agreement."
+    },
+    {
+      "kind": "change",
+      "before": "\"Order\" or \"Order Form\" means the HubSpot-approved form or online subscription process by which you agree to subscribe to the Subscription Service and purchase Consulting Services.",
+      "after": "\"Order\" or \"Order Form\" means the HubSpot-approved form or online subscription process by which you agree to subscribe to the Subscription Service and purchase Consulting Services. You Order Form is incorporated into the Agreement.",
+      "words": [
+        [
+          "=",
+          "\"Order\" or \"Order Form\" means the HubSpot-approved form or online subscription process by which you agree to subscribe to the Subscription Service and purchase Consulting Services."
+        ],
+        [
+          "+",
+          " You Order Form is incorporated into the Agreement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Overages\" are additional fees incurred when you both (i) exceed your HubSpot Credits limit, and (ii) configure your account to incur Overages instead of automatically upgrading."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "\"Subscription Fee\" means the amount you pay for the Subscription Service."
+    },
+    {
+      "kind": "change",
+      "before": "\"Subscription Service\" means all of our web-based applications, tools and platforms that you have subscribed to under an Order Form or that we otherwise make available to you, and are developed, operated, and maintained by us, accessible via http://hubspot.com or another designated URL, and any ancillary products and services, including website hosting, that we provide to you. HubSpot Payments are excluded from Subscription Services and are governed separately under the HubSpot Payments Terms of Use .",
+      "after": "\"Subscription Service\" means all of our web-based applications, tools and platforms that you have subscribed to under an Order Form or that we otherwise make available to you, and are developed, operated, and maintained by us, accessible via http://hubspot.com or another designated URL, and any ancillary products and services, including website hosting, that we provide to you, unless otherwise specified in our Product Specific Terms.",
+      "words": [
+        [
+          "=",
+          "\"Subscription Service\" means all of our web-based applications, tools and platforms that you have subscribed to under an Order Form or that we otherwise make available to you, and are developed, operated, and maintained by us, accessible via http://hubspot.com or another designated URL, and any ancillary products and services, including website hosting, that we provide to you"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "HubSpot"
+        ],
+        [
+          "+",
+          "unless"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Payments"
+        ],
+        [
+          "+",
+          "otherwise"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "are"
+        ],
+        [
+          "+",
+          "specified"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "excluded"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Subscription"
+        ],
+        [
+          "+",
+          "Product"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Services and are governed separately under the HubSpot Payments"
+        ],
+        [
+          "+",
+          "Specific"
+        ],
+        [
+          "=",
+          " Terms"
+        ],
+        [
+          "-",
+          " of Use "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Subscription Term\" means, collectively, the initial term of your subscription to the applicable Subscription Service, as specified on your Order Form(s) (the \"Initial Term\"); and each subsequent renewal period, if any (each a \"Renewal Term\"). Your \"Current Term\" is your then-current committed period of Subscription Services, as either an Initial Term or Renewal Term. For Free Services, the Subscription Term will be the period during which you have an account to access the Free Services."
+    },
+    {
+      "kind": "change",
+      "before": "\"Third-Party Products\" means non-embedded products and professional services that are provided by third parties which interoperate with or are used in connection with the Subscription Service. These products and services include non-HubSpot apps available from, for example, our marketplaces, directories, and links made available through the Subscription Service and non-HubSpot services listed on services.hubspot.com.",
+      "after": "\"Third-Party Products\" means non-embedded products and professional services that are provided by third parties which interoperate with or are used in connection with the Subscription Service. These products and services include non-HubSpot apps available from, for example, our marketplaces, directories, and links made available through the Subscription Service and non-HubSpot services listed on https://ecosystem.hubspot.com/marketplace .",
+      "words": [
+        [
+          "=",
+          "\"Third-Party Products\" means non-embedded products and professional services that are provided by third parties which interoperate with or are used in connection with the Subscription Service. These products and services include non-HubSpot apps available from, for example, our marketplaces, directories, and links made available through the Subscription Service and non-HubSpot services listed on "
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "https://ecosystem"
+        ],
+        [
+          "=",
+          ".hubspot.com"
+        ],
+        [
+          "+",
+          "/marketplace "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Third-Party Sites\" means third-party websites linked to from within the Subscription Service, including Communications Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "3. FEES"
+    },
+    {
+      "kind": "change",
+      "before": "3.1 Subscription Fees. The Subscription Fee will not increase during the Current Term of your subscription unless (i) you exceed your applicable Limits and incur Overages invoiced at the then-current rates detailed in our Product and Services Catalog ; (ii) you upgrade products or base packages, including upgrades as a result of exceeding Limits; (iii) you complete a purchase to subscribe to Add-Ons or additional products, including Marketing Contacts or HubSpot Credits capacity packs; and/or (v) otherwise agreed to in your Order Form. We may also choose to decrease your fees upon written notice to you. Please review the Product Specific Terms for information on Commerce Hub Subscription Services that may have different fee structures.",
+      "after": "3.1 Subscription Fees. The Subscription Fee will not increase during the Current Term of your subscription unless (i) you exceed your applicable Limits and incur Overages invoiced at the then-current rates detailed in our Product and Services Catalog ; (ii) you upgrade products or base packages, including upgrades as a result of exceeding Limits; (iii) you complete a purchase to subscribe to Add-Ons or additional products, including Marketing Contacts or HubSpot Credits capacity packs; and/or (v) otherwise agreed to in your Order Form. We may also choose to decrease your fees upon written notice to you. Please review the Product Specific Terms for information on features available in Commerce Hub and other Subscription Services that may have different fee structures.",
+      "words": [
+        [
+          "=",
+          "3.1 Subscription Fees. The Subscription Fee will not increase during the Current Term of your subscription unless (i) you exceed your applicable Limits and incur Overages invoiced at the then-current rates detailed in our Product and Services Catalog ; (ii) you upgrade products or base packages, including upgrades as a result of exceeding Limits; (iii) you complete a purchase to subscribe to Add-Ons or additional products, including Marketing Contacts or HubSpot Credits capacity packs; and/or (v) otherwise agreed to in your Order Form. We may also choose to decrease your fees upon written notice to you. Please review the Product Specific Terms for information on "
+        ],
+        [
+          "+",
+          "features available in "
+        ],
+        [
+          "=",
+          "Commerce Hub"
+        ],
+        [
+          "+",
+          " and other"
+        ],
+        [
+          "=",
+          " Subscription Services that may have different fee structures."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: You can learn more about how to configure your account to manage HubSpot Credits and feature Limits in the \" Understand HubSpot Credits and billing \" knowledge base article."
+    },
+    {
+      "kind": "change",
+      "before": "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your Subscription Fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next Renewal Term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your Current Term by giving the notice required in the 'Notice of Non-Renewal' section below. Please review the Product Specific Terms for information on Commerce Hub Subscription Services that have different fee adjustment notice requirements.",
+      "after": "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your Subscription Fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next Renewal Term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your Current Term by giving the notice required in the 'Notice of Non-Renewal' section below. Please review the Product Specific Terms for information on features available in Commerce Hub and other Subscription Services that have different fee adjustment notice requirements.",
+      "words": [
+        [
+          "=",
+          "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your Subscription Fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next Renewal Term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your Current Term by giving the notice required in the 'Notice of Non-Renewal' section below. Please review the Product Specific Terms for information on "
+        ],
+        [
+          "+",
+          "features available in "
+        ],
+        [
+          "=",
+          "Commerce Hub"
+        ],
+        [
+          "+",
+          " and other"
+        ],
+        [
+          "=",
+          " Subscription Services that have different fee adjustment notice requirements."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.3 Payment of Fees. If you are paying by credit card, you authorize us to charge your Authorized Payment Method for all fees payable during the Subscription Term. You further authorize us to use a third party to process payments, and consent to the disclosure of your payment information to such third party."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "3.3.2 Billing. In the event of a failed attempt to charge your Authorized Payment Method (for example, if your Authorized Payment Method has expired or is no longer valid), we reserve the right, and you authorize us, to retry billing your Authorized Payment Method. If you update your Authorized Payment Method to remedy a change in validity or expiration date, we will automatically resume billing; we may also receive updates on your Authorized Payment Method through our payment service providers and automatically resume billing. We may suspend your access in accordance with the 'Suspension' section or terminate your account in accordance with the 'Termination for Cause' section if we remain unable to successfully charge a valid Authorized Payment Method."
+    },
+    {
+      "kind": "add",
+      "after": "3.3.3 Collection and Setoff Rights. You authorize us to collect any outstanding fees owed by you under this Agreement, including from: (i) your Authorized Payment Method on file; (ii) any reserves, deposits, or funds held by us or our payment processors on your behalf (e.g., HubSpot payments reserves); and (iii) any other payment methods or accounts you have provided to us. Additionally, we may set off and deduct any amounts you owe us from any amounts we may owe you, including but not limited to refunds, credits, or other payments. These rights are in addition to any other rights and remedies available.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.4 Payment Against Invoice. All amounts invoiced are due and payable within thirty (30) days from the date of the invoice, unless otherwise specified in the Order Form. If you are paying by invoice, we will invoice you no more than forty-five (45) days before the fees are payable during the Subscription Term, for example, in advance of the beginning of the next Renewal Term and each subsequent Billing Period."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.3 Data Practices."
+    },
+    {
+      "kind": "change",
+      "before": "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our machine learning and artificial intelligence algorithms and models within the Subscription Service and similar products and services that rely on machine learning. You instruct us to use Customer Data for such purposes. You may opt out of having your Customer Data used for this purpose by emailing privacy@hubspot.com .",
+      "after": "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our AI models and similar products and services that rely on machine learning. You instruct us to use Customer Data to train HubSpot AI models. You may opt out of having your Customer Data used for this purpose by emailing privacy@hubspot.com .",
+      "words": [
+        [
+          "=",
+          "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our "
+        ],
+        [
+          "-",
+          "machine learning and artificial intelligence algorithms and"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " models"
+        ],
+        [
+          "-",
+          " within the Subscription Service"
+        ],
+        [
+          "=",
+          " and similar products and services that rely on machine learning. You instruct us to use Customer Data "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "train"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "purposes"
+        ],
+        [
+          "+",
+          "HubSpot AI models"
+        ],
+        [
+          "=",
+          ". You may opt out of having your Customer Data used for this purpose by emailing privacy@hubspot.com ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: Visit the \" Opt out of HubSpot's machine learning data use \" knowledge base article for more information."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "7.1 Confidential Information Obligations. The Receiving Party will: (i) protect the confidentiality of the Confidential Information of the Disclosing Party using the same degree of care that it uses to protect the confidentiality of its own confidential information of like kind, but in no event less than reasonable care, (ii) not use any Confidential Information of the Disclosing Party for any purpose outside the scope of this Agreement, (iii) not disclose Confidential Information of the Disclosing Party to any third party (except those third party service providers used by us to provide some or all elements of the Subscription Service or Consulting Services and HubSpot Solutions Partners bound by confidentiality obligations), and (iv) limit access to Confidential Information of the Disclosing Party to those of its and its Affiliates' employees, contractors and agents who need such access for purposes consistent with this Agreement and who have signed confidentiality agreements with the Receiving Party containing protections no less stringent than those herein."
+    },
+    {
+      "kind": "change",
+      "before": "7.2 Confidential Information Disclosure. The Receiving Party may disclose Confidential Information of the Disclosing Party if required to do so under any federal, state, or local law, statute, rule or regulation, subpoena or legal process; provided, however, that (i) the Receiving Party will provide the Disclosing Party with prompt notice of any request that it disclose Confidential Information, sufficient to allow the Disclosing Party to object to the request and/or seek an appropriate protective order or, if such notice is prohibited by law, the Receiving Party will disclose the minimum amount of Confidential Information required to be disclosed under the applicable legal mandate; (ii) the Receiving Party will refer the request to the Disclosing Party and will provide reasonable assistance to the Disclosing Party, at the Disclosing Party's cost, in opposing such disclosure or seeking a protective order, unless the Receiving Party is explicitly prohibited from doing so by law or court order; and (iii) in no event will the Receiving Party disclose Confidential Information to a party other than a government agency except under a valid order from a court having jurisdiction requiring the specific disclosure, including in circumstances where the Disclosing Party refuses to provide their consent or fails to respond to the Receiving Party's inquiries in connection with the request to disclose the Confidential Information . .",
+      "after": "7.2 Confidential Information Disclosure. The Receiving Party may disclose Confidential Information of the Disclosing Party if required to do so under any federal, state, or local law, statute, rule or regulation, subpoena or legal process; provided, however, that (i) the Receiving Party will provide the Disclosing Party with prompt notice of any request that it disclose Confidential Information, sufficient to allow the Disclosing Party to object to the request and/or seek an appropriate protective order or, if such notice is prohibited by law, the Receiving Party will disclose the minimum amount of Confidential Information required to be disclosed under the applicable legal mandate; (ii) the Receiving Party will refer the request to the Disclosing Party and will provide reasonable assistance to the Disclosing Party, at the Disclosing Party's cost, in opposing such disclosure or seeking a protective order, unless the Receiving Party is explicitly prohibited from doing so by law or court order; and (iii) in no event will the Receiving Party disclose Confidential Information to a party other than a government agency except under a valid order from a court having jurisdiction requiring the specific disclosure, including in circumstances where the Disclosing Party refuses to provide their consent or fails to respond to the Receiving Party's inquiries in connection with the request to disclose the Confidential Information.",
+      "words": [
+        [
+          "=",
+          "7.2 Confidential Information Disclosure. The Receiving Party may disclose Confidential Information of the Disclosing Party if required to do so under any federal, state, or local law, statute, rule or regulation, subpoena or legal process; provided, however, that (i) the Receiving Party will provide the Disclosing Party with prompt notice of any request that it disclose Confidential Information, sufficient to allow the Disclosing Party to object to the request and/or seek an appropriate protective order or, if such notice is prohibited by law, the Receiving Party will disclose the minimum amount of Confidential Information required to be disclosed under the applicable legal mandate; (ii) the Receiving Party will refer the request to the Disclosing Party and will provide reasonable assistance to the Disclosing Party, at the Disclosing Party's cost, in opposing such disclosure or seeking a protective order, unless the Receiving Party is explicitly prohibited from doing so by law or court order; and (iii) in no event will the Receiving Party disclose Confidential Information to a party other than a government agency except under a valid order from a court having jurisdiction requiring the specific disclosure, including in circumstances where the Disclosing Party refuses to provide their consent or fails to respond to the Receiving Party's inquiries in connection with the request to disclose the Confidential Information"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "8. PUBLICITY"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "a-20250301-wordpress-com--tos",
+  "app_id": "wordpress-com",
+  "app_name": "WordPress.com",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://wordpress.com/tos/",
+  "detected_at": "2025-03-01T09:27:58Z",
+  "previous_check": "2025-02-01",
+  "wayback_url": "https://web.archive.org/web/20250301092758/https://wordpress.com/tos/",
+  "previous_wayback_url": "https://web.archive.org/web/20250201005139/https://wordpress.com/tos/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Low",
+  "direction": "removes AI language",
+  "ai_terms": [
+    "artificial intelligence"
+  ],
+  "summary": "2 paragraphs added, 11 paragraphs removed. Wording that mentioned “artificial intelligence” was removed.",
+  "excerpt": "i. Artificial Intelligence",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 11,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "4. Responsibility of Visitors and Users"
+    },
+    {
+      "kind": "add",
+      "after": "5. Fees, Payment, and Renewal",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "a. Automattic Fees",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "b. Fees Collected by Website Owners",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "6. Feedback"
+    },
+    {
+      "kind": "same",
+      "text": "7. General Representation and Warranty"
+    },
+    {
+      "kind": "add",
+      "after": "8. Specific Service Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "a. WordPress.com Websites and Accounts",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "b. Woo",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "c. WooPay",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "d. Jetpack",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "e. Jetpack CRM",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "f. VaultPress",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "g. Blaze and Blaze Pro",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "h. Ecommerce Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "i. Artificial Intelligence",
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "9. Copyright Policy"
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "id": "a-20260203-hubspot--privacy",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://legal.hubspot.com/privacy-policy",
+  "detected_at": "2026-02-03T03:21:25Z",
+  "previous_check": "2026-01-01",
+  "wayback_url": "https://web.archive.org/web/20260203032125/https://legal.hubspot.com/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20260101002347/https://legal.hubspot.com/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph added, 15 paragraphs edited, 7 paragraphs removed. Changed wording mentions “AI”, “machine learning”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "When you use our products and services we may process personal data to develop, support, and improve HubSpot AI features and to train our AI models and similar products and services that rely on machine learning.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 7,
+    "edited": 15
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "1.1.3 Account and User Information. We collect Personal Data when you sign-up for a HubSpot account, create or modify user information, set preferences, or provide any other related information to access or utilize our Subscription Service."
+    },
+    {
+      "kind": "change",
+      "before": "1.1.4 Payment Information. We collect payment and billing information when you register for or purchase paid products or services. For example, we may ask you to provide a billing address, or a billing contact for your HubSpot account. If you give us payment information, we use it solely as authorized by you in accordance with this Privacy Policy. We use secure third-party payment service providers to manage payment processing, which is collected through a secure payment process.",
+      "after": "1.1.4 Payment Information. We collect payment and billing information when you register for or purchase paid products or services. For example, we may ask you to provide a billing address, or a billing contact for your HubSpot account. If you give us payment information, we use it solely as authorized by you in accordance with this Privacy Policy. We use secure third-party payment service providers to process personal and financial data.",
+      "words": [
+        [
+          "=",
+          "1.1.4 Payment Information. We collect payment and billing information when you register for or purchase paid products or services. For example, we may ask you to provide a billing address, or a billing contact for your HubSpot account. If you give us payment information, we use it solely as authorized by you in accordance with this Privacy Policy. We use secure third-party payment service providers to "
+        ],
+        [
+          "-",
+          "manage"
+        ],
+        [
+          "+",
+          "process"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "payment"
+        ],
+        [
+          "+",
+          "personal"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "processing,"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "which"
+        ],
+        [
+          "+",
+          "financial"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "is collected through a secure payment process"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "1.1.5 Testimonials. We may post testimonials and comments on our websites, which may contain Personal Data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "1.2 Information We Process on Behalf of Customers When They Use the Subscription Service.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Our product, or the Subscription Service, allows our customers to create and share marketing, sales and customer service content. When customers use our product, they may process Personal Data such as first and last name, email address, physical address, phone number, or other information about you. We call the information that our customers submit or collect via the product 'Customer Data' under our Customer Terms of Service .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We generally store and process information about and on behalf of our customers on our servers as a processor (or service provider) based on a customer's instructions and in accordance with our Customer Terms of Service . Each customer controls and is responsible for the information they process using the Subscription Service and for complying with any regulations or laws that require providing notice, disclosure, and/or obtaining consent prior to transferring the Personal Data to HubSpot for processing purposes.",
+      "after": "1.1.5 Testimonials. We may post testimonials and comments on our websites, which may contain Personal Data. 1.2 Information We Process on Behalf of Customers When They Use the Subscription Service. Our product, or the Subscription Service, allows our customers to create and share marketing, sales and customer service content. When customers use our product, they may process Personal Data such as first and last name, email address, physical address, phone number, or other information about you. We call the information that our customers submit or collect via the product 'Customer Data' under our Customer Terms of Service. We generally store and process information about and on behalf of our customers on our servers as a processor (or service provider) based on a customer's instructions and in accordance with our Customer Terms of Service. Each customer controls and is responsible for the information they process using the Subscription Service and for complying with any regulations or laws that require providing notice, disclosure, and/or obtaining consent prior to transferring the Personal Data to HubSpot for processing purposes. If you have questions about the Personal Data we process on behalf of a customer, please contact the customer directly and refer to their policies.",
+      "words": [
+        [
+          "+",
+          "1.1.5 Testimonials. We may post testimonials and comments on our websites, which may contain Personal Data. 1.2 Information We Process on Behalf of Customers When They Use the Subscription Service. Our product, or the Subscription Service, allows our customers to create and share marketing, sales and customer service content. When customers use our product, they may process Personal Data such as first and last name, email address, physical address, phone number, or other information about you. We call the information that our customers submit or collect via the product 'Customer Data' under our Customer Terms of Service. "
+        ],
+        [
+          "=",
+          "We generally store and process information about and on behalf of our customers on our servers as a processor (or service provider) based on a customer's instructions and in accordance with our Customer Terms of Service"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". Each customer controls and is responsible for the information they process using the Subscription Service and for complying with any regulations or laws that require providing notice, disclosure, and/or obtaining consent prior to transferring the Personal Data to HubSpot for processing purposes."
+        ],
+        [
+          "+",
+          " If you have questions about the Personal Data we process on behalf of a customer, please contact the customer directly and refer to their policies."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you have questions about the Personal Data we process on behalf of a customer, please contact the customer directly and refer to their policies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "1.3 Information We Collect and Process When You Use the Subscription Service."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "1.6 Information We Collect and Process via the HubSpot Tracking Code. Our Customers may install the HubSpot Tracking Code on their website to collect information about website visitors. HubSpot uses information collected by the tracking code, such as IP addresses and online identifiers, to improve our products and services, including our commercial dataset. We store information about website visitors on our servers and process this data for our own purposes as a controller."
+    },
+    {
+      "kind": "remove",
+      "before": "HubSpot Terms Tip: Please see the \" Install the HubSpot tracking code \" knowledge base article to learn more about data sharing with HubSpot.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2 . HOW WE USE PERSONAL DATA"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "2.3 To Improve and Develop Our Communication, Product and Services. We use the information you provide us, professional data, log files, and usage data about how you or your users interact with our product and services to develop and improve our products, services, and communications. For example, we use usage data to assess trends and usage across the product to help us determine what new features or integrations our users may be interested in."
+    },
+    {
+      "kind": "change",
+      "before": "We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our AI models and similar products and services that rely on machine learning. You may opt out of having your Customer Data used to train our AI models by emailing privacy@hubspot.com .",
+      "after": "When you use our products and services we may process personal data to develop, support, and improve HubSpot AI features and to train our AI models and similar products and services that rely on machine learning.",
+      "words": [
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "When you use our products and services we"
+        ],
+        [
+          "=",
+          " may "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "process"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Customer"
+        ],
+        [
+          "+",
+          "personal"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Data"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " to develop, support, and improve HubSpot AI features and"
+        ],
+        [
+          "-",
+          " functionality. We may use Customer Data"
+        ],
+        [
+          "=",
+          " to train our AI models and similar products and services that rely on machine learning."
+        ],
+        [
+          "-",
+          " You may opt out of having your Customer Data used to train our AI models by emailing privacy@hubspot.com ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "HubSpot Terms Tip: Please see the \" Opt out of HubSpot's machine learning data use \" knowledge base article to learn more about how your Customer Data is being used to train HubSpot models.",
+      "ai_terms": [
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We may publish data about how our product and services are being used across our customer base. When we share statistical information externally in this way, the data will be aggregated and we will not identify individual users or customers. For example, we may publish blog posts on trends or insights into how users are interacting with our product."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "3.1 Service Providers. We may share Personal Data with our third party service providers to support our websites, products, and services. For example, we use service providers for data hosting, application development, marketing, sales support and customer support. We may need to share your information with service providers to provide information about products or services to you. Examples may include removing repetitive information from prospect lists, analyzing data or performing statistical analysis on your use of the Subscription Service or interactions on our websites, providing marketing assistance, processing credit card payments, supplementing the information you provide us in order to provide you with better service, developing and improving the product and services, and providing customer service or support. These service providers are prohibited from using your Personal Data except for these purposes, and they are required to maintain the confidentiality of your information. In all cases where we share your information in this way, we explicitly require the third party service providers to acknowledge and adhere to our privacy and data protection policies and standards."
+    },
+    {
+      "kind": "add",
+      "after": "3.2 Plaid Payment Services. We use Plaid to securely connect to financial institutions across the U.S. To the extent you are based in the U.S., by entering online banking credentials for payment and completing checkout, your banking credentials are sent to Plaid for validation. Your personal and financial data is processed by Plaid in accordance with the Plaid Privacy Policy available at https://plaid.com/legal/#consumers .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.2 Partners. We may share your personal data with HubSpot partners to: (i) contact you based on your communication preferences; (ii) help us perform statistical analysis; (iii) provide sales support; (iv) provide customer support; and (v) to improve our partner programs and Subscriptions Services. Partners are prohibited from using your Personal Data except for the purposes stated herein, and they are required to maintain the confidentiality of your data.",
+      "after": "3.3 Partners. We may share your personal data with HubSpot partners to: (i) contact you based on your communication preferences; (ii) help us perform statistical analysis; (iii) provide sales support; (iv) provide customer support; and (v) to improve our partner programs and Subscriptions Services. Partners are prohibited from using your Personal Data except for the purposes stated herein, and they are required to maintain the confidentiality of your data.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "2"
+        ],
+        [
+          "+",
+          "3"
+        ],
+        [
+          "=",
+          " Partners. We may share your personal data with HubSpot partners to: (i) contact you based on your communication preferences; (ii) help us perform statistical analysis; (iii) provide sales support; (iv) provide customer support; and (v) to improve our partner programs and Subscriptions Services. Partners are prohibited from using your Personal Data except for the purposes stated herein, and they are required to maintain the confidentiality of your data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We also partner with trusted third parties to provide you with co-marketing content that we think may be relevant to you. When you engage with these co-marketing partners, we will tell you who we are sharing data with, and provide a link to the co-marketing partner's privacy policy so you can learn more about their privacy practices and how to opt-out of the partner's communications. You will always have a choice as to whether to disclose your Personal Information to our co-marketing partners. These co-marketing partners are required to adhere to our privacy and data protection policies. For more information on our co-marketing program, see this page ."
+    },
+    {
+      "kind": "change",
+      "before": "3.3 HubSpot Marketplace. When you use a HubSpot Marketplace (such as the HubSpot App Marketplace , HubSpot Template Marketplace , HubSpot Solutions Directory ) we may share your Personal Data with our Marketplace Partners who may contact you to provide promotional materials on their offerings. We will only share your Personal Data with our Marketplace Partners when you visit and interact with their listing page. For more information on how our Marketplace Partners process your Personal Data, including how to opt out of these communications, please see their Privacy Policy located on their Marketplace listing page.",
+      "after": "3.4 HubSpot Marketplace. When you use a HubSpot Marketplace (such as the HubSpot App Marketplace , HubSpot Template Marketplace , HubSpot Solutions Directory ) we may share your Personal Data with our Marketplace Partners who may contact you to provide promotional materials on their offerings. We will only share your Personal Data with our Marketplace Partners when you visit and interact with their listing page. For more information on how our Marketplace Partners process your Personal Data, including how to opt out of these communications, please see their Privacy Policy located on their Marketplace listing page.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "3"
+        ],
+        [
+          "+",
+          "4"
+        ],
+        [
+          "=",
+          " HubSpot Marketplace. When you use a HubSpot Marketplace (such as the HubSpot App Marketplace , HubSpot Template Marketplace , HubSpot Solutions Directory ) we may share your Personal Data with our Marketplace Partners who may contact you to provide promotional materials on their offerings. We will only share your Personal Data with our Marketplace Partners when you visit and interact with their listing page. For more information on how our Marketplace Partners process your Personal Data, including how to opt out of these communications, please see their Privacy Policy located on their Marketplace listing page."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.4 Advertising Partners. We allow advertising networks to collect information about your interactions with our websites in order to deliver HubSpot's personalized ads. We may also share Personal Data, such as your email address, with our advertising partners to deliver HubSpot's personalized ads on other companies' sites or mobile apps. You can opt out of having your data disclosed to our advertising partners through this form .",
+      "after": "3.5 Advertising Partners. We allow advertising networks to collect information about your interactions with our websites in order to deliver HubSpot's personalized ads. We may also share Personal Data, such as your email address, with our advertising partners to deliver HubSpot's personalized ads on other companies' sites or mobile apps. You can opt out of having your data disclosed to our advertising partners through this form .",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "4"
+        ],
+        [
+          "+",
+          "5"
+        ],
+        [
+          "=",
+          " Advertising Partners. We allow advertising networks to collect information about your interactions with our websites in order to deliver HubSpot's personalized ads. We may also share Personal Data, such as your email address, with our advertising partners to deliver HubSpot's personalized ads on other companies' sites or mobile apps. You can opt out of having your data disclosed to our advertising partners through this form ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.5 Corporate Events. If we (or our assets) are acquired by another company, whether by merger, acquisition, bankruptcy or otherwise, that company would receive all information gathered by HubSpot on the websites and the Subscription Service. In this event, you will be notified via email and/or a prominent notice on our website, of any change in ownership, uses of your Personal Data, and choices you may have regarding your Personal Data.",
+      "after": "3.6 Corporate Events. If we (or our assets) are acquired by another company, whether by merger, acquisition, bankruptcy or otherwise, that company would receive all information gathered by HubSpot on the websites and the Subscription Service. In this event, you will be notified via email and/or a prominent notice on our website, of any change in ownership, uses of your Personal Data, and choices you may have regarding your Personal Data.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "5"
+        ],
+        [
+          "+",
+          "6"
+        ],
+        [
+          "=",
+          " Corporate Events. If we (or our assets) are acquired by another company, whether by merger, acquisition, bankruptcy or otherwise, that company would receive all information gathered by HubSpot on the websites and the Subscription Service. In this event, you will be notified via email and/or a prominent notice on our website, of any change in ownership, uses of your Personal Data, and choices you may have regarding your Personal Data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.6 Public Forums. Our websites may offer publicly accessible message boards, blogs, and community forums (e.g., HubSpot Community, Connect.com, etc.). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in the\"Your Privacy Rights and Choices\" section of this Privacy Notice. In some cases, we may not be able to remove your information; we will let you know if we are unable to and why, if permitted.",
+      "after": "3.7 Public Forums. Our websites may offer publicly accessible message boards, blogs, and community forums (e.g., HubSpot Community, Connect.com, etc.). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in the\"Your Privacy Rights and Choices\" section of this Privacy Notice. In some cases, we may not be able to remove your information; we will let you know if we are unable to and why, if permitted.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "6"
+        ],
+        [
+          "+",
+          "7"
+        ],
+        [
+          "=",
+          " Public Forums. Our websites may offer publicly accessible message boards, blogs, and community forums (e.g., HubSpot Community, Connect.com, etc.). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in the\"Your Privacy Rights and Choices\" section of this Privacy Notice. In some cases, we may not be able to remove your information; we will let you know if we are unable to and why, if permitted."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.7 Compelled Disclosure. We reserve the right to use or disclose your Personal Data if required by law or if we reasonably believe that use or disclosure is necessary to protect our rights, protect your safety or the safety of others, investigate fraud, or comply with a law, court order, or legal process. If you use the Subscription Service, Customer Data is considered Confidential Information and you should review the Confidentiality terms in the Customer Terms of Service for more information. HubSpot shares data about requests for customer information, to learn more see our Data Disclosure and Transparency Report .",
+      "after": "3.8 Compelled Disclosure. We reserve the right to use or disclose your Personal Data if required by law or if we reasonably believe that use or disclosure is necessary to protect our rights, protect your safety or the safety of others, investigate fraud, or comply with a law, court order, or legal process. If you use the Subscription Service, Customer Data is considered Confidential Information and you should review the Confidentiality terms in the Customer Terms of Service for more information. HubSpot shares data about requests for customer information, to learn more see our Data Disclosure and Transparency Report .",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "7"
+        ],
+        [
+          "+",
+          "8"
+        ],
+        [
+          "=",
+          " Compelled Disclosure. We reserve the right to use or disclose your Personal Data if required by law or if we reasonably believe that use or disclosure is necessary to protect our rights, protect your safety or the safety of others, investigate fraud, or comply with a law, court order, or legal process. If you use the Subscription Service, Customer Data is considered Confidential Information and you should review the Confidentiality terms in the Customer Terms of Service for more information. HubSpot shares data about requests for customer information, to learn more see our Data Disclosure and Transparency Report ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.8 HubSpot, Other Companies, and Affiliates. We may share your Personal Data with our current and future parents, Affiliates, subsidiaries, and other entities under common control and ownership to the extent necessary to fulfill your request or for other purposes permitted under this Privacy Policy.",
+      "after": "3.9 HubSpot, Other Companies, and Affiliates. We may share your Personal Data with our current and future parents, Affiliates, subsidiaries, and other entities under common control and ownership to the extent necessary to fulfill your request or for other purposes permitted under this Privacy Policy.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "9"
+        ],
+        [
+          "=",
+          " HubSpot, Other Companies, and Affiliates. We may share your Personal Data with our current and future parents, Affiliates, subsidiaries, and other entities under common control and ownership to the extent necessary to fulfill your request or for other purposes permitted under this Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.9 HubSpot Customers in Connection with Our Enrichment Products. We may share Personal Data about individuals in our commercial dataset with our customers that use our enrichment products. Customers may use this information for their sales and marketing activities. We rely on our legitimate interests, as well as those of our customers, to collect and share data for the purposes listed. HubSpot's and our customers' legitimate interests are not more important than your privacy rights, and we process your data on the basis that people would expect their work-related data to be shared in this way. See the \"Information We Collect and Process In Connection With Our Enrichment Products\" section for more information.",
+      "after": "3.10 HubSpot Customers in Connection with Our Enrichment Products. We may share Personal Data about individuals in our commercial dataset with our customers that use our enrichment products. Customers may use this information for their sales and marketing activities. We rely on our legitimate interests, as well as those of our customers, to collect and share data for the purposes listed. HubSpot's and our customers' legitimate interests are not more important than your privacy rights, and we process your data on the basis that people would expect their work-related data to be shared in this way. See the \"Information We Collect and Process In Connection With Our Enrichment Products\" section for more information.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "9"
+        ],
+        [
+          "+",
+          "10"
+        ],
+        [
+          "=",
+          " HubSpot Customers in Connection with Our Enrichment Products. We may share Personal Data about individuals in our commercial dataset with our customers that use our enrichment products. Customers may use this information for their sales and marketing activities. We rely on our legitimate interests, as well as those of our customers, to collect and share data for the purposes listed. HubSpot's and our customers' legitimate interests are not more important than your privacy rights, and we process your data on the basis that people would expect their work-related data to be shared in this way. See the \"Information We Collect and Process In Connection With Our Enrichment Products\" section for more information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4 . HOW WE TRANSFER PERSONAL DATA INTERNATIONALLY"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To exercise any of these rights:"
+    },
+    {
+      "kind": "change",
+      "before": "(i) for HubSpot, including our websites and product or services, please use this form ;",
+      "after": "(i) for HubSpot, including our websites and product or services, please use the HubSpot Privacy Request Form ;",
+      "words": [
+        [
+          "=",
+          "(i) for HubSpot, including our websites and product or services, please use "
+        ],
+        [
+          "-",
+          "this"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "form"
+        ],
+        [
+          "+",
+          "HubSpot Privacy Request Form"
+        ],
+        [
+          "=",
+          " ;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(ii) for the Hustle, please contact us at privacy@thehustle.co ."
+    },
+    {
+      "kind": "change",
+      "before": "If you'd like your information to be removed from our commercial dataset, or would like to opt out from the sharing of your Personal Data for our advertising and marketing activities, please fill out this form .",
+      "after": "If you'd like your information to be removed from our commercial dataset, or would like to opt out from the sharing of your Personal Data for our advertising and marketing activities, please fill out the Your Privacy Preferences form.",
+      "words": [
+        [
+          "=",
+          "If you'd like your information to be removed from our commercial dataset, or would like to opt out from the sharing of your Personal Data for our advertising and marketing activities, please fill out "
+        ],
+        [
+          "-",
+          "this"
+        ],
+        [
+          "+",
+          "the Your Privacy Preferences"
+        ],
+        [
+          "=",
+          " form"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "For all HubSpot brands (including the Hustle), you may also write to us by mail at HubSpot, Inc., Two Canal Park, Cambridge, MA 02141 USA, Attn: Privacy and Data Protection Officer.",
+      "after": "For all HubSpot brands (including the Hustle), you may also write to us by e-mail at privacy@hubspot.com .",
+      "words": [
+        [
+          "=",
+          "For all HubSpot brands (including the Hustle), you may also write to us by "
+        ],
+        [
+          "-",
+          "mail"
+        ],
+        [
+          "+",
+          "e-mail"
+        ],
+        [
+          "=",
+          " at "
+        ],
+        [
+          "-",
+          "HubSpot,"
+        ],
+        [
+          "+",
+          "privacy@hubspot.com"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Inc"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          ", Two Canal Park, Cambridge, MA 02141 USA, Attn: Privacy and Data Protection Officer."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please note that to protect Personal Data, we may verify your identity by a method appropriate to the type of request you are making. Depending on where you reside, you may be entitled to empower an \"authorized agent\" to submit requests on your behalf. We will require authorized agents to confirm their identity and authority, in accordance with applicable laws. You are entitled to exercise the rights described above free from discrimination."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "(iv) for the Hustle by contacting us at privacy@thehustle.co ; or"
+    },
+    {
+      "kind": "remove",
+      "before": "(v) for all HubSpot brands (including the Hustle) write to us by mail at HubSpot, Inc., Two Canal Park, Cambridge, MA 02141 USA, Attn: Privacy and Data Protection Officer.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "7.4 To Unsubscribe From Our Customers' Communications. Our customers are solely responsible for their own marketing emails and other communications; we cannot unsubscribe you from their communications. Individuals who interact with a HubSpot customer can unsubscribe from our customers' marketing communications by clicking on the \"unsubscribe\" link located on the bottom of their emails, or by contacting them directly."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you have any questions about this Privacy Policy or our privacy practices, or if you have a disability and need to access this notice in a different format:"
+    },
+    {
+      "kind": "change",
+      "before": "(i) for HubSpot contact us on our Privacy Request Form ;",
+      "after": "(i) for HubSpot contact us at privacy@hubspot.com.",
+      "words": [
+        [
+          "=",
+          "(i) for HubSpot contact us "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "at"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our Privacy Request Form ;"
+        ],
+        [
+          "+",
+          "privacy@hubspot.com."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(ii) for the Hustle please contact us at privacy@thehustle.co ; or"
+    }
+  ]
+}

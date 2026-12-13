@@ -1,0 +1,604 @@
+{
+  "id": "a-20260814-amazon--tos",
+  "app_id": "amazon",
+  "app_name": "Amazon",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+  "detected_at": "2026-08-14T22:05:21Z",
+  "previous_check": "2026-06-04",
+  "wayback_url": "https://web.archive.org/web/20260814220521/https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+  "previous_wayback_url": "https://web.archive.org/web/20260604195102/https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Low",
+  "direction": "removes AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "8 paragraphs added, 9 paragraphs edited, 33 paragraphs removed. Wording that mentioned “AI”, “generative AI” was removed.",
+  "excerpt": "Generative AI Development Disclosure",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 8,
+    "removed": 33,
+    "edited": 9
+  },
+  "blocks": [
+    {
+      "kind": "remove",
+      "before": "Find more solutions",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Conditions of Use"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Please read these conditions carefully."
+    },
+    {
+      "kind": "change",
+      "before": "We offer a wide range of Amazon Services, and sometimes additional terms may apply. When you use an Amazon Service (for example, Your Profile, Gift Cards, Amazon Video, Your Media Library, Amazon devices, or Amazon applications) you also will be subject to the guidelines, terms and agreements applicable to that Amazon Service (\"Service Terms\"). If these Conditions of Use are inconsistent with the Service Terms, those Service Terms will control.",
+      "after": "We offer a wide range of Amazon Services that may be subject to additional terms. When you use an Amazon Service (for example, Alexa, Amazon Music, Gift Cards, or Prime Video) you also will be subject to the terms applicable to that Amazon Service (the \"Service Terms\"). For example, if you use Alexa on any Amazon or third-party product or service, you agree to the Alexa Terms of Use . If these Conditions of Use are inconsistent with the Service Terms, those Service Terms will control.",
+      "words": [
+        [
+          "=",
+          "We offer a wide range of Amazon Services"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "sometimes"
+        ],
+        [
+          "+",
+          "may be subject to"
+        ],
+        [
+          "=",
+          " additional terms"
+        ],
+        [
+          "-",
+          " may apply"
+        ],
+        [
+          "=",
+          ". When you use an Amazon Service (for example, "
+        ],
+        [
+          "-",
+          "Your"
+        ],
+        [
+          "+",
+          "Alexa,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Profile"
+        ],
+        [
+          "+",
+          "Amazon Music"
+        ],
+        [
+          "=",
+          ", Gift Cards, "
+        ],
+        [
+          "-",
+          "Amazon"
+        ],
+        [
+          "+",
+          "or Prime"
+        ],
+        [
+          "=",
+          " Video"
+        ],
+        [
+          "-",
+          ", Your Media Library, Amazon devices, or Amazon applications"
+        ],
+        [
+          "=",
+          ") you also will be subject to the "
+        ],
+        [
+          "-",
+          "guidelines, "
+        ],
+        [
+          "=",
+          "terms"
+        ],
+        [
+          "-",
+          " and agreements"
+        ],
+        [
+          "=",
+          " applicable to that Amazon Service ("
+        ],
+        [
+          "+",
+          "the "
+        ],
+        [
+          "=",
+          "\"Service Terms\")"
+        ],
+        [
+          "+",
+          ". For example, if you use Alexa on any Amazon or third-party product or service, you agree to the Alexa Terms of Use "
+        ],
+        [
+          "=",
+          ". If these Conditions of Use are inconsistent with the Service Terms, those Service Terms will control."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "PRIVACY"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "TRADEMARKS"
+    },
+    {
+      "kind": "change",
+      "before": "Click here to see a non-exhaustive list of Amazon trademarks . In addition, graphics, logos, page headers, button icons, scripts, and service names included in or made available through any Amazon Service are trademarks or trade dress of Amazon in the U.S. and other countries. Amazon's trademarks and trade dress may not be used in connection with any product or service that is not Amazon's or in any manner that is likely to cause confusion among customers. All other trademarks not owned by Amazon that appear in any Amazon Service are the property of their respective owners, who may or may not be affiliated with, connected to, or sponsored by Amazon.",
+      "after": "Amazon's trademarks and trade dress may not be used in connection with any product or service that is not Amazon's or in any manner that is likely to cause confusion among customers. Trademarks not owned by Amazon that appear in any Amazon Service are the property of their respective owners, who may or may not be affiliated with, connected to, or sponsored by Amazon.",
+      "words": [
+        [
+          "-",
+          "Click here to see a non-exhaustive list of Amazon trademarks . In addition, graphics, logos, page headers, button icons, scripts, and service names included in or made available through any Amazon Service are trademarks or trade dress of Amazon in the U.S. and other countries. "
+        ],
+        [
+          "=",
+          "Amazon's trademarks and trade dress may not be used in connection with any product or service that is not Amazon's or in any manner that is likely to cause confusion among customers. "
+        ],
+        [
+          "-",
+          "All other trademarks"
+        ],
+        [
+          "+",
+          "Trademarks"
+        ],
+        [
+          "=",
+          " not owned by Amazon that appear in any Amazon Service are the property of their respective owners, who may or may not be affiliated with, connected to, or sponsored by Amazon."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "LICENSE AND ACCESS"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "REVIEWS, COMMENTS, COMMUNICATIONS, AND OTHER CONTENT"
+    },
+    {
+      "kind": "add",
+      "after": "You may post reviews, comments, photos, videos, and other content; send e-cards and other communications; and submit suggestions, ideas, comments, questions, or other information, so long as the content is not illegal, obscene, threatening, defamatory, invasive of privacy, infringing of intellectual property rights (including publicity rights), or otherwise injurious to third parties or objectionable, and does not consist of or contain software viruses, political campaigning, commercial solicitation, chain letters, mass mailings, or any form of \"spam\" or unsolicited commercial electronic messages. You may not use a false e-mail address, impersonate any person or entity, or otherwise mislead as to the origin of a card or other content. Amazon reserves the right (but not the obligation) to remove or edit such content, but does not regularly review posted content.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you do post content or submit material, and unless we indicate otherwise, you grant Amazon a nonexclusive, royalty-free, perpetual, irrevocable, and fully sublicensable right to use, reproduce, modify, adapt, publish, perform, translate, create derivative works from, distribute, and display such content throughout the world in any media. You grant Amazon and sublicensees the right to use the name that you submit in connection with such content, if they choose. You represent and warrant that you own or otherwise control all of the rights to the content that you post; that the content is accurate; that use of the content you supply does not violate this policy and will not cause injury to any person or entity; and that you will indemnify Amazon for all claims resulting from content you supply. Amazon has the right but not the obligation to monitor and edit or remove any activity or content. Amazon takes no responsibility and assumes no liability for any content posted by you or any third party."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "DISPUTES"
+    },
+    {
+      "kind": "add",
+      "after": "YOU AND WE AGREE THAT ANY DISPUTE OR CLAIM RELATING IN ANY WAY TO YOUR USE OF ANY AMAZON SERVICE, OR TO ANY PRODUCTS OR SERVICES SOLD OR DISTRIBUTED BY AMAZON OR THROUGH AMAZON.COM, WILL BE RESOLVED BY BINDING ARBITRATION RATHER THAN IN COURT. The only exceptions are: (i) if the dispute or claim qualifies for small claims court in the jurisdiction in which you reside, then you or we may sue there instead; (ii) you or we may seek injunctive relief in court to stop infringement or misuse of intellectual property rights (like trademarks, copyrights, and patents), or to restrain future violations of the law for the benefit of the general public as a whole, rather than a subset of similarly situated persons; and (iii) all disputes about whether you or we complied with the pre-arbitration dispute resolution procedure set forth below (which is a condition precedent to filing arbitration) must be decided by a court and not by an arbitrator. All other disputes, claims, and requests for relief must be arbitrated, regardless of when they arose, which means you and we are each waiving our right to sue in court and have a judge or jury trial. This arbitration agreement is governed by the Federal Arbitration Act (\"FAA\"), federal arbitration law, and the law of the State of Washington. There is no judge or jury in arbitration, and court review of an arbitration award is limited. A neutral arbitrator will resolve the dispute or claim and must follow the terms of this agreement as a court would.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Class Action Waiver . YOU AND WE AGREE THAT ANY ARBITRATION PROCEEDING WILL BE CONDUCTED ONLY ON AN INDIVIDUAL BASIS AND NOT IN A CLASS OR REPRESENTATIVE ACTION. You and we may only seek or obtain individualized relief in arbitration, and claims or requests for public injunctive relief or relief where you or we act in a representative capacity are not allowed.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Mandatory Pre-Arbitration Dispute Resolution . If you have a dispute or claim subject to this arbitration agreement, you must first contact customer service to try to resolve it. If customer service can't resolve it and you wish to pursue arbitration, you must complete the dispute resolution procedure set forth here , including submitting a completed Notice of Dispute using this Claim Form and negotiating in good faith for 60 days. We will provide you the same information via your Amazon account's primary email address if we have an arbitrable dispute with you and will follow the same dispute resolution procedure.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Arbitration Process and Procedure . If you and we do not reach a resolution within 60 days from receiving a notice of dispute or after completing a timely requested settlement conference, whichever is later, then you or we may initiate binding arbitration. Arbitration shall: (i) be administered by JAMS pursuant to the JAMS Streamlined Arbitration Rules & Procedures; (ii) be conducted by a single arbitrator; and (iii) take place virtually, in the county where you reside, or in any other location mutually agreed upon. To the extent this arbitration agreement conflicts with the JAMS Policy on Consumer Arbitrations Pursuant to Pre-Dispute Clauses Minimum Standards for Procedural Fairness (the \"Minimum Standards\"), then the Minimum Standards shall take precedence. The arbitrator shall issue a written award that states the disposition of each claim and provides a concise statement of the essential findings and conclusions on which it is based. You and we agree that any awards issued in other arbitrations will have no precedential or preclusive effect in any arbitration between us unless you and we were parties to the prior award.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Mass Arbitration . If 25 or more demands for arbitration are filed within six months relating to the same or similar subject matter and sharing common issues of law or fact, and counsel for the parties submitting the demands are the same or coordinated in any fashion, you and we agree that this will constitute a \"Mass Arbitration.\" If a Mass Arbitration is commenced by either party, you and we agree that (i) the JAMS Mass Arbitration Procedures and Guidelines shall apply, and (ii) the Process Administrator appointed by JAMS shall group the arbitration demands into batches of at least 25 and provide for resolution of each batch with one set of administrative fees and a single arbitrator assigned per batch. If more than 500 arbitration demands are filed in a Mass Arbitration, then the Process Administrator shall group the arbitration demands into batches of at least 100. If more than 2500 arbitration demands are filed in a Mass Arbitration, then the Process Administrator shall group the arbitration demands into batches of at least 500. You and we further agree to disclose to each other (i) all relationships with third-party litigation funders related to the Mass Arbitration and copies of all applicable litigation funding agreements; and (ii) any financial interest that you or we have assigned or transferred to a third party (excluding either party's counsel of record) in connection with the Mass Arbitration and any agreements governing that assignment or transfer.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Appeal rights . You and we agree that the JAMS Optional Appeal Procedures will apply in any Mass Arbitration and in any arbitration in which either you or we receive a final award requiring payment of $250,000 or more. If multiple parties appeal from a final award in a Mass Arbitration, the appeals shall be batched in the same or similar manner as the underlying arbitrations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Delegation and Severability . You and we each agree that the arbitrator shall have exclusive authority to resolve all disputes relating in any way to the interpretation, applicability, enforceability, or formation of this arbitration agreement, including disputes about whether a particular claim or demand for relief is subject to arbitration and whether this arbitration agreement is unconscionable, illusory, or otherwise unenforceable. If the arbitrator determines that you and we are precluded from arbitrating any claim or demand for relief, then that claim or demand for relief (and only that claim or demand for relief) must be severed from the arbitration. You and we agree that any severed claim or demand for relief, any request for public injunctive relief, and any dispute about whether you or we complied with the pre-arbitration dispute resolution procedure may be brought only in state or federal court in King County, Washington, where you and we consent to personal jurisdiction and venue and waive any right to a jury trial. If any provision in this arbitration agreement is held unenforceable, then that provision shall be severed, with the remainder of the agreement remaining in full force and effect.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Any dispute or claim relating in any way to your use of any Amazon Service will be adjudicated in the state or Federal courts in King County, Washington, and you consent to exclusive jurisdiction and venue in these courts. We each waive any right to a jury trial.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "APPLICABLE LAW"
+    },
+    {
+      "kind": "change",
+      "before": "By using any Amazon Service, you agree that applicable federal law, and the laws of the state of Washington, without regard to principles of conflict of laws, will govern these Conditions of Use and any dispute of any sort that might arise between you and Amazon.",
+      "after": "By using any Amazon Service, you agree that applicable federal law, and the laws of the state of Washington, without regard to principles of conflict of laws, will govern these Conditions of Use and any dispute of any sort that might arise between you and Amazon except for disputes arising from personal injury or physical harm to property allegedly caused by products purchased using Amazon Services. Such disputes will be governed by the law of the state in which the personal injury or physical harm to property occurred.",
+      "words": [
+        [
+          "=",
+          "By using any Amazon Service, you agree that applicable federal law, and the laws of the state of Washington, without regard to principles of conflict of laws, will govern these Conditions of Use and any dispute of any sort that might arise between you and Amazon"
+        ],
+        [
+          "+",
+          " except for disputes arising from personal injury or physical harm to property allegedly caused by products purchased using Amazon Services"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          " Such disputes will be governed by the law of the state in which the personal injury or physical harm to property occurred."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "SITE POLICIES, MODIFICATION, AND SEVERABILITY"
+    },
+    {
+      "kind": "change",
+      "before": "Please review our other policies, such as our pricing policy , posted on this site. These policies also govern your use of Amazon Services. We reserve the right to make changes to our site, policies, Service Terms, and these Conditions of Use at any time. If any of these conditions shall be deemed invalid, void, or for any reason unenforceable, that condition shall be deemed severable and shall not affect the validity and enforceability of any remaining condition.",
+      "after": "Please review our other policies, such as our pricing policy , posted on this site. These policies also govern your use of Amazon Services. We reserve the right to make changes to our site, policies, Service Terms, and these Conditions of Use at any time. By using Amazon Services after such changes, you agree to be bound by them. If any of these conditions shall be deemed invalid, void, or for any reason unenforceable, that condition shall be deemed severable and shall not affect the validity and enforceability of any remaining condition.",
+      "words": [
+        [
+          "=",
+          "Please review our other policies, such as our pricing policy , posted on this site. These policies also govern your use of Amazon Services. We reserve the right to make changes to our site, policies, Service Terms, and these Conditions of Use at any time. "
+        ],
+        [
+          "+",
+          "By using Amazon Services after such changes, you agree to be bound by them. "
+        ],
+        [
+          "=",
+          "If any of these conditions shall be deemed invalid, void, or for any reason unenforceable, that condition shall be deemed severable and shall not affect the validity and enforceability of any remaining condition."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Governing Language"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Transparency and Consent . No Agent may access, use, or interact with Amazon Services unless, at all times, it identifies itself and operates in strict accordance with the requirements in section 3 of these Agent Terms. In addition, no Agent may access, use, or interact with Amazon Services if we have requested that the Agent refrain from accessing, using, or interacting with any Amazon Service."
+    },
+    {
+      "kind": "change",
+      "before": "Limitation on Access. At our sole discretion, we may limit, including by technical measures, whether and how any Agent accesses, uses, and interacts with Amazon Services.",
+      "after": "Limitation on Access . At our sole discretion, we may limit, including by technical measures, whether and how any Agent accesses, uses, and interacts with Amazon Services.",
+      "words": [
+        [
+          "=",
+          "Limitation on Access"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". At our sole discretion, we may limit, including by technical measures, whether and how any Agent accesses, uses, and interacts with Amazon Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "In all HTTP/HTTPS requests, identify that the request is from an Agent and disclose the name of the Agent by including the following in the request's user agent string:",
+      "after": "i. In all HTTP/HTTPS requests, identify that the request is from an Agent and disclose the name of the Agent by including the following in the request's user agent string: \"Agent/[agent name]\" (e.g., Agent/AmazonAgent)",
+      "words": [
+        [
+          "+",
+          "i. "
+        ],
+        [
+          "=",
+          "In all HTTP/HTTPS requests, identify that the request is from an Agent and disclose the name of the Agent by including the following in the request's user agent string:"
+        ],
+        [
+          "+",
+          " \"Agent/[agent name]\" (e.g., Agent/AmazonAgent)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "\"Agent/[agent name]\" (e.g., Agent/AmazonAgent)",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Not conceal or obfuscate that any access, use, or interactions are from an Agent, such as by (a) mimicking the speed or pattern of human keystrokes, page navigation, or other interactions or (b) completing or circumventing CAPTCHAs or other measures intended to distinguish computers from humans.",
+      "after": "ii. Not conceal or obfuscate that any access, use, or interactions are from an Agent, such as by (a) mimicking the speed or pattern of human keystrokes, page navigation, or other interactions or (b) completing or circumventing CAPTCHAs or other measures intended to distinguish computers from humans.",
+      "words": [
+        [
+          "+",
+          "ii. "
+        ],
+        [
+          "=",
+          "Not conceal or obfuscate that any access, use, or interactions are from an Agent, such as by (a) mimicking the speed or pattern of human keystrokes, page navigation, or other interactions or (b) completing or circumventing CAPTCHAs or other measures intended to distinguish computers from humans."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Respond truthfully to any question or prompt seeking to determine if interactions are coming from a human or a computer.",
+      "after": "iii. Respond truthfully to any question or prompt seeking to determine if interactions are coming from a human or a computer.",
+      "words": [
+        [
+          "+",
+          "iii. "
+        ],
+        [
+          "=",
+          "Respond truthfully to any question or prompt seeking to determine if interactions are coming from a human or a computer."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Not circumvent or otherwise avoid any measure intended to block, limit, modify, or control whether and how Agents access, use, or interact with an Amazon Service.",
+      "after": "iv. Not circumvent or otherwise avoid any measure intended to block, limit, modify, or control whether and how Agents access, use, or interact with an Amazon Service.",
+      "words": [
+        [
+          "+",
+          "iv. "
+        ],
+        [
+          "=",
+          "Not circumvent or otherwise avoid any measure intended to block, limit, modify, or control whether and how Agents access, use, or interact with an Amazon Service."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "HOW TO SERVE A SUBPOENA OR OTHER LEGAL PROCESS"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "A statement by you, made under penalty of perjury, that the above information in your notice is accurate and that you are the copyright owner or authorized to act on the copyright owner's behalf."
+    },
+    {
+      "kind": "remove",
+      "before": "Was this information helpful?",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Thank you for your feedback.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Thanks! While we're unable to respond directly to your feedback, we'll use this information to improve our online Help.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Legal Policies",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consumer Health Data Privacy Disclosure",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "3rd Party Licensing Notice",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "AMAZON INFLUENCER TERMS & CONDITIONS FOR SPONSORED CONTENT",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Conditions of Use",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Communications with Amazon Employees",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Amazon.com Privacy Notice",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Amazon Group Companies",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Amazon Trademark Usage Guidelines",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Non-Exhaustive List of Amazon Trademarks",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Amazon.com Gift Card and Electronic Message Customization Service Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Generative AI Development Disclosure",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Amazon Settlement",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "California Device Protection Request",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Quick solutions",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Orders",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Track or cancel orders",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Returns & Refunds",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Exchange or return items",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Manage Prime",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Cancel or view benefits",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Payment Settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Add or edit payment methods",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Carrier Info",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Shipping carrier information",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Account Settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Change email or password",
+      "ai_terms": []
+    }
+  ]
+}

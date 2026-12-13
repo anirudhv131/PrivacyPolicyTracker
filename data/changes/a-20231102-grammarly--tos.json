@@ -1,0 +1,117 @@
+{
+  "id": "a-20231102-grammarly--tos",
+  "app_id": "grammarly",
+  "app_name": "Grammarly",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.grammarly.com/terms",
+  "detected_at": "2023-11-02T17:43:09Z",
+  "previous_check": "2023-10-02",
+  "wayback_url": "https://web.archive.org/web/20231102174309/https://www.grammarly.com/terms",
+  "previous_wayback_url": "https://web.archive.org/web/20231002114130/https://www.grammarly.com/terms",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI",
+    "large language model",
+    "models"
+  ],
+  "summary": "3 paragraphs edited. Changed wording mentions “AI”, “generative AI”, “large language model”, “models”.",
+  "excerpt": "Your Use of Generative AI",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 3
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Our Intellectual Property Rights and License to You"
+    },
+    {
+      "kind": "change",
+      "before": "Your Use of GrammarlyGO",
+      "after": "Your Use of Generative AI",
+      "words": [
+        [
+          "=",
+          "Your Use of "
+        ],
+        [
+          "-",
+          "GrammarlyGO"
+        ],
+        [
+          "+",
+          "Generative AI"
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "To develop foundation or large language models that compete with Grammarly or GrammarlyGO;",
+      "after": "To develop foundation or large language models that compete with Grammarly;",
+      "words": [
+        [
+          "=",
+          "To develop foundation or large language models that compete with Grammarly"
+        ],
+        [
+          "-",
+          " or GrammarlyGO"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": [
+        "large language model",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "To mislead any third party that any output from GrammarlyGO was solely human generated;",
+      "after": "To mislead any third party that any output from Grammarly's generative AI was solely human generated;",
+      "words": [
+        [
+          "=",
+          "To mislead any third party that any output from "
+        ],
+        [
+          "-",
+          "GrammarlyGO"
+        ],
+        [
+          "+",
+          "Grammarly's generative AI"
+        ],
+        [
+          "=",
+          " was solely human generated;"
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "In a manner that violates these terms, Grammarly documentation, usage guidelines, or our Acceptable Use Policy."
+    }
+  ]
+}

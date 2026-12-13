@@ -1,0 +1,777 @@
+{
+  "id": "a-20231001-hubspot--privacy",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://legal.hubspot.com/privacy-policy",
+  "detected_at": "2023-10-01T02:41:15Z",
+  "previous_check": "2023-09-01",
+  "wayback_url": "https://web.archive.org/web/20231001024115/https://legal.hubspot.com/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20230901000345/https://legal.hubspot.com/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "de-identified data",
+    "machine learning"
+  ],
+  "summary": "6 paragraphs added, 14 paragraphs edited, 1 paragraph removed. Changed wording mentions “de-identified data”, “machine learning”. It appears to cover training on user content.",
+  "excerpt": "We use Customer Data for machine learning that supports certain products and development of features and functionality with the Subscription Service and similar products and services. For example, machine learning helps power the business card scanner tool if you use our mobile apps and allows for easier imports of…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 6,
+    "removed": 1,
+    "edited": 14
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "- use our product and services (including the HubSpot Subscription Service); and"
+    },
+    {
+      "kind": "change",
+      "before": "- when you use any other sites or services that link to this Privacy Policy (for example our other brands such as the Hustle or Trends).",
+      "after": "- when you use any other websites or services that link to this Privacy Policy (for example our other brands such as the Hustle, Trends, and Connect.com).",
+      "words": [
+        [
+          "=",
+          "- when you use any other "
+        ],
+        [
+          "-",
+          "sites"
+        ],
+        [
+          "+",
+          "websites"
+        ],
+        [
+          "=",
+          " or services that link to this Privacy Policy (for example our other brands such as the Hustle"
+        ],
+        [
+          "-",
+          " or"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " Trends"
+        ],
+        [
+          "+",
+          ", and Connect.com"
+        ],
+        [
+          "=",
+          ")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "This Privacy Policy describes how we collect, receive, use, store, share, transfer, and process your Personal Data. It also describes your choices and rights with respect to your Personal Data, including your rights of access and correction of your Personal Data. For the purposes of this Privacy Policy \"Personal Data\" means any information relating to an identified or identifiable individual. If you do not agree with this Privacy Policy, you should not use our websites, product and services, or any other sites or services that link to this Privacy Policy.",
+      "after": "This Privacy Policy describes how we collect, receive, use, store, share, transfer, and process your Personal Data. This Privacy Policy also describes your choices and rights with respect to your Personal Data, including your rights of access and correction of your Personal Data. For the purposes of this Privacy Policy \"Personal Data\" means any information relating to an identified or identifiable individual. If you do not agree with this Privacy Policy, you should not use our websites, product and services, or any other sites or services that link to this Privacy Policy.",
+      "words": [
+        [
+          "=",
+          "This Privacy Policy describes how we collect, receive, use, store, share, transfer, and process your Personal Data. "
+        ],
+        [
+          "-",
+          "It"
+        ],
+        [
+          "+",
+          "This Privacy Policy"
+        ],
+        [
+          "=",
+          " also describes your choices and rights with respect to your Personal Data, including your rights of access and correction of your Personal Data. For the purposes of this Privacy Policy \"Personal Data\" means any information relating to an identified or identifiable individual. If you do not agree with this Privacy Policy, you should not use our websites, product and services, or any other sites or services that link to this Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot customers may collect and manage Personal Data when using our product and services, or what we may refer to as the Subscription Service . \"Subscription Service\" is defined in the HubSpot Customer Terms of Service and means all of our web-based applications, tools and platforms that you have subscribed to under an Order Form or that we otherwise make available to you, and are developed, operated, and maintained by us, accessible via https://app.hubspot.com or another designated URL, and any ancillary products and services, including website hosting, that we provide to you. When you use the Subscription Service, HubSpot processes Personal Data as a processor under the direction of our customers. Our customers, as data controllers, are responsible for complying with any regulations or laws that require providing notice, disclosure, and/or obtaining consent prior to collecting their customers' Personal Data using the Subscription Service. Please see Section 1.b \"Information We Process on Behalf of our Customers When They Use the Subscription Service\" and Section 1.c \"Information We Collect and Process When You Use the Subscription Service\" as well as our Customer Data Processing Agreement for more information."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you have any questions about this Privacy Policy or to exercise the privacy rights and choices we offer please contact us as follows:"
+    },
+    {
+      "kind": "change",
+      "before": "- for HubSpot, including our websites and product or services, please use this form (or use this URL https://preferences.hubspot.com/privacy);",
+      "after": "- for HubSpot, including our websites, product or services, please use this form (or use this URL https://preferences.hubspot.com/privacy);",
+      "words": [
+        [
+          "=",
+          "- for HubSpot, including our websites"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " product or services, please use this form (or use this URL https://preferences.hubspot.com/privacy);"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "- for the Hustle and Trends please contact us at privacy@thehustle.co ; or"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "a. Information You Provide to HubSpot"
+    },
+    {
+      "kind": "change",
+      "before": "When you interact with us via our websites or any sites or services that link to this Privacy Policy (including theHustle.co and Trends.co) or use the Subscription Service, we may collect Personal Data and other information from you, as further described below.",
+      "after": "When you interact with us via our websites or any sites or services that link to this Privacy Policy (including theHustle.co, Trends.co, and Connect.com) or use the Subscription Service, we may collect Personal Data and other information from you, as further described below.",
+      "words": [
+        [
+          "=",
+          "When you interact with us via our websites or any sites or services that link to this Privacy Policy (including theHustle.co"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " Trends.co"
+        ],
+        [
+          "+",
+          ", and Connect.com"
+        ],
+        [
+          "=",
+          ") or use the Subscription Service, we may collect Personal Data and other information from you, as further described below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When You Visit Our Websites"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We collect usage data about how you or your users interact with our product and services. We use this data to develop and improve our products and services. For example, we use usage data to assess trends and usage across the product to help us determine what new features or integrations our users may be interested in."
+    },
+    {
+      "kind": "change",
+      "before": "We use Customer Data in an anonymized manner for machine learning that supports certain product features and functionality with the Subscription Service. For example, machine learning helps power the business card scanner tool if you use our mobile apps and allows for easier imports of data into your HubSpot account. You may opt-out of having your Customer Data used for machine learning purposes by emailing privacy@hubspot.com",
+      "after": "We use Customer Data for machine learning that supports certain products and development of features and functionality with the Subscription Service and similar products and services. For example, machine learning helps power the business card scanner tool if you use our mobile apps and allows for easier imports of data into your HubSpot account. You may opt-out of having your Customer Data used for machine learning by emailing privacy@hubspot.com .",
+      "words": [
+        [
+          "=",
+          "We use Customer Data"
+        ],
+        [
+          "-",
+          " in an anonymized manner"
+        ],
+        [
+          "=",
+          " for machine learning that supports certain "
+        ],
+        [
+          "-",
+          "product"
+        ],
+        [
+          "+",
+          "products and development of"
+        ],
+        [
+          "=",
+          " features and functionality with the Subscription Service"
+        ],
+        [
+          "+",
+          " and similar products and services"
+        ],
+        [
+          "=",
+          ". For example, machine learning helps power the business card scanner tool if you use our mobile apps and allows for easier imports of data into your HubSpot account. You may opt-out of having your Customer Data used for machine learning "
+        ],
+        [
+          "-",
+          "purposes "
+        ],
+        [
+          "=",
+          "by emailing privacy@hubspot.com"
+        ],
+        [
+          "+",
+          " ."
+        ]
+      ],
+      "ai_terms": [
+        "de-identified data",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We may publish data about how our product and services are being used across our customer base. When we share statistical information externally in this way, the data will be aggregated and we will not identify individual users or customers. For example, we may publish blog posts on trends or insights into how users are interacting with our product."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "e. To Market and Promote the Subscription Service"
+    },
+    {
+      "kind": "change",
+      "before": "We use the information you provide to HubSpot to market and promote the products, services, and other offerings. For example, we use the information, like your email or physical address, to send information or HubSpot content to you which we think may be of interest to you by post, email, or other means and send you marketing communications relating to our business. You may opt out of receiving this promotional content by following the instructions contained in each communication that we send to you or by contacting us at privacy@hubspot.com . If you unsubscribe from our marketing lists, we will continue to contact you regarding administrative matters, and to respond to your requests.",
+      "after": "We use the information you provide to HubSpot to market and promote the products, services, and other offerings. For example, we use the information, like your email or physical address, to send information or HubSpot content to you which we think may be of interest to you by post, email, or other means and send you marketing communications relating to our business.",
+      "words": [
+        [
+          "=",
+          "We use the information you provide to HubSpot to market and promote the products, services, and other offerings. For example, we use the information, like your email or physical address, to send information or HubSpot content to you which we think may be of interest to you by post, email, or other means and send you marketing communications relating to our business."
+        ],
+        [
+          "-",
+          " You may opt out of receiving this promotional content by following the instructions contained in each communication that we send to you or by contacting us at privacy@hubspot.com . If you unsubscribe from our marketing lists, we will continue to contact you regarding administrative matters, and to respond to your requests."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You may opt out of receiving this promotional content by following the instructions contained in each communication that we send to you or by contacting us at privacy@hubspot.com . If you unsubscribe from our marketing lists, we will continue to contact you regarding administrative matters, and to respond to your requests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may also reach out to you via telephone to ask about other HubSpot products or services you may be interested in. If you have a call scheduled with a HubSpot representative, we may record and transcribe the call. You will be notified prior to the call that the call is being recorded, and you will be offered an opportunity to opt-out of having the call recorded."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "b. Partners"
+    },
+    {
+      "kind": "change",
+      "before": "We may share data with trusted HubSpot partners to contact you based on your request to receive such communications, help us perform statistical analysis, or provide sales support, or provide customer support. Partners are prohibited from using your Personal Data except for these purposes, and they are required to maintain the confidentiality of your data.",
+      "after": "We may share data with trusted HubSpot partners to contact you based on your request to receive such communications, help us perform statistical analysis, provide sales support, or provide customer support. Partners are prohibited from using your Personal Data except for these purposes, and they are required to maintain the confidentiality of your data.",
+      "words": [
+        [
+          "=",
+          "We may share data with trusted HubSpot partners to contact you based on your request to receive such communications, help us perform statistical analysis,"
+        ],
+        [
+          "-",
+          " or"
+        ],
+        [
+          "=",
+          " provide sales support, or provide customer support. Partners are prohibited from using your Personal Data except for these purposes, and they are required to maintain the confidentiality of your data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We also partner with trusted third parties to provide you with co-marketing content that we think may be relevant to you. When you engage with these co-marketing partners, we will tell you who we are sharing data with, and provide a link to the co-marketing partner's privacy policy so you can learn more about how to opt-out of the partner's communications. These co-marketing partners are required to adhere to our privacy and data protection policies. For more information on our co-marketing program, see this page ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "d. Public Forums"
+    },
+    {
+      "kind": "change",
+      "before": "Our websites may offer publicly accessible message boards, blogs, and community forums (e.g. HubSpot Community). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in Section 7 \"Your Privacy Rights and Choices\" below. In some cases, we may not be able to remove your information, in which case we will let you know if we are unable to and why.",
+      "after": "Our websites may offer publicly accessible message boards, blogs, and community forums (e.g. HubSpot Community and Connect.com). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in Section 7 \"Your Privacy Rights and Choices\" below. In some cases, we may not be able to remove your information, in which case we will let you know if we are unable to and why.",
+      "words": [
+        [
+          "=",
+          "Our websites may offer publicly accessible message boards, blogs, and community forums (e.g. HubSpot Community"
+        ],
+        [
+          "+",
+          " and Connect.com"
+        ],
+        [
+          "=",
+          "). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in Section 7 \"Your Privacy Rights and Choices\" below. In some cases, we may not be able to remove your information, in which case we will let you know if we are unable to and why."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "e. Compelled Disclosure"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To facilitate our global operations, we may transfer information to other HubSpot Affiliates where we have operations for the purposes described in this policy. Please see Annex 3 of our Customer Data Processing Agreement for a list of HubSpot Affiliates and their locations."
+    },
+    {
+      "kind": "change",
+      "before": "This Privacy Policy will apply even if we transfer Personal Data to other countries. We have taken appropriate safeguards to require that your Personal Data will remain protected wherever it is transferred. When we share Personal Data of individuals in the European Economic Area (\"EEA\"), Switzerland or the United Kingdom (\"UK\") within and among HubSpot's Affiliates, we make use of the Standard Contractual Clauses (which have been approved by the European Commission) and the UK Addendum (as defined within our Customer Data Processing Agreement ) as well as additional safeguards where appropriate (such as commercial industry standard secure encryption methods to protect customer data at rest and in transit, TLS for HubSpot hosted sites, web application firewall protection, and other appropriate contractual and organizational measures), for more information please see here . We are also certified to the EU-U.S. and Swiss-U.S. Privacy Shield Principles to help safeguard the transfer of information we collect from the EEA, Switzerland and UK. Please see our Privacy Shield notice below for more information.",
+      "after": "This Privacy Policy will apply even if we transfer Personal Data to other countries. We have taken appropriate safeguards to require that your Personal Data will remain protected wherever it is transferred. When we share Personal Data of individuals in the European Economic Area (\"EEA\"), Switzerland or the United Kingdom (\"UK\") within and among HubSpot's Affiliates, we make use the EU-U.S. Data Privacy Framework, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (collectively, the \"Data Privacy Framework\"). We also implement the Standard Contractual Clauses (approved by the European Commission and Swiss authorities) and UK Addendum to the Standard Contractual Clauses (approved by the UK authorities) where required, as well as additional safeguards where appropriate (such as commercial industry standard secure encryption methods to protect customer data at rest and in transit, TLS for HubSpot hosted sites, web application firewall protection, and other appropriate contractual and organizational measures), as described more in detail here . Please see our Data Privacy Framework below for more information.",
+      "words": [
+        [
+          "=",
+          "This Privacy Policy will apply even if we transfer Personal Data to other countries. We have taken appropriate safeguards to require that your Personal Data will remain protected wherever it is transferred. When we share Personal Data of individuals in the European Economic Area (\"EEA\"), Switzerland or the United Kingdom (\"UK\") within and among HubSpot's Affiliates, we make use "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "the EU-U.S. Data Privacy Framework, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (collectively, the \"Data Privacy Framework\"). We also implement"
+        ],
+        [
+          "=",
+          " the Standard Contractual Clauses ("
+        ],
+        [
+          "-",
+          "which have been "
+        ],
+        [
+          "=",
+          "approved by the European Commission"
+        ],
+        [
+          "+",
+          " and Swiss authorities"
+        ],
+        [
+          "=",
+          ") and"
+        ],
+        [
+          "+",
+          " UK Addendum to the Standard Contractual Clauses (approved by"
+        ],
+        [
+          "=",
+          " the UK "
+        ],
+        [
+          "-",
+          "Addendum"
+        ],
+        [
+          "+",
+          "authorities)"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(as"
+        ],
+        [
+          "+",
+          "where"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "defined within our Customer Data Processing Agreement )"
+        ],
+        [
+          "+",
+          "required,"
+        ],
+        [
+          "=",
+          " as well as additional safeguards where appropriate (such as commercial industry standard secure encryption methods to protect customer data at rest and in transit, TLS for HubSpot hosted sites, web application firewall protection, and other appropriate contractual and organizational measures), "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "as described"
+        ],
+        [
+          "=",
+          " more "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "please see"
+        ],
+        [
+          "+",
+          "detail"
+        ],
+        [
+          "=",
+          " here "
+        ],
+        [
+          "-",
+          ". We are also certified to the EU-U.S. and Swiss-U.S. Privacy Shield Principles to help safeguard the transfer of information we collect from the EEA, Switzerland and UK"
+        ],
+        [
+          "=",
+          ". Please see our "
+        ],
+        [
+          "+",
+          "Data "
+        ],
+        [
+          "=",
+          "Privacy "
+        ],
+        [
+          "-",
+          "Shield notice"
+        ],
+        [
+          "+",
+          "Framework"
+        ],
+        [
+          "=",
+          " below for more information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "b. International transfers to third parties"
+    },
+    {
+      "kind": "change",
+      "before": "Some of the third parties described in this Privacy Policy, which provide services to us under contract, are based in other countries that may not have equivalent privacy and data protection laws to the country in which you reside. When we share Personal Data of individuals in the EEA, Switzerland or UK with third parties, we use a variety of legal mechanisms to safeguard the transfer including the European Commission-approved standard contractual clauses, as well as additional safeguards where appropriate. For transfers to or from the United Kingdom, we make use of the UK Addendum. For transfers to or from Canada, we make use of the standard contractual clauses. With respect to personal data received from or transferred to Canada, HubSpot is subject to the regulatory enforcement powers of the Office of the Privacy Commissioner of Canada. Please contact us if you need more information about the legal mechanisms we rely on to transfer personal data outside the EEA, Switzerland, Canada, and UK.",
+      "after": "Some of the third parties described in this Privacy Policy, which provide services to us under contract, are based in other countries that may not have equivalent privacy and data protection laws to the country in which you reside. When we share Personal Data of individuals in the EEA, Switzerland or UK with third parties, we use a variety of legal mechanisms to safeguard the transfer including the European Commission-approved Data Privacy Framework Standard Contractual Clauses, as well as additional safeguards where appropriate. For transfers to or from the United Kingdom, we make use of the UK Addendum. For transfers to or from Canada, we make use of the standard contractual clauses. With respect to personal data received from or transferred to Canada, HubSpot is subject to the regulatory enforcement powers of the Office of the Privacy Commissioner of Canada. Please contact us if you need more information about the legal mechanisms we rely on to transfer personal data outside the EEA, Switzerland, Canada, and UK.",
+      "words": [
+        [
+          "=",
+          "Some of the third parties described in this Privacy Policy, which provide services to us under contract, are based in other countries that may not have equivalent privacy and data protection laws to the country in which you reside. When we share Personal Data of individuals in the EEA, Switzerland or UK with third parties, we use a variety of legal mechanisms to safeguard the transfer including the European Commission-approved "
+        ],
+        [
+          "-",
+          "standard"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "contractual"
+        ],
+        [
+          "+",
+          "Privacy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "clauses"
+        ],
+        [
+          "+",
+          "Framework Standard Contractual Clauses"
+        ],
+        [
+          "=",
+          ", as well as additional safeguards where appropriate. For transfers to or from the United Kingdom, we make use of the UK Addendum. For transfers to or from Canada, we make use of the standard contractual clauses. With respect to personal data received from or transferred to Canada, HubSpot is subject to the regulatory enforcement powers of the Office of the Privacy Commissioner of Canada. Please contact us if you need more information about the legal mechanisms we rely on to transfer personal data outside the EEA, Switzerland, Canada, and UK."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "c. Privacy Shield Notice",
+      "after": "c. Data Privacy Framework Notice",
+      "words": [
+        [
+          "=",
+          "c. "
+        ],
+        [
+          "+",
+          "Data "
+        ],
+        [
+          "=",
+          "Privacy "
+        ],
+        [
+          "-",
+          "Shield"
+        ],
+        [
+          "+",
+          "Framework"
+        ],
+        [
+          "=",
+          " Notice"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "HubSpot complies with the EU-U.S. Data Privacy Framework (\"EU-U.S. DPF\"), the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (\"Swiss-U.S. DPF\") as set forth by the U.S. Department of Commerce (collectively \"the Data Privacy Framework\").",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "HubSpot has certified to the U.S. Department of Commerce that it adheres to the EU-US DPF Principles with regard to the processing of Personal Data received from the European Union, and the United Kingdom (and Gibraltar) and to the Swiss-US DPF Principles with regard to the processing of Personal Data received from Switzerland. If there is any conflict between this Privacy Policy and the DPF Principles, the DPF Principles shall govern. To learn more about the Data Privacy Framework, and to view our certification, please visit https://www.dataprivacyframework.gov/ .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you are located in the EU, UK or Switzerland, you have the right to request access to the Personal Data that we hold about you and request that we correct, amend or delete your Personal Data if it is inaccurate or processed in violation of the DPF Principles. We will give you an opportunity to opt out where Personal Data we control about you is to be disclosed to an independent third party or used for a purpose that is materially different from those set out in this Privacy Policy. If you would like to exercise any of your rights, please contact us via the details provided below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In compliance with the DPF Principles, HubSpot commits to resolve DPF Principles-related complaints about our collection and use of your Personal Data. We will investigate and attempt to resolve any DPF Principles-related complaints within 45 days. EU, UK and Swiss individuals with inquiries or complaints regarding our handling of Personal Data received in reliance on the DPF Principles should first contact HubSpot here.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "HubSpot does not rely on the EU-US Privacy Shield as a data transfer mechanism. However, HubSpot participates in and complies with the EU-U.S. Privacy Shield Framework and the Swiss-U.S. Privacy Shield Framework (collectively, \"Privacy Shield Frameworks\") regarding the collection, use, and retention of Personal Data of individuals in the European Union, Switzerland and UK. The following affiliated entities adhere to the Privacy Shield Principles: HubSpot Ireland Limited, HubSpot Germany GmbH, HubSpot France S.A.S, HubSpot UK Holdings Limited, HubSpot Canada Inc., HubSpot Australia Pty Ltd, HubSpot Asia Pte. Ltd., HubSpot Latin America S.A.S, and HubSpot Japan KK. HubSpot is committed to subjecting all Personal Data received from European Union (EU) member countries, Switzerland and the UK in accordance with the Privacy Shield Principles. Please note that we do not rely on the EU-U.S. Privacy Shield as a data transfer mechanism. To learn more about the Privacy Shield Principles, visit the U.S. Department of Commerce's Privacy Shield List at https://www.privacyshield.gov .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may direct any inquiries or complaints related to our Privacy Shield compliance here . If you have an unresolved privacy or data use concerns that we have not addressed satisfactorily, please contact our U.S.-based third party dispute resolution provider (free of charge) at https://feedback-form.truste.com/watchdog/request . The Federal Trade Commission has jurisdiction over HubSpot's compliance with the Privacy Shield.",
+      "after": "If you have unresolved DPF-related complaints that we have not addressed satisfactorily, please contact our U.S.-based third party dispute resolution provider (free of charge) at https://feedback-form.truste.com/watchdog/request.",
+      "words": [
+        [
+          "-",
+          "You may direct any inquiries or complaints related to our Privacy Shield compliance here . "
+        ],
+        [
+          "=",
+          "If you have "
+        ],
+        [
+          "-",
+          "an "
+        ],
+        [
+          "=",
+          "unresolved "
+        ],
+        [
+          "-",
+          "privacy"
+        ],
+        [
+          "+",
+          "DPF-related"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or data use concerns"
+        ],
+        [
+          "+",
+          "complaints"
+        ],
+        [
+          "=",
+          " that we have not addressed satisfactorily, please contact our U.S.-based third party dispute resolution provider (free of charge) at https://feedback-form.truste.com/watchdog/request"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " The Federal Trade Commission has jurisdiction over HubSpot's compliance with the Privacy Shield."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Under certain conditions, more fully described on the Privacy Shield website , you may be entitled to invoke binding arbitration when other dispute resolution procedures have been exhausted.",
+      "after": "Under certain conditions, more fully described on the DPF website, you may be entitled to invoke binding arbitration when other dispute resolution procedures have been exhausted. The Federal Trade Commission has jurisdiction over HubSpot's compliance with the DPF Principles.",
+      "words": [
+        [
+          "=",
+          "Under certain conditions, more fully described on the "
+        ],
+        [
+          "-",
+          "Privacy Shield"
+        ],
+        [
+          "+",
+          "DPF"
+        ],
+        [
+          "=",
+          " website"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ", you may be entitled to invoke binding arbitration when other dispute resolution procedures have been exhausted."
+        ],
+        [
+          "+",
+          " The Federal Trade Commission has jurisdiction over HubSpot's compliance with the DPF Principles."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "In the context of an onward transfer, HubSpot is responsible for the processing of Personal Data it receives under the Privacy Shield and subsequently transfers to a third party acting as an agent on our behalf. HubSpot shall remain liable under the Privacy Shield Principles if our agent processes your Personal Data in a manner inconsistent with the Privacy Shield Principles, unless HubSpot is not responsible for the event giving rise to the damage.",
+      "after": "In the context of an onward transfer, HubSpot is responsible for the processing of Personal Data it receives under the DPF Principles and subsequently transfers to a third party acting as an agent on our behalf. HubSpot shall remain liable under the DPF Principles if our agent processes your Personal Data in a manner inconsistent with the DPF Principles, unless HubSpot is not responsible for the event giving rise to the damage.",
+      "words": [
+        [
+          "=",
+          "In the context of an onward transfer, HubSpot is responsible for the processing of Personal Data it receives under the "
+        ],
+        [
+          "-",
+          "Privacy"
+        ],
+        [
+          "+",
+          "DPF"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Shield"
+        ],
+        [
+          "+",
+          "Principles"
+        ],
+        [
+          "=",
+          " and subsequently transfers to a third party acting as an agent on our behalf. HubSpot shall remain liable under the "
+        ],
+        [
+          "-",
+          "Privacy Shield"
+        ],
+        [
+          "+",
+          "DPF"
+        ],
+        [
+          "=",
+          " Principles if our agent processes your Personal Data in a manner inconsistent with the "
+        ],
+        [
+          "-",
+          "Privacy Shield"
+        ],
+        [
+          "+",
+          "DPF"
+        ],
+        [
+          "=",
+          " Principles, unless HubSpot is not responsible for the event giving rise to the damage."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Please note that under certain circumstances, we may be required to disclose your Personal Data in response to lawful requests by public authorities, including to meet national security or law enforcement requirements.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5. How We Store and Secure Personal Data"
+    }
+  ]
+}

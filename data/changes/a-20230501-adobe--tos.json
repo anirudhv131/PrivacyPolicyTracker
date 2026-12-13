@@ -1,0 +1,329 @@
+{
+  "id": "a-20230501-adobe--tos",
+  "app_id": "adobe",
+  "app_name": "Adobe Creative Cloud",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.adobe.com/legal/terms.html",
+  "detected_at": "2023-05-01T09:08:25Z",
+  "previous_check": "2023-04-01",
+  "wayback_url": "https://web.archive.org/web/20230501090825/https://www.adobe.com/legal/terms.html",
+  "previous_wayback_url": "https://web.archive.org/web/20230401215833/https://www.adobe.com/legal/terms.html",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "algorithm",
+    "artificial intelligence",
+    "machine learning",
+    "model training"
+  ],
+  "summary": "1 paragraph added, 6 paragraphs edited, 1 paragraph removed. Changed wording mentions “algorithm”, “artificial intelligence”, “machine learning”, “model training”.",
+  "excerpt": "Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you may not (and will not allow third parties to) (A) modify, port, adapt, or translate any portion of the Services or Software; (B) reverse engineer (including but…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 1,
+    "edited": 6
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "These General Terms of Use (\" General Terms \"), along with any applicable Additional Terms (see section 1.2 (Additional Terms) below) (collectively, the \" Terms \") govern your use of and access to our websites, web-based applications and products, customer support, discussion forums or other interactive areas or services, and services such as Creative Cloud (collectively, the \"Services\") and your installation and use of any software that we include as part of the Services, including, without limitation, mobile and desktop applications, Sample Files and Content Files (defined below), scripts, instruction sets, and related documentation (collectively, the \"Software\"). If you have agreed to the Subscription and Cancellation Terms , then such terms are also considered part of the Terms. If you are using and accessing the Services and Software through Adobe's Value Incentive Plan (\"VIP\") program, then the Subscription and Cancellation Terms do not apply to you, but the remainder of the Terms will govern your use of and access to the Services and Software. If you have entered into another agreement with us concerning specific Services and Software, then the terms of that agreement control where it conflicts with the Terms."
+    },
+    {
+      "kind": "add",
+      "after": "By using the services or the software, you affirm that you are of legal age to enter into the terms, or, if you are not, that you have obtained parental or guardian consent to enter into the terms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "BY USING THE SERVICES OR THE SOFTWARE, YOU AFFIRM THAT YOU ARE OF LEGAL AGE TO ENTER INTO THE TERMS, OR, IF YOU ARE NOT, THAT YOU HAVE OBTAINED PARENTAL OR GUARDIAN CONSENT TO ENTER INTO THE TERMS.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You must be 13 or older to register for an individual Adobe ID. Schools that participate in the primary and secondary education named user offering may issue a child under 13 an enterprise-level Adobe ID, consistent with the K-12 (Primary and Secondary) and Higher Education Additional Terms for Student Data ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "1.1 Choice of Law and Contracting Entity. If you reside in North America (inclusive of the United States, Canada, Mexico, United States territories and possessions, and United States military bases, wherever located), your relationship is with Adobe Inc., a United States company, and the Terms are governed by, and construed and interpreted in accordance with, the laws of the State of California, U.S.A., unless preempted by U.S. federal law, without regard to conflict of law rules. If you reside outside of North America, your relationship is with Adobe Systems Software Ireland Limited, and the Terms are governed by, and construed and interpreted in accordance with, the laws of Ireland, unless preempted by local law. For customers in Australia, Adobe Systems Software Ireland Limited is acting as an authorized agent of Adobe Systems Pty Ltd. and is entering into this contract in its capacity as agent for Adobe Systems Pty Ltd. You may have additional rights under your local law. We do not seek to limit those rights where it is prohibited to do so by law. For purposes of the Terms, \" Adobe ,\" \" us ,\" \" we ,\" and \" our \" mean either Adobe Inc., Adobe Systems Software Ireland Limited, or Adobe Systems Pty Ltd., as applicable."
+    },
+    {
+      "kind": "change",
+      "before": "1.2 Additional Terms. Our Services and Software are licensed, not sold, to you, and also may be subject to one or more of the additional terms below (\"Additional Terms\"). If there is any conflict between the terms in the General Terms and the Additional Terms, then the Additional Terms govern in relation to those Services or Software. The Additional Terms are subject to change as described in section 1.5 (Updates to Terms) below.",
+      "after": "1.2 Additional Terms. Our Services and Software are licensed, not sold, to you, and also may be subject to one or more of the additional terms below (\" Additional Terms \"). If there is any conflict between the terms in the General Terms and the Additional Terms, then the Additional Terms govern in relation to those Services or Software. The Additional Terms are subject to change as described in section 1.5 (Updates to Terms) below.",
+      "words": [
+        [
+          "=",
+          "1.2 Additional Terms. Our Services and Software are licensed, not sold, to you, and also may be subject to one or more of the additional terms below (\""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Additional Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\"). If there is any conflict between the terms in the General Terms and the Additional Terms, then the Additional Terms govern in relation to those Services or Software. The Additional Terms are subject to change as described in section 1.5 (Updates to Terms) below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Adobe Acrobat Sign"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "3.5 Sample Files. \" Sample Files \" means Adobe-provided audio, visual, video, or other content files for use in tutorials, demonstrations, and for other trial purposes, which may be identified as sample files. Sample Files cannot be used for any other purpose than for which they were provided. You cannot distribute Sample Files in any way that allows a third party to use, download, extract, or access the Sample Files as a stand-alone file, and you cannot claim any rights in the Sample Files."
+    },
+    {
+      "kind": "change",
+      "before": "3.6 Content Files. \" Content Files \" means Adobe assets provided as part of the Services and Software. Unless documentation or specific licenses (including but not limited to Additional Terms) state otherwise, we grant you a personal, non-exclusive, non-sublicensable (except if you are a Business, then sublicensable only to your Business Users), and non-transferable license to use the Content Files to create your end use (i.e., the derivative application or product authored by you) into which the Content Files, or derivations thereof, are embedded for your use (\"End Use\"). You may modify the Content Files prior to embedding them in the End Use. You may reproduce and distribute Content Files only in connection with your End Use, however, under no circumstances can you distribute the Content Files on a stand-alone basis, outside of the End Use.",
+      "after": "3.6 Content Files. \" Content Files \" means Adobe assets provided as part of the Services and Software. Unless documentation or specific licenses (including but not limited to Additional Terms) state otherwise, we grant you a personal, non-exclusive, non-sublicensable (except if you are a Business, then sublicensable only to your Business Users), and non-transferable license to use the Content Files to create your end use (i.e., the derivative application or product authored by you) into which the Content Files, or derivations thereof, are embedded for your use (\" End Use \"). You may modify the Content Files prior to embedding them in the End Use. You may reproduce and distribute Content Files only in connection with your End Use, however, under no circumstances can you distribute the Content Files on a stand-alone basis, outside of the End Use.",
+      "words": [
+        [
+          "=",
+          "3.6 Content Files. \" Content Files \" means Adobe assets provided as part of the Services and Software. Unless documentation or specific licenses (including but not limited to Additional Terms) state otherwise, we grant you a personal, non-exclusive, non-sublicensable (except if you are a Business, then sublicensable only to your Business Users), and non-transferable license to use the Content Files to create your end use (i.e., the derivative application or product authored by you) into which the Content Files, or derivations thereof, are embedded for your use (\""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "End Use"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\"). You may modify the Content Files prior to embedding them in the End Use. You may reproduce and distribute Content Files only in connection with your End Use, however, under no circumstances can you distribute the Content Files on a stand-alone basis, outside of the End Use."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.7 Free Memberships, Offers, and Trials. Adobe may provide free memberships, offers, and trial subscriptions in its sole discretion. If access to the Services and Software is provided to you for free or for trial purposes, such access is governed by the Terms. At any time prior to or during the free or trial period, Adobe may, in its sole discretion, terminate the free or trial access without prior notice and without any liability to you, to the extent permitted under applicable law, for any reason, including to prevent abuse of the free or trial access. After the free or trial access period expires, you may continue using the Services or Software only by enrolling in a paid subscription, if available, or as otherwise permitted by Adobe. During the free or trial period, no express or implied warranties shall apply to the Services and Software; all Services and Software are provided \"as-is\" with all defects, and no technical or other support is included."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "3.10 Creative Cloud Customer Fonts."
+    },
+    {
+      "kind": "change",
+      "before": "(A) For any font or font file you upload or submit to the Services and Software (\" Creative Cloud Customer Fonts \") you represent and warrant that you have all necessary rights to allow us to use, reproduce, display, host, and distribute the Creative Cloud Customer Fonts through the Services and Software for your use. Creative Cloud Customer Fonts are not considered Content, as defined in the Terms. You retain all rights to the unmodified Creative Cloud Customer Fonts. You acknowledge that enabling the display of any Creative Cloud Customer Font with the Services and Software for your use may require us to use Adobe Technology, including our proprietary font-optimization technology, and that we retain all rights to such Adobe Technology. \"Adobe Technology\" means technology owned by us or licensed to us by a third-party (including the Services and Software and any related intellectual property rights throughout the world), any Feedback provided to us that is incorporated into any of the foregoing, and any of the modifications, or extensions of any of the foregoing, whenever or wherever developed. Adobe does not represent or warrant that any such Creative Cloud Customer Fonts will be compatible with or be suitable for use with the Services or Software.",
+      "after": "(A) For any font or font file you upload or submit to the Services and Software (\" Creative Cloud Customer Fonts \") you represent and warrant that you have all necessary rights to allow us to use, reproduce, display, host, and distribute the Creative Cloud Customer Fonts through the Services and Software for your use. Creative Cloud Customer Fonts are not considered Content, as defined in the Terms. You retain all rights to the unmodified Creative Cloud Customer Fonts. You acknowledge that enabling the display of any Creative Cloud Customer Font with the Services and Software for your use may require us to use Adobe Technology, including our proprietary font-optimization technology, and that we retain all rights to such Adobe Technology. \" Adobe Technology \" means technology owned by us or licensed to us by a third-party (including the Services and Software and any related intellectual property rights throughout the world), any Feedback provided to us that is incorporated into any of the foregoing, and any of the modifications, or extensions of any of the foregoing, whenever or wherever developed. Adobe does not represent or warrant that any such Creative Cloud Customer Fonts will be compatible with or be suitable for use with the Services or Software.",
+      "words": [
+        [
+          "=",
+          "(A) For any font or font file you upload or submit to the Services and Software (\" Creative Cloud Customer Fonts \") you represent and warrant that you have all necessary rights to allow us to use, reproduce, display, host, and distribute the Creative Cloud Customer Fonts through the Services and Software for your use. Creative Cloud Customer Fonts are not considered Content, as defined in the Terms. You retain all rights to the unmodified Creative Cloud Customer Fonts. You acknowledge that enabling the display of any Creative Cloud Customer Font with the Services and Software for your use may require us to use Adobe Technology, including our proprietary font-optimization technology, and that we retain all rights to such Adobe Technology. \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Adobe Technology"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" means technology owned by us or licensed to us by a third-party (including the Services and Software and any related intellectual property rights throughout the world), any Feedback provided to us that is incorporated into any of the foregoing, and any of the modifications, or extensions of any of the foregoing, whenever or wherever developed. Adobe does not represent or warrant that any such Creative Cloud Customer Fonts will be compatible with or be suitable for use with the Services or Software."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(B) If we are informed by a third party, such as a foundry, or become aware that you do not have the rights to which you warrant in section 3.10(A) (Creative Cloud Customer Fonts) or that your Creative Cloud Customer Fonts violate third-party Intellectual Property Rights, then we may remove the Creative Cloud Customer Fonts from your account, from the Services, or from the Content that uses such Creative Cloud Customer Fonts. You acknowledge that if we remove your Creative Cloud Customer Fonts from your account, the Services or the Content that uses the Creative Cloud Customer Fonts, or the display of your Content may change, and we will have no liability in connection with the removal. Information about how your Content may change can be found here ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "(A) Pre-release or Beta Version. We may designate the Services and Software, or a feature of the Services and Software, as a prerelease or beta version (\" Beta Version \"). A Beta Version does not represent the final Services and Software and may contain bugs that may cause system or other failure and data loss. We may choose not to release a commercial version of the Beta Version. You must promptly cease using the Beta Version and destroy all copies of the Beta Version if we request you to do so. In exchange for your use of a Beta Version, you agree that Adobe may collect data, including crash data, regarding your use of the Beta Version and analyze your Content, including manual review, to improve our Services and Software and to personalize your experience, regardless of whether you have opted-out of data collection for non-Beta Versions. If you do not wish to have your usage tracked or Content analyzed, you must discontinue your use of the Beta Version by uninstalling such Beta Version or utilizing a non-Beta Version of the Services and Software. Any separate agreement we enter into with you governing the Beta Version will supersede these provisions."
+    },
+    {
+      "kind": "change",
+      "before": "(B) Education Version. If we designate the Services and Software to be for use by educational users (\"Educational Version\"), then you may use the Educational Version only if you meet the eligibility requirements stated here . You may install and use the Educational Version only in the country where you are qualified as an educational user. If you reside in the EEA, then the word \"country\" in the prior sentence means the EEA.",
+      "after": "(B) Education Version. If we designate the Services and Software to be for use by educational users (\" Educational Version \"), then you may use the Educational Version only if you meet the eligibility requirements stated here . You may install and use the Educational Version only in the country where you are qualified as an educational user. If you reside in the EEA, then the word \"country\" in the prior sentence means the EEA.",
+      "words": [
+        [
+          "=",
+          "(B) Education Version. If we designate the Services and Software to be for use by educational users (\""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Educational Version"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\"), then you may use the Educational Version only if you meet the eligibility requirements stated here . You may install and use the Educational Version only in the country where you are qualified as an educational user. If you reside in the EEA, then the word \"country\" in the prior sentence means the EEA."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.12 Third-Party Services and Software. Adobe may make third-party software and services (including plug-ins and extensions) available to you through the Services and Software as a convenience. Third-party software and services are not Services and Software as defined in the Terms and your acquisition and use of such third-party software and services is solely between you and the third party. Some third-party terms that may be applicable to your use of the Services and Software are available here: ( www.adobe.com/go/thirdparty and https://www.adobe.com/legal/permissions/image-notice.html ). You are responsible for complying with all applicable third-party terms."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "8.1 Warranty. You must have: (A) all necessary licenses and permissions to use and Share your Content; and (B) the rights necessary to grant the licenses in the Terms."
+    },
+    {
+      "kind": "change",
+      "before": "8.2 Indemnification. You will indemnify us and our subsidiaries, affiliates, officers, agents, employees, partners, and licensors from any claim(s), demand(s), loss(es), or damage(s), including reasonable attorneys' fees , arising out of, or related to your Content, including, but not limited to Creative Cloud Customer Fonts, your use of the Services and Software (as applicable), your interactions with any other users (including Third-Party Entitlement Holders), or your violation of the Terms (\"Matter\"). We have the right to control the defense of any Matter subject to indemnification by you with counsel of our own choosing. You will fully cooperate with us in the defense of any Matter.",
+      "after": "8.2 Indemnification. You will indemnify us and our subsidiaries, affiliates, officers, agents, employees, partners, and licensors from any claim(s), demand(s), loss(es), or damage(s), including reasonable attorneys' fees , arising out of, or related to your Content, including, but not limited to Creative Cloud Customer Fonts, your use of the Services and Software (as applicable), your interactions with any other users (including Third-Party Entitlement Holders), or your violation of the Terms (\" Matter \"). We have the right to control the defense of any Matter subject to indemnification by you with counsel of our own choosing. You will fully cooperate with us in the defense of any Matter.",
+      "words": [
+        [
+          "=",
+          "8.2 Indemnification. You will indemnify us and our subsidiaries, affiliates, officers, agents, employees, partners, and licensors from any claim(s), demand(s), loss(es), or damage(s), including reasonable attorneys' fees , arising out of, or related to your Content, including, but not limited to Creative Cloud Customer Fonts, your use of the Services and Software (as applicable), your interactions with any other users (including Third-Party Entitlement Holders), or your violation of the Terms (\""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Matter"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\"). We have the right to control the defense of any Matter subject to indemnification by you with counsel of our own choosing. You will fully cooperate with us in the defense of any Matter."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "9. DISCLAIMERS OF WARRANTIES."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "17. No Modifications, Reverse Engineering, Artificial Intelligence/Machine Learning (AI/ML)."
+    },
+    {
+      "kind": "change",
+      "before": "Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you may not (and will not allow third parties to) (A) modify, port, adapt, or translate any portion of the Services or Software; (B) reverse engineer (including but not limited to monitoring or tracking the inputs and outputs flowing through a system or an application in order to recreate that system), decompile, disassemble, or otherwise attempt to discover, within any Service or Software, the source code, data representations or underlying algorithms, processes, methods, and any other portion of such Service or Software; or (C) use, or allow third parties to use, the Services or Software (or any content, data, output, or other information received or derived from the Services or Software) to directly or indirectly create, train, test, or otherwise improve any machine learning algorithms or artificial intelligence systems contained within the Services or Software, including any architectures, models, or weights (which is considered Adobe's confidential and proprietary information). If the laws of your jurisdiction give you the right to decompile the Services or Software to obtain information necessary to render the licensed portions of the Services or Software interoperable with other software, you must first request such information from us. We may, in our discretion, either provide such information to you or impose reasonable conditions, including a reasonable fee, on your decompilation of the Services or Software to ensure that our and our licensors' and suppliers' proprietary rights in the Services and Software are protected.",
+      "after": "Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you may not (and will not allow third parties to) (A) modify, port, adapt, or translate any portion of the Services or Software; (B) reverse engineer (including but not limited to monitoring or tracking the inputs and outputs flowing through a system or an application in order to recreate that system), decompile, disassemble, or otherwise attempt to discover, within any Service or Software, the source code, data representations or underlying algorithms, processes, methods, and any other portion of such Service or Software; or (C) use, or allow third parties to use, the Services or Software (including any architectures, models, or weights [which is considered Adobe's confidential and proprietary information]), or any content, data, output, or other information received or derived from the Services or Software, to directly or indirectly create, train, test, or otherwise improve any machine learning algorithm or artificial intelligence system that mimics or performs any function substantially similar to any function contained within the Services or Software. If the laws of your jurisdiction give you the right to decompile the Services or Software to obtain information necessary to render the licensed portions of the Services or Software interoperable with other software, you must first request such information from us. We may, in our discretion, either provide such information to you or impose reasonable conditions, including a reasonable fee, on your decompilation of the Services or Software to ensure that our and our licensors' and suppliers' proprietary rights in the Services and Software are protected.",
+      "words": [
+        [
+          "=",
+          "Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you may not (and will not allow third parties to) (A) modify, port, adapt, or translate any portion of the Services or Software; (B) reverse engineer (including but not limited to monitoring or tracking the inputs and outputs flowing through a system or an application in order to recreate that system), decompile, disassemble, or otherwise attempt to discover, within any Service or Software, the source code, data representations or underlying algorithms, processes, methods, and any other portion of such Service or Software; or (C) use, or allow third parties to use, the Services or Software ("
+        ],
+        [
+          "+",
+          "including any architectures, models, or weights [which is considered Adobe's confidential and proprietary information]), "
+        ],
+        [
+          "=",
+          "or any content, data, output, or other information received or derived from the Services or Software"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " to directly or indirectly create, train, test, or otherwise improve any machine learning "
+        ],
+        [
+          "-",
+          "algorithms"
+        ],
+        [
+          "+",
+          "algorithm"
+        ],
+        [
+          "=",
+          " or artificial intelligence "
+        ],
+        [
+          "-",
+          "systems"
+        ],
+        [
+          "+",
+          "system that mimics or performs any function substantially similar to any function"
+        ],
+        [
+          "=",
+          " contained within the Services or Software"
+        ],
+        [
+          "-",
+          ", including any architectures, models, or weights (which is considered Adobe's confidential and proprietary information)"
+        ],
+        [
+          "=",
+          ". If the laws of your jurisdiction give you the right to decompile the Services or Software to obtain information necessary to render the licensed portions of the Services or Software interoperable with other software, you must first request such information from us. We may, in our discretion, either provide such information to you or impose reasonable conditions, including a reasonable fee, on your decompilation of the Services or Software to ensure that our and our licensors' and suppliers' proprietary rights in the Services and Software are protected."
+        ]
+      ],
+      "ai_terms": [
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "18. Miscellaneous."
+    }
+  ]
+}

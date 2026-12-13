@@ -1,0 +1,364 @@
+{
+  "id": "a-20261001-chatgpt--privacy",
+  "app_id": "chatgpt",
+  "app_name": "ChatGPT",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://openai.com/policies/privacy-policy/",
+  "detected_at": "2026-10-01T07:02:28Z",
+  "previous_check": "2026-09-02",
+  "wayback_url": "https://web.archive.org/web/20261001070228/https://openai.com/policies/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20260902130411/https://openai.com/policies/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "de-identified data",
+    "improve our services",
+    "models"
+  ],
+  "summary": "1 paragraph added, 10 paragraphs edited, 1 paragraph removed. Changed wording mentions “de-identified data”, “improve our services”, “models”.",
+  "excerpt": "Information we retain until you delete it: Some of our Services allow you to delete Personal Data stored in your account. For example, you can delete specific, or all, of your ChatGPT conversations, delete specific Memories ⁠ (opens in a new window) , or delete your account. Once you choose to delete Personal Data,…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 1,
+    "edited": 10
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "( Previous version ⁠ ) For individuals in the European Economic Area, United Kingdom, and Switzerland, you can read this version of our Privacy Policy."
+    },
+    {
+      "kind": "change",
+      "before": "At OpenAI, our mission is to ensure that artificial general intelligence benefits everyone. We build tools like ChatGPT and Sora to help people learn, create, and solve problems. We at OpenAI (together with our affiliates, \"OpenAI\", \"we\", \"our\" or \"us\") are committed to respecting your privacy and are strongly committed to keeping secure any information we obtain from you or about you. This Privacy Policy describes our practices with respect to personal data that we collect from or about you, and how we use it when you use our website, applications, and services (collectively, \"Services\").",
+      "after": "At OpenAI, our mission is to ensure that artificial general intelligence benefits everyone. We build tools like ChatGPT to help people learn, create, and solve problems. We at OpenAI (together with our affiliates, \"OpenAI\", \"we\", \"our\" or \"us\") are committed to respecting your privacy and are strongly committed to keeping secure any information we obtain from you or about you. This Privacy Policy describes our practices with respect to personal data that we collect from or about you, and how we use it when you use our website, applications, and services (collectively, \"Services\").",
+      "words": [
+        [
+          "=",
+          "At OpenAI, our mission is to ensure that artificial general intelligence benefits everyone. We build tools like ChatGPT"
+        ],
+        [
+          "-",
+          " and Sora"
+        ],
+        [
+          "=",
+          " to help people learn, create, and solve problems. We at OpenAI (together with our affiliates, \"OpenAI\", \"we\", \"our\" or \"us\") are committed to respecting your privacy and are strongly committed to keeping secure any information we obtain from you or about you. This Privacy Policy describes our practices with respect to personal data that we collect from or about you, and how we use it when you use our website, applications, and services (collectively, \"Services\")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Policy does not apply to content that we process on behalf of customers of our business offerings, such as our API. Our use of that data is governed by our customer agreements covering access to and use of those offerings."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Account Information: When you create an account with us, we will collect information associated with your account, including your name, contact information, account credentials, date of birth, payment information, and transaction history, (collectively, \"Account Information\"). Some of our Services may also allow you to upload a profile picture, a username, or other information as part of your Account Information."
+    },
+    {
+      "kind": "change",
+      "before": "User Content: We collect Personal Data that you provide in the input to our Services (\"Content\"), including your prompts and other content you upload, such as files ⁠ (opens in a new window) , images ⁠ (opens in a new window) , audio and video ⁠ (opens in a new window) , Sora characters ⁠ (opens in a new window) , and data from connected services ⁠ (opens in a new window) , depending on the features you use. Some of our Services allow you to interact with other users, such as post, comment, or send messages, and we treat those interactions as Content, too.",
+      "after": "User Content: We collect Personal Data that you provide in the input to our Services (\"Content\"), including your prompts and other content you upload, such as files ⁠ (opens in a new window) , images ⁠ (opens in a new window) , audio and video ⁠ (opens in a new window) , and data from connected services ⁠ (opens in a new window) , depending on the features you use. Some of our Services allow you to interact with other users, such as post, comment, or send messages, and we treat those interactions as Content, too.",
+      "words": [
+        [
+          "=",
+          "User Content: We collect Personal Data that you provide in the input to our Services (\"Content\"), including your prompts and other content you upload, such as files ⁠ (opens in a new window) , images ⁠ (opens in a new window) , audio and video ⁠ (opens in a new window) , "
+        ],
+        [
+          "-",
+          "Sora characters ⁠ (opens in a new window) , "
+        ],
+        [
+          "=",
+          "and data from connected services ⁠ (opens in a new window) , depending on the features you use. Some of our Services allow you to interact with other users, such as post, comment, or send messages, and we treat those interactions as Content, too."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Communication Information : If you communicate with us, such as via email or our pages on social media sites, we may collect Personal Data like your name, contact information, and the contents of the messages you send (\"Communication Information\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Log Data : We collect information that your browser or device automatically sends when you use our Services. Log data includes your Internet Protocol address, browser type and settings, the date and time of your request, and how you interact with our Services."
+    },
+    {
+      "kind": "change",
+      "before": "Usage Data : We collect information about your use and activity across the Services, such as the types of content that you view or engage with, the features you use and the actions you take, when you submit feedback to a model response, the people with whom you interact, as well as your time zone, country, the dates and times of access, user agent and version, type of computer or mobile device, and your computer connection. If you use the Atlas browser we may also collect your browser data according to your controls ⁠ (opens in a new window) and use of the service.",
+      "after": "Usage Data : We collect information about your use and activity across the Services, such as the types of content that you view or engage with, the features you use and the actions you take, when you submit feedback to a model response, the people with whom you interact, as well as your time zone, country, the dates and times of access, user agent and version, type of computer or mobile device, and your computer connection. For Free ⁠ (opens in a new window) and Go ⁠ (opens in a new window) users, we also collect information about your ads history and interests, such as the types of ad content that you view or engage with. If you use the in-app browser we may also collect your browser data according to your controls and use of the service.",
+      "words": [
+        [
+          "=",
+          "Usage Data : We collect information about your use and activity across the Services, such as the types of content that you view or engage with, the features you use and the actions you take, when you submit feedback to a model response, the people with whom you interact, as well as your time zone, country, the dates and times of access, user agent and version, type of computer or mobile device, and your computer connection. "
+        ],
+        [
+          "+",
+          "For Free ⁠ (opens in a new window) and Go ⁠ (opens in a new window) users, we also collect information about your ads history and interests, such as the types of ad content that you view or engage with. "
+        ],
+        [
+          "=",
+          "If you use the "
+        ],
+        [
+          "-",
+          "Atlas"
+        ],
+        [
+          "+",
+          "in-app"
+        ],
+        [
+          "=",
+          " browser we may also collect your browser data according to your controls "
+        ],
+        [
+          "-",
+          "⁠ (opens in a new window) "
+        ],
+        [
+          "=",
+          "and use of the service."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Device Information : We collect information about the device you use to access the Services, such as the name of the device, operating system, device identifiers, and browser you are using. Information collected depends on the type of device you use and its settings."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information We Receive from Other Sources: We receive information from other sources, such as our trusted security and safety partners to protect safety and prevent fraud, abuse, and other threats to our Services, and from marketing vendors who provide us with information about potential customers of our business services."
+    },
+    {
+      "kind": "change",
+      "before": "We may receive information from advertisers and other data partners, which we use for purposes including to help us measure and improve the effectiveness of ads shown to Free and Go users on our Services. For example, we could receive information about purchases you make from these advertisers.",
+      "after": "We receive information from advertisers and other data partners, which we use for purposes described in this Policy including to help us measure and improve the effectiveness of our Services, including ads shown to Free and Go users on our Services. For example, we could receive information about purchases you make from these advertisers.",
+      "words": [
+        [
+          "=",
+          "We"
+        ],
+        [
+          "-",
+          " may"
+        ],
+        [
+          "=",
+          " receive information from advertisers and other data partners, which we use for purposes "
+        ],
+        [
+          "+",
+          "described in this Policy "
+        ],
+        [
+          "=",
+          "including to help us measure and improve the effectiveness of"
+        ],
+        [
+          "+",
+          " our Services, including"
+        ],
+        [
+          "=",
+          " ads shown to Free and Go users on our Services. For example, we could receive information about purchases you make from these advertisers."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We also collect information from other sources, like information that is publicly available on the internet, to develop the models that power our Services. For more information on the sources of information used to develop the models that power ChatGPT and other Services, please see this help center article ⁠ (opens in a new window) ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Parent or Guardian of a Teen : Teen users and their parents or guardians can choose to link their accounts, allowing the parent or guardian to manage certain settings, and receive alerts if we detect a serious safety concern. These accounts can be unlinked at any time. Learn more ⁠ (opens in a new window) about account linking."
+    },
+    {
+      "kind": "change",
+      "before": "Other Users and Third Parties You Interact or Share Information With : Certain Services allow you to interact or share information with other users or third parties. For example, you can share content like ChatGPT conversations ⁠ (opens in a new window) or Sora videos ⁠ (opens in a new window) and characters ⁠ (opens in a new window) , or share information with third-party search ⁠ (opens in a new window) and shopping ⁠ (opens in a new window) partners. Information you share with third-party partners is governed by their own terms and privacy policies, and you should make sure you understand those terms and policies before sharing information with them.",
+      "after": "Other Users and Third Parties You Interact or Share Information With : Certain Services allow you to interact or share information with other users or third parties. For example, you can share content like ChatGPT conversations ⁠ (opens in a new window) , or share information with third-party search ⁠ (opens in a new window) and shopping ⁠ (opens in a new window) partners. Information you share with third-party partners is governed by their own terms and privacy policies, and you should make sure you understand those terms and policies before sharing information with them.",
+      "words": [
+        [
+          "=",
+          "Other Users and Third Parties You Interact or Share Information With : Certain Services allow you to interact or share information with other users or third parties. For example, you can share content like ChatGPT conversations"
+        ],
+        [
+          "-",
+          " ⁠ (opens in a new window) or Sora videos ⁠ (opens in a new window) and characters"
+        ],
+        [
+          "=",
+          " ⁠ (opens in a new window) , or share information with third-party search ⁠ (opens in a new window) and shopping ⁠ (opens in a new window) partners. Information you share with third-party partners is governed by their own terms and privacy policies, and you should make sure you understand those terms and policies before sharing information with them."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We also aggregate or de-identify Personal Data so that it no longer identifies you and share it with third parties for the purposes described above, such as to help improve our Services."
+    },
+    {
+      "kind": "same",
+      "text": "We'll retain your Personal Data for only as long as we need in order to provide our Services to you, or for other legitimate business purposes such as resolving disputes, safety and security reasons, or complying with our legal obligations. How long we retain Personal Data depends on the type of data, how we use it, and in many cases your settings:"
+    },
+    {
+      "kind": "change",
+      "before": "Information we retain until you delete it: Some of our Services allow you to delete Personal Data stored in your account. For example, you can delete specific, or all, of your ChatGPT conversations, delete specific Saved Memories ⁠ (opens in a new window) , or delete your account. Once you choose to delete Personal Data, we will remove it from our systems within 30 days unless we need to retain it for longer as described below, or it has already been de-identified and disassociated from your account when you allow us to use your Content to improve our models ⁠ (opens in a new window) .",
+      "after": "Information we retain until you delete it: Some of our Services allow you to delete Personal Data stored in your account. For example, you can delete specific, or all, of your ChatGPT conversations, delete specific Memories ⁠ (opens in a new window) , or delete your account. Once you choose to delete Personal Data, we will remove it from our systems within 30 days unless we need to retain it for longer as described below, or it has already been de-identified and disassociated from your account when you allow us to use your Content to improve our models ⁠ (opens in a new window) .",
+      "words": [
+        [
+          "=",
+          "Information we retain until you delete it: Some of our Services allow you to delete Personal Data stored in your account. For example, you can delete specific, or all, of your ChatGPT conversations, delete specific"
+        ],
+        [
+          "-",
+          " Saved"
+        ],
+        [
+          "=",
+          " Memories ⁠ (opens in a new window) , or delete your account. Once you choose to delete Personal Data, we will remove it from our systems within 30 days unless we need to retain it for longer as described below, or it has already been de-identified and disassociated from your account when you allow us to use your Content to improve our models ⁠ (opens in a new window) ."
+        ]
+      ],
+      "ai_terms": [
+        "de-identified data",
+        "improve our services",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Information we delete automatically: In some cases, Personal Data will be deleted automatically. For example, Temporary Chats ⁠ (opens in a new window) will be automatically deleted within 30 days (unless we have to retain them for safety or legal reasons, as described further below), and your Atlas incognito browsing history ⁠ (opens in a new window) won't be saved after you end your session.",
+      "after": "Information we delete automatically: In some cases, Personal Data will be deleted automatically. For example, Temporary Chats ⁠ (opens in a new window) will be automatically deleted within 30 days (unless we have to retain them for safety or legal reasons, as described further below).",
+      "words": [
+        [
+          "=",
+          "Information we delete automatically: In some cases, Personal Data will be deleted automatically. For example, Temporary Chats ⁠ (opens in a new window) will be automatically deleted within 30 days (unless we have to retain them for safety or legal reasons, as described further below)"
+        ],
+        [
+          "-",
+          ", and your Atlas incognito browsing history ⁠ (opens in a new window) won't be saved after you end your session"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information we retain for longer for legitimate security, safety, or legal reasons: In some cases, we need to retain Personal Data for longer even after you delete it, for example because we are legally required to, to address fraud and abuse, for security reasons, or for financial record-keeping purposes. For instance:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If specific Content, or your account, is banned because of violations of our usage policies ⁠ , we may retain that data for to protect our services from fraud, abuse, or other violations of our policies;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can decide whether we will remember details between chats to make Content more personalized and relevant."
+    },
+    {
+      "kind": "change",
+      "before": "You can export your ChatGPT history and data in your account's data controls.",
+      "after": "You can export your ChatGPT history and data ⁠ (opens in a new window) in your account's data controls.",
+      "words": [
+        [
+          "=",
+          "You can export your ChatGPT history and data "
+        ],
+        [
+          "+",
+          "⁠ (opens in a new window) "
+        ],
+        [
+          "=",
+          "in your account's data controls."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can delete or archive chats in ChatGPT, or delete your account entirely.",
+      "after": "You can delete or archive chats in ChatGPT, or delete your account ⁠ (opens in a new window) entirely.",
+      "words": [
+        [
+          "=",
+          "You can delete or archive chats in ChatGPT, or delete your account "
+        ],
+        [
+          "+",
+          "⁠ (opens in a new window) "
+        ],
+        [
+          "=",
+          "entirely."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you enable Temporary Chat ⁠ (opens in a new window) in ChatGPT, those conversations with ChatGPT will not appear in your history or be used to improve OpenAI's models."
+    },
+    {
+      "kind": "change",
+      "before": "Depending on applicable law, you may be able to choose which cookies are used when you use our Services, and you can make choices about the use of your information for purposes of promoting our products and services to you on third-party properties (l earn more ⁠ (opens in a new window) ).",
+      "after": "Depending on applicable law, you may be able to choose which cookies are used when you use our Services.",
+      "words": [
+        [
+          "=",
+          "Depending on applicable law, you may be able to choose which cookies are used when you use our Services"
+        ],
+        [
+          "-",
+          ", and you can make choices about the use of your information for purposes of promoting our products and services to you on third-party properties (l earn more ⁠ (opens in a new window) )"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For Free and Go users, you can use the advertising controls in your account settings to control what data we use to personalize the ads we show you on our Services."
+    },
+    {
+      "kind": "remove",
+      "before": "If you use the Atlas browser, you can delete your browsing history or choose to browse the web in incognito mode, which helps keep your browsing private from other people who use your device.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can unsubscribe from marketing communications you receive from us by using the choices provided in those communications."
+    }
+  ]
+}

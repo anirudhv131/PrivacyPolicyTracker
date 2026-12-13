@@ -1,0 +1,355 @@
+{
+  "id": "a-20230927-slack--ai",
+  "app_id": "slack",
+  "app_name": "Slack",
+  "category": "workplace",
+  "doc_type": "ai",
+  "doc_label": "Privacy Principles (AI/ML)",
+  "url": "https://slack.com/trust/data-management/privacy-principles",
+  "detected_at": "2023-09-27T16:45:05Z",
+  "previous_check": "2023-06-02",
+  "wayback_url": "https://web.archive.org/web/20230927164505/https://slack.com/trust/data-management/privacy-principles",
+  "previous_wayback_url": "https://web.archive.org/web/20230602043157/https://slack.com/trust/data-management/privacy-principles",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "ML",
+    "algorithm",
+    "artificial intelligence",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "9 paragraphs added, 3 paragraphs edited, 4 paragraphs removed. Changed wording mentions “AI”, “ML”, “algorithm”, “artificial intelligence”, “machine learning”. It appears to cover training on user content.",
+  "excerpt": "Privacy Principles: Search, Learning and Artificial Intelligence",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 9,
+    "removed": 4,
+    "edited": 3
+  },
+  "blocks": [
+    {
+      "kind": "change",
+      "before": "Privacy principles: search, learning, and intelligence",
+      "after": "Privacy Principles: Search, Learning and Artificial Intelligence",
+      "words": [
+        [
+          "=",
+          "Privacy "
+        ],
+        [
+          "-",
+          "principles"
+        ],
+        [
+          "+",
+          "Principles"
+        ],
+        [
+          "=",
+          ": "
+        ],
+        [
+          "-",
+          "search"
+        ],
+        [
+          "+",
+          "Search"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "learning,"
+        ],
+        [
+          "+",
+          "Learning"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "intelligence"
+        ],
+        [
+          "+",
+          "Artificial Intelligence"
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Our mission is to build a product that makes work life simpler, more pleasant and more productive. To do so, we analyze Customer Data submitted to Slack as well as Other Information (including usage information) to find patterns that help us make our customers' experience better.",
+      "after": "Our mission is to build a product that makes work life simpler, more pleasant and more productive. Our guiding principle as we build this product is that the privacy and security of Customer Data is sacrosanct, as detailed in our Privacy Policy , SPARC and the Slack Terms .",
+      "words": [
+        [
+          "=",
+          "Our mission is to build a product that makes work life simpler, more pleasant and more productive. "
+        ],
+        [
+          "-",
+          "To"
+        ],
+        [
+          "+",
+          "Our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "do"
+        ],
+        [
+          "+",
+          "guiding"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "so,"
+        ],
+        [
+          "+",
+          "principle as"
+        ],
+        [
+          "=",
+          " we "
+        ],
+        [
+          "-",
+          "analyze"
+        ],
+        [
+          "+",
+          "build this product is that the privacy and security of"
+        ],
+        [
+          "=",
+          " Customer Data "
+        ],
+        [
+          "-",
+          "submitted"
+        ],
+        [
+          "+",
+          "is"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "sacrosanct, as detailed in our Privacy Policy , SPARC and the"
+        ],
+        [
+          "=",
+          " Slack "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "Terms"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "well as Other Information (including usage information) to find patterns that help us make our customers' experience better"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Machine Learning (ML) and Artificial Intelligence (AI) are useful tools that we use in limited ways to enhance our product mission. To develop AI/ML models, our systems analyze Customer Data (e.g. messages, content, and files) submitted to Slack as well as Other Information (including usage information) as defined in our Privacy Policy and in your customer agreement. To ensure the privacy and security of Customer Data in this particular context, we have a few guiding principles:",
+      "ai_terms": [
+        "AI",
+        "ML",
+        "artificial intelligence",
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Data will not leak across workspaces. For any model that will be used broadly across all of our customers, we do not build or train these models in such a way that they could learn, memorize, or be able to reproduce some part of Customer Data.",
+      "ai_terms": [
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "We have technical controls in place to prevent access. When developing AI/ML models or otherwise analyzing Customer Data, Slack can't access the underlying content. We have various technical measures preventing this from occurring. Please read our Security White Paper for more info on these controls that protect the confidentiality and security of Customer Data.",
+      "ai_terms": [
+        "AI",
+        "ML",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "We offer Customers a choice around these practices. If you want to exclude your Customer Data from helping train Slack global models, you can opt out. If you opt out, Customer Data on your workspace will only be used to improve the experience on your own workspace and you will still enjoy all of the benefits of our globally trained AI/ML models without contributing to the underlying models.",
+      "ai_terms": [
+        "AI",
+        "ML",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Contact us to opt out. If you want to exclude your Customer Data from Slack global models, you can opt out. To opt out, please have your Org or Workspace Owners or Primary Owner contact our Customer Experience team at feedback@slack.com with your Workspace/Org URL and the subject line \"Slack Global model opt-out request.\" We will process your request and respond once the opt out has been completed.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Customer Data and Other Information"
+    },
+    {
+      "kind": "same",
+      "text": "How Slack may use Customer Data (e.g. messages, content, files) and Other Information to update our services"
+    },
+    {
+      "kind": "change",
+      "before": "Here are a few examples of improvements and privacy protective techniques our product and analytics teams may use to develop and update Slack:",
+      "after": "Working from the above principles, here are a few examples of improvements and privacy protective techniques that our product and analytics teams may use to develop, update and improve Slack:",
+      "words": [
+        [
+          "-",
+          "Here"
+        ],
+        [
+          "+",
+          "Working from the above principles, here"
+        ],
+        [
+          "=",
+          " are a few examples of improvements and privacy protective techniques "
+        ],
+        [
+          "+",
+          "that "
+        ],
+        [
+          "=",
+          "our product and analytics teams may use to develop"
+        ],
+        [
+          "+",
+          ", update"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "update"
+        ],
+        [
+          "+",
+          "improve"
+        ],
+        [
+          "=",
+          " Slack:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Channel Recommendations: We may use insights to recommend that a user joins a new public channel in their company. We make these suggestions based on channel membership, activity, and topic overlaps. Our model learns from previous suggestions and whether or not a user joins the channel we recommend. We protect privacy while doing so by separating our model from Customer Data. We use external models (not trained on Slack messages) to evaluate topic similarity, outputting numerical scores. Our global model only makes recommendations based on these numerical scores and non-Customer Data. For more technical details, please visit our Engineering Blog to learn more .",
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Search Results: Our search machine learning models help users find what they're seeking by identifying the right results for a particular query. We do this based on historical search results and previous engagements without learning from the underlying text of the search query, result, or proxy. Simply put, our model can't reconstruct the search query or result. Instead, it learns from team-specific, contextual information like the number of times a message has been clicked in a search or an overlap in the number of words in the query and recommended message.",
+      "ai_terms": [
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Autocomplete: Slack might make suggestions to complete search queries or other text- for example autocompleting the phrase \"Customer Support\" after a user types the first several letters of this phrase. These suggestions are local and sourced from common public message phrases in the user's workspace. Our algorithm that picks from potential suggestions is trained globally on previously suggested and accepted completions. We protect data privacy by using rules to score the similarity between the typed text and suggestion in various ways, including only using the numerical scores and counts of past interactions in the algorithm.",
+      "ai_terms": [
+        "algorithm",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Emoji Suggestion: Slack might suggest emoji reactions to messages using the content and sentiment of the message, the historic usage of the emoji, and the frequency of use of the emoji on the team in various contexts. For instance, if 🎉 is a common reaction to celebratory messages in a particular channel, we will suggest users react to new, similarly positive messages with 🎉. To do this while protecting Customer Data, we might use an etrnal model (not trained on Slack messages) to classify the sentiment of the message. Our model would then suggest an emoji only considering the frequency with which a particular emoji has been associated with messages of that sentiment in that workspace.",
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Slack may suggest emoji reactions based on the aggregate of what other people with the same job title or operating similar workflows have used. For example, when using the emoji picker, an Engineer may see the bug emoji 🐛to flag bug reports while a member of the Business Development team may see the handshake emoji 🤝to indicate a vendor agreement has been signed.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Slack may recommend naming a channel \"#help-[something]\" because it's a naming pattern we've detected in aggregate across many companies. Recognizing and recommending things like channel naming conventions may help customers in certain industries more effectively manage projects, workflows, and other things in Slack. That said, these improvements must be based on large and diverse data sets to ensure that no individual customer is identifiable, so we wouldn't suggest something as specific as \"#shared-channel-acmecorp\".",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Slack may suggest that members join channels that other individuals with the same job title or operating similar workflows tend to join. Or, if we detect certain types of links (e.g. links to Google Docs) being shared routinely across various workspaces, we may suggest to users that they install the Google Drive app for Slack.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Slack may provide certain search results if we recognize that users across many companies routinely misspell words or use synonymous terminology. When you search in Slack, you'll see a list of results that match your search terms and any close matches. For example, if you search for report , you may get results that include reports or reporting .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "These types of thoughtful personalizations and improvements are only possible if we study and understand how our users interact with Slack."
+    }
+  ]
+}

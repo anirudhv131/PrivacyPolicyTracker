@@ -1,0 +1,420 @@
+{
+  "id": "a-20230801-salesforce--privacy",
+  "app_id": "salesforce",
+  "app_name": "Salesforce",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.salesforce.com/company/privacy/",
+  "detected_at": "2023-08-01T07:11:53Z",
+  "previous_check": "2023-07-01",
+  "wayback_url": "https://web.archive.org/web/20230801071153/https://www.salesforce.com/company/privacy/",
+  "previous_wayback_url": "https://web.archive.org/web/20230701173256/https://www.salesforce.com/company/privacy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "generative AI"
+  ],
+  "summary": "2 paragraphs added, 14 paragraphs edited, 3 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “generative AI”.",
+  "excerpt": "Service providers: With our contracted service providers, who provide services such as IT and system administration and hosting, credit card processing, research and analytics, marketing, events planning, customer support and data enrichment for the purposes and pursuant to the legal bases described above in…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 3,
+    "edited": 14
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Data Transfer Mechanisms FAQ"
+    },
+    {
+      "kind": "change",
+      "before": "Salesforce's Notice of Privacy Shield Certification",
+      "after": "Salesforce's Notice of Data Privacy Framework Certification",
+      "words": [
+        [
+          "=",
+          "Salesforce's Notice of "
+        ],
+        [
+          "+",
+          "Data "
+        ],
+        [
+          "=",
+          "Privacy "
+        ],
+        [
+          "-",
+          "Shield"
+        ],
+        [
+          "+",
+          "Framework"
+        ],
+        [
+          "=",
+          " Certification"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Trust and Compliance Documentation"
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce Audience Studio Privacy Policy"
+    },
+    {
+      "kind": "change",
+      "before": "Salesforce's Notice of APEC PRP Certification",
+      "after": "Salesforce's Notice of APEC CBPR and PRP Certifications",
+      "words": [
+        [
+          "=",
+          "Salesforce's Notice of APEC "
+        ],
+        [
+          "+",
+          "CBPR and "
+        ],
+        [
+          "=",
+          "PRP "
+        ],
+        [
+          "-",
+          "Certification"
+        ],
+        [
+          "+",
+          "Certifications"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce's EU Processor Binding Corporate Rules"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you believe that we have not been able to assist with your complaint or concern, and you are located in the EEA or the UK, you have the right to lodge a complaint with the competent supervisory authority.Â If you work or reside in a country that is a member of the European Union or that is in the EEA, you may find the contact details for your appropriate data protection authority on the following website ."
+    },
+    {
+      "kind": "remove",
+      "before": "At Salesforce, trust is our #1 value. This Privacy StatementÂ describes howÂ Salesforce collects, uses, shares or otherwise processes information relating to individuals (âPersonal Dataâ) and the rightsÂ associated with that processing.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "A reference to âSalesforce,â âwe,â âusâ or the âCompanyâ is a reference to Salesforce, Inc. and its relevant affiliates involved in the collection, use, sharing, or other processing of Personal Data. A list of Salesforceâs affiliates can be found in the List of Subsidiaries section of Salesforceâs most recent Form 10-K, available under the SEC Filings tab by selecting the âAnnual Filingsâ filter on the page located here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Salesforce, Inc. and/or its affiliated entities are responsible for the processing of your Personal Data as described in this Privacy Statement, unless specified otherwise, and act as the controller of such Personal Data.Â A list of Salesforceâs affiliates can be found in the List of Subsidiaries section of Salesforceâs most recent Form 10-K, available under the SEC Filings tab by selecting the âAnnual Filingsâ filter on the page located here .",
+      "after": "Salesforce, Inc. and/or its affiliated entities Â (âSalesforce, âweâ, âusâ, or the âCompanyâ) are responsible for the processing of your Personal Data as described in this Privacy Statement, unless specified otherwise, and act as the controller of such Personal Data.Â A list of Salesforceâs affiliates can be found in the List of Subsidiaries section of Salesforceâs most recent Form 10-K, available under the SEC Filings tab by selecting the âAnnual Filingsâ filter on the page located here .",
+      "words": [
+        [
+          "=",
+          "Salesforce, Inc. and/or its affiliated entities"
+        ],
+        [
+          "+",
+          " Â (âSalesforce, âweâ, âusâ, or the âCompanyâ)"
+        ],
+        [
+          "=",
+          " are responsible for the processing of your Personal Data as described in this Privacy Statement, unless specified otherwise, and act as the controller of such Personal Data.Â A list of Salesforceâs affiliates can be found in the List of Subsidiaries section of Salesforceâs most recent Form 10-K, available under the SEC Filings tab by selecting the âAnnual Filingsâ filter on the page located here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Statement does not apply to the extent we process Personal Data in the role of a processor or service provider on behalf of our customers, including where we offer to our customers various products and services through which our customers (or their affiliates): (i) create their own websites and applications running on our platforms; (ii) sell or offer their own products and services; (iii) send electronic communications to others; or (iv) otherwise collect, use, share or process Personal Data via our products and services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "As is true of most websites, we gather certain device information when individual users visit our websites. This information may include (i) identifiers, such as user ID, organization ID, username, email address and user type; (ii) commercial information; and (iii) internet activity information such as IP address (or proxy server information), device and application information, identification numbers, location,browser type, Internet service provider or mobile carrier, user interactions such as the pages and files viewed, website and webpage interactions including searches and other actions you take, operating system type and version, system configuration information, date and time stamps associated with your usage and details of which of our products and product versions you are using. This information is used forÂ the purposes set out in section 5 of this Privacy Statement below."
+    },
+    {
+      "kind": "change",
+      "before": "In addition, we gather certain information automatically as part of your use of our products and services (âUsage Dataâ).. This information may include identifiers, commercial information, and internet activity information such as IP address (or proxy server), mobile device number, device and application identification numbers, location, browser type, Internet service provider or mobile carrier, the pages and files viewed, website and webpage interactions including searches and other actions you take, operating system type and version, system configuration information, date and time stamps associated with your usage and details of which of our products and product versions you are using.Â This information is used for the purposes set out in detail in section 5 of this Privacy Statement below. In addition, we may use aggregated Usage Data for other internal business purposes, such as to identify additional customer opportunities and to ensure that we are meeting the demands of our customers and their users. Please note that this Usage Data is primarily used to identify the uniqueness of each user logging on (as opposed to specific individuals), apart from where it is strictly required to identify an individual for security purposes or as required as part of our provision of the services to our customers. For more information regarding Tableau specifically, please see here and here . Â",
+      "after": "In addition, we gather certain information automatically as part of your use of our products and services (âUsage Dataâ).. This information may include identifiers, commercial information, and internet activity information such as IP address (or proxy server), mobile device number, device and application identification numbers, location, browser type, Internet service provider or mobile carrier, the pages and files viewed, website and webpage interactions including searches and other actions you take, operating system type and version, system configuration information, date and time stamps associated with your usage and details of which of our products and product versions you are using.Â This information is used for the purposes set out in detail in section 5 of this Privacy Statement below. In addition, we may use aggregated Usage Data for other internal business purposes, such as to identify additional customer opportunities and to ensure that we are meeting the demands of our customers and their users. Please note that this Usage Data is primarily used to identify the uniqueness of each user logging on (as opposed to specific individuals), apart from where it is strictly required to identify an individual for security purposes or as required as part of our provision of the services to our customers. For more information regarding Tableau specifically, please see here and here . When data is used for controller purposes, Slack may refer to the aforementioned categories of personal data as Other Information within Slackâs websites.",
+      "words": [
+        [
+          "=",
+          "In addition, we gather certain information automatically as part of your use of our products and services (âUsage Dataâ).. This information may include identifiers, commercial information, and internet activity information such as IP address (or proxy server), mobile device number, device and application identification numbers, location, browser type, Internet service provider or mobile carrier, the pages and files viewed, website and webpage interactions including searches and other actions you take, operating system type and version, system configuration information, date and time stamps associated with your usage and details of which of our products and product versions you are using.Â This information is used for the purposes set out in detail in section 5 of this Privacy Statement below. In addition, we may use aggregated Usage Data for other internal business purposes, such as to identify additional customer opportunities and to ensure that we are meeting the demands of our customers and their users. Please note that this Usage Data is primarily used to identify the uniqueness of each user logging on (as opposed to specific individuals), apart from where it is strictly required to identify an individual for security purposes or as required as part of our provision of the services to our customers. For more information regarding Tableau specifically, please see here and here . "
+        ],
+        [
+          "-",
+          "Â"
+        ],
+        [
+          "+",
+          "When data is used for controller purposes, Slack may refer to the aforementioned categories of personal data as Other Information within Slackâs websites."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.2 Cookies, web beacons and other tracking technologies on our website and in email communications"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may share your Personal Data as follows:"
+    },
+    {
+      "kind": "change",
+      "before": "Service providers: With our contracted service providers, who provide services such as IT and system administration and hosting, credit card processing, research and analytics, marketing, events planning, customer support and data enrichment for the purposes and pursuant to the legal bases described above in Section 5;",
+      "after": "Service providers: With our contracted service providers, who provide services such as IT and system administration and hosting, credit card processing, research and analytics, marketing, events planning, customer support and data enrichment for the purposes and pursuant to the legal bases described above in Section 5. Contracted service providers may also deliver artificial intelligence and generative artificial intelligence capabilities to analyze data, determine trends, make predictions and create AI-generated responses or other content for the purposes and pursuant to the legal bases described above in Section 5;Â",
+      "words": [
+        [
+          "=",
+          "Service providers: With our contracted service providers, who provide services such as IT and system administration and hosting, credit card processing, research and analytics, marketing, events planning, customer support and data enrichment for the purposes and pursuant to the legal bases described above in Section 5"
+        ],
+        [
+          "+",
+          ". Contracted service providers may also deliver artificial intelligence and generative artificial intelligence capabilities to analyze data, determine trends, make predictions and create AI-generated responses or other content for the purposes and pursuant to the legal bases described above in Section 5"
+        ],
+        [
+          "=",
+          ";"
+        ],
+        [
+          "+",
+          "Â"
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce affiliates: With affiliates within the Salesforce corporate group and companies that we acquire in the future after they are made part of the Salesforce corporate group, to the extent such sharing of data is necessary to fulfill a request you have submitted via our websites or for customer support, marketing, technical operations, event registration and account management purposes. A list of Salesforceâs affiliates can be found in the List of Subsidiaries section of Salesforceâs most recent Form 10-K, available under the SEC Filings tab by selecting the âAnnual Filingsâ filter on the page located here ;Â"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Average Days to Respond"
+    },
+    {
+      "kind": "change",
+      "before": "Median Days to Complete a Request**",
+      "after": "AverageÂ Days to Complete a Request**",
+      "words": [
+        [
+          "-",
+          "Median"
+        ],
+        [
+          "+",
+          "AverageÂ"
+        ],
+        [
+          "=",
+          " Days to Complete a Request**"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Requests for access to Personal Data"
+    },
+    {
+      "kind": "change",
+      "before": "24",
+      "after": "40",
+      "words": [
+        [
+          "-",
+          "24"
+        ],
+        [
+          "+",
+          "40"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "21",
+      "after": "32",
+      "words": [
+        [
+          "-",
+          "21"
+        ],
+        [
+          "+",
+          "32"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "45",
+      "after": "43",
+      "words": [
+        [
+          "-",
+          "45"
+        ],
+        [
+          "+",
+          "43"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Requests to delete Personal Data"
+    },
+    {
+      "kind": "remove",
+      "before": "60",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "51",
+      "after": "95",
+      "words": [
+        [
+          "-",
+          "51"
+        ],
+        [
+          "+",
+          "95"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "38",
+      "after": "85",
+      "words": [
+        [
+          "-",
+          "38"
+        ],
+        [
+          "+",
+          "85"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "27",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Objections to processing Personal Data"
+    },
+    {
+      "kind": "change",
+      "before": "37",
+      "after": "23",
+      "words": [
+        [
+          "-",
+          "37"
+        ],
+        [
+          "+",
+          "23"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Requests to correct Personal Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "*Requests may be unable to be completed due to factors like the inability to verify the residentâs identity or lack of response.",
+      "after": "*Requests may be unable to be completed due to factors like Â duplicate requests the inability to verify the residentâs identity or lack of response.",
+      "words": [
+        [
+          "=",
+          "*Requests may be unable to be completed due to factors like"
+        ],
+        [
+          "+",
+          " Â duplicate requests"
+        ],
+        [
+          "=",
+          " the inability to verify the residentâs identity or lack of response."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "**Time to complete a request may depend in part on receipt of information from the person making the request, such as information to verify the personâs identity or information about the action requested."
+    },
+    {
+      "kind": "change",
+      "before": "Data is for all requests received by the Salesforce Family Affiliates from California residents between January 1 and December 31, 2021.",
+      "after": "Data is for all requests received by the Salesforce Family Affiliates from California residents between January 1 and December 31, 2022.",
+      "words": [
+        [
+          "=",
+          "Data is for all requests received by the Salesforce Family Affiliates from California residents between January 1 and December 31, "
+        ],
+        [
+          "-",
+          "2021"
+        ],
+        [
+          "+",
+          "2022"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

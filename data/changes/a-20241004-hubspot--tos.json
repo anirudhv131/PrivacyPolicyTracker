@@ -1,0 +1,616 @@
+{
+  "id": "a-20241004-hubspot--tos",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://legal.hubspot.com/terms-of-service",
+  "detected_at": "2024-10-04T11:15:50Z",
+  "previous_check": "2024-09-03",
+  "wayback_url": "https://web.archive.org/web/20241004111550/https://legal.hubspot.com/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20240903071308/https://legal.hubspot.com/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "removes a promise about AI training",
+  "ai_terms": [
+    "AI",
+    "machine learning"
+  ],
+  "summary": "5 paragraphs added, 6 paragraphs edited, 1 paragraph removed. Wording that mentioned “AI”, “machine learning” was removed. A sentence that limited AI training appears to have been removed or weakened.",
+  "excerpt": "For more information about our machine learning and our AI Products, visit our AI Product FAQ at https://legal.hubspot.com/pst-ai-faq , which is provided for information purposes only and not incorporated into the legal terms of this agreement.",
+  "mentions_opt_out": false,
+  "removed_promise": true,
+  "stats": {
+    "added": 5,
+    "removed": 1,
+    "edited": 6
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "\"Order\" or \"Order Form\" means the HubSpot-approved form or online subscription process by which you agree to subscribe to the Subscription Service and purchase Consulting Services."
+    },
+    {
+      "kind": "change",
+      "before": "\"Personal Data\" means any information relating to an identified or identifiable individual where (i) such information is contained within Customer Data and (ii) is protected as personal data, personal information, or personally identifiable information under applicable Data Protection Laws (as defined in the DPA ).",
+      "after": "\"Personal Data\" means any information relating to an identified or identifiable individual where such information is protected similarly as personal data, personal information, or personally identifiable information under Data Protection Laws, as defined in the DPA .",
+      "words": [
+        [
+          "=",
+          "\"Personal Data\" means any information relating to an identified or identifiable individual where "
+        ],
+        [
+          "-",
+          "(i) "
+        ],
+        [
+          "=",
+          "such information is "
+        ],
+        [
+          "-",
+          "contained"
+        ],
+        [
+          "+",
+          "protected"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "within Customer Data and (ii) is protected"
+        ],
+        [
+          "+",
+          "similarly"
+        ],
+        [
+          "=",
+          " as personal data, personal information, or personally identifiable information under "
+        ],
+        [
+          "-",
+          "applicable "
+        ],
+        [
+          "=",
+          "Data Protection Laws"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "("
+        ],
+        [
+          "=",
+          "as defined in the DPA "
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Privacy Policy\" means the HubSpot Privacy Policy available at https://legal.hubspot.com/privacy-policy , as updated by us from time to time."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Changes may be made on your Billing Page within your HubSpot account. You authorize HubSpot to continue to charge your Authorized Payment Method for applicable fees during your Subscription Term and until any and all outstanding Fees have been paid in full. All payment obligations are non-cancelable and all amounts paid are non-refundable, except as specifically provided for in this Agreement. All fees are due and payable in advance throughout the Subscription Term. If you are a HubSpot Solutions Partner that purchases on behalf of a client, you agree to be responsible for the Order Form and to guarantee payment of all fees."
+    },
+    {
+      "kind": "change",
+      "before": "3.6 Sales Tax. All fees are exclusive of taxes, which we will charge as applicable. You agree to pay any taxes applicable to your use of the Subscription Service and performance of Consulting Services. You will have no liability for any taxes based upon our gross revenues or net income. If you are located in the European Union, all fees are exclusive of any VAT and you represent that you are registered for VAT purposes in your member state. At our request, you will provide us with the VAT registration number under which you are registered in your member state. If you do not provide us with a VAT registration number prior to your transaction being processed, we will not issue refunds or credits for any VAT that was charged. If you are subject to GST, all fees are exclusive of GST. If you are located in Canada, all fees are exclusive of GST, PST and HST.",
+      "after": "3.6 Sales Tax. All fees are exclusive of taxes, which we will charge as applicable. You agree to pay any taxes applicable to your use of the Subscription Service and performance of Consulting Services. You will have no liability for any taxes based upon our gross revenues or net income. At our request, you will provide us with your tax identification information under which you are registered in your registered state; missing this information may impact our ability to service your account, including issuing refunds or credits for applicable taxes.",
+      "words": [
+        [
+          "=",
+          "3.6 Sales Tax. All fees are exclusive of taxes, which we will charge as applicable. You agree to pay any taxes applicable to your use of the Subscription Service and performance of Consulting Services. You will have no liability for any taxes based upon our gross revenues or net income. "
+        ],
+        [
+          "-",
+          "If you are located in the European Union, all fees are exclusive of any VAT and you represent that you are registered for VAT purposes in your member state. "
+        ],
+        [
+          "=",
+          "At our request, you will provide us with "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "VAT"
+        ],
+        [
+          "+",
+          "tax"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "registration"
+        ],
+        [
+          "+",
+          "identification"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "number"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " under which you are registered in your "
+        ],
+        [
+          "-",
+          "member"
+        ],
+        [
+          "+",
+          "registered"
+        ],
+        [
+          "=",
+          " state"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ";"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "If"
+        ],
+        [
+          "+",
+          "missing"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "this"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "do"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "not"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "provide"
+        ],
+        [
+          "+",
+          "impact"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "us"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with a VAT registration number prior"
+        ],
+        [
+          "+",
+          "ability"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "+",
+          "service "
+        ],
+        [
+          "=",
+          "your "
+        ],
+        [
+          "-",
+          "transaction being processed"
+        ],
+        [
+          "+",
+          "account"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "we"
+        ],
+        [
+          "+",
+          "including"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "will not issue"
+        ],
+        [
+          "+",
+          "issuing"
+        ],
+        [
+          "=",
+          " refunds or credits for "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "applicable"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "VAT that was charged"
+        ],
+        [
+          "+",
+          "taxes"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " If you are subject to GST, all fees are exclusive of GST. If you are located in Canada, all fees are exclusive of GST, PST and HST."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you are located in the European Union, the United Kingdom, or Switzerland, all fees are exclusive of any VAT and you represent that you are registered for VAT purposes in your member state. If you do not provide us with a country specific tax number prior to your transaction being processed, we will not issue refunds or credits for any VAT that was charged. If you are subject to GST, all fees are exclusive of GST. If you are located in Canada, all fees are exclusive of GST, PST and HST.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.7 Withholding Tax. If you are required to deduct or withhold tax from payment of your HubSpot invoice, you may deduct this amount from the applicable Subscription Fee due to the extent it is due and payable as assessed withholding tax required under laws that apply to you (the \"Deduction Amount\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5. CUSTOMER DATA"
+    },
+    {
+      "kind": "add",
+      "after": "5.1 Customer's Proprietary Rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "5.1 Customer's Proprietary Rights. You own and retain all rights to the Customer Materials and Customer Data. This Agreement does not grant us any ownership rights to Customer Materials or Customer Data. You grant permission to us and our licensors to use the Customer Materials and Customer Data only as necessary to provide the Subscription Service and Consulting Services to you and as otherwise permitted by this Agreement. If you are using the Subscription Service or receiving Consulting Services on behalf of another party, then you represent and warrant that you have all sufficient and necessary rights and permissions to do so.",
+      "after": "You own and retain all rights to the Customer Materials and Customer Data. You grant permission to us and our licensors to use the Customer Materials and Customer Data as necessary to provide the Subscription Service and Consulting Services to you, as permitted by this Agreement, and as permitted by applicable law. If you are using the Subscription Service or receiving Consulting Services on behalf of another party, then you represent and warrant that you have all sufficient and necessary rights and permissions to do so.",
+      "words": [
+        [
+          "-",
+          "5.1 Customer's Proprietary Rights. "
+        ],
+        [
+          "=",
+          "You own and retain all rights to the Customer Materials and"
+        ],
+        [
+          "-",
+          " Customer Data. This Agreement does not grant us any ownership rights to Customer Materials or"
+        ],
+        [
+          "=",
+          " Customer Data. You grant permission to us and our licensors to use the Customer Materials and Customer Data "
+        ],
+        [
+          "-",
+          "only "
+        ],
+        [
+          "=",
+          "as necessary to provide the Subscription Service and Consulting Services to you"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " as"
+        ],
+        [
+          "-",
+          " otherwise"
+        ],
+        [
+          "=",
+          " permitted by this Agreement"
+        ],
+        [
+          "+",
+          ", and as permitted by applicable law"
+        ],
+        [
+          "=",
+          ". If you are using the Subscription Service or receiving Consulting Services on behalf of another party, then you represent and warrant that you have all sufficient and necessary rights and permissions to do so."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "5.2 Limits on HubSpot. We will not use Customer Data to contact any individual or company except as you direct or otherwise permit. We will use Customer Data only in order to provide the Subscription Service and Consulting Services to you and only as permitted by applicable law and this Agreement.",
+      "after": "5.2 Limits on HubSpot. We will use Customer Data in order to provide the Subscription Service and Consulting Services to you, as permitted by this Agreement, and as permitted by applicable law.",
+      "words": [
+        [
+          "=",
+          "5.2 Limits on HubSpot. We will "
+        ],
+        [
+          "-",
+          "not "
+        ],
+        [
+          "=",
+          "use Customer Data"
+        ],
+        [
+          "-",
+          " to contact any individual or company except as you direct or otherwise permit. We will use Customer Data only"
+        ],
+        [
+          "=",
+          " in order to provide the Subscription Service and Consulting Services to you"
+        ],
+        [
+          "+",
+          ", as permitted by this Agreement,"
+        ],
+        [
+          "=",
+          " and"
+        ],
+        [
+          "-",
+          " only"
+        ],
+        [
+          "=",
+          " as permitted by applicable law"
+        ],
+        [
+          "-",
+          " and this Agreement"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.3 Data Practices and Machine Learning."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may use Customer Data for machine learning to support and develop features and functionality within the Subscription Service and similar products and services. You instruct us to use Customer Data for such purposes. You may opt-out of having your Customer Data used for machine learning by emailing privacy@hubspot.com ."
+    },
+    {
+      "kind": "add",
+      "after": "5.3.3 HubSpot Tracking Code and Customer Websites",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You may choose to include the HubSpot tracking code designed to monitor digital interactions (the \"HubSpot Tracking Code\") in Customer Content you use in HubSpot, including your websites or digital properties (\"Customer Websites\"). The HubSpot Tracking Code is available to use with or without HubSpot enrichment products; please refer to the Product Specific Terms and Products and Services catalog for options. We may use data collected through the HubSpot Tracking Code, which may include Personal Data such as IP addresses and other online identifiers (\"Website Data\") to provide, maintain, append, improve, enhance, and develop our commercial dataset and Subscription Services. For more information about how we process Website Data, see our knowledge base article \" Install the HubSpot tracking code .\" For your ease of reference, the 'Controller-to-Controller Terms' section of the DPA applies to the extent that Customer uses our enrichment products or the HubSpot Tracking Code, and each party is considered a Controller under Data Protection Laws.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Controller-to-Controller terms of the DPA will not apply if you both (i) disable Intent data sharing collected from the HubSpot Tracking Code in your HubSpot account, and (ii) are not using enrichment products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For more information about our machine learning and our AI Products, visit our AI Product FAQ at https://legal.hubspot.com/pst-ai-faq , which is provided for information purposes only and not incorporated into the legal terms of this agreement.",
+      "ai_terms": [
+        "AI",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "5.3.3 Privacy Policy.",
+      "after": "5.3.4 Privacy Policy.",
+      "words": [
+        [
+          "=",
+          "5.3."
+        ],
+        [
+          "-",
+          "3"
+        ],
+        [
+          "+",
+          "4"
+        ],
+        [
+          "=",
+          " Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For more information on these practices, please see our Privacy Policy ."
+    },
+    {
+      "kind": "same",
+      "text": "5.4 Protection of Customer Data. The terms of the DPA are hereby incorporated by reference and will apply to the extent any Customer Data includes Personal Data. The DPA sets out how we will process Personal Data on your behalf in connection with the Subscription Services provided to you under this Agreement. We will maintain commercially appropriate administrative, physical, and technical safeguards to protect Personal Data as described in the DPA, including our Security Measures in Annex 2 of our DPA."
+    },
+    {
+      "kind": "change",
+      "before": "5.5 Regional Data Hosting. We will store your Customer Data in a specific location or geographical region (e.g. North America or Europe) as part of your subscription subject to the terms of this Agreement and our Regional Data Hosting Policy .",
+      "after": "5.5 Regional Data Hosting. We will store your Customer Data in a specific location or geographical region (e.g., North America, Europe, etc.) as part of your subscription subject to the terms of this Agreement and our Regional Data Hosting Policy .",
+      "words": [
+        [
+          "=",
+          "5.5 Regional Data Hosting. We will store your Customer Data in a specific location or geographical region (e.g."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " North America"
+        ],
+        [
+          "-",
+          " or"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " Europe"
+        ],
+        [
+          "+",
+          ", etc."
+        ],
+        [
+          "=",
+          ") as part of your subscription subject to the terms of this Agreement and our Regional Data Hosting Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.6 Customer Data Transfers. We and our Affiliates may transfer Customer Data (including Personal Data) to the United States in connection with the Subscription Service. To the extent we process Personal Data that is subject to the protection of European Data Protection Laws (as defined in the DPA ) in the United States, we will process such Personal Data in accordance with the EU-U.S. Data Privacy Framework, the UK Extension to the EU-U.S. Data Privacy Framework, and the Swiss-U.S. Data Privacy Framework (collectively, the \"Data Privacy Framework\") as set out in our DPA. For more information about the Data Privacy Framework, please see our Privacy Policy ."
+    }
+  ]
+}

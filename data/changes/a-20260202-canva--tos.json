@@ -1,0 +1,217 @@
+{
+  "id": "a-20260202-canva--tos",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.canva.com/policies/terms-of-use/",
+  "detected_at": "2026-02-02T17:38:22Z",
+  "previous_check": "2026-01-03",
+  "wayback_url": "https://web.archive.org/web/20260202173822/https://www.canva.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20260103114937/https://www.canva.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "4 paragraphs added, 3 paragraphs edited, 4 paragraphs removed. Changed wording mentions “AI”.",
+  "excerpt": "AI Product Terms",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 4,
+    "removed": 4,
+    "edited": 3
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "add",
+      "after": "Affinity Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Privacy Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data Processing Addendum",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Fontsmith Collection End User License Agreement",
+      "after": "Canva Master Services Agreement",
+      "words": [
+        [
+          "-",
+          "Fontsmith"
+        ],
+        [
+          "+",
+          "Canva"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Collection"
+        ],
+        [
+          "+",
+          "Master"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "End User License"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " Agreement"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Beta Service Terms"
+    },
+    {
+      "kind": "same",
+      "text": "Contributor Agreement"
+    },
+    {
+      "kind": "remove",
+      "before": "Cookies Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canva for Education Additional Terms"
+    },
+    {
+      "kind": "remove",
+      "before": "Affinity Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canva's Content License Agreement"
+    },
+    {
+      "kind": "same",
+      "text": "Acceptable Use Policy"
+    },
+    {
+      "kind": "remove",
+      "before": "Data Processing Addendum",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Privacy Policy",
+      "after": "Cookies Policy",
+      "words": [
+        [
+          "-",
+          "Privacy"
+        ],
+        [
+          "+",
+          "Cookies"
+        ],
+        [
+          "=",
+          " Policy"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Feature-Specific Terms"
+    },
+    {
+      "kind": "change",
+      "before": "Canva Master Services Agreement",
+      "after": "Fontsmith Collection End User License Agreement",
+      "words": [
+        [
+          "-",
+          "Canva"
+        ],
+        [
+          "+",
+          "Fontsmith"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Master"
+        ],
+        [
+          "+",
+          "Collection"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "End User License"
+        ],
+        [
+          "=",
+          " Agreement"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Skip to end of footer"
+    }
+  ]
+}

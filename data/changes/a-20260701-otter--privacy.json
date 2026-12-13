@@ -1,0 +1,2176 @@
+{
+  "id": "a-20260701-otter--privacy",
+  "app_id": "otter",
+  "app_name": "Otter.ai",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://otter.ai/privacy-policy",
+  "detected_at": "2026-07-01T01:12:30Z",
+  "previous_check": "2026-06-07",
+  "wayback_url": "https://web.archive.org/web/20260701011230/https://otter.ai/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20260607023110/https://otter.ai/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "de-identified data",
+    "improve our services",
+    "model training",
+    "models"
+  ],
+  "summary": "117 paragraphs added, 47 paragraphs edited, 11 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “de-identified data”, “model training”. It appears to cover training on user content.",
+  "excerpt": "Artificial intelligence service providers",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 117,
+    "removed": 11,
+    "edited": 47
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "change",
+      "before": "This privacy policy (\" Policy \") informs you of our practices when handling your Personal Information through the Services (both as defined below). In this Policy, \" Otter.ai \", \" we \" or \" us \" refers to Otter.ai, Inc., a company registered in Delaware with its registered address located at 800 W El Camino Real, Suite 170, Mountain View, CA 94040. We are the data controller under the applicable privacy laws.",
+      "after": "This privacy policy (\" Policy \") informs you of our practices when handling your Personal Information through the Services (both as defined below). In this Policy, \" Otter.ai \", \" we \" or \" us \" refers to Otter.ai, Inc., a company registered in Delaware with its registered address located at 800 W El Camino Real, Suite 170, Mountain View, CA 94040. Except as otherwise set forth below, we are the data controller under the applicable privacy laws.",
+      "words": [
+        [
+          "=",
+          "This privacy policy (\" Policy \") informs you of our practices when handling your Personal Information through the Services (both as defined below). In this Policy, \" Otter.ai \", \" we \" or \" us \" refers to Otter.ai, Inc., a company registered in Delaware with its registered address located at 800 W El Camino Real, Suite 170, Mountain View, CA 94040. "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "Except as otherwise set forth below, we"
+        ],
+        [
+          "=",
+          " are the data controller under the applicable privacy laws."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Where we have an Otter Business or enterprise service agreement in place with an enterprise customer who is asking you to use our Services (for example your employer), we obtain and process your Personal Information on behalf of and at the instructions of that customer. In that context, such enterprise customers are the data controllers and their privacy policies will apply to the processing of your Information. We encourage you to read their privacy policies.",
+      "after": "Where we have an Otter Business or enterprise service agreement in place with an enterprise customer who is asking you to use our Services (for example your employer), we obtain and process your Personal Information on behalf of and at the instructions of that customer. In that context, such enterprise customers are the data controllers and their privacy policies will apply to the processing of your Personal Information. We encourage you to read their privacy policies.",
+      "words": [
+        [
+          "=",
+          "Where we have an Otter Business or enterprise service agreement in place with an enterprise customer who is asking you to use our Services (for example your employer), we obtain and process your Personal Information on behalf of and at the instructions of that customer. In that context, such enterprise customers are the data controllers and their privacy policies will apply to the processing of your "
+        ],
+        [
+          "+",
+          "Personal "
+        ],
+        [
+          "=",
+          "Information. We encourage you to read their privacy policies."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "For the purpose of this Policy, \" Personal Information \" means any information relating to an identified or identifiable individual. This includes Personal Information you provide or generate when you use: (a) Our Otter meeting assistant app (the \" App \"); and (b), https://otter.ai , and any other dedicated Otter.ai websites (the \" Website \") (collectively, the \" Services \"). When you use the Services, you accept and understand that we collect, process, use, and store your Personal Information as described in this Policy.",
+      "after": "For the purpose of this Policy, \" Personal Information \" means any information relating to an identified or identifiable individual. This includes Personal Information you provide or generate when you use: (a) Our Otter meeting assistant app (the \" App \"); and (b), https://otter.ai , and any other dedicated Otter.ai websites (the \"Website\") (collectively, the \" Services \"). When you use the Services, you accept and understand that we collect, process, use, and store your Personal Information as described in this Policy.",
+      "words": [
+        [
+          "=",
+          "For the purpose of this Policy, \" Personal Information \" means any information relating to an identified or identifiable individual. This includes Personal Information you provide or generate when you use: (a) Our Otter meeting assistant app (the \" App \"); and (b), https://otter.ai , and any other dedicated Otter.ai websites (the \""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Website"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\") (collectively, the \" Services \"). When you use the Services, you accept and understand that we collect, process, use, and store your Personal Information as described in this Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you are a California resident, our Privacy Notice for California Residents includes additional information about your rights and how we collect, use, and share information."
+    },
+    {
+      "kind": "change",
+      "before": "If you do not agree with this Policy, you must not use any of the Services. If you change your mind in the future you must stop using the Services and you may exercise your rights concerning your Personal Information as set out in this Policy.",
+      "after": "If you do not agree with this Policy, you must not use any of the Services. If you change your mind in the future, you must stop using the Services and you may exercise your rights concerning your Personal Information as set out in this Policy. Where applicable, we indicate whether and why you must provide us with your Personal Information, as well as the consequences of failing to do so. If you do not provide your Personal Information when requested, you may not be able to use the full extent of the Services if that Personal Information is necessary to provide you with the Services or if we are legally required to collect it.",
+      "words": [
+        [
+          "=",
+          "If you do not agree with this Policy, you must not use any of the Services. If you change your mind in the future"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " you must stop using the Services and you may exercise your rights concerning your Personal Information as set out in this Policy."
+        ],
+        [
+          "+",
+          " Where applicable, we indicate whether and why you must provide us with your Personal Information, as well as the consequences of failing to do so. If you do not provide your Personal Information when requested, you may not be able to use the full extent of the Services if that Personal Information is necessary to provide you with the Services or if we are legally required to collect it."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "1. INFORMATION WE COLLECT"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information you provide to us"
+    },
+    {
+      "kind": "change",
+      "before": "Registration Information . When you create an account on our Services, you will be asked to provide your name, email, and a password, you may voluntarily add a profile picture. For Pro or Business plans which are paid Services, our payment processing partner Stripe, Inc. may also collect your name, billing address, and payment information. Payment information is not shared with us and is maintained by Stripe.",
+      "after": "Registration Information . When you create an account on our Services, you will be asked to provide your name, email, phone number, and a password, you may voluntarily add a profile picture. For Pro or Business plans which are paid Services, our payment processing partner Stripe, Inc. may also collect your name, billing address, and payment information. Payment information is not shared with us and is maintained by Stripe.",
+      "words": [
+        [
+          "=",
+          "Registration Information . When you create an account on our Services, you will be asked to provide your name, email"
+        ],
+        [
+          "+",
+          ", phone number"
+        ],
+        [
+          "=",
+          ", and a password, you may voluntarily add a profile picture. For Pro or Business plans which are paid Services, our payment processing partner Stripe, Inc. may also collect your name, billing address, and payment information. Payment information is not shared with us and is maintained by Stripe."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "App Information . When you use the Services, you may provide us with your audio recordings (\"Audio Recordings\"), automatic OtterPilot TM screenshots and any text, images or videos that you upload or provide to us in the context of the Services. OtterPilot may take automatic screenshots which are available meeting transcripts to add value to the meetings by extracting useful visual information. The automatic screenshots will only take place in virtual meetings.",
+      "after": "Meeting and Uploaded Information . When you use the Services, you may provide us with your audio recordings (\"Audio Recordings\"), automatic OtterPilot TM screenshots and any text, images or videos that you upload or provide to us in the context of the Services. OtterPilot may take automatic screenshots which are available meeting transcripts to add value to the meetings by extracting useful visual information. The automatic screenshots will only take place in virtual meetings.",
+      "words": [
+        [
+          "-",
+          "App"
+        ],
+        [
+          "+",
+          "Meeting and Uploaded"
+        ],
+        [
+          "=",
+          " Information . When you use the Services, you may provide us with your audio recordings (\"Audio Recordings\"), automatic OtterPilot TM screenshots and any text, images or videos that you upload or provide to us in the context of the Services. OtterPilot may take automatic screenshots which are available meeting transcripts to add value to the meetings by extracting useful visual information. The automatic screenshots will only take place in virtual meetings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Communication Information . When you contact us, you provide us with your phone number, email, and any other information you choose to provide over such communication, including information about your query.",
+      "after": "Communication Information . When you contact us, you provide us with your phone number, email, and any other information you choose to provide over such communication, including information about your query. When we send you emails, we may use embedded pixels or other technologies to track information about your receipt and interaction with our emails, such as whether and when you open them, whether you access any links included in our emails, how long you read our emails, whether you forward our emails and to whom, your Location Information (described below), and your Device Information (described below), to learn how to deliver a better customer experience and improve our Services.",
+      "words": [
+        [
+          "=",
+          "Communication Information . When you contact us, you provide us with your phone number, email, and any other information you choose to provide over such communication, including information about your query."
+        ],
+        [
+          "+",
+          " When we send you emails, we may use embedded pixels or other technologies to track information about your receipt and interaction with our emails, such as whether and when you open them, whether you access any links included in our emails, how long you read our emails, whether you forward our emails and to whom, your Location Information (described below), and your Device Information (described below), to learn how to deliver a better customer experience and improve our Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Speaker Identification Information . When you use the Services, you may record and annotate spoken conversations, such as calls or meetings, from which we generate speaker identification information. We use this information to help you recognize speakers in recorded conversations and automatically tag their name within the transcript. Information you provide us about others",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Information you provide us about others",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you choose to collaborate on a task with your co-workers or friends, or refer us to them, you provide us with the email address and contact information of your co-workers or friends."
+    },
+    {
+      "kind": "same",
+      "text": "If you provide an Audio Recording, this may contain the Personal Information of third parties. Before you do so, please make sure you have the necessary permissions from your co-workers, friends or other third parties before sharing Personal Information or referring them to us."
+    },
+    {
+      "kind": "change",
+      "before": "Information we automatically collect or is generated about you when use the Services",
+      "after": "Information we automatically collect or is generated about you when you use the Services",
+      "words": [
+        [
+          "=",
+          "Information we automatically collect or is generated about you when "
+        ],
+        [
+          "+",
+          "you "
+        ],
+        [
+          "=",
+          "use the Services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Usage Information : When you use the Services, you generate information pertaining to your use, including timestamps, such as access, record, share, edit and delete events, app use information, screenshots/screen captures taken during the meeting, interactions with our team, and transaction records.",
+      "after": "Usage Information : When you use the Services, you generate information pertaining to your use, including timestamps, such as access, record, share, edit and delete events, interactions with OtterPilot, app use information, screenshots/screen captures taken during the meeting, interactions with our team, and transaction records.",
+      "words": [
+        [
+          "=",
+          "Usage Information : When you use the Services, you generate information pertaining to your use, including timestamps, such as access, record, share, edit and delete events, "
+        ],
+        [
+          "+",
+          "interactions with OtterPilot, "
+        ],
+        [
+          "=",
+          "app use information, screenshots/screen captures taken during the meeting, interactions with our team, and transaction records."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Device Information : We assign a unique user identifier (\" UUID \") to each mobile device that accesses the Services. When you use our Services, you provide information such as your IP address, UUIDs, device IDs, web beacons and other device information (such as carrier type, whether you access our Service from a desktop or mobile platform, device model, brand, web browser and operating system).",
+      "after": "Device Information : We assign a unique user identifier (\"UUID\") to each mobile device that accesses the Services. When you use our Services, you provide information such as your IP address, UUIDs, device IDs, web beacons and other device information (such as carrier type, whether you access our Service from a desktop or mobile platform, device model, brand, web browser and operating system).",
+      "words": [
+        [
+          "=",
+          "Device Information : We assign a unique user identifier (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "UUID"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\") to each mobile device that accesses the Services. When you use our Services, you provide information such as your IP address, UUIDs, device IDs, web beacons and other device information (such as carrier type, whether you access our Service from a desktop or mobile platform, device model, brand, web browser and operating system)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Cookies: We use Cookies and other similar technologies (\" Cookies \") to enhance your experience when using the Service. For more information about our Cookies policy, see HOW WE USE COOKIES AND SIMILAR TECHNOLOGIES below. ‍",
+      "after": "Cookies : We use Cookies and other similar technologies (\"Cookies\") to enhance your experience when using the Service. For more information about our Cookies policy, see HOW WE USE COOKIES AND SIMILAR TECHNOLOGIES below.",
+      "words": [
+        [
+          "=",
+          "Cookies"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ": We use Cookies and other similar technologies (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Cookies"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\") to enhance your experience when using the Service. For more information about our Cookies policy, see HOW WE USE COOKIES AND SIMILAR TECHNOLOGIES below."
+        ],
+        [
+          "-",
+          " ‍"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Location Information: When you use the Services, we receive your approximate location information. For example, we infer your approximate location by using your IP address.",
+      "after": "Location Information : When you use the Services, we receive your approximate location information. For example, we infer your approximate location by using your IP address.",
+      "words": [
+        [
+          "=",
+          "Location Information"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ": When you use the Services, we receive your approximate location information. For example, we infer your approximate location by using your IP address."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information received from third parties.",
+      "after": "Information received from third parties .",
+      "words": [
+        [
+          "=",
+          "Information received from third parties"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information we receive from third party platforms : When you connect third party platforms, apps or providers (such as Google Calendar, iCal or other calendar programs, Google Contacts or Zoom) to our Services, or when you register through a third party account (such as Google or Microsoft), we receive Personal Information that includes your username, profile picture, email address, time, location, calendar information, contact information from such third parties and any information you choose to upload to such third party platforms (\" Platform Information \").",
+      "after": "Information we receive from third party platforms : When you connect third party platforms, apps or providers (such as Google Calendar, iCal or other calendar programs, Google Contacts or Zoom) to our Services, or when you register through a third party account (such as Google or Microsoft), we receive Personal Information that includes your username, profile picture, email address, time, location, calendar information, contact information from such third parties and any information you choose to upload to such third party platforms (\"Platform Information\").",
+      "words": [
+        [
+          "=",
+          "Information we receive from third party platforms : When you connect third party platforms, apps or providers (such as Google Calendar, iCal or other calendar programs, Google Contacts or Zoom) to our Services, or when you register through a third party account (such as Google or Microsoft), we receive Personal Information that includes your username, profile picture, email address, time, location, calendar information, contact information from such third parties and any information you choose to upload to such third party platforms (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Platform Information"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information from platforms our Services relies on : We receive transaction information from our payment processor Stripe.",
+      "after": "Information from platforms our Services rely on : We receive transaction information from our payment processor Stripe.",
+      "words": [
+        [
+          "=",
+          "Information from platforms our Services "
+        ],
+        [
+          "-",
+          "relies"
+        ],
+        [
+          "+",
+          "rely"
+        ],
+        [
+          "=",
+          " on : We receive transaction information from our payment processor Stripe."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Other third parties. We may receive additional information about you, such as demographic or interest attributes from third parties such as data or marketing partners and combine it with other information we have about you.",
+      "after": "Information from Data and Marketing Partners . We may receive additional information about you, such as demographic or interest attributes from third parties such as data or marketing partners and combine it with other information we have about you.",
+      "words": [
+        [
+          "-",
+          "Other"
+        ],
+        [
+          "+",
+          "Information"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "third"
+        ],
+        [
+          "+",
+          "from"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "parties"
+        ],
+        [
+          "+",
+          "Data and Marketing Partners "
+        ],
+        [
+          "=",
+          ". We may receive additional information about you, such as demographic or interest attributes from third parties such as data or marketing partners and combine it with other information we have about you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We also collect, and use aggregated data such as statistical or demographic data for our purposes. Aggregated data may be derived from your Personal Information but is not Personal Information as this data will not directly or indirectly reveal your identity. However, if we combine or connect aggregated data with your Personal Information so that it can directly or indirectly identify you, we will treat the combined data as Personal Information which will be used in accordance with this Policy.",
+      "after": "We also collect and use deidentified or aggregated data such as statistical or demographic data for our purposes. Deidentified or aggregated data may be derived from your Personal Information but is not Personal Information as this data will not directly or indirectly reveal your identity. However, if we combine or connect aggregated data with your Personal Information so that it can directly or indirectly identify you, we will treat the combined data as Personal Information which will be used in accordance with this Policy. We will maintain deidentified data in deidentified form and not attempt to reidentify the information, except solely as permitted for determining the effectiveness of our deidentification processes.",
+      "words": [
+        [
+          "=",
+          "We also collect"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " and use"
+        ],
+        [
+          "+",
+          " deidentified or"
+        ],
+        [
+          "=",
+          " aggregated data such as statistical or demographic data for our purposes. "
+        ],
+        [
+          "-",
+          "Aggregated"
+        ],
+        [
+          "+",
+          "Deidentified or aggregated"
+        ],
+        [
+          "=",
+          " data may be derived from your Personal Information but is not Personal Information as this data will not directly or indirectly reveal your identity. However, if we combine or connect aggregated data with your Personal Information so that it can directly or indirectly identify you, we will treat the combined data as Personal Information which will be used in accordance with this Policy."
+        ],
+        [
+          "+",
+          " We will maintain deidentified data in deidentified form and not attempt to reidentify the information, except solely as permitted for determining the effectiveness of our deidentification processes."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2. HOW WE USE YOUR PERSONAL INFORMATION"
+    },
+    {
+      "kind": "add",
+      "after": "We use and disclose the information we collect for the following purposes and categories of third parties:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Purpose",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We use your Personal Information to:",
+      "after": "Categories of Personal Information Used for This Purpose",
+      "words": [
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "Categories"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "use your"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " Personal Information "
+        ],
+        [
+          "-",
+          "to:"
+        ],
+        [
+          "+",
+          "Used for This Purpose"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Categories of Third Parties to Whom We Disclose Personal Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legal Basis for Processing (where applicable)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Set up your account for you to use the Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Registration Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information Received from Third Parties (such as your username and email address)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cloud service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Providers of integrated third-party programs, apps, or platforms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contractual necessity. We must process your Personal Information to set up your account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide you with the Services and facilitate support",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Registration Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meeting and Uploaded Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communication Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Speaker Identification Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information You Provide Us About Others",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information We Receive from Third Party Platforms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information from Platforms Our Services Rely On",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cloud service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Platform support providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data labeling service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Artificial intelligence service providers",
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Analytics providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Providers of integrated third-party programs, apps, or platforms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Payment processors",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contractual necessity. We must process your Personal Information to provide you with the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Improve and monitor the Services, including training our proprietary AI technology on de-identified audio recordings and on transcriptions (which may contain Personal Information)",
+      "ai_terms": [
+        "AI",
+        "de-identified data",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Meeting and Uploaded Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cloud service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Platform support providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data labeling service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Artificial intelligence service providers",
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Mobile advertising tracking providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analytics providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent or Legitimate interests. We may process your Personal Information where we or a third party have a legitimate interest, when this interest is not overridden by your rights and interests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communicate with you, provide you with updates and other information relating to our Services, provide information that you request, respond to comments and questions, and otherwise provide customer support",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Registration Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meeting and Uploaded Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communication Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information We Receive from Third Party Platforms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information from Platforms Our Services Rely On",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cloud service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Platform support providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent or Legitimate interests. We may process your Personal Information where we or a third party have a legitimate interest, when this interest is not overridden by your rights and interests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To send you text messages (for multi-factor authentication)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Registration Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cloud service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Platform support providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Send you newsletters about product news or updates that may be of interest to you",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Registration Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cloud service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Platform support providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent or Legitimate interests. We may process your Personal Information where we or a third party have a legitimate interest, when this interest is not overridden by your rights and interests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For marketing and advertising purposes, such as developing and providing promotional and advertising materials that may be relevant, valuable or otherwise of interest to you",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information from Data and Marketing Partners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cloud service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Platform support providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Mobile advertising tracking providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analytics providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Advertising Partners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent or Legitimate interests. We may process your Personal Information where we or a third party have a legitimate interest, when this interest is not overridden by your rights and interests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Prevent fraud, defend Otter.ai against legal claims or disputes, enforce our terms and to comply with our legal obligations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Registration Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meeting and Uploaded Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communication Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Speaker Identification / Biometric Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information You Provide Us About Others",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information We Receive from Third Party Platforms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information from Platforms Our Services Rely On",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information from Data and Marketing Partners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cloud service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Platform support providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data labeling service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Artificial intelligence service providers",
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Mobile advertising tracking providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analytics providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Advertising Partners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Providers of integrated third-party programs, apps, or platforms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Payment processors",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Law enforcement agencies, public authorities, or other judicial bodies and organizations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests. We may process your Personal Information where we or a third party have a legitimate interest, when this interest is not overridden by your rights and interests. or Legal Obligation. We may process your Personal Information where we have a legal obligation to do so.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We disclose Device Information, Cookies, and Location Information to Mobile advertising tracking providers, Analytics providers, Advertising Partners, and Providers of integrated third-party programs, apps, or platforms. Under various U.S. state privacy laws, some of these data disclosures may broadly be considered a \"sale\" of Personal Information and processing of Personal Information for targeted advertising.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Set up your account. We use your registration information, device information and information received from third parties (such as your username, email address) in order to set up an account for you to use our Services. We do so in accordance with our contractual and precontractual obligations to you in order to provide you with an account to use the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Provide you with the Services . We use your audio recordings, usage information and platform information in order to provide you with the Services. In addition, we use your communication information to facilitate support (e.g. retrieval of a forgotten password). We do so in accordance with our contractual obligations to you in order to provide you with the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Improve and monitor the Services . We use information we automatically collect or generate about you when you use the Services, as well as information about your device such as device manufacturer, model and operating system, and the amount of free space on your device, to analyze the use of and improve our Services. We train our proprietary artificial intelligence technology on de-identified audio recordings. We also train our technology on transcriptions to provide more accurate services, which may contain Personal Information. We obtain explicit permission (e.g. when you rate the transcript quality and check the box to give Otter.ai and its third-party service provider(s) permission to access the conversation for training and product improvement purposes) for manual review of specific audio recordings to further refine our model training data.",
+      "ai_terms": [
+        "artificial intelligence",
+        "de-identified data",
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Communicate with you . If you contact us, we will use your contact information to communicate with you and, if applicable, your usage information to support your use of the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Send you newsletters about product news or updates that may be of interest to you. We will send you emails with news or updates pertaining to our Services. When doing so, we process your email address, name and may process your usage information. Your consent can be withdrawn at any time by following the unsubscribe mechanism at the bottom of each communication.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Prevent fraud, defend Otter.ai against legal claims or disputes, enforce our terms and to comply with our legal obligations. It is in our legitimate interest to protect our interests by (1) monitoring the use of the Services to detect fraud or any other user behavior which prejudices the integrity of our Services, (2) taking steps to remedy aforementioned fraud and behavior, (3) defending ourselves against legal claims or disputes, and (4) enforcing our terms and policies. When doing so, we will process the Personal Information relevant in such a case, including information you provide us, information we automatically collect about you, and information which is provided to us by third parties.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. HOW WE USE COOKIES AND SIMILAR TECHNOLOGIES"
+    },
+    {
+      "kind": "change",
+      "before": "We and our third party partners use Cookies, pixel tags, and similar technologies to collect information about your browsing activities and to distinguish you from other users of our Services in order to aid your experience and measure and improve our advertising effectiveness.",
+      "after": "We and our third-party partners use Cookies, pixel tags, and similar technologies to collect information about your browsing activities and to distinguish you from other users of our Services in order to aid your experience and measure and improve our advertising effectiveness.",
+      "words": [
+        [
+          "=",
+          "We and our "
+        ],
+        [
+          "-",
+          "third party"
+        ],
+        [
+          "+",
+          "third-party"
+        ],
+        [
+          "=",
+          " partners use Cookies, pixel tags, and similar technologies to collect information about your browsing activities and to distinguish you from other users of our Services in order to aid your experience and measure and improve our advertising effectiveness."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Cookies are small files of letters and numbers that we store on your browser or on your device. They contain information that is transferred to your device."
+    },
+    {
+      "kind": "remove",
+      "before": "We use Cookies to collect information about your browsing activities and to distinguish you from other users of our Services in order to aid your experience.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We use the following types of Cookies and similar technologies:"
+    },
+    {
+      "kind": "change",
+      "before": "Strictly necessary Cookies: Some Cookies are strictly necessary to make our Services available to you; for example, to provide login functionality, user authentication and security. We cannot provide you with the Services without this type of Cookie.",
+      "after": "Strictly necessary Cookies : Some Cookies are strictly necessary to make our Services available to you; for example, to provide login functionality, user authentication and security. We cannot provide you with the Services without this type of Cookie.",
+      "words": [
+        [
+          "=",
+          "Strictly necessary Cookies"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ": Some Cookies are strictly necessary to make our Services available to you; for example, to provide login functionality, user authentication and security. We cannot provide you with the Services without this type of Cookie."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Functional Cookies : These are used to recognize you when you return to our Website. This enables us to personalize our content for you and remember your preferences (for example, your choice of language)."
+    },
+    {
+      "kind": "change",
+      "before": "Analytical, performance, or advertising Cookies: We also use Cookies and similar technologies for analytics purposes in order to operate, maintain, and improve our Services and measure and improve our advertising effectiveness. We use third party analytics providers, including Google Analytics and Amplitude, to help us understand how users engage with us. We also use third party advertising partners, including Facebook, to deliver ads to you on other sites. Google Analytics uses first-party Cookies to track user interactions which helps show how users use our Service and Website. This information is used to compile reports and to help us improve our Service and Website. Such reports disclose Website trends without identifying individual visitors. You can opt out of Google Analytics by going to https://tools.google.com/dlpage/gaoptout or via Google's Ads settings.",
+      "after": "Analytical, performance, or advertising Cookies : We also use Cookies and similar technologies for analytics purposes in order to operate, maintain, and improve our Services and measure and improve our advertising effectiveness. We use third party analytics providers, including Google Analytics and Amplitude, to help us understand how users engage with us. We also use third party advertising partners, including Facebook, to deliver ads to you on other sites. Google Analytics uses first-party Cookies to track user interactions which helps show how users use our Service and Website. This information is used to compile reports and to help us improve our Service and Website. Such reports disclose Website trends without identifying individual visitors. You can opt out of Google Analytics by going to https://tools.google.com/dlpage/gaoptout or via Google's Ads settings.",
+      "words": [
+        [
+          "=",
+          "Analytical, performance, or advertising Cookies"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ": We also use Cookies and similar technologies for analytics purposes in order to operate, maintain, and improve our Services and measure and improve our advertising effectiveness. We use third party analytics providers, including Google Analytics and Amplitude, to help us understand how users engage with us. We also use third party advertising partners, including Facebook, to deliver ads to you on other sites. Google Analytics uses first-party Cookies to track user interactions which helps show how users use our Service and Website. This information is used to compile reports and to help us improve our Service and Website. Such reports disclose Website trends without identifying individual visitors. You can opt out of Google Analytics by going to https://tools.google.com/dlpage/gaoptout or via Google's Ads settings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can block Cookies by setting your internet browser to block some or all or Cookies. However, if you use your browser settings to block all Cookies (including strictly necessary Cookies) you may not be able to use our Services."
+    },
+    {
+      "kind": "same",
+      "text": "4. WITH WHOM WE SHARE YOUR PERSONAL INFORMATION"
+    },
+    {
+      "kind": "change",
+      "before": "Third party services are not owned or controlled by Otter.ai and third parties may have their own policies and practices for collection, use and sharing of information. Please refer to third party privacy and security policies for more information before using such services. Third parties include vendors and service providers we rely on the provision of the Services. We share your Personal Information with selected third parties, including:",
+      "after": "We may disclose your Personal Information to various categories of vendors and service providers we rely on in the provision of the Services, as well as additional third parties in certain circumstances described below. Third party services are not owned or controlled by Otter.ai and third parties may have their own policies and practices for collection, use and sharing of information. Please refer to third party privacy and security policies for more information before using such services. We disclose your Personal Information to selected vendors and service providers, including:",
+      "words": [
+        [
+          "+",
+          "We may disclose your Personal Information to various categories of vendors and service providers we rely on in the provision of the Services, as well as additional third parties in certain circumstances described below. "
+        ],
+        [
+          "=",
+          "Third party services are not owned or controlled by Otter.ai and third parties may have their own policies and practices for collection, use and sharing of information. Please refer to third party privacy and security policies for more information before using such services. "
+        ],
+        [
+          "-",
+          "Third"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "parties"
+        ],
+        [
+          "+",
+          "disclose"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "include"
+        ],
+        [
+          "+",
+          "your Personal Information to selected"
+        ],
+        [
+          "=",
+          " vendors and service providers"
+        ],
+        [
+          "-",
+          " we rely on the provision of the Services. We share your Personal Information with selected third parties"
+        ],
+        [
+          "=",
+          ", including:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Other users who see your Personal Information (such as your username and email) and any other information you choose to share with them through the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Cloud service providers who we rely on for compute and data storage, including Amazon Web Services, based in the United States. ‍",
+      "after": "Cloud service providers who we rely on for compute and data storage, including Amazon Web Services, based in the United States.",
+      "words": [
+        [
+          "=",
+          "Cloud service providers who we rely on for compute and data storage, including Amazon Web Services, based in the United States."
+        ],
+        [
+          "-",
+          " ‍"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Platform support providers who help us manage and monitor the Services, including Amplitude, which is based in the U.S. and provides user event data for our Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Artificial intelligence service providers that provide backend support for certain Otter product features."
+    },
+    {
+      "kind": "change",
+      "before": "Mobile advertising tracking providers who help us measure our advertising effectiveness, including AppsFlyer which is based in Israel. ‍",
+      "after": "Mobile advertising tracking providers who help us measure our advertising effectiveness.",
+      "words": [
+        [
+          "=",
+          "Mobile advertising tracking providers who help us measure our advertising effectiveness"
+        ],
+        [
+          "-",
+          ", including AppsFlyer which is based in Israel"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " ‍"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Analytics providers who provide analytics, segmentation and mobile measurement services and help us understand our user base. We work with a number of analytics providers, including Google LLC, which is based in the U.S. You can learn about Google's practices by going to https://www.google.com/policies/privacy/partners/ , and opt-out of them by downloading the Google Analytics opt-out browser add-on, available at https://tools.google.com/dlpage/gaoptout . ‍",
+      "after": "Analytics providers who provide analytics, segmentation and mobile measurement services and help us understand our user base. We work with a number of analytics providers, including Google LLC, which is based in the U.S. You can learn about Google's practices by going to https://www.google.com/policies/privacy/partners/ , and opt-out of them by downloading the Google Analytics opt-out browser add-on, available at https://tools.google.com/dlpage/gaoptout .",
+      "words": [
+        [
+          "=",
+          "Analytics providers who provide analytics, segmentation and mobile measurement services and help us understand our user base. We work with a number of analytics providers, including Google LLC, which is based in the U.S. You can learn about Google's practices by going to https://www.google.com/policies/privacy/partners/ , and opt-out of them by downloading the Google Analytics opt-out browser add-on, available at https://tools.google.com/dlpage/gaoptout ."
+        ],
+        [
+          "-",
+          " ‍"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We also disclose your Personal Information to the following categories of third parties, including:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other users who see your Personal Information (such as your username and email) and any other information you choose to share with them through the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Advertising Partners : We work with third party advertising partners to show you ads that we think may interest you. Some of our advertising partners are members of the Network Advertising Initiative ( http://optout.networkadvertising.org/ ) or the Digital Advertising Alliance ( http://optout.aboutads.info/ ). If you do not wish to receive personalized ads, please visit their opt-out pages to learn about how you may opt out of receiving web-based personalized ads from member companies. You can access any settings offered by your mobile operating system to limit ad tracking, or you can install the AppChoices mobile app to learn more about how you may opt out of personalized ads in mobile apps. ‍",
+      "after": "Advertising Partners: We work with third party advertising partners to show you ads that we think may interest you. Some of our advertising partners are members of the Network Advertising Initiative ( http://optout.networkadvertising.org/ ) or the Digital Advertising Alliance ( http://optout.aboutads.info/ ). If you do not wish to receive personalized ads, please visit their opt-out pages to learn about how you may opt out of receiving web-based personalized ads from member companies. You can access any settings offered by your mobile operating system to limit ad tracking, or you can install the AppChoices mobile app to learn more about how you may opt out of personalized ads in mobile apps.",
+      "words": [
+        [
+          "=",
+          "Advertising Partners"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ": We work with third party advertising partners to show you ads that we think may interest you. Some of our advertising partners are members of the Network Advertising Initiative ( http://optout.networkadvertising.org/ ) or the Digital Advertising Alliance ( http://optout.aboutads.info/ ). If you do not wish to receive personalized ads, please visit their opt-out pages to learn about how you may opt out of receiving web-based personalized ads from member companies. You can access any settings offered by your mobile operating system to limit ad tracking, or you can install the AppChoices mobile app to learn more about how you may opt out of personalized ads in mobile apps."
+        ],
+        [
+          "-",
+          " ‍"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Providers of integrated third-party programs, apps or platforms , such as Google Calendar and Apple iCal. When you connect third party platforms to our Services, you authorize us to share designated information and data created and/or uploaded by you to our servers with these third-party programs on your behalf.",
+      "after": "Providers of integrated third-party programs, apps or platforms, such as Google Calendar and Apple iCal. When you connect third party platforms to our Services, you authorize us to share designated information and data created and/or uploaded by you to our servers with these third-party programs on your behalf.",
+      "words": [
+        [
+          "=",
+          "Providers of integrated third-party programs, apps or platforms"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ", such as Google Calendar and Apple iCal. When you connect third party platforms to our Services, you authorize us to share designated information and data created and/or uploaded by you to our servers with these third-party programs on your behalf."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "‍ Payment processors , such as Stripe. These payment processors are responsible for the processing of your Personal Information, and may use your Personal Information for their own purposes in accordance with their privacy policies. More information is available here: https://stripe.com/gb/privacy . ‍",
+      "after": "Payment processors, such as Stripe. These payment processors are responsible for the processing of your Personal Information, and may use your Personal Information for their own purposes in accordance with their privacy policies. More information is available here: https://stripe.com/gb/privacy .",
+      "words": [
+        [
+          "-",
+          "‍ "
+        ],
+        [
+          "=",
+          "Payment processors"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ", such as Stripe. These payment processors are responsible for the processing of your Personal Information, and may use your Personal Information for their own purposes in accordance with their privacy policies. More information is available here: https://stripe.com/gb/privacy ."
+        ],
+        [
+          "-",
+          " ‍"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Law enforcement agencies, public authorities or other judicial bodies and organizations. We disclose Personal Information if we are legally required to do so, or if we have a good faith belief that such use is reasonably necessary to comply with a legal obligation, process or request; enforce our terms of service and other agreements, policies, and standards, including investigation of any potential violation thereof; detect, prevent or otherwise address security, fraud or technical issues; or protect the rights, property or safety of us, our users, a third party or the public as required or permitted by law (including exchanging information with other companies and organizations for the purposes of fraud protection). For more information, please see Otter's Data Request Policy . ‍",
+      "after": "Law enforcement agencies, public authorities or other judicial bodies and organizations. We disclose Personal Information if we are legally required to do so, or if we have a good faith belief that such use is reasonably necessary to comply with a legal obligation, process or request; enforce our terms of service and other agreements, policies, and standards, including investigation of any potential violation thereof; detect, prevent or otherwise address security, fraud or technical issues; or protect the rights, property or safety of us, our users, a third party or the public as required or permitted by law (including exchanging information with other companies and organizations for the purposes of fraud protection). For more information, please see Otter's Data Request Policy .",
+      "words": [
+        [
+          "=",
+          "Law enforcement agencies, public authorities or other judicial bodies and organizations. We disclose Personal Information if we are legally required to do so, or if we have a good faith belief that such use is reasonably necessary to comply with a legal obligation, process or request; enforce our terms of service and other agreements, policies, and standards, including investigation of any potential violation thereof; detect, prevent or otherwise address security, fraud or technical issues; or protect the rights, property or safety of us, our users, a third party or the public as required or permitted by law (including exchanging information with other companies and organizations for the purposes of fraud protection). For more information, please see Otter's Data Request Policy ."
+        ],
+        [
+          "-",
+          " ‍"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Change of corporate ownership. If we are involved in a merger, acquisition, bankruptcy, reorganization, partnership, asset sale or other transaction, we may disclose your Personal Information as part of that transaction."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "6. YOUR RIGHTS"
+    },
+    {
+      "kind": "change",
+      "before": "In certain circumstances you have the following rights in relation to your Personal Information that we hold.",
+      "after": "Depending on where you live and subject to certain exceptions, you have the following rights in relation to your Personal Information that we hold.",
+      "words": [
+        [
+          "-",
+          "In"
+        ],
+        [
+          "+",
+          "Depending on where you live and subject to"
+        ],
+        [
+          "=",
+          " certain "
+        ],
+        [
+          "-",
+          "circumstances"
+        ],
+        [
+          "+",
+          "exceptions,"
+        ],
+        [
+          "=",
+          " you have the following rights in relation to your Personal Information that we hold."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you are a California resident, please visit our Privacy Notice for California Residents to learn more about your California privacy rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Access . You have the right to access the Personal Information we hold about you, and to receive an explanation of how we use it and who we share it with.",
+      "after": "Access . You have the right to confirm whether we process your Personal Information, access the Personal Information we hold about you, and to receive an explanation of how we use it and the third parties or categories of third parties to whom such Personal Information is disclosed.",
+      "words": [
+        [
+          "=",
+          "Access . You have the right to"
+        ],
+        [
+          "+",
+          " confirm whether we process your Personal Information,"
+        ],
+        [
+          "=",
+          " access the Personal Information we hold about you, and to receive an explanation of how we use it and "
+        ],
+        [
+          "-",
+          "who"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "we"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "share"
+        ],
+        [
+          "+",
+          "parties"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "it"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "categories of third parties to whom such Personal Information is disclosed"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Update . You have the right to update any Personal Information we maintain about you",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Correction . You have the right to correct any Personal Information we hold about you that is inaccurate or incomplete."
+    },
+    {
+      "kind": "same",
+      "text": "Erasure . You have the right to request for your Personal Information to be erased or deleted."
+    },
+    {
+      "kind": "add",
+      "after": "Right to opt out . You have the right to opt out of the \"sale\" of your Personal Information and the processing of your Personal Information for targeted advertising.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Rights related to profiling in furtherance of significant decisions . You also have the right to opt-out of profiling in furtherance of producing legal or significant decisions concerning you. Additionally, if your Personal Information is profiled in furtherance of decisions that produce legal or similarly significant effects concerning you, you have the right to question the result of the profiling, to be informed of the reason that the profiling resulted in the decision, and, if feasible, to be informed of the actions you might have taken to secure a different decision and the actions that you might take to secure a different decision in the future. You also have the right to review your Personal Information used in the profiling, and if applicable, have the data corrected and the profiling decision reevaluated based upon the corrected data. We do not engage in such profiling.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Object to processing . You have the right to object to our processing of your Personal Information where we are relying on a legitimate interest or if we are processing your Personal Information for direct marketing purposes."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Portability . You have the right to receive, in a structured, commonly used and machine-readable format, Personal Information that you have provided to us if we process it on the basis of our contract with you, or with your consent, or to request that we transfer such Personal Information to a third party."
+    },
+    {
+      "kind": "add",
+      "after": "Right to be free from discriminatory treatment . You have the right to be free from discriminatory treatment for the exercise of your privacy rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Right to appeal . You have the right to appeal any decision with regard to your privacy request.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Withdraw consent . You have the right to withdraw any consent you previously applied to us. We will apply your preferences going forward, and this will not affect the lawfulness of processing before your consent was given."
+    },
+    {
+      "kind": "change",
+      "before": "Please note that, prior to any response to the exercise of such rights, we will require you to verify your identity. In addition, we may require additional information (for example, why you believe the information we hold about you is inaccurate or incomplete) and may have valid legal reasons to refuse your request. We will inform you if that is the case. For more information on how to exercise your rights, or to exercise your rights, please email support@otter.ai.",
+      "after": "Please note that, prior to a response to the exercise of certain rights, we will require you to verify your identity. If you have an Otter.ai account, please verify your identity by logging into your account and submitting a support request from the Services. If you do not have an account, we will attempt to verify your identity by asking for information that we may have about you, such as your name, email address, and other information. In addition, we may require additional information (for example, why you believe the information we hold about you is inaccurate or incomplete) and may have valid legal reasons to refuse your request. We will inform you if that is the case.",
+      "words": [
+        [
+          "=",
+          "Please note that, prior to "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "a"
+        ],
+        [
+          "=",
+          " response to the exercise of "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "certain"
+        ],
+        [
+          "=",
+          " rights, we will require you to verify your identity"
+        ],
+        [
+          "+",
+          ". If you have an Otter.ai account, please verify your identity by logging into your account and submitting a support request from the Services. If you do not have an account, we will attempt to verify your identity by asking for information that we may have about you, such as your name, email address, and other information"
+        ],
+        [
+          "=",
+          ". In addition, we may require additional information (for example, why you believe the information we hold about you is inaccurate or incomplete) and may have valid legal reasons to refuse your request. We will inform you if that is the case."
+        ],
+        [
+          "-",
+          " For more information on how to exercise your rights, or to exercise your rights, please email support@otter.ai."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We do not require verification for requests to opt out of the \"sale\" of your Personal Information or the processing of your Personal Information for targeted advertising. You can exercise these rights by clicking the \"Do Not Sell or Share My Personal Information\" link in the Otter website footer and following the instructions provided.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For more information on how to exercise your rights, or to exercise your rights, please email privacy@otter.ai , click our online form [ here ], or call our toll-free number [1-866-I-OPT-OUT (1-866-467-8688) and enter Service Code 2392#].",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Authorizing an Agent . If you are acting as an authorized agent to make a request to opt out, please send an email to privacy@otter.ai and attach a written authorization signed by the resident. We may still require the resident you are acting on behalf of to directly verify their identity and confirm that they have provided you permission to submit the request.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you are a California resident, California law affords you certain rights regarding our collection and use of your personal information. To learn more about your California privacy rights, please visit our Privacy Notice for California Residents .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "7. Data Privacy Framework Principles"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "9. CONTACT & COMPLAINTS"
+    },
+    {
+      "kind": "change",
+      "before": "For inquiries or complaints regarding this Policy, please first contact us at support@otter.ai and we will endeavor to deal with your complaint as soon as possible. This is without prejudice to your right to launch a claim with a data protection authority.",
+      "after": "For inquiries or complaints regarding this Policy, please first contact us at privacy@otter.ai and we will endeavor to deal with your complaint as soon as possible. This is without prejudice to your right to launch a claim with a data protection authority.",
+      "words": [
+        [
+          "=",
+          "For inquiries or complaints regarding this Policy, please first contact us at "
+        ],
+        [
+          "-",
+          "support"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          "@otter.ai and we will endeavor to deal with your complaint as soon as possible. This is without prejudice to your right to launch a claim with a data protection authority."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you are based in the EEA or the UK, you may also make a complaint to either the Irish Data Protection Commission (on +353 578 684 800 or via https://forms.dataprotection.ie/contact ) or the UK's ICO (on +44 303 123 1113 or via https://ico.org.uk/make-a-complaint/ ), or to the supervisory authority where you are located.",
+      "after": "If you are based in the European Economic Area or the UK, you may also make a complaint to either the Irish Data Protection Commission (on +353 578 684 800 or via https://forms.dataprotection.ie/contact ) or the UK's ICO (on +44 303 123 1113 or via https://ico.org.uk/make-a-complaint/ ), or to another supervisory authority, including in your country of residence, place of work or where an incident took place.",
+      "words": [
+        [
+          "=",
+          "If you are based in the "
+        ],
+        [
+          "-",
+          "EEA"
+        ],
+        [
+          "+",
+          "European Economic Area"
+        ],
+        [
+          "=",
+          " or the UK, you may also make a complaint to either the Irish Data Protection Commission (on +353 578 684 800 or via https://forms.dataprotection.ie/contact ) or the UK's ICO (on +44 303 123 1113 or via https://ico.org.uk/make-a-complaint/ ), or to "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "another"
+        ],
+        [
+          "=",
+          " supervisory authority"
+        ],
+        [
+          "+",
+          ", including in your country of residence, place of work or"
+        ],
+        [
+          "=",
+          " where "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "an"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "are"
+        ],
+        [
+          "+",
+          "incident"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "located"
+        ],
+        [
+          "+",
+          "took place"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10. DATA SECURITY"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "13. ABOUT US"
+    },
+    {
+      "kind": "change",
+      "before": "If you have any questions, comments or concerns about our Privacy Policy, you may contact us by email at support@otter.ai attn: Privacy Officer or by mail to:",
+      "after": "If you have any questions, comments or concerns about our Privacy Policy, you may contact us by email at privacy@otter.ai attn: Privacy Officer or by mail to:",
+      "words": [
+        [
+          "=",
+          "If you have any questions, comments or concerns about our Privacy Policy, you may contact us by email at "
+        ],
+        [
+          "-",
+          "support"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          "@otter.ai attn: Privacy Officer or by mail to:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Otter.ai, Inc. Attn: Privacy Officer 800 W El Camino Real, Suite 170, Mountain View, CA 94040"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Otter.ai Data Privacy Framework Principles"
+    },
+    {
+      "kind": "change",
+      "before": "Otter.ai has created this Data Privacy Framework Principles Notice (\"Notice\") to describe our standards and procedures for handling Personal Information in accordance with the Data Privacy Framework (\"DPF\") Principles .",
+      "after": "Otter.ai has created this Data Privacy Framework Principles Notice (\"Notice\") to describe our standards and procedures for handling Personal Information in accordance with the Data Privacy Framework (\"DPF\") Principles.",
+      "words": [
+        [
+          "=",
+          "Otter.ai has created this Data Privacy Framework Principles Notice (\"Notice\") to describe our standards and procedures for handling Personal Information in accordance with the Data Privacy Framework (\"DPF\") Principles"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This Notice supplements our Policy. Unless specifically defined in this Notice, the terms in this Notice have the same meaning as in our Policy. In case of conflict between the Policy and this Notice, this Notice prevails. In case of conflict between this Notice and the Principles, the Principles will govern."
+    },
+    {
+      "kind": "change",
+      "before": "‍ How we obtain Personal Information",
+      "after": "How we obtain Personal Information",
+      "words": [
+        [
+          "-",
+          "‍ "
+        ],
+        [
+          "=",
+          "How we obtain Personal Information"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We obtain and Process Personal Information from the European Union (\" EU \"), United Kingdom (\" UK \") (and Gibraltar), or Switzerland in different capacities:",
+      "after": "We obtain and Process Personal Information from the European Union (\"EU\"), United Kingdom (\"UK\") (and Gibraltar), or Switzerland in different capacities:",
+      "words": [
+        [
+          "=",
+          "We obtain and Process Personal Information from the European Union (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "EU"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\"), United Kingdom (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "UK"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\") (and Gibraltar), or Switzerland in different capacities:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "As a data controller, we collect and Process EU, UK and Swiss Personal Information directly from individuals, either via our publicly available website https://otter.ai , or through our mobile applications, or in connection with our customer relationships."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Data Privacy Framework Principles"
+    },
+    {
+      "kind": "change",
+      "before": "1. Notice. Our Policy in combination with this Notice describes our privacy practices. When providing our Services as a Data Processor, our customers determine the categories of Personal Information we Process and the purposes of the processing. Accordingly, our customers are responsible for providing notice to individuals. Please see our customers' privacy policies for more information.",
+      "after": "1. Notice . Our Policy in combination with this Notice describes our privacy practices. When providing our Services as a Data Processor, our customers determine the categories of Personal Information we Process and the purposes of the processing. Accordingly, our customers are responsible for providing notice to individuals. Please see our customers' privacy policies for more information.",
+      "words": [
+        [
+          "=",
+          "1. Notice"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". Our Policy in combination with this Notice describes our privacy practices. When providing our Services as a Data Processor, our customers determine the categories of Personal Information we Process and the purposes of the processing. Accordingly, our customers are responsible for providing notice to individuals. Please see our customers' privacy policies for more information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "2. Data Integrity and Purpose Limitation. Any Personal Information we receive may be processed by Otter.ai for the purposes indicated in our Policy or as otherwise notified to you. We will not process Personal Information in a way that is incompatible with these purposes unless subsequently authorized by you.",
+      "after": "2. Data Integrity and Purpose Limitation . Any Personal Information we receive may be processed by Otter.ai for the purposes indicated in our Policy or as otherwise notified to you. We will not process Personal Information in a way that is incompatible with these purposes unless subsequently authorized by you.",
+      "words": [
+        [
+          "=",
+          "2. Data Integrity and Purpose Limitation"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". Any Personal Information we receive may be processed by Otter.ai for the purposes indicated in our Policy or as otherwise notified to you. We will not process Personal Information in a way that is incompatible with these purposes unless subsequently authorized by you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We take reasonable steps to limit the collection and usage of Personal Information to that which is relevant for the purposes for which it was collected, and to ensure that such Personal Information is reliable, accurate, complete and current. Individuals are encouraged to keep their Personal Information with Otter.ai up to date and may contact Otter.ai as indicated below or in the Policy to request that their Personal Information be updated or corrected."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When providing our Services as a data processor, we process and retain Personal Information as necessary to provide our Services as permitted in our agreements, or as required or permitted under applicable law."
+    },
+    {
+      "kind": "change",
+      "before": "3. Accountability for Onward Transfer of Personal Information. Otter.ai may transfer Personal Information as described in the Policy. When providing our Services as a data processor, we disclose Personal Information as provided in our agreement with customers.",
+      "after": "3. Accountability for Onward Transfer of Personal Information . Otter.ai may transfer Personal Information as described in the Policy. When providing our Services as a data processor, we disclose Personal Information as provided in our agreement with customers.",
+      "words": [
+        [
+          "=",
+          "3. Accountability for Onward Transfer of Personal Information"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". Otter.ai may transfer Personal Information as described in the Policy. When providing our Services as a data processor, we disclose Personal Information as provided in our agreement with customers."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We remain responsible for the processing of Personal Information received under the DPF Principles and subsequently transferred to a third party acting as an agent if the agent Processes such Personal Information in a manner inconsistent with the DPF Principles, unless we prove that we are not responsible for the event giving rise to the damage."
+    },
+    {
+      "kind": "change",
+      "before": "4. Security. Otter.ai takes reasonable and appropriate precautions, taking into account the risks involved in the Processing and the nature of the Personal Information, to help protect Personal Information from loss, misuse and unauthorized access, disclosure, alteration and destruction.",
+      "after": "4. Security . Otter.ai takes reasonable and appropriate precautions, taking into account the risks involved in the Processing and the nature of the Personal Information, to help protect Personal Information from loss, misuse and unauthorized access, disclosure, alteration and destruction.",
+      "words": [
+        [
+          "=",
+          "4. Security"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". Otter.ai takes reasonable and appropriate precautions, taking into account the risks involved in the Processing and the nature of the Personal Information, to help protect Personal Information from loss, misuse and unauthorized access, disclosure, alteration and destruction."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "5. Access and Choice. If we intend to use your Personal Information for a purpose that is materially different from the purposes for which it was originally collected or subsequently authorized, or if we intend to disclose it to a third party acting as a Data Controller not previously identified, we will offer you the opportunity to opt out of such uses and/or disclosures where it involves non-sensitive information or opt in where sensitive information is involved.",
+      "after": "5. Access and Choice . If we intend to use your Personal Information for a purpose that is materially different from the purposes for which it was originally collected or subsequently authorized, or if we intend to disclose it to a third party acting as a Data Controller not previously identified, we will offer you the opportunity to opt out of such uses and/or disclosures where it involves non-sensitive information or opt in where sensitive information is involved.",
+      "words": [
+        [
+          "=",
+          "5. Access and Choice"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". If we intend to use your Personal Information for a purpose that is materially different from the purposes for which it was originally collected or subsequently authorized, or if we intend to disclose it to a third party acting as a Data Controller not previously identified, we will offer you the opportunity to opt out of such uses and/or disclosures where it involves non-sensitive information or opt in where sensitive information is involved."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Where appropriate, you have the right to access to the Personal Information we maintain about you and to correct, amend or delete that information when it is inaccurate or has been processed in violation of the DPF Principles by sending a written request as indicated in \"Contact Us\" below. We will review your request in accordance with the DPF Principles, and may limit or deny access to Personal Information as permitted by the DPF Principles."
+    },
+    {
+      "kind": "same",
+      "text": "When providing our Services as a Data Processor, we only Process and disclose the Personal Information as specified in our agreements. Our customers control how Personal Information is disclosed to us and Processed, and how it can be modified. Accordingly, if you want to request access, or to limit use or disclosure of your Personal Information, please contact the company to whom you submitted your Personal Information and that uses our Services. If you provide us with the name of the company to whom you provided your Personal Information and who is our customer, we will refer your request to that customer and support them in responding to your request."
+    },
+    {
+      "kind": "change",
+      "before": "6. Recourse, Enforcement and Liability. We conduct an annual self-assessment of our practices regarding Personal Information intended to verify that the assertions we make about our practices are true and that such practices have been implemented as represented.",
+      "after": "6. Recourse, Enforcement and Liability . We conduct an annual self-assessment of our practices regarding Personal Information intended to verify that the assertions we make about our practices are true and that such practices have been implemented as represented.",
+      "words": [
+        [
+          "=",
+          "6. Recourse, Enforcement and Liability"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". We conduct an annual self-assessment of our practices regarding Personal Information intended to verify that the assertions we make about our practices are true and that such practices have been implemented as represented."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you have any questions or concerns, we encourage you to first write to us as indicated below. We will investigate and attempt to resolve complaints and disputes regarding use and disclosure of Personal Information in accordance with the DPF Principles."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "This Notice may be amended consistent with the requirements of the DPF Principles. When we update this Notice, we will also revise the \"Last updated\" date at the top of this document. Any changes to this Notice will become effective when we post the revised version on our website."
+    },
+    {
+      "kind": "remove",
+      "before": "Contact Us",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you have any questions, concerns or complaints regarding our privacy practices, or if you'd like to exercise your choices or rights, you can contact us:",
+      "after": "Contact Us If you have any questions, concerns or complaints regarding our privacy practices, or if you'd like to exercise your choices or rights, you can contact us:",
+      "words": [
+        [
+          "+",
+          "Contact Us "
+        ],
+        [
+          "=",
+          "If you have any questions, concerns or complaints regarding our privacy practices, or if you'd like to exercise your choices or rights, you can contact us:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "via email at support@otter.ai (Attn: Privacy Officer)",
+      "after": "via email at privacy@otter.ai (Attn: Privacy Officer)",
+      "words": [
+        [
+          "=",
+          "via email at "
+        ],
+        [
+          "-",
+          "support"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          "@otter.ai (Attn: Privacy Officer)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "by mail to"
+    },
+    {
+      "kind": "add",
+      "after": "Otter.ai, Inc.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Otter.ai, Inc. Attn: Privacy Officer 800 W El Camino Real, Suite 170, Mountain View, CA 94040",
+      "after": "Attn: Privacy Officer 800 W El Camino Real, Suite 170, Mountain View, CA 94040",
+      "words": [
+        [
+          "-",
+          "Otter.ai, Inc. "
+        ],
+        [
+          "=",
+          "Attn: Privacy Officer 800 W El Camino Real, Suite 170, Mountain View, CA 94040"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To learn more about the Data Privacy Framework program, and to view our certification, please visit https://www.dataprivacyframework.gov/"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "id": "a-20260704-amazon--privacy",
+  "app_id": "amazon",
+  "app_name": "Amazon",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+  "detected_at": "2026-07-04T02:51:00Z",
+  "previous_check": "2026-06-01",
+  "wayback_url": "https://web.archive.org/web/20260704025100/https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+  "previous_wayback_url": "https://web.archive.org/web/20260601143111/https://www.amazon.com/gp/help/customer/display.html/?nodeId=GX7NJQ4ZB8MHFRNJ",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "generative AI",
+    "machine learning",
+    "models"
+  ],
+  "summary": "5 paragraphs added, 4 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”, “artificial intelligence”, “generative AI”, “machine learning”, “models”. It appears to cover training on user content.",
+  "excerpt": "Provide, troubleshoot, and improve Amazon Services. We use your personal information to provide functionality, analyze performance, fix errors, and improve the usability and effectiveness of the Amazon Services. In so doing, we use machine learning and artificial intelligence to support and enhance the customer…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 5,
+    "removed": 1,
+    "edited": 4
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Amazon.com Privacy Notice"
+    },
+    {
+      "kind": "change",
+      "before": "Last updated: December 31, 2025. View the prior version of this Privacy Notice.",
+      "after": "Last updated: June 30, 2026. View the prior version of this Privacy Notice.",
+      "words": [
+        [
+          "=",
+          "Last updated: "
+        ],
+        [
+          "-",
+          "December"
+        ],
+        [
+          "+",
+          "June"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "31"
+        ],
+        [
+          "+",
+          "30"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ],
+        [
+          "=",
+          ". View the prior version of this Privacy Notice."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We know that you care how information about you is used and shared, and we appreciate your trust that we will do so carefully and sensibly. This Privacy Notice describes how Amazon.com and its affiliates (collectively \"Amazon\") collect and process your personal information through Amazon products, services, stores, website and physical locations, devices and applications that reference this Privacy Notice (together \"Amazon Services\"). By using Amazon Services, you are consenting to the practices described in this Privacy Notice."
+    },
+    {
+      "kind": "add",
+      "after": "Please read our Additional State-Specific Privacy Disclosures and Consumer Health Data Privacy Disclosure for additional information about the processing of your personal data and your rights under applicable U.S. state data privacy laws.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What Personal Information About Customers Does Amazon Collect?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Automatic Information: We automatically collect and store certain types of information about your use of Amazon Services, including information about your interaction with products, content, and services available through Amazon Services. Like many websites, we use \"cookies\" and other unique identifiers, and we obtain certain types of information when your web browser or device accesses Amazon Services and other content served by or on behalf of Amazon on other websites. Our physical stores may use cameras, computer vision, sensors, and other technology to gather information about your activity in the store, such as the products and services you interact with."
+    },
+    {
+      "kind": "change",
+      "before": "Information from Other Sources: We might receive information about you from other sources, such as updated delivery and address information from our carriers, which we use to correct our records and deliver your next purchase more easily.",
+      "after": "Information from Other Sources: We might receive information about you from other sources. For example, our carriers may provide us with updated delivery and address information, which we use to keep our records current and make delivery of your future purchases easier.",
+      "words": [
+        [
+          "=",
+          "Information from Other Sources: We might receive information about you from other sources"
+        ],
+        [
+          "+",
+          ". For example"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "carriers may provide us with"
+        ],
+        [
+          "=",
+          " updated delivery and address information"
+        ],
+        [
+          "-",
+          " from our carriers"
+        ],
+        [
+          "=",
+          ", which we use to "
+        ],
+        [
+          "-",
+          "correct"
+        ],
+        [
+          "+",
+          "keep"
+        ],
+        [
+          "=",
+          " our records "
+        ],
+        [
+          "+",
+          "current "
+        ],
+        [
+          "=",
+          "and "
+        ],
+        [
+          "-",
+          "deliver"
+        ],
+        [
+          "+",
+          "make delivery of"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "next"
+        ],
+        [
+          "+",
+          "future"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "purchase"
+        ],
+        [
+          "+",
+          "purchases"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "more easily"
+        ],
+        [
+          "+",
+          "easier"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "See examples of information we collect or receive ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Purchase and delivery of products and services. We use your personal information to take and handle orders, deliver products and services, process payments, and communicate with you about orders, products and services, and promotional offers."
+    },
+    {
+      "kind": "change",
+      "before": "Provide, troubleshoot, and improve Amazon Services. We use your personal information to provide functionality, analyze performance, fix errors, and improve the usability and effectiveness of the Amazon Services.",
+      "after": "Provide, troubleshoot, and improve Amazon Services. We use your personal information to provide functionality, analyze performance, fix errors, and improve the usability and effectiveness of the Amazon Services. In so doing, we use machine learning and artificial intelligence to support and enhance the customer experience across our products and services. This includes using data to develop or deploy our generative AI models and services. See our Generative AI Development Disclosure for more information.",
+      "words": [
+        [
+          "=",
+          "Provide, troubleshoot, and improve Amazon Services. We use your personal information to provide functionality, analyze performance, fix errors, and improve the usability and effectiveness of the Amazon Services."
+        ],
+        [
+          "+",
+          " In so doing, we use machine learning and artificial intelligence to support and enhance the customer experience across our products and services. This includes using data to develop or deploy our generative AI models and services. See our Generative AI Development Disclosure for more information."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "generative AI",
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Recommendations and personalization. We use your personal information to recommend features, products, and services that might be of interest to you, identify your preferences, and personalize your experience with Amazon Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Comply with legal obligations. In certain cases, we collect and use your personal information to comply with laws. For instance, we collect from sellers information regarding place of establishment and bank account information for identity verification and other purposes."
+    },
+    {
+      "kind": "change",
+      "before": "Communicate with you. We use your personal information to communicate with you in relation to Amazon Services via different channels (for example, by phone, email, chat).",
+      "after": "Communicate with you. We use your personal information to communicate with you in relation to Amazon Services via different channels (for example, by phone, email or chat).",
+      "words": [
+        [
+          "=",
+          "Communicate with you. We use your personal information to communicate with you in relation to Amazon Services via different channels (for example, by phone, email"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " or"
+        ],
+        [
+          "=",
+          " chat)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Advertising. We use your personal information to display interest-based ads for features, products, and services that might be of interest to you. We do not use information that personally identifies you to display interest-based ads. To learn more, please read our Interest-Based Ads notice."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "offer your products or services on or through Amazon Services;"
+    },
+    {
+      "kind": "add",
+      "after": "use Login with Amazon or otherwise link your Amazon account to a third-party business;",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "communicate with us by phone, email, or otherwise;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "employ Product Availability Alerts , such as Available to Order Notifications."
+    },
+    {
+      "kind": "add",
+      "after": "As a result of those actions, you might supply us with such information as:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "identifying information such as your name, address, and phone numbers;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "information about your interactions with products and services offered by our subsidiaries;"
+    },
+    {
+      "kind": "add",
+      "after": "information about how you interact with ads served by Amazon on third-party websites and apps (learn more in our Interest-Based Ads notice );",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "content we receive from third parties to provide, develop, and improve Amazon Services, such as advertising-related information and identifiers (as described in more detail in our Interest-Based Ads notice );",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "search results and links, including paid listings (such as Sponsored Links);",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "information about internet-connected devices and services linked with Alexa; and"
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "id": "a-20260101-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2026-01-01T05:14:42Z",
+  "previous_check": "2025-12-01",
+  "wayback_url": "https://web.archive.org/web/20260101051442/https://support.google.com/gemini/answer/13594961",
+  "previous_wayback_url": "https://web.archive.org/web/20251201024122/https://support.google.com/gemini/answer/13594961",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "13 paragraphs added, 6 paragraphs edited. Changed wording mentions “AI”.",
+  "excerpt": "Gems from Google Labs are custom workflows bundled into AI mini-apps that you can create, edit, and share. When you interact with Gems from Google Labs, you are using Opal, a Google Labs experiment.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 13,
+    "removed": 0,
+    "edited": 6
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "What happens to my data when I use Gemini in Chrome?"
+    },
+    {
+      "kind": "add",
+      "after": "What happens to my data when I interact with Gems from Google Labs?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What happens to my data when I interact with Canvas web apps?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How you can control what's shared with reviewers"
+    },
+    {
+      "kind": "change",
+      "before": "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services. Even if your Keep Activity setting is off, Google still uses your chats to respond to you and help keep Gemini safe and secure, including with help from human reviewers.",
+      "after": "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services. Even if your Keep Activity setting is off, Google still uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.",
+      "words": [
+        [
+          "=",
+          "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services. Even if your Keep Activity setting is off, Google still uses your chats to respond to you and help "
+        ],
+        [
+          "-",
+          "keep"
+        ],
+        [
+          "+",
+          "protect"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Gemini"
+        ],
+        [
+          "+",
+          "Google,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "safe"
+        ],
+        [
+          "+",
+          "our users,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "secure"
+        ],
+        [
+          "+",
+          "the public"
+        ],
+        [
+          "=",
+          ", including with help from human reviewers."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Google needs to retain these chats to respond to you, to help keep Gemini safe and secure, and to process any feedback you choose to provide.",
+      "after": "Google needs to retain these chats to respond to you, to help protect Google, our users, and the public, and to process any feedback you choose to provide.",
+      "words": [
+        [
+          "=",
+          "Google needs to retain these chats to respond to you, to help "
+        ],
+        [
+          "-",
+          "keep"
+        ],
+        [
+          "+",
+          "protect"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Gemini"
+        ],
+        [
+          "+",
+          "Google,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "safe"
+        ],
+        [
+          "+",
+          "our users,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "secure"
+        ],
+        [
+          "+",
+          "the public"
+        ],
+        [
+          "=",
+          ", and to process any feedback you choose to provide."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Here are more details:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "respond to you, using the last 24 hours of your chat as context, and"
+    },
+    {
+      "kind": "change",
+      "before": "maintain the safety and security of Gemini Apps. For example, Google stores your chats with your account for 72 hours so it is available in case of a potential system failure.",
+      "after": "protect Google, our users, and the public. For example, Google stores your chats with your account for 72 hours so it is available in case of a potential system failure.",
+      "words": [
+        [
+          "-",
+          "maintain"
+        ],
+        [
+          "+",
+          "protect Google, our users, and"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "safety and security of Gemini Apps"
+        ],
+        [
+          "+",
+          "public"
+        ],
+        [
+          "=",
+          ". For example, Google stores your chats with your account for 72 hours so it is available in case of a potential system failure."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Temporary chats are not used to train Google's AI models. If Keep Activity is off and you don't submit feedback, Google also does not use your future chats to improve its AI models."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How location data is stored"
+    },
+    {
+      "kind": "change",
+      "before": "Precise location is not stored in your Gemini Apps Activity.",
+      "after": "Precise location that is processed with your permission from your device or browser is not stored in your Gemini Apps Activity.",
+      "words": [
+        [
+          "=",
+          "Precise location"
+        ],
+        [
+          "+",
+          " that is processed with your permission from your device or browser"
+        ],
+        [
+          "=",
+          " is not stored in your Gemini Apps Activity."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Location data that Gemini Apps process is coarsened to a general area before it's stored with your Gemini Apps Activity. A general area is larger than 3 sq kilometers, and has at least 1000 users so that the general area of your prompt does not identify you, helping to protect your privacy. This means that a general area is typically much larger than 3 sq kilometers outside of cities."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Review and delete your Gemini Apps activity. Learn how to manage your Gemini Apps activity ."
+    },
+    {
+      "kind": "add",
+      "after": "Things to Know",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location data is stored in your chats if it is part of your prompts or responses, for example, if you ask Gemini Apps about restaurants \"near me\" and the response references your city. You can manage and delete your Gemini Apps activity anytime.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Check if Gemini Apps have access to and are using your precise location."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Gemini in Chrome"
+    },
+    {
+      "kind": "add",
+      "after": "Gemini may receive your precise location data from another Google service, like Android Auto, to fulfill your request even if the precise location settings above are off. Learn how to turn off precise location in Android Auto .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini in Google Messages"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Your personal content that Gemini Apps get from Google services is:"
+    },
+    {
+      "kind": "change",
+      "before": "Not allowed to be accessed or reviewed by human reviewers",
+      "after": "Not allowed to be accessed or reviewed by human reviewers, except for safety and security purposes",
+      "words": [
+        [
+          "=",
+          "Not allowed to be accessed or reviewed by human reviewers"
+        ],
+        [
+          "+",
+          ", except for safety and security purposes"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Not used to improve generative machine learning technologies that power Gemini Apps"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Gemini in Chrome"
+    },
+    {
+      "kind": "change",
+      "before": "When you use the Gemini in Chrome feature, Gemini collects and processes page content and the URL from your current tab and any other tabs you've shared with it. Some of the page content Gemini uses might not be visible to you.",
+      "after": "When you use the Gemini in Chrome feature, Gemini collects and processes page content and the URL from your current tab and any other tabs you've shared with it. If you use Gemini in Chrome to find pages you visited in Chrome, the relevant URLs from your history will also be collected by Gemini. Some of the page content Gemini uses might not be visible to you.",
+      "words": [
+        [
+          "=",
+          "When you use the Gemini in Chrome feature, Gemini collects and processes page content and the URL from your current tab and any other tabs you've shared with it. "
+        ],
+        [
+          "+",
+          "If you use Gemini in Chrome to find pages you visited in Chrome, the relevant URLs from your history will also be collected by Gemini. "
+        ],
+        [
+          "=",
+          "Some of the page content Gemini uses might not be visible to you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How data is stored"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can choose to stop sharing your current tab and any other open tabs you've shared with Gemini. Learn more ."
+    },
+    {
+      "kind": "add",
+      "after": "Gems from Google Labs",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can now access and find Gems from Google Labs in Gemini Apps or on opal.google .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gems from Google Labs are custom workflows bundled into AI mini-apps that you can create, edit, and share. When you interact with Gems from Google Labs, you are using Opal, a Google Labs experiment.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Important: Opal, a Google Labs experiment, is not a part of Gemini Apps. This means data from this experience does not appear in your Gemini Apps Activity and is not controlled by Gemini's Workspace connected app setting. The Gemini Apps Privacy Notice does not apply, and your Opal data, including feedback you provide, is processed per the Google Privacy Policy .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How data is stored",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gems from Google Labs you create, your interactions with them, and media (audio, images, docs) you upload are stored in the \"Opal\" folder in your Google Drive .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How you can control & manage your data, including delete your Gems from Google Labs",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can delete Gems from Google Labs in the Gems manager of the Gemini web app or in the \"Opal\" folder in your Google Drive . Interaction history associated with the Gem from Google Labs will be deleted as well.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Learn more about Gems from Google Labs .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canvas"
+    }
+  ]
+}

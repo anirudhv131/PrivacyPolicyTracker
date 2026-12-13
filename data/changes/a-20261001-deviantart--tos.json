@@ -1,0 +1,81 @@
+{
+  "id": "a-20261001-deviantart--tos",
+  "app_id": "deviantart",
+  "app_name": "DeviantArt",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.deviantart.com/about/policy/service/",
+  "detected_at": "2026-10-01T03:54:15Z",
+  "previous_check": "2026-09-01",
+  "wayback_url": "https://web.archive.org/web/20261001035415/https://www.deviantart.com/about/policy/service",
+  "previous_wayback_url": "https://web.archive.org/web/20260901024627/https://www.deviantart.com/about/policy/service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "1 paragraph added, 1 paragraph edited. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "Where your Content is offered for sale on DeviantArt (including Premium Downloads, Premium Galleries, Subscriptions, and Exclusives, Arts & Crafts, Merch, and Originals) and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Arts & Crafts: DeviantArt allows its users to offer and purchase Arts & Crafts, subject to the terms specified here and in compliance with these Terms. You are required to read these terms before offering or buying Arts & Crafts."
+    },
+    {
+      "kind": "add",
+      "after": "Merch: DeviantArt allows its users to offer and purchase Merch, subject to the terms specified here and in compliance with these Terms. You are required to read these terms before offering or buying Merch.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "30. Buyer Access"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "31. Identifying where Your Content was created with Generative AI Programs or AI Tools"
+    },
+    {
+      "kind": "change",
+      "before": "Where your Content is offered for sale on DeviantArt (including Premium Downloads, Premium Galleries, Subscriptions, and Exclusives, Arts & Crafts, and Originals) and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your Content is not being offered for Sale on DeviantArt and was created using Generative AI Programs or AI Tools, we recommend that you clearly tag or label your Content using as \"Created using AI tools\".",
+      "after": "Where your Content is offered for sale on DeviantArt (including Premium Downloads, Premium Galleries, Subscriptions, and Exclusives, Arts & Crafts, Merch, and Originals) and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your Content is not being offered for Sale on DeviantArt and was created using Generative AI Programs or AI Tools, we recommend that you clearly tag or label your Content using as \"Created using AI tools\".",
+      "words": [
+        [
+          "=",
+          "Where your Content is offered for sale on DeviantArt (including Premium Downloads, Premium Galleries, Subscriptions, and Exclusives, Arts & Crafts"
+        ],
+        [
+          "+",
+          ", Merch"
+        ],
+        [
+          "=",
+          ", and Originals) and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your Content is not being offered for Sale on DeviantArt and was created using Generative AI Programs or AI Tools, we recommend that you clearly tag or label your Content using as \"Created using AI tools\"."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "With regards to the DreamUp Service , content generated using the DreamUp Service will automatically be tagged as created with DreamUp. For more information about the DreamUp service, read here or read the DreamUp policy ."
+    }
+  ]
+}

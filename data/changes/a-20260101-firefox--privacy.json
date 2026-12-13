@@ -1,0 +1,1641 @@
+{
+  "id": "a-20260101-firefox--privacy",
+  "app_id": "firefox",
+  "app_name": "Firefox",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.mozilla.org/en-US/privacy/firefox/",
+  "detected_at": "2026-01-01T07:25:41Z",
+  "previous_check": "2025-12-01",
+  "wayback_url": "https://web.archive.org/web/20260101072541/https://www.mozilla.org/en-US/privacy/firefox/",
+  "previous_wayback_url": "https://web.archive.org/web/20251201024142/https://www.mozilla.org/en-US/privacy/firefox/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "18 paragraphs added, 41 paragraphs edited, 39 paragraphs removed. Changed wording mentions “AI”.",
+  "excerpt": "Provide AI chatbots",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 18,
+    "removed": 39,
+    "edited": 41
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Some Firefox features, like automated translation for web pages and \"alt-text\" suggestions when you upload images in your PDFs , are powered by artificial intelligence (AI) based on small language models downloaded to your device. These operate locally - web page content, PDFs, images and tab URLs stay on your device and are not sent to Mozilla's servers or used for training purposes without your explicit consent. Note that other Firefox features may integrate third-party AI models, as further detailed in this Notice."
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can read more detailed information about the information we collect for Desktop , Android or iOS . You can update your data collection settings for Desktop and Mobile at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To adapt Firefox to your needs"
+    },
+    {
+      "kind": "same",
+      "text": "Firefox processes a variety of personal data in a way that does not leave your device, such as browsing history, web form data, temporary internet files, and cookies. This means the data stays on your device and is not sent to Mozilla's servers unless it says otherwise in this Notice. If you choose to allow it, your precise location may also be processed for location-related functionality for websites like Google Maps; this data is only accessed from your device by the website(s) you choose to enable it for - it is not sent to Mozilla's servers."
+    },
+    {
+      "kind": "add",
+      "after": "If you choose to enable the Shake to Summarize feature in Firefox mobile on a device with Apple Intelligence (iPhone 15 Pro+ with iOS 26+), summarizations will be created locally on your device when you request them. If you enable it on a device without Apple Intelligence, your page content will be sent to a Mozilla server for processing when you request a summary, and the summary will be returned to your device; Mozilla does not store this content or resulting summaries.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Data processed on your device remains in your control. You can manage your browsing data and your local storage settings , or update your location permissions at any time.",
+      "after": "More details, including how to adjust your data settings: Data processed on your device remains in your control. You can manage your browsing data and your local storage settings , or update your location permissions at any time.",
+      "words": [
+        [
+          "+",
+          "More details, including how to adjust your data settings: "
+        ],
+        [
+          "=",
+          "Data processed on your device remains in your control. You can manage your browsing data and your local storage settings , or update your location permissions at any time."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To provide and improve search functionality",
+      "after": "Provide and improve search functionality and suggestions",
+      "words": [
+        [
+          "-",
+          "To provide"
+        ],
+        [
+          "+",
+          "Provide"
+        ],
+        [
+          "=",
+          " and improve search functionality"
+        ],
+        [
+          "+",
+          " and suggestions"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "As you type a search query within Firefox, Firefox offers search suggestions to provide you with faster and more direct access to what you're looking for. Some of the search suggestions come from your search provider (\"Search Suggestions\"). Others come from Firefox, and are based on information stored on your local device (including recent search terms, open tabs, and previously visited URLs), or content from Mozilla and Mozilla's partners, including paid sponsors and internet resources like Wikipedia (\"Suggestions from Firefox\").",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "By default, Firefox shows Search Suggestions. Suggestion requests - including your real-time search query and technical data - are sent directly to your search provider as you type, and processed according to your search provider's privacy notice ( linked below ). You can turn off Search Suggestions or change your default search provider at any time, as outlined on this Firefox Support page.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Users in the United States and certain other regions will also receive Suggestions from Firefox. You can turn these off entirely, or just turn off sponsored Suggestions from Firefox, in your browser settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In the United States, Firefox fetches suggestions from Mozilla's servers as you type your query. We use a privacy preserving technology called OHTTP , which combines encryption and a proxy server to conceal your IP address and other identifying information. Your real-time search query, along with technical, interaction, and IP-derived location data are passed through this OHTTP proxy by default before being sent to Mozilla. This helps prevent anyone (including Mozilla) from associating your specific query with you, or from combining it with unrelated information about your browsing activity. Mozilla processes this data to serve you relevant suggestions, understand how useful the suggestions are to you, and improve the service. In some circumstances Mozilla's partners will receive de-identified search and interaction data, in order to serve relevant suggestions and measure user engagement with suggested content.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Some users - including users in some regions outside the U.S. and U.S.-based users who deselect \"retrieve Suggestions from Mozilla as you type\" in their settings - will instead receive locally processed results when using the Suggestions from Firefox feature. For these users, the suggestions will be served locally, using information stored on your device, in your copy of Firefox. Your de-identified click and interaction data for specific query keywords (but not your search query) are sent to Mozilla via OHTTP to conceal your IP address and other identifying information. For sponsored suggestions, our partners may receive aggregated information about which of their suggestions are shown and clicked on, but not which users saw the suggestions or which keywords caused those suggestions to be served. (If Suggestions from Firefox are unavailable in your region, you will only receive suggestions Search Suggestions).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Serve relevant content and advertising on Firefox New Tab",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Firefox shows content on New Tab, along with advertising to support its development. You can turn these off at any time in your browser settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We use technical data, language preference, and IP-derived location to serve this content in the correct format (i.e. for mobile vs desktop), language, and relevant location. Mozilla collects technical and interaction data, such as the position, size, views and clicks on New Tab content or ads, to understand how people are interacting with our content and to personalize future content, including sponsored content. This data may be shared with our advertising partners on an aggregated and/or de-identified basis.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In some regions, we use this data to build models and group users based on common attributes. These groupings help us understand how people are interacting with our content and to personalize future content, including sponsored content. We use on-device processing and OHTTP to avoid revealing to Mozilla the attributes of any specific user. Learn more .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We also work with advertising providers to deliver relevant sponsored content using programmatic technologies. To support this, we may share limited, non-identifying information - such as device type, IP-derived location information, and category of content viewed - to help determine which ads to display. We don't share any information that identifies you. You can turn off sponsored content in your New Tab settings at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In some cases, when ads are enabled on New Tab, additional browsing and interaction data (including interactions with our advertisers) may also be processed locally on your device to measure the effectiveness of those ads; the shortcuts feature also uses browsing data locally on your device to select top shortcuts, some of which may be sponsored. Any such data will only be shared with Mozilla and/or our advertising partners via our privacy-preserving technologies on an aggregated and/or de-identified basis.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you perform a search in Firefox, your search query, device data and location data will be processed by your default search engine (according to their applicable Privacy Notice ) to provide your search results and search suggestions. Mozilla generally receives royalties when you use one of the default or optional search options in the Firefox web browser.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Firefox also shows its own search suggestions based on information stored on your local device (including recent search terms, open tabs, and previously visited URLs). These suggestions may include sponsored suggestions from Mozilla's partners, relevant content from common internet resources (such as Wikipedia), or relevant URLs that are popular in your country. Mozilla processes certain technical and interaction data, such as how many searches you perform, how many sponsored suggestions you see and whether you interact with them. Mozilla's partners receive de-identified information about interactions with the suggestions they've served. You can enable or disable Search suggestions at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Depending on your location , Mozilla derives the high level category (e.g., travel, shopping) of your search from keywords in that query, in order to understand the types and number of searches being made. We utilize privacy preserving technologies such that Mozilla only learns that someone, somewhere, performed a search relating to a particular category, without knowing who. Learn more about how we categorize searches, including how to opt out.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Mozilla may also receive location-related keywords from your search (such as when you search for \"Boston\") and share this with our partners to provide recommended and sponsored content. Where this occurs, Mozilla cannot associate the keyword search with an individual user once the search suggestion has been served and partners are never able to associate search suggestions with an individual user. You can remove this functionality at any time by turning off Sponsored Suggestions - more information on how to do this is available in the relevant Firefox Support page.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You may be able to opt into an enhanced search experience, which will result in Mozilla processing additional personal data, including your technical data, location and search data. Some of that information may be shared with our partners on a de-identified and/or aggregated basis. See our \"Data and Firefox Suggest\" blog post for more details.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can update your Search settings and Search suggestion features , at any time, and learn more about how we categorize searches .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To serve relevant content and advertising on Firefox New Tab",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We use technical data, language preference, and location to serve content and advertising on the Firefox New Tab page (referred to as home page on mobile) in the correct format (i.e. for mobile vs desktop), language, and relevant location. Mozilla collects technical and interaction data, such as the position, size, views and clicks on New Tab content or ads, to understand how people are interacting with our content and to personalize future content, including sponsored content. This data may be shared with our advertising partners on a de-identified or aggregated basis.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In some instances, when ads are enabled on New Tab, additional browsing data may also be processed locally on your device to measure the effectiveness of those ads; such data will only be shared with Mozilla and/or our advertising partners via our privacy-preserving technologies on an aggregated and/or de-identified basis.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When a user visits a third-party website by clicking an advertisement or link in Firefox, that site may use cookies and other web APIs available to any website to collect data subject to that website's privacy and/or cookie notices."
+    },
+    {
+      "kind": "add",
+      "after": "You can turn off or customize any of these New Tab features along with their associated data processing in your browser settings ( Desktop , Android , iOS ). You can also disable sponsored content while continuing to use the rest of the features.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can read more information about how to manage your New Tab page including your data settings for Desktop , Android or iOS . You can opt out of having your data processed for personalization or advertising purposes by turning off data on Desktop and Mobile at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To provide Mozilla accounts",
+      "after": "Provide Mozilla accounts",
+      "words": [
+        [
+          "-",
+          "To provide"
+        ],
+        [
+          "+",
+          "Provide"
+        ],
+        [
+          "=",
+          " Mozilla accounts"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you sign up for a Mozilla account, we process additional information alongside the data set out in this Notice, such as account details, contact information and sync data, in accordance with the Mozilla Accounts Privacy Notice ."
+    },
+    {
+      "kind": "change",
+      "before": "To provide AI chatbots",
+      "after": "Provide AI chatbots",
+      "words": [
+        [
+          "-",
+          "To provide"
+        ],
+        [
+          "+",
+          "Provide"
+        ],
+        [
+          "=",
+          " AI chatbots"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "You have the option to use a third-party AI chatbot of your choice to help you with things like summarizing what you're reading, writing and brainstorming ideas, subject to that provider's terms of use and privacy notice .",
+      "after": "You have the option to use a third-party AI chatbot of your choice to help you with things like summarizing what you're reading, writing, and brainstorming ideas, subject to that provider's terms of use and privacy notice .",
+      "words": [
+        [
+          "=",
+          "You have the option to use a third-party AI chatbot of your choice to help you with things like summarizing what you're reading, writing"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and brainstorming ideas, subject to that provider's terms of use and privacy notice ."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "If you choose to enable a chatbot in the sidebar and/or through a shortcut, Mozilla does not have access to your conversations or the underlying content you input into the selected chatbot. We do collect technical and interaction data on how this feature is used to help improve Firefox, such as how often each third-party chatbot provider is chosen, how often suggested prompts are used, and the length of selected text."
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can read more about how to manage or remove AI chatbots in Firefox.",
+      "after": "More details, including how to adjust your data settings: You can read more about how to manage or remove AI chatbots in Firefox.",
+      "words": [
+        [
+          "+",
+          "More details, including how to adjust your data settings: "
+        ],
+        [
+          "=",
+          "You can read more about how to manage or remove AI chatbots in Firefox."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "To provide Review Checker, including serving sponsored content",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Review Checker is a Firefox feature that helps you determine whether reviews are reliable when you shop online with sites like Amazon.com, BestBuy.com and Walmart.com. If you opt in to using Review Checker, Mozilla will process information about the website and the product identifier of the products you view using our privacy preserving technology called OHTTP . OHTTP combines encryption and a third party intermediary server, helping prevent Mozilla from linking you or your device to the products you have viewed. We also collect technical and interaction data on how this feature is used to help improve Firefox.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "By opting in to using Review Checker you also agree to be shown product recommendations and sponsored content. If you do not want to receive product recommendations and sponsored content, you can opt out of this feature under Review Checker settings at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can read more information about How to use Firefox Review Checker and how we implement privacy preserving tech such as OHTTP .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To provide and enable add-ons (addons.mozilla.org)",
+      "after": "Provide and enable add-ons (addons.mozilla.org)",
+      "words": [
+        [
+          "-",
+          "To provide"
+        ],
+        [
+          "+",
+          "Provide"
+        ],
+        [
+          "=",
+          " and enable add-ons (addons.mozilla.org)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can install add-ons from addons.mozilla.org (\"AMO\") or from the Firefox Add-ons Manager, which is accessible from the Firefox menu button in the toolbar. We process your search queries in the Add-ons Manager to be able to provide you with suggested add-ons. If you choose to install any add-ons, Firefox will process technical, location and settings data, and periodically connect with Mozilla's servers to install and apply the correct updates to your add-ons. We also collect technical and interaction data on usage of add-ons, to help improve Firefox.",
+      "after": "You can install add-ons from addons.mozilla.org (\"AMO\") or from the Firefox Add-ons Manager, which is accessible from the Firefox menu button in the toolbar. We process your search queries in the Add-ons Manager to be able to provide you with suggested add-ons. If you choose to install any add-ons, Firefox will process technical, IP-derived location, and settings data, and periodically connect with Mozilla's servers to install and apply the correct updates to your add-ons. We also collect technical and interaction data on usage of add-ons, to help improve Firefox.",
+      "words": [
+        [
+          "=",
+          "You can install add-ons from addons.mozilla.org (\"AMO\") or from the Firefox Add-ons Manager, which is accessible from the Firefox menu button in the toolbar. We process your search queries in the Add-ons Manager to be able to provide you with suggested add-ons. If you choose to install any add-ons, Firefox will process technical, "
+        ],
+        [
+          "+",
+          "IP-derived "
+        ],
+        [
+          "=",
+          "location"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and settings data, and periodically connect with Mozilla's servers to install and apply the correct updates to your add-ons. We also collect technical and interaction data on usage of add-ons, to help improve Firefox."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you visit the AMO website , Mozilla collects technical and interaction data about your usage of the site in accordance with our Mozilla Websites, Communications and Cookies notice."
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Learn how to remove or enable add-ons . You can also review the Privacy Notice for the add-ons website .",
+      "after": "More details, including how to adjust your data settings: Learn how to remove or enable add-ons . You can also review the Privacy Notice for the add-ons website .",
+      "words": [
+        [
+          "+",
+          "More details, including how to adjust your data settings: "
+        ],
+        [
+          "=",
+          "Learn how to remove or enable add-ons . You can also review the Privacy Notice for the add-ons website ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To maintain and improve features, performance and stability",
+      "after": "Maintain and improve features, performance and stability",
+      "words": [
+        [
+          "-",
+          "To maintain"
+        ],
+        [
+          "+",
+          "Maintain"
+        ],
+        [
+          "=",
+          " and improve features, performance and stability"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Mozilla runs studies within Firefox and makes certain experimental features available through Firefox Labs to test different features and ideas before they're made available to all Firefox users or become part of the core Firefox offering - this allows us to make more informed decisions about what our users want and need. This research uses technical, system performance, location, settings and interaction data.",
+      "after": "Mozilla runs studies within Firefox and makes certain experimental features available through Firefox Labs to test different features and ideas before they're made available to all Firefox users or become part of the core Firefox offering - this allows us to make more informed decisions about what our users want and need. This research uses technical, system performance, IP-derived location, settings and interaction data.",
+      "words": [
+        [
+          "=",
+          "Mozilla runs studies within Firefox and makes certain experimental features available through Firefox Labs to test different features and ideas before they're made available to all Firefox users or become part of the core Firefox offering - this allows us to make more informed decisions about what our users want and need. This research uses technical, system performance, "
+        ],
+        [
+          "+",
+          "IP-derived "
+        ],
+        [
+          "=",
+          "location, settings and interaction data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We also need to process data to keep Firefox operational, improve features and performance, and identify, troubleshoot and diagnose issues. For this we use technical, location and settings data, as well as interaction and system performance data (such as number of tabs open, memory usage or the outcome of automated processes like updates). In the rare situations where the information needed also includes limited browsing data (e.g., Top Level Domain annotations for page-load performance monitoring), it will be transmitted using OHTTP ; this helps prevent Mozilla from linking you or your device to the data collected for this purpose.",
+      "after": "We also need to process data to keep Firefox operational, improve features and performance, and identify, troubleshoot and diagnose issues. For this we use technical, IP-derived location, and settings data, as well as interaction and system performance data (such as number of tabs open, memory usage or the outcome of automated processes like updates). In the rare situations where the information needed also includes limited browsing data (e.g., Top Level Domain annotations for page-load performance monitoring), it will be transmitted using OHTTP; this helps prevent Mozilla from linking you or your device to the data collected for this purpose.",
+      "words": [
+        [
+          "=",
+          "We also need to process data to keep Firefox operational, improve features and performance, and identify, troubleshoot and diagnose issues. For this we use technical, "
+        ],
+        [
+          "+",
+          "IP-derived "
+        ],
+        [
+          "=",
+          "location"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and settings data, as well as interaction and system performance data (such as number of tabs open, memory usage or the outcome of automated processes like updates). In the rare situations where the information needed also includes limited browsing data (e.g., Top Level Domain annotations for page-load performance monitoring), it will be transmitted using OHTTP"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "; this helps prevent Mozilla from linking you or your device to the data collected for this purpose."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "On Desktop and Android, if Firefox encounters an unexpected issue, the Mozilla Crash Reporter will also ask if you wish to send us additional information, which may include sites that were open at the time of the crash and other browsing data. On Desktop and Android if you opt in to sending us crash reports automatically, we collect this information without prompting you each time; on iOS, crash reports contain less information and are sent automatically to us by default. You can change your settings at any time.",
+      "after": "On desktop and Android, if Firefox encounters an unexpected issue, the Mozilla Crash Reporter will also ask if you wish to send us additional information, which may include sites that were open at the time of the crash and other browsing data. On Desktop and Android if you opt in to sending us crash reports automatically, we collect this information without prompting you each time; on iOS, crash reports contain less information and are sent automatically to us by default. You can change your settings at any time.",
+      "words": [
+        [
+          "=",
+          "On "
+        ],
+        [
+          "-",
+          "Desktop"
+        ],
+        [
+          "+",
+          "desktop"
+        ],
+        [
+          "=",
+          " and Android, if Firefox encounters an unexpected issue, the Mozilla Crash Reporter will also ask if you wish to send us additional information, which may include sites that were open at the time of the crash and other browsing data. On Desktop and Android if you opt in to sending us crash reports automatically, we collect this information without prompting you each time; on iOS, crash reports contain less information and are sent automatically to us by default. You can change your settings at any time."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "More information, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can learn more about the studies you're enrolled in and opt out of all (or a specific) studies at any time, and opt into experimental features through Firefox Labs . You can also learn more about the technical and interaction data we process, including how to turn it off.",
+      "after": "More details, including how to adjust your data settings: You can learn more about the studies you're enrolled in and opt out of all (or a specific) studies at any time, and opt into experimental features through Firefox Labs . You can also learn more about the technical and interaction data we process, including how to turn it off.",
+      "words": [
+        [
+          "+",
+          "More details, including how to adjust your data settings: "
+        ],
+        [
+          "=",
+          "You can learn more about the studies you're enrolled in and opt out of all (or a specific) studies at any time, and opt into experimental features through Firefox Labs . You can also learn more about the technical and interaction data we process, including how to turn it off."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To improve security",
+      "after": "Improve security",
+      "words": [
+        [
+          "-",
+          "To improve"
+        ],
+        [
+          "+",
+          "Improve"
+        ],
+        [
+          "=",
+          " security"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Because maintaining the latest version of Firefox helps keep you safe against vulnerabilities, desktop versions of Firefox regularly connect to Mozilla's servers (or another service that you used to install Firefox) to check for software updates; updates for Android and iOS versions of Firefox are managed by Google's Play Store and Apple's App Store, respectively."
+    },
+    {
+      "kind": "change",
+      "before": "We also process technical data and settings data to protect against malicious add-ons. In addition to these standard processes, we use Google's Safe Browsing Service to protect you from malicious downloads and phishing attacks, and validate web page and technical data with Certificate Authorities . As part of our work to improve privacy and security for all internet users, we collect technical data via OHTTP , to better understand, prevent and defend against fingerprinting.",
+      "after": "We also process technical data and settings data to protect against malicious add-ons. In addition to these standard processes, we use Google's Safe Browsing Service to protect you from malicious downloads and phishing attacks, and validate webpage and technical data with Certificate Authorities . As part of our work to improve privacy and security for all internet users, we collect technical data via OHTTP, to better understand, prevent and defend against fingerprinting.",
+      "words": [
+        [
+          "=",
+          "We also process technical data and settings data to protect against malicious add-ons. In addition to these standard processes, we use Google's Safe Browsing Service to protect you from malicious downloads and phishing attacks, and validate "
+        ],
+        [
+          "-",
+          "web page"
+        ],
+        [
+          "+",
+          "webpage"
+        ],
+        [
+          "=",
+          " and technical data with Certificate Authorities . As part of our work to improve privacy and security for all internet users, we collect technical data via OHTTP"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ", to better understand, prevent and defend against fingerprinting."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For some Firefox users , Firefox routes DNS requests to a resolver service that has agreed to Mozilla's strict privacy standards for resolvers . This provides added protection from privacy leaks to local networks and also from certain DNS security attacks. System logs of your DNS requests are deleted from the service within 24 hours and are only used for the purpose of DNS resolution. Learn more about DNS over HTTPS."
+    },
+    {
+      "kind": "change",
+      "before": "More details, including how to adjust your data settings",
+      "after": "More details, including how to adjust your data settings: Upgrades and add-ons blocklist , Google's Safe Browsing Service , OHTTP .",
+      "words": [
+        [
+          "=",
+          "More details, including how to adjust your data settings"
+        ],
+        [
+          "+",
+          ": Upgrades and add-ons blocklist , Google's Safe Browsing Service , OHTTP ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can learn more about the upgrades and add-ons blocklist , Google's Safe Browsing Service and OHTTP , or turn off technical and interaction data .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To understand usage of Firefox",
+      "after": "Understand usage of Firefox",
+      "words": [
+        [
+          "-",
+          "To understand"
+        ],
+        [
+          "+",
+          "Understand"
+        ],
+        [
+          "=",
+          " usage of Firefox"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We process data to better understand how you engage with our services, such as how much you use Firefox, your language preference, how often you use our search tools or interact with search suggestions, how fast pages load for you and how many ads or CAPTCHAs you see. This allows us to measure how people access and use our services, which helps improve our business and the functionality of Firefox."
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can update your data collection settings for Desktop and Mobile at any time (note that deselecting \"Allow Firefox to send technical and interaction data to Mozilla\" will not impact the Daily Usage Ping ). This Daily Usage Ping solely provides us with de-identified information that a user is using Firefox and is not tied to any other data about you and can be opted out in the settings.",
+      "after": "More details, including how to adjust your data settings: You can update your data collection settings for Desktop and Mobile at any time. Note that deselecting \"Allow Firefox to send technical and interaction data to Mozilla\" will not impact the Daily Usage Ping . This Daily Usage Ping solely provides us with de-identified information that a user is using Firefox; it is not tied to any other data about you and you can opt out in settings.",
+      "words": [
+        [
+          "+",
+          "More details, including how to adjust your data settings: "
+        ],
+        [
+          "=",
+          "You can update your data collection settings for Desktop and Mobile at any time"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(note"
+        ],
+        [
+          "+",
+          "Note"
+        ],
+        [
+          "=",
+          " that deselecting \"Allow Firefox to send technical and interaction data to Mozilla\" will not impact the Daily Usage Ping "
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          ". This Daily Usage Ping solely provides us with de-identified information that a user is using Firefox"
+        ],
+        [
+          "+",
+          ";"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "it"
+        ],
+        [
+          "=",
+          " is not tied to any other data about you and "
+        ],
+        [
+          "+",
+          "you "
+        ],
+        [
+          "=",
+          "can "
+        ],
+        [
+          "-",
+          "be opted"
+        ],
+        [
+          "+",
+          "opt"
+        ],
+        [
+          "=",
+          " out in "
+        ],
+        [
+          "-",
+          "the "
+        ],
+        [
+          "=",
+          "settings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To market our services",
+      "after": "Market our services",
+      "words": [
+        [
+          "-",
+          "To market"
+        ],
+        [
+          "+",
+          "Market"
+        ],
+        [
+          "=",
+          " our services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "When you allow us to do so, Firefox sends Mozilla data about the website domain or specific advertising campaign (if any) that referred you to our download page to help us understand and improve our marketing efforts. Firefox also shares information with our marketing partners to measure and improve these campaigns; what information is specifically shared varies (depending on how you discovered Firefox and your operating system) but generally includes how you were referred to our download page and whether you actively use Firefox. Where Firefox is pre-installed on your device, technical and interaction data (your device type and whether Firefox is used) will be sent to our marketing partners, and shared with Mozilla.",
+      "after": "When you allow us to do so, Firefox sends Mozilla data about the website domain or specific advertising campaign (if any) that referred you to our download page to help us understand and improve our marketing efforts. Firefox also shares information with our marketing partners to measure and improve these campaigns; what information is specifically shared varies (depending on how you discovered Firefox and your operating system) but generally includes how you were referred to our download page and whether you actively use Firefox. When Firefox is pre-installed on your device, technical and interaction data (your device type and whether Firefox is used) will be sent to our marketing partners, and shared with Mozilla.",
+      "words": [
+        [
+          "=",
+          "When you allow us to do so, Firefox sends Mozilla data about the website domain or specific advertising campaign (if any) that referred you to our download page to help us understand and improve our marketing efforts. Firefox also shares information with our marketing partners to measure and improve these campaigns; what information is specifically shared varies (depending on how you discovered Firefox and your operating system) but generally includes how you were referred to our download page and whether you actively use Firefox. "
+        ],
+        [
+          "-",
+          "Where"
+        ],
+        [
+          "+",
+          "When"
+        ],
+        [
+          "=",
+          " Firefox is pre-installed on your device, technical and interaction data (your device type and whether Firefox is used) will be sent to our marketing partners, and shared with Mozilla."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "More details, including how to adjust your data settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Learn more about what Campaign Measurement data is collected and shared, and how to opt out. Note: Firefox does not share information like your browsing history, search queries, or saved passwords with marketing technology partners. Mozilla only collects the data necessary to measure and improve our marketing campaigns.",
+      "after": "More details, including how to adjust your data settings: Learn more about what Campaign Measurement data is collected and shared, and how to opt out. Firefox does not share information like your browsing history, search queries, or saved passwords with marketing technology partners. Mozilla only collects the data necessary to measure and improve our marketing campaigns.",
+      "words": [
+        [
+          "+",
+          "More details, including how to adjust your data settings: "
+        ],
+        [
+          "=",
+          "Learn more about what Campaign Measurement data is collected and shared, and how to opt out."
+        ],
+        [
+          "-",
+          " Note:"
+        ],
+        [
+          "=",
+          " Firefox does not share information like your browsing history, search queries, or saved passwords with marketing technology partners. Mozilla only collects the data necessary to measure and improve our marketing campaigns."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To pseudonymize, de-identify, aggregate or anonymize data"
+    },
+    {
+      "kind": "same",
+      "text": "As part of the activities outlined above, such as understanding usage of Firefox and measuring our marketing, we may create pseudonymous, de-identified, aggregated or anonymized data. We use technology that is appropriate to the circumstances, including identifier removal, OHTTP, or DAP - these help prevent data from being linked to you. In some cases, we may share or publish aggregated and anonymized data to facilitate research or as part of the lawful business purposes outlined above (such as sharing aggregated insights with advertising partners)."
+    },
+    {
+      "kind": "change",
+      "before": "To communicate with you",
+      "after": "Communicate with you",
+      "words": [
+        [
+          "-",
+          "To communicate"
+        ],
+        [
+          "+",
+          "Communicate"
+        ],
+        [
+          "=",
+          " with you"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Depending on your settings (and whether or not you have a Mozilla account), we may communicate with you via in-product messaging, send you communications (including marketing-related communications), or ask you to participate in research / surveys, or respond to customer support communications. You may also reach out to us directly, such as to report a broken site within Firefox . When you send us personal data via these methods, we will use the information only for the purpose you provided it. We also process interaction data related to these communications to better understand who has received our service-related announcements (such as new features, updates or security alerts).",
+      "after": "Depending on your settings (and whether or not you have a Mozilla account), we may communicate with you via in-product messaging, send you communications (including marketing-related communications), ask you to participate in research / surveys, or respond to customer support communications. You may also reach out to us directly, such as to report a broken site within Firefox . When you communicate with us via these methods, we will only use the information you share for the purpose you provided it. We also process interaction data related to these communications to better understand who has received our service-related announcements (such as new features, updates or security alerts).",
+      "words": [
+        [
+          "=",
+          "Depending on your settings (and whether or not you have a Mozilla account), we may communicate with you via in-product messaging, send you communications (including marketing-related communications),"
+        ],
+        [
+          "-",
+          " or"
+        ],
+        [
+          "=",
+          " ask you to participate in research / surveys, or respond to customer support communications. You may also reach out to us directly, such as to report a broken site within Firefox . When you "
+        ],
+        [
+          "-",
+          "send"
+        ],
+        [
+          "+",
+          "communicate with"
+        ],
+        [
+          "=",
+          " us"
+        ],
+        [
+          "-",
+          " personal data"
+        ],
+        [
+          "=",
+          " via these methods, we will "
+        ],
+        [
+          "+",
+          "only "
+        ],
+        [
+          "=",
+          "use the information "
+        ],
+        [
+          "-",
+          "only"
+        ],
+        [
+          "+",
+          "you share"
+        ],
+        [
+          "=",
+          " for the purpose you provided it. We also process interaction data related to these communications to better understand who has received our service-related announcements (such as new features, updates or security alerts)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you visit Mozilla's help pages in connection with Firefox, Mozilla collects technical and interaction data about your usage of our websites in accordance with our Mozilla Websites, Communications and Cookies notice to enable us to understand your usage of our support and help pages and improve them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To comply with applicable laws, and identify and prevent harmful, unauthorized or illegal activity",
+      "after": "Comply with applicable laws, and identify and prevent harmful, unauthorized or illegal activity",
+      "words": [
+        [
+          "-",
+          "To comply"
+        ],
+        [
+          "+",
+          "Comply"
+        ],
+        [
+          "=",
+          " with applicable laws, and identify and prevent harmful, unauthorized or illegal activity"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may also be required to process your personal data to comply with applicable laws and protection purposes, such as:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Partners, service providers, suppliers and contractors"
+    },
+    {
+      "kind": "change",
+      "before": "To perform the purposes listed above, we work with partners, service providers, suppliers and contractors. We have contractual protections in place, so that the entities receiving personal data are contractually obligated to handle the data in accordance with Mozilla's instructions.",
+      "after": "To perform the purposes listed above, we work with partners, service providers, suppliers and contractors. We have contractual protections in place, so that the entities receiving personal data are contractually obligated to handle the data in accordance with Mozilla's instructions. Learn more .",
+      "words": [
+        [
+          "=",
+          "To perform the purposes listed above, we work with partners, service providers, suppliers and contractors. We have contractual protections in place, so that the entities receiving personal data are contractually obligated to handle the data in accordance with Mozilla's instructions."
+        ],
+        [
+          "+",
+          " Learn more ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Authorities"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Researchers"
+    },
+    {
+      "kind": "change",
+      "before": "When we are fulfilling our mission of being open. We sometimes release information to make our products better and foster an open web, but when we do, we will do so in a de-identified or aggregated format .",
+      "after": "When we are fulfilling our mission of being open. We sometimes release information to make our products better and foster an open web, but when we do, we will do so in a de-identified and/or aggregated format .",
+      "words": [
+        [
+          "=",
+          "When we are fulfilling our mission of being open. We sometimes release information to make our products better and foster an open web, but when we do, we will do so in a de-identified "
+        ],
+        [
+          "+",
+          "and/"
+        ],
+        [
+          "=",
+          "or aggregated format ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Mozilla controlled entities and successors"
+    },
+    {
+      "kind": "same",
+      "text": "As a global company, we share data across Mozilla-controlled affiliates and subsidiaries. We may also need to disclose personal data as part of a corporate transaction, such as a merger, acquisition, sale of assets or similar transaction."
+    },
+    {
+      "kind": "add",
+      "after": "International transfers of data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Mozilla (and our servers) are based in the United States. Because we are a global company, in order to provide the services outlined in this Privacy Notice, the information we collect may be accessed from locations where our people are located and data may also be transferred to other jurisdictions as a result of sharing data with our partners. Where applicable, we ensure we have appropriate mechanisms in place (such as standard contractual clauses approved by the European Commission and other relevant authorities) to protect your personal data. You can contact dpo@mozilla.com for information on the safeguards implemented for international transfers, or for copies of the relevant standard contractual clauses.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "How long is your data kept?",
+      "after": "How long we keep your data",
+      "words": [
+        [
+          "=",
+          "How long "
+        ],
+        [
+          "-",
+          "is"
+        ],
+        [
+          "+",
+          "we keep"
+        ],
+        [
+          "=",
+          " your data"
+        ],
+        [
+          "-",
+          " kept?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We only retain your personal data for as long as necessary to fulfill the purposes outlined in this Privacy Notice. In general, we do not retain personal data for more than 25 months, but actual retention periods may vary depending on the type of data and the purpose(s) for which it was collected (for example, we retain your \"first seen\" date for the period of your use of Firefox, so we know how long you've been a Firefox user). Specific retention periods may also depend on the sensitivity of the data, the context of its collection, your settings and preferences, and our legal or contractual obligations to retain or delete your data, such as for fraud prevention, regulatory compliance, or service continuity. Once the retention period expires we securely delete your data, unless otherwise required by law."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Firefox also provides Global Privacy Control (GPC), which you can enable to automatically notify websites not to sell or share information about your browsing session on that website. GPC operates as a \"Do Not Sell\" mechanism in some US states such as California, Colorado and Connecticut. It may also be used to indicate an opt-out of targeted advertising or general request to limit the sale or sharing of your personal data in those jurisdictions, as well as in jurisdictions such as the EU, UK, Nevada, Utah and Virginia."
+    },
+    {
+      "kind": "remove",
+      "before": "What happens with international data transfers?",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Mozilla (and our servers) are based in the United States. Because we are a global company, in order to provide the services outlined in this Privacy Notice, the information we collect may be accessed from locations where our people are located and data may also be transferred to other jurisdictions as a result of sharing data with our partners. Where appropriate, we ensure we have appropriate mechanisms in place (such as standard contractual clauses approved by the European Commission and other relevant authorities) to protect your personal data. You can contact dpo@mozilla.com for information on the safeguards implemented for international transfers, or for copies of the relevant standard contractual clauses.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Applicability (Firefox version) and changes",
+      "after": "Applicability (Firefox version)",
+      "words": [
+        [
+          "=",
+          "Applicability (Firefox version)"
+        ],
+        [
+          "-",
+          " and changes"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Applicability",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Notice is for the most recent general release version of Firefox distributed by Mozilla. If you obtain Firefox elsewhere, or are running an older version, your copy of Firefox may contain different privacy characteristics."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may need to change this policy and our notices, in which case the updates will be posted online and we will update the effective date of this notice. If the changes are substantive, we will also announce the update more prominently through Mozilla's usual channels for such announcements, such as blog posts and forums."
+    },
+    {
+      "kind": "change",
+      "before": "Types of data defined",
+      "after": "Data definitions",
+      "words": [
+        [
+          "-",
+          "Types"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of data defined"
+        ],
+        [
+          "+",
+          "definitions"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Data Type"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Country code, city."
+    },
+    {
+      "kind": "change",
+      "before": "Precise Location",
+      "after": "Precise location",
+      "words": [
+        [
+          "=",
+          "Precise "
+        ],
+        [
+          "-",
+          "Location"
+        ],
+        [
+          "+",
+          "location"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your precise location (within a few feet or meters).",
+      "after": "Your precise location (within a few feet or meters)",
+      "words": [
+        [
+          "=",
+          "Your precise location (within a few feet or meters)"
+        ],
+        [
+          "-",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Precise location."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Email address, phone number."
+    },
+    {
+      "kind": "change",
+      "before": "Lawful basis",
+      "after": "Lawful bases",
+      "words": [
+        [
+          "=",
+          "Lawful "
+        ],
+        [
+          "-",
+          "basis"
+        ],
+        [
+          "+",
+          "bases"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What we use your data for"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interest in providing additional functionality, accessibility services and a more personalized experience."
+    },
+    {
+      "kind": "change",
+      "before": "You can read more detailed information about the information we collect for Desktop , Android or iOS . You can update your data collection settings for Desktop and Mobile at any time. You can also learn more about translation and adding alt-text to images in PDFs .",
+      "after": "You can also learn more about translation and adding alt-text to images in PDFs .",
+      "words": [
+        [
+          "-",
+          "You can read more detailed information about the information we collect for Desktop , Android or iOS . You can update your data collection settings for Desktop and Mobile at any time. "
+        ],
+        [
+          "=",
+          "You can also learn more about translation and adding alt-text to images in PDFs ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To adapt Firefox to your needs"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interest in making the data on your device work for you."
+    },
+    {
+      "kind": "remove",
+      "before": "Consent where you choose to allow websites (like Google Maps) with access to your precise location to enable location-related functionality.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Data processed on your device remains in your control. You can manage your local storage settings or clear your browsing history at any time."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interest in providing and improving search functionality, as well as a more personalized search experience and sponsored results."
+    },
+    {
+      "kind": "remove",
+      "before": "Consent when you choose to opt into an enhanced search experience and share additional personal data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can update your Search settings and Search suggestion features , at any time, and learn more about how we categorize searches ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Search data"
+    },
+    {
+      "kind": "add",
+      "after": "Browsing data",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interest in providing you content that you're interested in and making sure that the ads you see are relevant (which supports our ability to provide our products and services)."
+    },
+    {
+      "kind": "change",
+      "before": "You can read more information about how to manage your New Tab page including your data settings for Desktop , Android or iOS . You can opt out of having your data processed for personalization or advertising purposes by turning off data on Desktop and Mobile at any time.",
+      "after": "You can read more information about how to manage your New Tab page including your data settings . You can opt out of having your data processed for personalization or advertising purposes by turning off personalization and/or sponsored content at any time.",
+      "words": [
+        [
+          "=",
+          "You can read more information about how to manage your New Tab page including your data settings"
+        ],
+        [
+          "-",
+          " for Desktop , Android or iOS"
+        ],
+        [
+          "=",
+          " . You can opt out of having your data processed for personalization or advertising purposes by turning off "
+        ],
+        [
+          "-",
+          "data on Desktop"
+        ],
+        [
+          "+",
+          "personalization"
+        ],
+        [
+          "=",
+          " and"
+        ],
+        [
+          "+",
+          "/or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Mobile"
+        ],
+        [
+          "+",
+          "sponsored content"
+        ],
+        [
+          "=",
+          " at any time."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To provide Mozilla Accounts",
+      "after": "To provide Mozilla accounts",
+      "words": [
+        [
+          "=",
+          "To provide Mozilla "
+        ],
+        [
+          "-",
+          "Accounts"
+        ],
+        [
+          "+",
+          "accounts"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "See our Mozilla Accounts Privacy Notice"
+    },
+    {
+      "kind": "change",
+      "before": "To provide AI Chatbots",
+      "after": "To provide AI chatbots",
+      "words": [
+        [
+          "=",
+          "To provide AI "
+        ],
+        [
+          "-",
+          "Chatbots"
+        ],
+        [
+          "+",
+          "chatbots"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Technical data"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Interaction data"
+    },
+    {
+      "kind": "change",
+      "before": "Consent , when you choose to enable an AI Chatbot.",
+      "after": "Consent , when you choose to enable an AI chatbot.",
+      "words": [
+        [
+          "=",
+          "Consent , when you choose to enable an AI "
+        ],
+        [
+          "-",
+          "Chatbot"
+        ],
+        [
+          "+",
+          "chatbot"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "You can read more about how to manage or remove AI chatbots in Firefox."
+    },
+    {
+      "kind": "remove",
+      "before": "To provide Review Checker, including serving sponsored content",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Technical data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Settings data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Unique identifiers",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Interaction data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Browsing data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consent , when you choose to enable Review Checker.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can read more information about How to use Firefox Review Checker and how we implement privacy preserving tech such as OHTTP .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To enable add-ons (addons.mozilla.org, \"AMO\"), including offering personalized suggestions"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interest in providing additional security measures for all our users and enhancing the overall security of the internet (such as our anti-fingerprinting work)."
+    },
+    {
+      "kind": "change",
+      "before": "You can learn more about the upgrades and add-ons blocklist , Google's Safe Browsing Service and OHTTP , or turn off technical and interaction data .",
+      "after": "You can learn more about the Upgrades and add-ons blocklist , Google's Safe Browsing Service , OHTTP .",
+      "words": [
+        [
+          "=",
+          "You can learn more about the "
+        ],
+        [
+          "-",
+          "upgrades"
+        ],
+        [
+          "+",
+          "Upgrades"
+        ],
+        [
+          "=",
+          " and add-ons blocklist , Google's Safe Browsing Service "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " OHTTP "
+        ],
+        [
+          "-",
+          ", or turn off technical and interaction data "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To understand usage of Firefox"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Consent , where required under applicable law (e.g. when non-essential cookies are used), or where users engage with surveys or voluntarily submit other information."
+    },
+    {
+      "kind": "change",
+      "before": "You can update your data collection settings for Desktop and Mobile at any time (note that deselecting \"Allow Firefox to send technical and interaction data to Mozilla\" will not impact the Daily Usage Ping ). This Daily Usage Ping solely provides us with de-identified information that a user is using Firefox and is not tied to any other data about you and can be opted out in the settings.",
+      "after": "You can read more detailed information about the information we collect for Desktop , Android or iOS . You can update your data collection settings for Desktop and Mobile at any time (note that deselecting \"Allow Firefox to send technical and interaction data to Mozilla\" will not impact the Daily Usage Ping ). This Daily Usage Ping solely provides us with de-identified information that a user is using Firefox; it is not tied to any other data about you and you can opt out in settings.",
+      "words": [
+        [
+          "+",
+          "You can read more detailed information about the information we collect for Desktop , Android or iOS . "
+        ],
+        [
+          "=",
+          "You can update your data collection settings for Desktop and Mobile at any time (note that deselecting \"Allow Firefox to send technical and interaction data to Mozilla\" will not impact the Daily Usage Ping ). This Daily Usage Ping solely provides us with de-identified information that a user is using Firefox"
+        ],
+        [
+          "+",
+          ";"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "it"
+        ],
+        [
+          "=",
+          " is not tied to any other data about you and "
+        ],
+        [
+          "+",
+          "you "
+        ],
+        [
+          "=",
+          "can "
+        ],
+        [
+          "-",
+          "be opted"
+        ],
+        [
+          "+",
+          "opt"
+        ],
+        [
+          "=",
+          " out in "
+        ],
+        [
+          "-",
+          "the "
+        ],
+        [
+          "=",
+          "settings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To market our services"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Learn more about how we respond to lawful requests ."
+    },
+    {
+      "kind": "change",
+      "before": "Privacy policies for search providers",
+      "after": "Privacy notices for select search providers",
+      "words": [
+        [
+          "=",
+          "Privacy "
+        ],
+        [
+          "-",
+          "policies"
+        ],
+        [
+          "+",
+          "notices"
+        ],
+        [
+          "=",
+          " for"
+        ],
+        [
+          "+",
+          " select"
+        ],
+        [
+          "=",
+          " search providers"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Google"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Wikipedia"
+    },
+    {
+      "kind": "add",
+      "after": "Perplexity",
+      "ai_terms": []
+    }
+  ]
+}

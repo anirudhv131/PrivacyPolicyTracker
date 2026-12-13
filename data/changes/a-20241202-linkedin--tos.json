@@ -1,0 +1,3529 @@
+{
+  "id": "a-20241202-linkedin--tos",
+  "app_id": "linkedin",
+  "app_name": "LinkedIn",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.linkedin.com/legal/user-agreement",
+  "detected_at": "2024-12-02T04:16:17Z",
+  "previous_check": "2024-11-08",
+  "wayback_url": "https://web.archive.org/web/20241202041617/https://www.linkedin.com/legal/user-agreement",
+  "previous_wayback_url": "https://web.archive.org/web/20241108193408/https://www.linkedin.com/legal/user-agreement",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "14 paragraphs added, 53 paragraphs edited, 5 paragraphs removed. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "Generative AI Features: By using the Services, you may interact with features we offer that automate content generation for you. The content that is generated might be inaccurate, incomplete, delayed, misleading or not suitable for your purposes. Please review and edit such content before sharing with others. Like…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 14,
+    "removed": 5,
+    "edited": 53
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "1.1 Contract"
+    },
+    {
+      "kind": "change",
+      "before": "You agree that by clicking \"Join Now\", \"Join LinkedIn\", \"Sign Up\" or similar, registering, accessing or using our services (described below), you are agreeing to enter into a legally binding contract with LinkedIn (even if you are using our Services on behalf of a company). If you do not agree to this contract (\"Contract\" or \"User Agreement\"), do not click \"Join Now\" (or similar) and do not access or otherwise use any of our Services. If you wish to terminate this contract, at any time you can do so by closing your account and no longer accessing or using our Services.",
+      "after": "By creating a LinkedIn account or accessing or using our Services (described below), you are agreeing to enter into a legally binding contract with LinkedIn (even if you are using third party credentials or using our Services on behalf of a company). If you do not agree to this contract (\"Contract\" or \"User Agreement\"), do not create an account or access or otherwise use any of our Services. If you wish to terminate this Contract at any time, you can do so by closing your account and no longer accessing or using our Services.",
+      "words": [
+        [
+          "-",
+          "You"
+        ],
+        [
+          "+",
+          "By"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "agree"
+        ],
+        [
+          "+",
+          "creating"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "that by clicking \"Join Now\", \"Join"
+        ],
+        [
+          "+",
+          "a"
+        ],
+        [
+          "=",
+          " LinkedIn"
+        ],
+        [
+          "-",
+          "\","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "\"Sign Up\""
+        ],
+        [
+          "+",
+          "account"
+        ],
+        [
+          "=",
+          " or"
+        ],
+        [
+          "-",
+          " similar, registering,"
+        ],
+        [
+          "=",
+          " accessing or using our "
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " (described below), you are agreeing to enter into a legally binding contract with LinkedIn (even if you are"
+        ],
+        [
+          "+",
+          " using third party credentials or"
+        ],
+        [
+          "=",
+          " using our Services on behalf of a company). If you do not agree to this contract (\"Contract\" or \"User Agreement\"), do not "
+        ],
+        [
+          "-",
+          "click"
+        ],
+        [
+          "+",
+          "create"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "\"Join"
+        ],
+        [
+          "+",
+          "an"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Now\""
+        ],
+        [
+          "+",
+          "account"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "("
+        ],
+        [
+          "=",
+          "or"
+        ],
+        [
+          "-",
+          " similar) and do not"
+        ],
+        [
+          "=",
+          " access or otherwise use any of our Services. If you wish to terminate this "
+        ],
+        [
+          "-",
+          "contract,"
+        ],
+        [
+          "+",
+          "Contract"
+        ],
+        [
+          "=",
+          " at any time"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " you can do so by closing your account and no longer accessing or using our Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Services"
+    },
+    {
+      "kind": "change",
+      "before": "This Contract applies to LinkedIn.com, LinkedIn-branded apps, LinkedIn Learning and other LinkedIn-related sites, apps, communications and other services that state that they are offered under this Contract (\"Services\"), including the offsite collection of data for those Services, such as our ads and the \"Apply with LinkedIn\" and \"Share with LinkedIn\" plugins. Registered users of our Services are \"Members\" and unregistered users are \"Visitors\".",
+      "after": "This Contract applies to LinkedIn.com, LinkedIn-branded apps, and other LinkedIn-related sites, apps, communications, and other services that state that they are offered under this Contract (\"Services\"), including the offsite collection of data for those Services, such as via our ads and the \"Apply with LinkedIn\" and \"Share with LinkedIn\" plugins.",
+      "words": [
+        [
+          "=",
+          "This Contract applies to LinkedIn.com, LinkedIn-branded apps, "
+        ],
+        [
+          "-",
+          "LinkedIn Learning "
+        ],
+        [
+          "=",
+          "and other LinkedIn-related sites, apps, communications"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and other services that state that they are offered under this Contract (\"Services\"), including the offsite collection of data for those Services, such as "
+        ],
+        [
+          "+",
+          "via "
+        ],
+        [
+          "=",
+          "our ads and the \"Apply with LinkedIn\" and \"Share with LinkedIn\" plugins."
+        ],
+        [
+          "-",
+          " Registered users of our Services are \"Members\" and unregistered users are \"Visitors\"."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "LinkedIn"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you reside in the \"Designated Countries\", you are entering into this Contract with LinkedIn Ireland Unlimited Company (\"LinkedIn Ireland\") and LinkedIn Ireland will be the controller of your personal data provided to, or collected by or for, or processed in connection with our Services."
+    },
+    {
+      "kind": "change",
+      "before": "If you reside outside of the \"Designated Countries\", you are entering into this Contract with LinkedIn Corporation (\"LinkedIn Corp.\") and LinkedIn Corp. will be the controller of your personal data provided to, or collected by or for, or processed in connection with our Services.",
+      "after": "If you reside outside of the \"Designated Countries\", you are entering into this Contract with LinkedIn Corporation (\"LinkedIn Corp.\") and LinkedIn Corp. will be the controller of (or business responsible for) your personal data provided to, or collected by or for, or processed in connection with our Services.",
+      "words": [
+        [
+          "=",
+          "If you reside outside of the \"Designated Countries\", you are entering into this Contract with LinkedIn Corporation (\"LinkedIn Corp.\") and LinkedIn Corp. will be the controller of "
+        ],
+        [
+          "+",
+          "(or business responsible for) "
+        ],
+        [
+          "=",
+          "your personal data provided to, or collected by or for, or processed in connection with our Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "As a Visitor or Member of our Services, the collection, use and sharing of your personal data is subject to this Privacy Policy (which includes our Cookie Policy and other documents referenced in this Privacy Policy) and updates.",
+      "after": "As a Visitor or Member of our Services, the collection, use, and sharing of your personal data is subject to our Privacy Policy , our Cookie Policy and other documents referenced in our Privacy Policy , and updates. You acknowledge and have read our Privacy Policy .",
+      "words": [
+        [
+          "=",
+          "As a Visitor or Member of our Services, the collection, use"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and sharing of your personal data is subject to "
+        ],
+        [
+          "-",
+          "this"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " Privacy Policy "
+        ],
+        [
+          "-",
+          "(which includes"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " our Cookie Policy and other documents referenced in "
+        ],
+        [
+          "-",
+          "this"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " Privacy Policy"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "+",
+          " ,"
+        ],
+        [
+          "=",
+          " and updates."
+        ],
+        [
+          "+",
+          " You acknowledge and have read our Privacy Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "1.2 Members and Visitors"
+    },
+    {
+      "kind": "change",
+      "before": "When you register and join the LinkedIn Services, you become a Member. If you have chosen not to register for our Services, you may access certain features as a \"Visitor.\"",
+      "after": "When you register and join the LinkedIn Services, you become a \"Member\". If you have chosen not to register for our Services, you may access certain features as a \"Visitor.\"",
+      "words": [
+        [
+          "=",
+          "When you register and join the LinkedIn Services, you become a "
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          "Member"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          ". If you have chosen not to register for our Services, you may access certain features as a \"Visitor.\""
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "1.3 Change",
+      "after": "1.3 Changes",
+      "words": [
+        [
+          "=",
+          "1.3 "
+        ],
+        [
+          "-",
+          "Change"
+        ],
+        [
+          "+",
+          "Changes"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may modify this Contract, our Privacy Policy and our Cookies Policy from time to time. If we make material changes to it, we will provide you notice through our Services, or by other means, to provide you the opportunity to review the changes before they become effective. We agree that changes cannot be retroactive. If you object to any changes, you may close your account . Your continued use of our Services after we publish or send a notice about our changes to these terms means that you are consenting to the updated terms as of their effective date.",
+      "after": "We may modify this Contract, our Privacy Policy and our Cookie Policy from time to time. If required by applicable law or we make material changes to this Contract, we will provide you notice through our Services, or by other means, to provide you the opportunity to review the changes before they become effective. We agree that changes cannot be retroactive. If you object to any of these changes, you may close your account . Your continued use of our Services after we publish or send a notice about our changes to these terms means that you are consenting to the updated terms as of their effective date.",
+      "words": [
+        [
+          "=",
+          "We may modify this Contract, our Privacy Policy and our "
+        ],
+        [
+          "-",
+          "Cookies"
+        ],
+        [
+          "+",
+          "Cookie"
+        ],
+        [
+          "=",
+          " Policy from time to time. If "
+        ],
+        [
+          "+",
+          "required by applicable law or "
+        ],
+        [
+          "=",
+          "we make material changes to "
+        ],
+        [
+          "-",
+          "it"
+        ],
+        [
+          "+",
+          "this Contract"
+        ],
+        [
+          "=",
+          ", we will provide you notice through our Services, or by other means, to provide you the opportunity to review the changes before they become effective. We agree that changes cannot be retroactive. If you object to any"
+        ],
+        [
+          "+",
+          " of these"
+        ],
+        [
+          "=",
+          " changes, you may close your account . Your continued use of our Services after we publish or send a notice about our changes to these terms means that you are consenting to the updated terms as of their effective date."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2. Obligations"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To use the Services, you agree that: (1) you must be the \"Minimum Age\" (described below) or older; (2) you will only have one LinkedIn account, which must be in your real name; and (3) you are not already restricted by LinkedIn from using the Services. Creating an account with false information is a violation of our terms, including accounts registered on behalf of others or persons under the age of 16."
+    },
+    {
+      "kind": "change",
+      "before": "\"Minimum Age\" means 16 years old. However, if law requires that you must be older in order for LinkedIn to lawfully provide the Services to you without parental consent (including using of your personal data) then the Minimum Age is such older age.",
+      "after": "\"Minimum Age\" means 16 years old. However, if law requires that you must be older in order for LinkedIn to lawfully provide the Services to you without parental consent (including using your personal data) then the Minimum Age is such older age. Learn More",
+      "words": [
+        [
+          "=",
+          "\"Minimum Age\" means 16 years old. However, if law requires that you must be older in order for LinkedIn to lawfully provide the Services to you without parental consent (including using "
+        ],
+        [
+          "-",
+          "of "
+        ],
+        [
+          "=",
+          "your personal data) then the Minimum Age is such older age."
+        ],
+        [
+          "+",
+          " Learn More"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2.2 Your Account"
+    },
+    {
+      "kind": "change",
+      "before": "Members are account holders. You agree to: (1) use a strong password and keep it confidential; (2) not transfer any part of your account (e.g., connections) and (3) follow the law and our list of Dos and Don'ts and Professional Community Policies . You are responsible for anything that happens through your account unless you close it or report misuse.",
+      "after": "Members are account holders. You agree to: (1) protect against wrongful access to your account (e.g., use a strong password and keep it confidential); (2) not share or transfer your account or any part of it (e.g., sell or transfer the personal data of others by transferring your connections); and (3) follow the law, our list of Dos and Don'ts (below), and our Professional Community Policies . Learn More You are responsible for anything that happens through your account unless you close it or report misuse.",
+      "words": [
+        [
+          "=",
+          "Members are account holders. You agree to: (1) "
+        ],
+        [
+          "+",
+          "protect against wrongful access to your account (e.g., "
+        ],
+        [
+          "=",
+          "use a strong password and keep it confidential"
+        ],
+        [
+          "+",
+          ")"
+        ],
+        [
+          "=",
+          "; (2) not "
+        ],
+        [
+          "+",
+          "share or "
+        ],
+        [
+          "=",
+          "transfer"
+        ],
+        [
+          "+",
+          " your account or"
+        ],
+        [
+          "=",
+          " any part of "
+        ],
+        [
+          "-",
+          "your account"
+        ],
+        [
+          "+",
+          "it"
+        ],
+        [
+          "=",
+          " (e.g., "
+        ],
+        [
+          "+",
+          "sell or transfer the personal data of others by transferring your "
+        ],
+        [
+          "=",
+          "connections)"
+        ],
+        [
+          "+",
+          ";"
+        ],
+        [
+          "=",
+          " and (3) follow the law"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " our list of Dos and Don'ts "
+        ],
+        [
+          "+",
+          "(below), "
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "+",
+          " our"
+        ],
+        [
+          "=",
+          " Professional Community Policies ."
+        ],
+        [
+          "+",
+          " Learn More"
+        ],
+        [
+          "=",
+          " You are responsible for anything that happens through your account unless you close it or report misuse."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "As between you and others (including your employer), your account belongs to you. However, if the Services were purchased by another party for you to use (e.g. Recruiter seat bought by your employer), the party paying for such Service has the right to control access to and get reports on your use of such paid Service; however, they do not have rights to your personal account",
+      "after": "As between you and others (including your employer), your account belongs to you. However, if the Services were purchased by another party for you to use (e.g., Recruiter seat or LinkedIn Learning subscription bought by your employer), the party paying for such Service has the right to control access to and get reports on your use of such paid Service; however, they do not have rights to your personal account.",
+      "words": [
+        [
+          "=",
+          "As between you and others (including your employer), your account belongs to you. However, if the Services were purchased by another party for you to use (e.g."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " Recruiter seat"
+        ],
+        [
+          "+",
+          " or LinkedIn Learning subscription"
+        ],
+        [
+          "=",
+          " bought by your employer), the party paying for such Service has the right to control access to and get reports on your use of such paid Service; however, they do not have rights to your personal account"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2.3 Payment"
+    },
+    {
+      "kind": "change",
+      "before": "If you buy any of our paid Services (\"Premium Services\"), you agree to pay us the applicable fees and taxes and to additional terms specific to the paid Services. Failure to pay these fees will result in the termination of your paid Services. Also, you agree that:",
+      "after": "If you buy any of our paid Services, you agree to pay us the applicable fees and taxes and you agree to the additional terms specific to the paid Services. Failure to pay these fees will result in the termination of your paid Services. Also, you agree that:",
+      "words": [
+        [
+          "=",
+          "If you buy any of our paid Services"
+        ],
+        [
+          "-",
+          " (\"Premium Services\")"
+        ],
+        [
+          "=",
+          ", you agree to pay us the applicable fees and taxes and "
+        ],
+        [
+          "+",
+          "you agree "
+        ],
+        [
+          "=",
+          "to"
+        ],
+        [
+          "+",
+          " the"
+        ],
+        [
+          "=",
+          " additional terms specific to the paid Services. Failure to pay these fees will result in the termination of your paid Services. Also, you agree that:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your purchase may be subject to foreign exchange fees or differences in prices based on location (e.g. exchange rates).",
+      "after": "Your purchase may be subject to foreign exchange fees or differences in prices based on location (e.g., exchange rates).",
+      "words": [
+        [
+          "=",
+          "Your purchase may be subject to foreign exchange fees or differences in prices based on location (e.g."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " exchange rates)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may store and continue billing your payment method (e.g. credit card) even after it has expired, to avoid interruptions in your Services and to use to pay other Services you may buy.",
+      "after": "We may store and continue billing your payment method (e.g., credit card), even after it has expired, to avoid interruptions in your paid Services and to use it to pay for other Services you may buy. You may update or change your payment method. Learn more",
+      "words": [
+        [
+          "=",
+          "We may store and continue billing your payment method (e.g."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " credit card)"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " even after it has expired, to avoid interruptions in your "
+        ],
+        [
+          "+",
+          "paid "
+        ],
+        [
+          "=",
+          "Services and to use "
+        ],
+        [
+          "+",
+          "it "
+        ],
+        [
+          "=",
+          "to pay"
+        ],
+        [
+          "+",
+          " for"
+        ],
+        [
+          "=",
+          " other Services you may buy."
+        ],
+        [
+          "+",
+          " You may update or change your payment method. Learn more"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you purchase a subscription, your payment method automatically will be charged at the start of each subscription period for the fees and taxes applicable to that period. To avoid future charges, cancel before the renewal date. Learn how to cancel or suspend your Premium Services.",
+      "after": "If you purchase a subscription, your payment method automatically will be charged at the start of each subscription period for the fees and taxes applicable to that period. To avoid future charges, cancel before the renewal date. Learn how to cancel or suspend your paid subscription Services.",
+      "words": [
+        [
+          "=",
+          "If you purchase a subscription, your payment method automatically will be charged at the start of each subscription period for the fees and taxes applicable to that period. To avoid future charges, cancel before the renewal date. Learn how to cancel or suspend your "
+        ],
+        [
+          "-",
+          "Premium"
+        ],
+        [
+          "+",
+          "paid subscription"
+        ],
+        [
+          "=",
+          " Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We may modify our prices effective prospectively upon reasonable notice to the extent allowed under the law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "All of your purchases of Services are subject to LinkedIn's refund policy .",
+      "after": "All of your paid Services are subject to LinkedIn's refund policy .",
+      "words": [
+        [
+          "=",
+          "All of your "
+        ],
+        [
+          "-",
+          "purchases of"
+        ],
+        [
+          "+",
+          "paid"
+        ],
+        [
+          "=",
+          " Services are subject to LinkedIn's refund policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may calculate taxes payable by you based on the billing information that you provide us at the time of purchase.",
+      "after": "We may calculate taxes payable by you based on the billing information that you provide us.",
+      "words": [
+        [
+          "=",
+          "We may calculate taxes payable by you based on the billing information that you provide us"
+        ],
+        [
+          "-",
+          " at the time of purchase"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can get a copy of your invoice through your LinkedIn account settings under \" Purchase History \"."
+    },
+    {
+      "kind": "same",
+      "text": "2.4 Notices and Messages"
+    },
+    {
+      "kind": "change",
+      "before": "You agree that we will provide notices and messages to you in the following ways: (1) within the Service, or (2) sent to the contact information you provided us (e.g., email, mobile number, physical address). You agree to keep your contact information up to date.",
+      "after": "You agree that we will provide notices and messages to you in the following ways: (1) within the Services or (2) sent to the contact information you provided us (e.g., email, mobile number, physical address). You agree to keep your contact information up to date.",
+      "words": [
+        [
+          "=",
+          "You agree that we will provide notices and messages to you in the following ways: (1) within the "
+        ],
+        [
+          "-",
+          "Service,"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " or (2) sent to the contact information you provided us (e.g., email, mobile number, physical address). You agree to keep your contact information up to date."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please review your settings to control and limit messages you receive from us."
+    },
+    {
+      "kind": "same",
+      "text": "2.5 Sharing"
+    },
+    {
+      "kind": "change",
+      "before": "Our Services allow messaging and sharing of information in many ways, such as your profile, articles, group posts, links to news articles, job postings, messages and InMails. Information and content that you share or post may be seen by other Members, Visitors or others (including off of the Services). Where we have made settings available, we will honor the choices you make about who can see content or information (e.g., message content to your addressees, sharing content only to LinkedIn connections, restricting your profile visibility from search engines, or opting not to notify others of your LinkedIn profile update). For job searching activities, we default to not notifying your connections network or the public. So, if you apply for a job through our Service or opt to signal that you are interested in a job, our default is to share it only with the job poster.",
+      "after": "Our Services allow sharing of information (including content) in many ways, such as through your profile, posts, articles, group posts, links to news articles, job postings, messages, and InMails. Depending on the feature and choices you make, information that you share may be seen by other Members, Visitors, or others (on or off of the Services). Where we have made settings available, we will honor the choices you make about who can see content or other information (e.g., message content to your addressees, sharing content only to LinkedIn connections, restricting your profile visibility from search tools, or opting not to notify others of your LinkedIn profile update). For job searching activities, we default to not notifying your connections or the public. So, if you apply for a job through our Services or opt to signal that you are interested in a job, our default is to share it only with the job poster.",
+      "words": [
+        [
+          "=",
+          "Our Services allow "
+        ],
+        [
+          "-",
+          "messaging and "
+        ],
+        [
+          "=",
+          "sharing of information"
+        ],
+        [
+          "+",
+          " (including content)"
+        ],
+        [
+          "=",
+          " in many ways, such as "
+        ],
+        [
+          "+",
+          "through "
+        ],
+        [
+          "=",
+          "your profile"
+        ],
+        [
+          "+",
+          ", posts"
+        ],
+        [
+          "=",
+          ", articles, group posts, links to news articles, job postings, messages"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and InMails. "
+        ],
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "Depending on the feature"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "content"
+        ],
+        [
+          "+",
+          "choices you make, information"
+        ],
+        [
+          "=",
+          " that you share"
+        ],
+        [
+          "-",
+          " or post"
+        ],
+        [
+          "=",
+          " may be seen by other Members, Visitors"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or others ("
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "on or"
+        ],
+        [
+          "=",
+          " off of the Services). Where we have made settings available, we will honor the choices you make about who can see content or "
+        ],
+        [
+          "+",
+          "other "
+        ],
+        [
+          "=",
+          "information (e.g., message content to your addressees, sharing content only to LinkedIn connections, restricting your profile visibility from search "
+        ],
+        [
+          "-",
+          "engines"
+        ],
+        [
+          "+",
+          "tools"
+        ],
+        [
+          "=",
+          ", or opting not to notify others of your LinkedIn profile update). For job searching activities, we default to not notifying your connections "
+        ],
+        [
+          "-",
+          "network "
+        ],
+        [
+          "=",
+          "or the public. So, if you apply for a job through our "
+        ],
+        [
+          "-",
+          "Service"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " or opt to signal that you are interested in a job, our default is to share it only with the job poster."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We are not obligated to publish any information or content on our Service and can remove it with or without notice.",
+      "after": "To the extent that laws allow this, we are not obligated to publish any content or other information on our Services and can remove it with or without notice.",
+      "words": [
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "To the extent that laws allow this, we"
+        ],
+        [
+          "=",
+          " are not obligated to publish any "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "content"
+        ],
+        [
+          "+",
+          "other information"
+        ],
+        [
+          "=",
+          " on our "
+        ],
+        [
+          "-",
+          "Service"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " and can remove it with or without notice."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Minimum Age",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Members who were below this new Minimum Age when they started using the Services under a previous User Agreement which had allowed certain persons under 16 to use the Services, may continue to use the Services. As of June 2017 persons under the age of 16 are not eligible to use our Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. Rights and Limits"
+    },
+    {
+      "kind": "same",
+      "text": "3.1. Your License to LinkedIn"
+    },
+    {
+      "kind": "change",
+      "before": "As between you and LinkedIn, you own the content and information that you submit or post to the Services, and you are only granting LinkedIn and our affiliates the following non-exclusive license:",
+      "after": "As between you and LinkedIn, you own your original content that you submit or post to the Services.",
+      "words": [
+        [
+          "=",
+          "As between you and LinkedIn, you own "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "your original"
+        ],
+        [
+          "=",
+          " content"
+        ],
+        [
+          "-",
+          " and information"
+        ],
+        [
+          "=",
+          " that you submit or post to the Services"
+        ],
+        [
+          "-",
+          ", and you are only granting LinkedIn and our affiliates the following non-exclusive license:"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You grant LinkedIn and our affiliates the following non-exclusive license to the content and other information you provide (e.g., share, post, upload, and/or otherwise submit) to our Services:",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "A worldwide, transferable and sublicensable right to use, copy, modify, distribute, publish and process, information and content that you provide through our Services and the services of others, without any further consent, notice and/or compensation to you or others. These rights are limited in the following ways:",
+      "after": "A worldwide, transferable and sublicensable right to use, copy, modify, distribute, publicly perform and display, host, and process your content and other information without any further consent, notice and/or compensation to you or others. These rights are limited in the following ways:",
+      "words": [
+        [
+          "=",
+          "A worldwide, transferable and sublicensable right to use, copy, modify, distribute, "
+        ],
+        [
+          "-",
+          "publish"
+        ],
+        [
+          "+",
+          "publicly perform and display, host,"
+        ],
+        [
+          "=",
+          " and process"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "your content"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "content"
+        ],
+        [
+          "+",
+          "other"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "that you provide through our Services and the services of others,"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " without any further consent, notice and/or compensation to you or others. These rights are limited in the following ways:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can end this license for specific content by deleting such content from the Services, or generally by closing your account, except (a) to the extent you shared it with others as part of the Service and they copied, re-shared it or stored it and (b) for the reasonable time it takes to remove from backup and other systems.",
+      "after": "You can end this license for specific content by deleting such content from the Services, or generally by closing your account, except (a) to the extent you (1) shared it with others as part of the Services and they copied, re-shared it or stored it, (2) we had already sublicensed others prior to your content removal or closing of your account, or (3) we are required by law to retain or share it with others, and (b) for the reasonable time it takes to remove from backup and other systems.",
+      "words": [
+        [
+          "=",
+          "You can end this license for specific content by deleting such content from the Services, or generally by closing your account, except (a) to the extent you "
+        ],
+        [
+          "+",
+          "(1) "
+        ],
+        [
+          "=",
+          "shared it with others as part of the "
+        ],
+        [
+          "-",
+          "Service"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " and they copied, re-shared it or stored it"
+        ],
+        [
+          "+",
+          ", (2) we had already sublicensed others prior to your content removal or closing of your account, or (3) we are required by law to retain or share it with others,"
+        ],
+        [
+          "=",
+          " and (b) for the reasonable time it takes to remove from backup and other systems."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We will not include your content in advertisements for the products and services of third parties to others without your separate consent (including sponsored content). However, we have the right, without payment to you or others, to serve ads near your content and information, and your social actions may be visible and included with ads, as noted in the Privacy Policy. If you use a Service feature, we may mention that with your name or photo to promote that feature within our Services, subject to your settings.",
+      "after": "We will not include your content in advertisements for the products and services of third parties to others without your separate consent (including sponsored content). However, without compensation to you or others, ads may be served near your content and other information, and your social actions may be visible and included with ads, as noted in the Privacy Policy. If you use a Service feature, we may mention that with your name or photo to promote that feature within our Services, subject to your settings.",
+      "words": [
+        [
+          "=",
+          "We will not include your content in advertisements for the products and services of third parties to others without your separate consent (including sponsored content). However, "
+        ],
+        [
+          "-",
+          "we have the right, "
+        ],
+        [
+          "=",
+          "without "
+        ],
+        [
+          "-",
+          "payment"
+        ],
+        [
+          "+",
+          "compensation"
+        ],
+        [
+          "=",
+          " to you or others, "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "ads"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "serve"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "ads"
+        ],
+        [
+          "+",
+          "be served"
+        ],
+        [
+          "=",
+          " near your content and"
+        ],
+        [
+          "+",
+          " other"
+        ],
+        [
+          "=",
+          " information, and your social actions may be visible and included with ads, as noted in the Privacy Policy. If you use a Service feature, we may mention that with your name or photo to promote that feature within our Services, subject to your settings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We will get your consent if we want to give others the right to publish your content beyond the Services. However, if you choose to share your post as \"public, everyone or similar\", we will enable a feature that allows other Members to embed that public post onto third-party services, and we enable search engines to make that public content findable though their services. Learn More",
+      "after": "We will honor the audience choices for shared content (e.g., \"Connections only\"). For example, if you choose to share your post to \"Anyone on or off LinkedIn\" (or similar): (a) we may make it available off LinkedIn; (b) we may enable others to publicly share onto third-party services (e.g., a Member embedding your post on a third party service); and/or (c) we may enable search tools to make that public content findable though their services. Learn More",
+      "words": [
+        [
+          "=",
+          "We will "
+        ],
+        [
+          "-",
+          "get your consent if we want to give others"
+        ],
+        [
+          "+",
+          "honor"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "right"
+        ],
+        [
+          "+",
+          "audience"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "choices"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "publish"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "shared"
+        ],
+        [
+          "=",
+          " content "
+        ],
+        [
+          "-",
+          "beyond"
+        ],
+        [
+          "+",
+          "(e.g.,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "\"Connections"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "only\")"
+        ],
+        [
+          "=",
+          ". "
+        ],
+        [
+          "-",
+          "However"
+        ],
+        [
+          "+",
+          "For example"
+        ],
+        [
+          "=",
+          ", if you choose to share your post "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " \""
+        ],
+        [
+          "-",
+          "public,"
+        ],
+        [
+          "+",
+          "Anyone"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "everyone"
+        ],
+        [
+          "+",
+          "on"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "+",
+          "off LinkedIn\" (or "
+        ],
+        [
+          "=",
+          "similar"
+        ],
+        [
+          "-",
+          "\","
+        ],
+        [
+          "+",
+          "): (a)"
+        ],
+        [
+          "=",
+          " we "
+        ],
+        [
+          "-",
+          "will"
+        ],
+        [
+          "+",
+          "may make it available off LinkedIn; (b) we may"
+        ],
+        [
+          "=",
+          " enable "
+        ],
+        [
+          "-",
+          "a feature that allows other Members"
+        ],
+        [
+          "+",
+          "others"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "embed"
+        ],
+        [
+          "+",
+          "publicly"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "that public post"
+        ],
+        [
+          "+",
+          "share"
+        ],
+        [
+          "=",
+          " onto third-party services"
+        ],
+        [
+          "+",
+          " (e.g."
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "+",
+          "a Member embedding your post on a third party service); "
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "+",
+          "/or (c)"
+        ],
+        [
+          "=",
+          " we"
+        ],
+        [
+          "+",
+          " may"
+        ],
+        [
+          "=",
+          " enable search "
+        ],
+        [
+          "-",
+          "engines"
+        ],
+        [
+          "+",
+          "tools"
+        ],
+        [
+          "=",
+          " to make that public content findable though their services. Learn More"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "While we may edit and make format changes to your content (such as translating or transcribing it, modifying the size, layout or file type or removing metadata), we will not modify the meaning of your expression.",
+      "after": "While we may edit and make format changes to your content (such as translating or transcribing it, modifying the size, layout or file type, and removing or adding labels or metadata), we will take steps to avoid materially modifying the meaning of your expression in content you share with others.",
+      "words": [
+        [
+          "=",
+          "While we may edit and make format changes to your content (such as translating or transcribing it, modifying the size, layout or file type"
+        ],
+        [
+          "+",
+          ", and removing"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "removing"
+        ],
+        [
+          "+",
+          "adding labels or"
+        ],
+        [
+          "=",
+          " metadata), we will "
+        ],
+        [
+          "-",
+          "not"
+        ],
+        [
+          "+",
+          "take"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "modify"
+        ],
+        [
+          "+",
+          "steps to avoid materially modifying"
+        ],
+        [
+          "=",
+          " the meaning of your expression"
+        ],
+        [
+          "+",
+          " in content you share with others"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Because you own your content and information and we only have non-exclusive rights to it, you may choose to make it available to others, including under the terms of a Creative Commons license .",
+      "after": "Because you own your original content and we only have non-exclusive rights to it, you may choose to make it available to others, including under the terms of a Creative Commons license .",
+      "words": [
+        [
+          "=",
+          "Because you own your "
+        ],
+        [
+          "+",
+          "original "
+        ],
+        [
+          "=",
+          "content"
+        ],
+        [
+          "-",
+          " and information"
+        ],
+        [
+          "=",
+          " and we only have non-exclusive rights to it, you may choose to make it available to others, including under the terms of a Creative Commons license ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You and LinkedIn agree that we may access, store, process and use any information and personal data that you provide in accordance with, the terms of the Privacy Policy and your choices (including settings).",
+      "after": "You and LinkedIn agree that we may access, store, process, and use any information (including content and/or personal data) that you provide in accordance with the terms of the Privacy Policy and your choices (including settings).",
+      "words": [
+        [
+          "=",
+          "You and LinkedIn agree that we may access, store, process"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and use any information "
+        ],
+        [
+          "+",
+          "(including content "
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "+",
+          "/or"
+        ],
+        [
+          "=",
+          " personal data"
+        ],
+        [
+          "+",
+          ")"
+        ],
+        [
+          "=",
+          " that you provide in accordance with"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " the terms of the Privacy Policy and your choices (including settings)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "By submitting suggestions or other feedback regarding our Services to LinkedIn, you agree that LinkedIn can use and share (but does not have to) such feedback for any purpose without compensation to you."
+    },
+    {
+      "kind": "change",
+      "before": "You agree to only provide content or information that does not violate the law nor anyone's rights (including intellectual property rights). You also agree that your profile information will be truthful. LinkedIn may be required by law to remove certain information or content in certain countries.",
+      "after": "You agree to only provide content and other information that does not violate the law or anyone's rights (including intellectual property rights). You have choices about how much information to provide on your profile but also agree that the profile information you provide will be truthful. LinkedIn may be required by law to remove certain content and other information in certain countries.",
+      "words": [
+        [
+          "=",
+          "You agree to only provide content "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "and other"
+        ],
+        [
+          "=",
+          " information that does not violate the law "
+        ],
+        [
+          "-",
+          "nor"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " anyone's rights (including intellectual property rights). You "
+        ],
+        [
+          "+",
+          "have choices about how much information to provide on your profile but "
+        ],
+        [
+          "=",
+          "also agree that "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " profile information"
+        ],
+        [
+          "+",
+          " you provide"
+        ],
+        [
+          "=",
+          " will be truthful. LinkedIn may be required by law to remove certain "
+        ],
+        [
+          "+",
+          "content and other "
+        ],
+        [
+          "=",
+          "information"
+        ],
+        [
+          "-",
+          " or content"
+        ],
+        [
+          "=",
+          " in certain countries."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.2 Service Availability"
+    },
+    {
+      "kind": "change",
+      "before": "We may change, suspend or discontinue any of our Services. We may also modify our prices effective prospectively upon reasonable notice to the extent allowed under the law.",
+      "after": "We may change, suspend or discontinue any of our Services. We may also limit the availability of features, content and other information so that they are not available to all Visitors or Members (e.g., by country or by subscription access).",
+      "words": [
+        [
+          "=",
+          "We may change, suspend or discontinue any of our Services. We may also "
+        ],
+        [
+          "-",
+          "modify"
+        ],
+        [
+          "+",
+          "limit"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "prices"
+        ],
+        [
+          "+",
+          "availability"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "effective"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "prospectively"
+        ],
+        [
+          "+",
+          "features,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "upon"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "reasonable"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "notice"
+        ],
+        [
+          "+",
+          "other information so that they are not available"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "all"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "extent"
+        ],
+        [
+          "+",
+          "Visitors"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "allowed"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "under"
+        ],
+        [
+          "+",
+          "Members"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "(e.g.,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "law"
+        ],
+        [
+          "+",
+          "by country or by subscription access)"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We don't promise to store or keep showing any information and content that you've posted. LinkedIn is not a storage service. You agree that we have no obligation to store, maintain or provide you a copy of any content or information that you or others provide, except to the extent required by applicable law and as noted in our Privacy Policy.",
+      "after": "We don't promise to store or show (or keep showing) any information (including content) that you've shared. LinkedIn is not a storage service. You agree that we have no obligation to store, maintain or provide you a copy of any content or other information that you or others provide, except to the extent required by applicable law and as noted in our Privacy Policy.",
+      "words": [
+        [
+          "=",
+          "We don't promise to store or "
+        ],
+        [
+          "+",
+          "show (or "
+        ],
+        [
+          "=",
+          "keep showing"
+        ],
+        [
+          "+",
+          ")"
+        ],
+        [
+          "=",
+          " any information "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "(including"
+        ],
+        [
+          "=",
+          " content"
+        ],
+        [
+          "+",
+          ")"
+        ],
+        [
+          "=",
+          " that you've "
+        ],
+        [
+          "-",
+          "posted"
+        ],
+        [
+          "+",
+          "shared"
+        ],
+        [
+          "=",
+          ". LinkedIn is not a storage service. You agree that we have no obligation to store, maintain or provide you a copy of any content or "
+        ],
+        [
+          "+",
+          "other "
+        ],
+        [
+          "=",
+          "information that you or others provide, except to the extent required by applicable law and as noted in our Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.3 Other Content, Sites and Apps"
+    },
+    {
+      "kind": "change",
+      "before": "By using the Services, you may encounter content or information that might be inaccurate, incomplete, delayed, misleading, illegal, offensive or otherwise harmful. LinkedIn generally does not review content provided by our Members or others. You agree that we are not responsible for others' (including other Members') content or information. We cannot always prevent this misuse of our Services, and you agree that we are not responsible for any such misuse. You also acknowledge the risk that you or your organization may be mistakenly associated with content about others when we let connections and followers know you or your organization were mentioned in the news. Members have choices about this feature .",
+      "after": "Others' Content: By using the Services, you may encounter content or other information that might be inaccurate, incomplete, delayed, misleading, illegal, offensive, or otherwise harmful. You agree that we are not responsible for content or other information made available through or within the Services by others, including Members. While we apply automated tools to review much of the content and other information presented in the Services, we cannot always prevent misuse of our Services, and you agree that we are not responsible for any such misuse. You also acknowledge the risk that others may share inaccurate or misleading information about you or your organization, and that you or your organization may be mistakenly associated with content about others, for example, when we let connections and followers know you or your organization were mentioned in the news. Members have choices about this feature .",
+      "words": [
+        [
+          "+",
+          "Others' Content: "
+        ],
+        [
+          "=",
+          "By using the Services, you may encounter content or"
+        ],
+        [
+          "+",
+          " other"
+        ],
+        [
+          "=",
+          " information that might be inaccurate, incomplete, delayed, misleading, illegal, offensive"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or otherwise harmful"
+        ],
+        [
+          "-",
+          ". LinkedIn generally does not review content provided by our Members or others"
+        ],
+        [
+          "=",
+          ". You agree that we are not responsible for "
+        ],
+        [
+          "-",
+          "others' (including other Members') "
+        ],
+        [
+          "=",
+          "content or "
+        ],
+        [
+          "+",
+          "other "
+        ],
+        [
+          "=",
+          "information"
+        ],
+        [
+          "+",
+          " made available through or within the Services by others, including Members"
+        ],
+        [
+          "=",
+          ". "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "While we apply automated tools to review much of the content and other information presented in the Services, we"
+        ],
+        [
+          "=",
+          " cannot always prevent"
+        ],
+        [
+          "-",
+          " this"
+        ],
+        [
+          "=",
+          " misuse of our Services, and you agree that we are not responsible for any such misuse. You also acknowledge the risk that "
+        ],
+        [
+          "+",
+          "others may share inaccurate or misleading information about you or your organization, and that "
+        ],
+        [
+          "=",
+          "you or your organization may be mistakenly associated with content about others"
+        ],
+        [
+          "+",
+          ", for example,"
+        ],
+        [
+          "=",
+          " when we let connections and followers know you or your organization were mentioned in the news. Members have choices about this feature ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Others' Products and Services: LinkedIn may help connect you to other Members (e.g., Members using Services Marketplace or our enterprise recruiting, jobs, sales, or marketing products) who offer you opportunities (on behalf of themselves, their organizations, or others) such as offers to become a candidate for employment or other work or offers to purchase products or services. You acknowledge that LinkedIn does not perform these offered services, employ those who perform these services, or provide these offered products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "LinkedIn may help connect Members offering their services (career coaching, accounting, etc.) with Members seeking services. LinkedIn does not perform nor employs individuals to perform these services. You must be at least 18 years of age to offer, perform or procure these services. You acknowledge that LinkedIn does not supervise, direct, control or monitor Members in the performance of these services and agree that (1) LinkedIn is not responsible for the offering, performance or procurement of these services, (2) LinkedIn does not endorse any particular Member's offered services, and (3) nothing shall create an employment, agency, or joint venture relationship between LinkedIn and any Member offering services. If you are a Member offering services, you represent and warrant that you have all the required licenses and will provide services consistent with our Professional Community Policies .",
+      "after": "You further acknowledge that LinkedIn does not supervise, direct, control, or monitor Members in the making of these offers, or in their providing you with work, delivering products or performing services, and you agree that (1) LinkedIn is not responsible for these offers, or performance or procurement of them, (2) LinkedIn does not endorse any particular Member's offers, and (3) LinkedIn is not an agent or employment agency on behalf of any Member offering employment or other work, products or services. With respect to employment or other work, LinkedIn does not make employment or hiring decisions on behalf of Members offering opportunities and does not have such authority from Members or organizations using our products.",
+      "words": [
+        [
+          "-",
+          "LinkedIn may help connect Members offering their services (career coaching, accounting, etc.) with Members seeking services. LinkedIn does not perform nor employs individuals to perform these services. "
+        ],
+        [
+          "=",
+          "You "
+        ],
+        [
+          "-",
+          "must be at least 18 years of age to offer, perform or procure these services. You"
+        ],
+        [
+          "+",
+          "further"
+        ],
+        [
+          "=",
+          " acknowledge that LinkedIn does not supervise, direct, control"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or monitor Members in the "
+        ],
+        [
+          "-",
+          "performance"
+        ],
+        [
+          "+",
+          "making"
+        ],
+        [
+          "=",
+          " of these "
+        ],
+        [
+          "+",
+          "offers, or in their providing you with work, delivering products or performing "
+        ],
+        [
+          "=",
+          "services"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and"
+        ],
+        [
+          "+",
+          " you"
+        ],
+        [
+          "=",
+          " agree that (1) LinkedIn is not responsible for "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "these"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "offering"
+        ],
+        [
+          "+",
+          "offers"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          " or"
+        ],
+        [
+          "=",
+          " performance or procurement of "
+        ],
+        [
+          "-",
+          "these services"
+        ],
+        [
+          "+",
+          "them"
+        ],
+        [
+          "=",
+          ", (2) LinkedIn does not endorse any particular Member's "
+        ],
+        [
+          "-",
+          "offered services"
+        ],
+        [
+          "+",
+          "offers"
+        ],
+        [
+          "=",
+          ", and (3) "
+        ],
+        [
+          "-",
+          "nothing"
+        ],
+        [
+          "+",
+          "LinkedIn"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "shall"
+        ],
+        [
+          "+",
+          "is"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "create"
+        ],
+        [
+          "+",
+          "not"
+        ],
+        [
+          "=",
+          " an "
+        ],
+        [
+          "-",
+          "employment, agency,"
+        ],
+        [
+          "+",
+          "agent"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "joint"
+        ],
+        [
+          "+",
+          "employment"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "venture"
+        ],
+        [
+          "+",
+          "agency"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "relationship"
+        ],
+        [
+          "+",
+          "on"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "between"
+        ],
+        [
+          "+",
+          "behalf"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "LinkedIn and"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " any Member offering "
+        ],
+        [
+          "+",
+          "employment or other work, products or "
+        ],
+        [
+          "=",
+          "services. "
+        ],
+        [
+          "-",
+          "If"
+        ],
+        [
+          "+",
+          "With"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "respect"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "are"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "employment"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Member"
+        ],
+        [
+          "+",
+          "or other work, LinkedIn does not make employment or hiring decisions on behalf of Members"
+        ],
+        [
+          "=",
+          " offering "
+        ],
+        [
+          "-",
+          "services, you represent"
+        ],
+        [
+          "+",
+          "opportunities"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "warrant"
+        ],
+        [
+          "+",
+          "does"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "that you"
+        ],
+        [
+          "+",
+          "not"
+        ],
+        [
+          "=",
+          " have "
+        ],
+        [
+          "-",
+          "all"
+        ],
+        [
+          "+",
+          "such"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "authority"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "required"
+        ],
+        [
+          "+",
+          "from"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "licenses"
+        ],
+        [
+          "+",
+          "Members"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "will"
+        ],
+        [
+          "+",
+          "organizations"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "provide services consistent with"
+        ],
+        [
+          "+",
+          "using"
+        ],
+        [
+          "=",
+          " our "
+        ],
+        [
+          "-",
+          "Professional Community Policies "
+        ],
+        [
+          "+",
+          "products"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For Services Marketplace , (a) you must be at least 18 years of age to procure, offer, or perform services, and (b) you represent and warrant that you have all the required licenses and will provide services consistent with the relevant industry standards and our Professional Community Policies .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Similarly, LinkedIn may help you register for and/or attend events organized by Members and connect with other Members who are attendees at such events. You agree that (1) LinkedIn is not responsible for the conduct of any of the Members or other attendees at such events, (2) LinkedIn does not endorse any particular event listed on our Services, (3) LinkedIn does not review and/or vet any of these events, and (4) that you will adhere to these terms and conditions that apply to such events.",
+      "after": "Others' Events: Similarly, LinkedIn may help you register for and/or attend events organized by Members and connect with other Members who are attendees at such events. You agree that (1) LinkedIn is not responsible for the conduct of any of the Members or other attendees at such events, (2) LinkedIn does not endorse any particular event listed on our Services, (3) LinkedIn does not review and/or vet any of these events or speakers, and (4) you will adhere to the terms and conditions that apply to such events.",
+      "words": [
+        [
+          "+",
+          "Others' Events: "
+        ],
+        [
+          "=",
+          "Similarly, LinkedIn may help you register for and/or attend events organized by Members and connect with other Members who are attendees at such events. You agree that (1) LinkedIn is not responsible for the conduct of any of the Members or other attendees at such events, (2) LinkedIn does not endorse any particular event listed on our Services, (3) LinkedIn does not review and/or vet any of these events"
+        ],
+        [
+          "+",
+          " or speakers"
+        ],
+        [
+          "=",
+          ", and (4)"
+        ],
+        [
+          "-",
+          " that"
+        ],
+        [
+          "=",
+          " you will adhere to "
+        ],
+        [
+          "-",
+          "these"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " terms and conditions that apply to such events."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.4 Limits"
+    },
+    {
+      "kind": "same",
+      "text": "LinkedIn reserves the right to limit your use of the Services, including the number of your connections and your ability to contact other Members. LinkedIn reserves the right to restrict, suspend, or terminate your account if you breach this Contract or the law or are misusing the Services (e.g., violating any of the Dos and Don'ts or Professional Community Policies )."
+    },
+    {
+      "kind": "add",
+      "after": "We can also remove any content or other information you shared if we believe it violates our Professional Community Policies or Dos and Don'ts or otherwise violates this Contract. Learn more about how we moderate content.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.5 Intellectual Property Rights"
+    },
+    {
+      "kind": "same",
+      "text": "LinkedIn reserves all of its intellectual property rights in the Services. Trademarks and logos used in connection with the Services are the trademarks of their respective owners. LinkedIn, and \"in\" logos and other LinkedIn trademarks, service marks, graphics and logos used for our Services are trademarks or registered trademarks of LinkedIn."
+    },
+    {
+      "kind": "change",
+      "before": "3.6 Automated Processing",
+      "after": "3.6 Recommendations and Automated Processing",
+      "words": [
+        [
+          "=",
+          "3.6 "
+        ],
+        [
+          "+",
+          "Recommendations and "
+        ],
+        [
+          "=",
+          "Automated Processing"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We use the information and data that you provide and that we have about Members to make recommendations for connections, content and features that may be useful to you. For example, we use data and information about you to recommend jobs to you and you to recruiters. Keeping your profile accurate and up to date helps us to make these recommendations more accurate and relevant. Learn More",
+      "after": "Recommendations: We use the data and other information that you provide and that we have about Members and content on the Services to make recommendations for connections, content, ads, and features that may be useful to you. We use that data and other information to recommend and to present information to you in an order that may be more relevant for you. For example, that data and information may be used to recommend jobs to you and you to recruiters and to organize content in your feed in order to optimize your experience and use of the Services. Keeping your profile accurate and up to date helps us to make these recommendations more accurate and relevant. Learn More",
+      "words": [
+        [
+          "+",
+          "Recommendations: "
+        ],
+        [
+          "=",
+          "We use the "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "other information"
+        ],
+        [
+          "=",
+          " that you provide and that we have about Members "
+        ],
+        [
+          "+",
+          "and content on the Services "
+        ],
+        [
+          "=",
+          "to make recommendations for connections, content"
+        ],
+        [
+          "+",
+          ", ads,"
+        ],
+        [
+          "=",
+          " and features that may be useful to you. "
+        ],
+        [
+          "+",
+          "We use that data and other information to recommend and to present information to you in an order that may be more relevant for you. "
+        ],
+        [
+          "=",
+          "For example, "
+        ],
+        [
+          "-",
+          "we use"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " data and information "
+        ],
+        [
+          "-",
+          "about"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "be used"
+        ],
+        [
+          "=",
+          " to recommend jobs to you and you to recruiters"
+        ],
+        [
+          "+",
+          " and to organize content in your feed in order to optimize your experience and use of the Services"
+        ],
+        [
+          "=",
+          ". Keeping your profile accurate and up to date helps us to make these recommendations more accurate and relevant. Learn More"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Generative AI Features: By using the Services, you may interact with features we offer that automate content generation for you. The content that is generated might be inaccurate, incomplete, delayed, misleading or not suitable for your purposes. Please review and edit such content before sharing with others. Like all content you share on our Services, you are responsible for ensuring it complies with our Professional Community Policies , including not sharing misleading information.",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "The Services may include content automatically generated and shared using tools offered by LinkedIn or others off LinkedIn. Like all content and other information on our Services, regardless of whether it's labeled as created by \"AI\", be sure to carefully review before relying on it.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Affiliates"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Social Action"
+    },
+    {
+      "kind": "change",
+      "before": "e.g. likes, comments, follows, share",
+      "after": "e.g., likes, comments, follows, share",
+      "words": [
+        [
+          "=",
+          "e.g."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " likes, comments, follows, share"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Content includes, for example, feed posts, feedback, comments, profiles, articles (and contributions), group posts, job postings, messages (including InMails), videos, photos, audio, and/or PDFs",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4. Disclaimer and Limit of Liability"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The limitations of liability in this Section 4 are part of the basis of the bargain between you and LinkedIn and shall apply to all claims of liability (e.g., warranty, tort, negligence, contract and law) even if LinkedIn or its affiliates has been told of the possibility of any such damage, and even if these remedies fail their essential purpose."
+    },
+    {
+      "kind": "add",
+      "after": "THESE LIMITATIONS OF LIABILITY DO NOT APPLY TO LIABILITY FOR DEATH OR PERSONAL INJURY OR FOR FRAUD, GROSS NEGLIGENCE OR INTENTIONAL MISCONDUCT, OR IN CASES OF NEGLIGENCE, WHERE A MATERIAL OBLIGATION HAS BEEN BREACHED. A MATERIAL OBLIGATION BEING AN OBLIGATION WHICH FORMS A PREREQUISITE TO OUR DELIVERY OF SERVICES AND ON WHICH YOU MAY REASONABLY RELY, BUT ONLY TO THE EXTENT THAT THE DAMAGES WERE DIRECTLY CAUSED BY THE BREACH AND WERE FORESEEABLE UPON CONCLUSION OF THIS CONTRACT AND TO THE EXTENT THAT THEY ARE TYPICAL IN THE CONTEXT OF THIS CONTRACT.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "These limitations of liability do not apply to liability for death or personal injury or for fraud, gross negligence or intentional misconduct, or in cases of negligence where a material obligation has been breached, a material obligation being such which forms a prerequisite to our delivery of services and on which you may reasonably rely, but only to the extent that the damages were directly caused by the breach and were foreseeable upon conclusion of this Contract and to the extent that they are typical in the context of this Contract.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5. Termination"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Our rights to use and disclose your feedback;"
+    },
+    {
+      "kind": "add",
+      "after": "Section 3 (subject to 3.1.1);",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Members and/or Visitors' rights to further re-share content and information you shared through the Services;",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Sections 4, 6, 7, and 8.2 of this Contract;",
+      "after": "Sections 4, 6, 7, and 8.2 of this Contract; and",
+      "words": [
+        [
+          "=",
+          "Sections 4, 6, 7, and 8.2 of this Contract;"
+        ],
+        [
+          "+",
+          " and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Any amounts owed by either party prior to termination remain owed after termination."
+    },
+    {
+      "kind": "change",
+      "before": "You can visit our Help Center to close your account.",
+      "after": "You can visit our Help Center to learn about how to close your account",
+      "words": [
+        [
+          "=",
+          "You can visit our Help Center to "
+        ],
+        [
+          "+",
+          "learn about how to "
+        ],
+        [
+          "=",
+          "close your account"
+        ],
+        [
+          "-",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "6. Governing Law and Dispute Resolution"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you are a business user within the scope of Article 6(12) of the EU Digital Markets Act (\"DMA\") and have a dispute arising out of or in connection with Article 6(12) of the DMA, you may also utilize the alternative dispute resolution mechanism available in the Help Center ."
+    },
+    {
+      "kind": "change",
+      "before": "For others outside of Designated Countries, including those who live outside of the United States: You and LinkedIn agree that the laws of the State of California, U.S.A., excluding its conflict of laws rules, shall exclusively govern any dispute relating to this Contract and/or the Services. You and LinkedIn both agree that all claims and disputes can be litigated only in the federal or state courts in Santa Clara County, California, USA, and you and LinkedIn each agree to personal jurisdiction in those courts",
+      "after": "For others outside of Designated Countries, including those who live outside of the United States: You and LinkedIn agree that the laws of the State of California, U.S.A., excluding its conflict of laws rules, shall exclusively govern any dispute relating to this Contract and/or the Services. You and LinkedIn both agree that all claims and disputes can be litigated only in the federal or state courts in Santa Clara County, California, USA, and you and LinkedIn each agree to personal jurisdiction in those courts.",
+      "words": [
+        [
+          "=",
+          "For others outside of Designated Countries, including those who live outside of the United States: You and LinkedIn agree that the laws of the State of California, U.S.A., excluding its conflict of laws rules, shall exclusively govern any dispute relating to this Contract and/or the Services. You and LinkedIn both agree that all claims and disputes can be litigated only in the federal or state courts in Santa Clara County, California, USA, and you and LinkedIn each agree to personal jurisdiction in those courts"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "7. General Terms"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You agree that you will:"
+    },
+    {
+      "kind": "change",
+      "before": "Comply with all applicable laws, including, without limitation, privacy laws, intellectual property laws, anti-spam laws, export control laws, tax laws, and regulatory requirements;",
+      "after": "Comply with all applicable laws, including, without limitation, privacy laws, intellectual property laws, anti-spam laws, export control laws, laws governing the content shared, and other applicable laws and regulatory requirements;",
+      "words": [
+        [
+          "=",
+          "Comply with all applicable laws, including, without limitation, privacy laws, intellectual property laws, anti-spam laws, export control laws, "
+        ],
+        [
+          "-",
+          "tax"
+        ],
+        [
+          "+",
+          "laws governing the content shared, and other applicable"
+        ],
+        [
+          "=",
+          " laws"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " and regulatory requirements;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Provide accurate information to us and keep it updated;",
+      "after": "Provide accurate contact and identity information to us and keep it updated;",
+      "words": [
+        [
+          "=",
+          "Provide accurate"
+        ],
+        [
+          "+",
+          " contact and identity"
+        ],
+        [
+          "=",
+          " information to us and keep it updated;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Use your real name on your profile; and"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You agree that you will not :"
+    },
+    {
+      "kind": "change",
+      "before": "Create a false identity on LinkedIn, misrepresent your identity, create a Member profile for anyone other than yourself (a real person), or use or attempt to use another's account;",
+      "after": "Create a false identity on LinkedIn, misrepresent your identity, create a Member profile for anyone other than yourself (a real person), or use or attempt to use another's account (such as sharing log-in credentials or copying cookies);",
+      "words": [
+        [
+          "=",
+          "Create a false identity on LinkedIn, misrepresent your identity, create a Member profile for anyone other than yourself (a real person), or use or attempt to use another's account"
+        ],
+        [
+          "+",
+          " (such as sharing log-in credentials or copying cookies)"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Develop, support or use software, devices, scripts, robots or any other means or processes (including crawlers, browser plugins and add-ons or any other technology) to scrape the Services or otherwise copy profiles and other data from the Services;",
+      "after": "Develop, support or use software, devices, scripts, robots or any other means or processes (such as crawlers, browser plugins and add-ons or any other technology) to scrape or copy the Services, including profiles and other data from the Services;",
+      "words": [
+        [
+          "=",
+          "Develop, support or use software, devices, scripts, robots or any other means or processes ("
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          " crawlers, browser plugins and add-ons or any other technology) to scrape "
+        ],
+        [
+          "+",
+          "or copy "
+        ],
+        [
+          "=",
+          "the Services"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or otherwise copy"
+        ],
+        [
+          "+",
+          "including"
+        ],
+        [
+          "=",
+          " profiles and other data from the Services;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Override any security feature or bypass or circumvent any access controls or use limits of the Service (such as caps on keyword searches or profile views);",
+      "after": "Override any security feature or bypass or circumvent any access controls or use limits of the Services (such as search results, profiles, or videos);",
+      "words": [
+        [
+          "=",
+          "Override any security feature or bypass or circumvent any access controls or use limits of the "
+        ],
+        [
+          "-",
+          "Service"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " (such as "
+        ],
+        [
+          "-",
+          "caps"
+        ],
+        [
+          "+",
+          "search"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "results,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "keyword searches"
+        ],
+        [
+          "+",
+          "profiles,"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "profile views"
+        ],
+        [
+          "+",
+          "videos"
+        ],
+        [
+          "=",
+          ");"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Copy, use, disclose or distribute any information obtained from the Services, whether directly or through third parties (such as search engines), without the consent of LinkedIn;",
+      "after": "Copy, use, display or distribute any information (including content) obtained from the Services, whether directly or through third parties (such as search tools or data aggregators or brokers), without the consent of the content owner (such as LinkedIn for content it owns);",
+      "words": [
+        [
+          "=",
+          "Copy, use, "
+        ],
+        [
+          "-",
+          "disclose"
+        ],
+        [
+          "+",
+          "display"
+        ],
+        [
+          "=",
+          " or distribute any information"
+        ],
+        [
+          "+",
+          " (including content)"
+        ],
+        [
+          "=",
+          " obtained from the Services, whether directly or through third parties (such as search "
+        ],
+        [
+          "-",
+          "engines"
+        ],
+        [
+          "+",
+          "tools or data aggregators or brokers"
+        ],
+        [
+          "=",
+          "), without the consent of "
+        ],
+        [
+          "+",
+          "the content owner (such as "
+        ],
+        [
+          "=",
+          "LinkedIn"
+        ],
+        [
+          "+",
+          " for content it owns)"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Disclose information that you do not have the consent to disclose (such as confidential information of others (including your employer));",
+      "after": "Disclose information that you do not have the consent to disclose (such as confidential information of others (including your employer);",
+      "words": [
+        [
+          "=",
+          "Disclose information that you do not have the consent to disclose (such as confidential information of others (including your employer)"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Violate the intellectual property rights of others, including copyrights, patents, trademarks, trade secrets or other proprietary rights. For example, do not copy or distribute (except through the available sharing functionality) the posts or other content of others without their permission, which they may give by posting under a Creative Commons license;"
+    },
+    {
+      "kind": "change",
+      "before": "Violate the intellectual property or other rights of LinkedIn, including, without limitation, (i) copying or distributing our learning videos or other materials or (ii) copying or distributing our technology, unless it is released under open source licenses; (iii) using the word \"LinkedIn\" or our logos in any business name, email, or URL except as provided in the Brand Guidelines ;",
+      "after": "Violate the intellectual property or other rights of LinkedIn, including, without limitation, (i) copying or distributing our learning videos or other materials, (ii) copying or distributing our technology, unless it is released under open source licenses; or (iii) using the word \"LinkedIn\" or our logos in any business name, email, or URL except as provided in the Brand Guidelines ;",
+      "words": [
+        [
+          "=",
+          "Violate the intellectual property or other rights of LinkedIn, including, without limitation, (i) copying or distributing our learning videos or other materials"
+        ],
+        [
+          "-",
+          " or"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " (ii) copying or distributing our technology, unless it is released under open source licenses;"
+        ],
+        [
+          "+",
+          " or"
+        ],
+        [
+          "=",
+          " (iii) using the word \"LinkedIn\" or our logos in any business name, email, or URL except as provided in the Brand Guidelines ;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Post anything that contains software viruses, worms, or any other harmful code;",
+      "after": "Post (or otherwise share) anything that contains software viruses, worms, or any other harmful code;",
+      "words": [
+        [
+          "=",
+          "Post"
+        ],
+        [
+          "+",
+          " (or otherwise share)"
+        ],
+        [
+          "=",
+          " anything that contains software viruses, worms, or any other harmful code;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Reverse engineer, decompile, disassemble, decipher or otherwise attempt to derive the source code for the Services or any related technology that is not open source;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Deep-link to our Services for any purpose other than to promote your profile or a Group on our Services, without LinkedIn's consent;"
+    },
+    {
+      "kind": "change",
+      "before": "Use bots or other automated methods to access the Services, add or download contacts, send or redirect messages;",
+      "after": "Use bots or other unauthorized automated methods to access the Services, add or download contacts, send or redirect messages, create, comment on, like, share, or re-share posts, or otherwise drive inauthentic engagement;",
+      "words": [
+        [
+          "=",
+          "Use bots or other"
+        ],
+        [
+          "+",
+          " unauthorized"
+        ],
+        [
+          "=",
+          " automated methods to access the Services, add or download contacts, send or redirect messages"
+        ],
+        [
+          "+",
+          ", create, comment on, like, share, or re-share posts, or otherwise drive inauthentic engagement"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Monitor the Services' availability, performance or functionality for any competitive purpose;",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Engage in \"framing,\" \"mirroring,\" or otherwise simulating the appearance or function of the Services;",
+      "after": "Engage in \"framing\", \"mirroring\", or otherwise simulating the appearance or function of the Services;",
+      "words": [
+        [
+          "=",
+          "Engage in \"framing"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          "\""
+        ],
+        [
+          "=",
+          " \"mirroring"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          "\""
+        ],
+        [
+          "=",
+          " or otherwise simulating the appearance or function of the Services;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Overlay or otherwise modify the Services or their appearance (such as by inserting elements into the Services or removing, covering, or obscuring an advertisement included on the Services);"
+    },
+    {
+      "kind": "change",
+      "before": "Interfere with the operation of, or place an unreasonable load on, the Services (e.g., spam, denial of service attack, viruses, gaming algorithms); and/or",
+      "after": "Interfere with the operation of, or place an unreasonable load on, the Services (e.g., spam, denial of service attack, viruses, manipulating algorithms);",
+      "words": [
+        [
+          "=",
+          "Interfere with the operation of, or place an unreasonable load on, the Services (e.g., spam, denial of service attack, viruses, "
+        ],
+        [
+          "-",
+          "gaming"
+        ],
+        [
+          "+",
+          "manipulating"
+        ],
+        [
+          "=",
+          " algorithms);"
+        ],
+        [
+          "-",
+          " and/or"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Violate the Professional Community Policies or any additional terms concerning a specific Service that are provided when you sign up for or start using such Service, and the Bing Maps terms where applicable.",
+      "after": "Violate the Professional Community Policies , certain third party terms where applicable, or any additional terms concerning a specific Service that are provided when you sign up for or start using such Service;",
+      "words": [
+        [
+          "=",
+          "Violate the Professional Community Policies"
+        ],
+        [
+          "+",
+          " , certain third party terms where applicable,"
+        ],
+        [
+          "=",
+          " or any additional terms concerning a specific Service that are provided when you sign up for or start using such Service"
+        ],
+        [
+          "-",
+          ", and the Bing Maps terms where applicable."
+        ],
+        [
+          "+",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Use our Services to do anything that is unlawful, misleading, discriminatory, or fraudulent; and/or",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Misuse our reporting or appeals process, including by submitting duplicative, fraudulent or unfounded reports, complaints or appeals.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "9. Complaints Regarding Content"
+    },
+    {
+      "kind": "add",
+      "after": "We ask that you report content and other information that you believe violates your rights (including intellectual property rights), our Professional Community Policies or otherwise violates this Contract or the law. To the extent we can under law, we may remove or restrict access to content, features, services, or information, including if we believe that it's reasonably necessary to avoid harm to LinkedIn or others, violates the law or is reasonably necessary to prevent misuse of our Services. We reserve the right to take action against serious violations of this Contract, including by implementing account restrictions for significant violations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We respect the intellectual property rights of others. We require that information posted by Members be accurate and not in violation of the intellectual property rights or other rights of third parties. We provide a policy and process for complaints concerning content posted by our Members.",
+      "after": "We respect the intellectual property rights of others. We require that information shared by Members be accurate and not in violation of the intellectual property rights or other rights of third parties. We provide a policy and process for complaints concerning content shared, and/or trademarks used, by our Members.",
+      "words": [
+        [
+          "=",
+          "We respect the intellectual property rights of others. We require that information "
+        ],
+        [
+          "-",
+          "posted"
+        ],
+        [
+          "+",
+          "shared"
+        ],
+        [
+          "=",
+          " by Members be accurate and not in violation of the intellectual property rights or other rights of third parties. We provide a policy and process for complaints concerning content "
+        ],
+        [
+          "-",
+          "posted"
+        ],
+        [
+          "+",
+          "shared, and/or trademarks used,"
+        ],
+        [
+          "=",
+          " by our Members."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10. How To Contact Us"
+    }
+  ]
+}

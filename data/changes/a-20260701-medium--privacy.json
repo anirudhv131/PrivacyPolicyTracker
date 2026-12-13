@@ -1,0 +1,83 @@
+{
+  "id": "a-20260701-medium--privacy",
+  "app_id": "medium",
+  "app_name": "Medium",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
+  "detected_at": "2026-07-01T12:56:31Z",
+  "previous_check": "2026-06-02",
+  "wayback_url": "https://web.archive.org/web/20260701125631/https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
+  "previous_wayback_url": "https://web.archive.org/web/20260602023027/https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph edited. Changed wording mentions “AI”, “algorithm”, “machine learning”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "We share personal information with vendors, service providers, and consultants that need access to personal information, such as information you submitted or posted through our Service, in order to perform services for us, such as companies that assist us with web hosting, storage, and other infrastructure,…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "We share personal information with other users of the Services. For example, if you use our Services to publish content, post comments or send private notes, certain information about you will be visible to others, such as your name, photo, bio, other account information you may provide, and information about your activities on our Services (e.g., your followers and who you follow, recent posts, claps, highlights, and responses)."
+    },
+    {
+      "kind": "change",
+      "before": "We share personal information with vendors, service providers, and consultants that need access to personal information in order to perform services for us, such as companies that assist us with web hosting, storage, and other infrastructure, analytics, payment processing, fraud prevention and security, customer service, communications, and marketing.",
+      "after": "We share personal information with vendors, service providers, and consultants that need access to personal information, such as information you submitted or posted through our Service, in order to perform services for us, such as companies that assist us with web hosting, storage, and other infrastructure, analytics, payment processing, fraud prevention and security, customer service, communications, and marketing, and to train, test, and improve technology, including machine learning models and algorithms. We and these vendors, service providers, and consultants may scan, analyze, and review your content, messages, AI interactions, and associated metadata.",
+      "words": [
+        [
+          "=",
+          "We share personal information with vendors, service providers, and consultants that need access to personal information"
+        ],
+        [
+          "+",
+          ", such as information you submitted or posted through our Service,"
+        ],
+        [
+          "=",
+          " in order to perform services for us, such as companies that assist us with web hosting, storage, and other infrastructure, analytics, payment processing, fraud prevention and security, customer service, communications, and marketing"
+        ],
+        [
+          "+",
+          ", and to train, test, and improve technology, including machine learning models and algorithms"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          " We and these vendors, service providers, and consultants may scan, analyze, and review your content, messages, AI interactions, and associated metadata."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "algorithm",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We may disclose personal information if we believe that disclosure is in accordance with, or required by, any applicable law or legal process, including lawful requests by public authorities to meet national security or law enforcement requirements. If we are going to disclose your personal information in response to legal process, we will give you notice so you can challenge it (for example by seeking court intervention), unless we are prohibited by law or believe doing so may endanger others or cause illegal conduct. We will object to legal requests for information about users of our Services that we believe are improper."
+    }
+  ]
+}

@@ -1,0 +1,1021 @@
+{
+  "id": "a-20241001-microsoft--tos",
+  "app_id": "microsoft",
+  "app_name": "Microsoft account",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.microsoft.com/en-us/servicesagreement/",
+  "detected_at": "2024-10-01T00:27:39Z",
+  "previous_check": "2024-09-01",
+  "wayback_url": "https://web.archive.org/web/20241001002739/https://www.microsoft.com/en-us/servicesagreement/",
+  "previous_wayback_url": "https://web.archive.org/web/20240901050552/https://www.microsoft.com/en-us/servicesagreement/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "model training"
+  ],
+  "summary": "8 paragraphs added, 21 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”, “algorithm”, “model training”.",
+  "excerpt": "Copilot AI Experiences",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 8,
+    "removed": 1,
+    "edited": 21
+  },
+  "blocks": [
+    {
+      "kind": "change",
+      "before": "Published: July 30, 2023",
+      "after": "Published: July 30, 2024",
+      "words": [
+        [
+          "=",
+          "Published: July 30, "
+        ],
+        [
+          "-",
+          "2023"
+        ],
+        [
+          "+",
+          "2024"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Introduction to the Microsoft Services Agreement"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "2. If your Microsoft account is closed (whether by you or us), a few things happen. First, your right to use the Microsoft account to access the Services stops immediately. Second, we'll delete Data or Your Content associated with your Microsoft account or will otherwise disassociate it from you and your Microsoft account (unless we are required by law to keep it, return it, or transfer it to you or a third party identified by you). You should have a regular backup plan as Microsoft won't be able to retrieve Your Content or Data once your account is closed. Third, you may lose access to products you've acquired."
+    },
+    {
+      "kind": "change",
+      "before": "i. Policies. Our Code of Conduct identifies what's prohibited when using our Services. Specific Services have additional policies and community standards applicable to their users, which are available here (https://aka.ms/trustandsafety).",
+      "after": "i. Policies. Our Code of Conduct identifies what's prohibited when using our Services. Our content and conduct policies can be found here (https://www.microsoft.com/DigitalSafety/policies). Specific Services have additional policies and community standards applicable to their users, which are available here (https://www.microsoft.com/DigitalSafety/policies/additional-guidelines).",
+      "words": [
+        [
+          "=",
+          "i. Policies. Our Code of Conduct identifies what's prohibited when using our Services"
+        ],
+        [
+          "+",
+          ". Our content and conduct policies can be found here (https://www.microsoft.com/DigitalSafety/policies)"
+        ],
+        [
+          "=",
+          ". Specific Services have additional policies and community standards applicable to their users, which are available here (https://"
+        ],
+        [
+          "-",
+          "aka"
+        ],
+        [
+          "+",
+          "www"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          "ms"
+        ],
+        [
+          "+",
+          "microsoft.com"
+        ],
+        [
+          "=",
+          "/"
+        ],
+        [
+          "-",
+          "trustandsafety"
+        ],
+        [
+          "+",
+          "DigitalSafety/policies/additional-guidelines"
+        ],
+        [
+          "=",
+          ")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "ii. Reporting a Concern. You can report concerning content or conduct that may violate our Code of Conduct here (https://aka.ms/reportconcerns)."
+    },
+    {
+      "kind": "same",
+      "text": "iii. Review. Where applicable, we may use automated systems and humans to review content to identify suspected spam, viruses, fraud, phishing, malware, jailbreaking, or other illegal or harmful content or conduct."
+    },
+    {
+      "kind": "change",
+      "before": "iv. Enforcement. We reserve the right to deny content if it exceeds limits on storage or file size allowed by the Service. We may block, remove or decline to display content if it appears to violate our Code of Conduct or another Service policy or where required by law. If you violate these terms or Service-Specific Terms , we may take action against your account. This could include limiting access to certain features or Services, stopping providing Services, closing your Microsoft account immediately or blocking delivery of a communication (like email, file sharing or instant message) to or from the Services. Closure of your access to a Service or your account may result in forfeiture of content licenses, associated content, memberships, and Microsoft account balances associated with the account. When reviewing alleged violations of these Terms, Microsoft reserves the right to review content to resolve the issue. However, we cannot monitor the entire Services and make no attempt to do so. For more information about the moderation and enforcement processes, Service specific terms and appeals, see https://aka.ms/trustandsafety . Information about our policy relating to claims of intellectual property infringement may be found at NOTICES .",
+      "after": "iv. Enforcement. We reserve the right to deny content if it exceeds limits on storage or file size allowed by the Service. We may block, remove or decline to display content if it appears to violate our Code of Conduct or another Service policy or where required by law. If you violate these terms or Policies (https://aka.ms/trustandsafety), we may take action against your account. This could include limiting access to certain features or Services, stopping providing Services, closing your Microsoft account immediately or blocking delivery of a communication (like email, file sharing or instant message) to or from the Services. Closure of your access to a Service or your account may result in forfeiture of content licenses, associated content, memberships, and Microsoft account balances associated with the account. When reviewing alleged violations of these Terms, Microsoft reserves the right to review content to resolve the issue. However, we cannot monitor the entire Services and make no attempt to do so. For more information about the moderation and enforcement processes (https://www.microsoft.com/DigitalSafety/moderation-and-enforcement), Service specific terms , Additional policies and guidelines (https://www.microsoft.com/DigitalSafety/policies/additional-guidelines), and appeals (https://www.microsoft.com/DigitalSafety/moderation-and-enforcement/appeals), see https://aka.ms/trustandsafety . Information about our policy relating to claims of intellectual property infringement may be found at NOTICES .",
+      "words": [
+        [
+          "=",
+          "iv. Enforcement. We reserve the right to deny content if it exceeds limits on storage or file size allowed by the Service. We may block, remove or decline to display content if it appears to violate our Code of Conduct or another Service policy or where required by law. If you violate these terms or "
+        ],
+        [
+          "-",
+          "Service-Specific"
+        ],
+        [
+          "+",
+          "Policies"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Terms "
+        ],
+        [
+          "+",
+          "(https://aka.ms/trustandsafety)"
+        ],
+        [
+          "=",
+          ", we may take action against your account. This could include limiting access to certain features or Services, stopping providing Services, closing your Microsoft account immediately or blocking delivery of a communication (like email, file sharing or instant message) to or from the Services. Closure of your access to a Service or your account may result in forfeiture of content licenses, associated content, memberships, and Microsoft account balances associated with the account. When reviewing alleged violations of these Terms, Microsoft reserves the right to review content to resolve the issue. However, we cannot monitor the entire Services and make no attempt to do so. For more information about the moderation and enforcement processes"
+        ],
+        [
+          "+",
+          " (https://www.microsoft.com/DigitalSafety/moderation-and-enforcement)"
+        ],
+        [
+          "=",
+          ", Service specific terms "
+        ],
+        [
+          "+",
+          ", Additional policies and guidelines (https://www.microsoft.com/DigitalSafety/policies/additional-guidelines), "
+        ],
+        [
+          "=",
+          "and appeals"
+        ],
+        [
+          "+",
+          " (https://www.microsoft.com/DigitalSafety/moderation-and-enforcement/appeals)"
+        ],
+        [
+          "=",
+          ", see https://aka.ms/trustandsafety . Information about our policy relating to claims of intellectual property infringement may be found at NOTICES ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "c. Work or School Accounts. You can sign into certain Microsoft services with a work or school email address. If you do, you agree that the owner of the domain associated with your email address may be notified of the existence of your Microsoft account and its associated subscriptions, control and administer your account, and access and process your Data, including the contents of your communications and files, and that Microsoft may notify the owner of the domain if the account or Data is compromised. You further agree that your use of the Microsoft services may be subject to the agreements Microsoft has with you or your organization and these Terms may not apply. If you already have a Microsoft account and you use a separate work or school email address to access Services covered under these Terms, you may be prompted to update the email address associated with your Microsoft account in order to continue accessing such Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Using Third-Party Apps and Services"
+    },
+    {
+      "kind": "change",
+      "before": "5. Using Third-Party Apps and Services. The Services may allow you to access or acquire products, services, websites, links, content, material, games, skills, integrations, bots or applications from independent third parties (companies or people who aren't Microsoft) ( \"Third-Party Apps and Services\" ). Many of our Services also help you find, make requests to, or interact with Third-Party Apps and Services or allow you to share Your Content or Data, and you understand that by using our Services you are directing them to make Third-Party Apps and Services available to you. The Third-Party Apps and Services may allow you to store Your Content or Data with the publisher, provider or operator of the Third-Party Apps and Services. The Third-Party Apps and Services may present you with a privacy policy or require you to accept their terms before you can install or use the Third-Party App or Service. See section 14.b for additional terms for applications acquired through certain Stores owned or operated by Microsoft or its affiliates (including, but not limited to, the Office Store, the Microsoft Store on Xbox and the Microsoft Store on Windows). You should review the third-party terms and privacy policies before acquiring, using, requesting, or linking your Microsoft Account to any Third-Party Apps and Services. Any third-party terms do not modify any of these Terms. You are responsible for your dealings with third parties. Microsoft does not license any intellectual property to you as part of any Third-Party Apps and Services and is not responsible or liable to you or others for information or services provided by any Third-Party Apps and Services.",
+      "after": "5. Using Third-Party Apps and Services. The Services may allow you to access or acquire products, services, websites, links, content, material, games, skills, integrations, bots or applications from independent third parties (companies or people who aren't Microsoft) ( \"Third-Party Apps and Services\" ). Many of our Services also help you find, make requests to, or interact with Third-Party Apps and Services and may allow or require you to share Your Content or Data with such Third-Party Apps and Services, and you understand that by using our Services you are directing them to make Third-Party Apps and Services available to you. The Third-Party Apps and Services may allow or require you to store Your Content or Data with the publisher, provider or operator of the Third-Party Apps and Services. The Third-Party Apps and Services may present you with a privacy policy or require you to accept their terms before you can install or use the Third-Party App or Service. See section 13.b for additional terms for applications acquired through certain Stores owned or operated by Microsoft or its affiliates (including, but not limited to, the Office Store, the Microsoft Store on Xbox and the Microsoft Store on Windows. You should review the third-party terms and privacy policies before acquiring, using, requesting, or linking your Microsoft Account to any Third-Party Apps and Services. Any third-party terms do not modify these Terms. Microsoft does not license any intellectual property to you as part of any Third-Party Apps and Services. You agree to assume all risk and liability arising from your use of these Third-Party Apps and Services and that Microsoft is not responsible for any issues arising out of your use of them. Microsoft is not responsible or liable to you or others for information or services provided by any Third-Party Apps and Services.",
+      "words": [
+        [
+          "=",
+          "5. Using Third-Party Apps and Services. The Services may allow you to access or acquire products, services, websites, links, content, material, games, skills, integrations, bots or applications from independent third parties (companies or people who aren't Microsoft) ( \"Third-Party Apps and Services\" ). Many of our Services also help you find, make requests to, or interact with Third-Party Apps and Services "
+        ],
+        [
+          "+",
+          "and may allow "
+        ],
+        [
+          "=",
+          "or "
+        ],
+        [
+          "-",
+          "allow"
+        ],
+        [
+          "+",
+          "require"
+        ],
+        [
+          "=",
+          " you to share Your Content or Data"
+        ],
+        [
+          "+",
+          " with such Third-Party Apps and Services"
+        ],
+        [
+          "=",
+          ", and you understand that by using our Services you are directing them to make Third-Party Apps and Services available to you. The Third-Party Apps and Services may allow"
+        ],
+        [
+          "+",
+          " or require"
+        ],
+        [
+          "=",
+          " you to store Your Content or Data with the publisher, provider or operator of the Third-Party Apps and Services. The Third-Party Apps and Services may present you with a privacy policy or require you to accept their terms before you can install or use the Third-Party App or Service. See section "
+        ],
+        [
+          "-",
+          "14"
+        ],
+        [
+          "+",
+          "13"
+        ],
+        [
+          "=",
+          ".b for additional terms for applications acquired through certain Stores owned or operated by Microsoft or its affiliates (including, but not limited to, the Office Store, the Microsoft Store on Xbox and the Microsoft Store on Windows"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          ". You should review the third-party terms and privacy policies before acquiring, using, requesting, or linking your Microsoft Account to any Third-Party Apps and Services. Any third-party terms do not modify "
+        ],
+        [
+          "-",
+          "any of "
+        ],
+        [
+          "=",
+          "these Terms"
+        ],
+        [
+          "-",
+          ". You are responsible for your dealings with third parties"
+        ],
+        [
+          "=",
+          ". Microsoft does not license any intellectual property to you as part of any Third-Party Apps and Services"
+        ],
+        [
+          "+",
+          ". You agree to assume all risk"
+        ],
+        [
+          "=",
+          " and"
+        ],
+        [
+          "+",
+          " liability arising from your use of these Third-Party Apps and Services and that Microsoft is not responsible for any issues arising out of your use of them. Microsoft"
+        ],
+        [
+          "=",
+          " is not responsible or liable to you or others for information or services provided by any Third-Party Apps and Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Service Availability"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "i. Personal Noncommercial Use. The Xbox online service, Xbox Game Studios games (including Mojang Games) (https://www.xbox.com/xbox-game-studios), applications, subscriptions (e.g., Xbox Game Pass subscription service offerings), services (e.g., Xbox Cloud Gaming), and content provided by Microsoft (collectively, the \" Xbox Services \") are only for your personal and noncommercial use."
+    },
+    {
+      "kind": "change",
+      "before": "ii. Xbox Services. When you sign up to receive Xbox Services, information about your game play, activities and usage of games and Xbox Services will be tracked and shared with applicable third-parties, including game developers, in order for Microsoft to deliver the Xbox Services and for the third-parties to operate non-Microsoft games and services. If you choose to link your Microsoft Xbox Services account with your account on a non-Microsoft service or sign in to your Xbox Services account to access a non-Microsoft Service (for example, a non-Microsoft game publisher of Third-Party Apps and Services), you agree that: (a) Microsoft may share limited account and usage-related information (including without limitation gamertag, gamerscore, game history, usage data and friends list), with that non-Microsoft party as stated in the Microsoft Privacy Statement, and (b) if allowed by your Xbox privacy settings, the non-Microsoft party may also have access to Your Content from in-game communications or other applications that you use when you are signed into your account with that non-Microsoft party. Also, if allowed by your Xbox privacy settings, Microsoft can publish your name, gamertag, gamerpic, motto, avatar, gameclips and games that you've played in communications to people you allow.",
+      "after": "ii. Xbox Services. When you sign up to receive Xbox Services, information about your game play, activities and usage of games and Xbox Services will be tracked and shared with applicable third-parties, including game developers and publishers, in order for Microsoft to deliver the Xbox Services and for the third-parties to operate non-Microsoft games and services. Additionally, if Xbox Services are accessed via third-party platforms, information about your game play, activities and usage of games and Xbox Services may be tracked and shared by such third-party platforms, subject to any third-party terms and privacy policies. If you choose to link your Microsoft Xbox Services account with your account on a non-Microsoft service or sign in to your Xbox Services account to access a non-Microsoft Service (for example, a non-Microsoft game publisher of Third-Party Apps and Services), you agree that: (a) Microsoft may share limited account and usage-related information (including without limitation gamertag, gamerscore, game history, usage data and friends list), with that non-Microsoft party as stated in the Microsoft Privacy Statement, and (b) if allowed by your Xbox privacy settings, the non-Microsoft party may also have access to Your Content from in-game communications or other applications that you use when you are signed into your account with that non-Microsoft party. Also, if allowed by your Xbox privacy settings, Microsoft can publish your name, gamertag, gamerpic, motto, avatar, gameclips and games that you've played in communications to people you allow.",
+      "words": [
+        [
+          "=",
+          "ii. Xbox Services. When you sign up to receive Xbox Services, information about your game play, activities and usage of games and Xbox Services will be tracked and shared with applicable third-parties, including game developers"
+        ],
+        [
+          "+",
+          " and publishers"
+        ],
+        [
+          "=",
+          ", in order for Microsoft to deliver the Xbox Services and for the third-parties to operate non-Microsoft games and services"
+        ],
+        [
+          "+",
+          ". Additionally, if Xbox Services are accessed via third-party platforms, information about your game play, activities and usage of games and Xbox Services may be tracked and shared by such third-party platforms, subject to any third-party terms and privacy policies"
+        ],
+        [
+          "=",
+          ". If you choose to link your Microsoft Xbox Services account with your account on a non-Microsoft service or sign in to your Xbox Services account to access a non-Microsoft Service (for example, a non-Microsoft game publisher of Third-Party Apps and Services), you agree that: (a) Microsoft may share limited account and usage-related information (including without limitation gamertag, gamerscore, game history, usage data and friends list), with that non-Microsoft party as stated in the Microsoft Privacy Statement, and (b) if allowed by your Xbox privacy settings, the non-Microsoft party may also have access to Your Content from in-game communications or other applications that you use when you are signed into your account with that non-Microsoft party. Also, if allowed by your Xbox privacy settings, Microsoft can publish your name, gamertag, gamerpic, motto, avatar, gameclips and games that you've played in communications to people you allow."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "iii. Your Content. As part of building the Xbox Services community, you grant to Microsoft, its affiliates and sublicensees a free and worldwide right to use, modify, reproduce, distribute, broadcast, share and display Your Content or your name, gamertag, motto, or avatar that you posted for any Xbox Services."
+    },
+    {
+      "kind": "same",
+      "text": "iv. Game Managers. Some games may use game managers, ambassadors, or hosts. Game managers and hosts are not authorized Microsoft spokespersons. Their views do not necessarily reflect those of Microsoft."
+    },
+    {
+      "kind": "change",
+      "before": "v. Kids on Xbox. If you are a minor using the Xbox Services, your parent or guardian may have control over many aspects of your account and may receive reports about your use of the Xbox Services.",
+      "after": "v. Kids on Xbox. If you are a minor using the Xbox Services, your parent or guardian may have control over many aspects of your account on the Xbox platform and may receive reports about your use of the Xbox Services. These features are exclusive to Xbox Services and may not transfer to other platforms.",
+      "words": [
+        [
+          "=",
+          "v. Kids on Xbox. If you are a minor using the Xbox Services, your parent or guardian may have control over many aspects of your account "
+        ],
+        [
+          "+",
+          "on the Xbox platform "
+        ],
+        [
+          "=",
+          "and may receive reports about your use of the Xbox Services."
+        ],
+        [
+          "+",
+          " These features are exclusive to Xbox Services and may not transfer to other platforms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "vi. Game Currency or Virtual Goods. The Xbox Services may include a virtual, game currency (like gold, coins or points) that may be purchased from or on behalf of Microsoft using actual monetary instruments if you have reached the age of \"majority\" where you live. The Xbox Services may also include virtual, digital items or goods that may be purchased from or on behalf of Microsoft using actual monetary instruments or using game currency. Game currency and virtual goods may never be redeemed for actual monetary instruments, goods or other items of monetary value from Microsoft or any other party. Other than a limited, personal, revocable, non-transferable, non-sublicensable license to use the game currency and virtual goods in the Xbox Services only, you have no right or title in or to any such game currency or virtual goods appearing or originating in the Xbox Services, or any other attributes associated with use of the Services or stored within the Xbox Services. Microsoft may at any time regulate, control, modify and/or eliminate the game currency and/or virtual goods associated with any one or more Xbox games or apps as it sees fit in its sole discretion."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "x. Inactive Xbox Service Subscriptions. Microsoft may turn off your recurring billing and stop recurring charges in select countries if you do not use your Xbox Services subscription for a period of time. Microsoft will provide notice to you before turning off recurring billing. For more information, including the applicable period of inactivity, see Subscription inactivity FAQ | Xbox Support (https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/xbox-subscription-inactivity-policy)."
+    },
+    {
+      "kind": "add",
+      "after": "xi. Additional end-user license agreements and codes of conduct. Some Xbox Services may have their own usage terms and codes of conduct.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Store"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft Family Features"
+    },
+    {
+      "kind": "change",
+      "before": "c. Microsoft Family Features. Parents and kids can use Microsoft family features, including Microsoft Family Safety, to build trust based on a shared understanding of what behaviors, websites, apps, games, physical locations, and spending is right in their family. Parents can create a family by going to https://account.microsoft.com/family (or by following the instructions on their Windows device or Xbox console) and inviting kids or other parents to join. There are many features available to family members, so please carefully review the information provided when you agree to create or join a family and when you purchase Digital Goods for family access. By creating or joining a family, you agree to use the family in accordance with its purpose and won't use it in an unauthorized way to unlawfully gain access to another person's information.",
+      "after": "c. Microsoft Family Features. Parents and kids can use Microsoft family features, including Microsoft Family Safety, to build trust based on a shared understanding of what behaviors, websites, apps, games, physical locations, and spending is right in their family. Parents can create a family by going to https://account.microsoft.com/family (or by following the instructions on their Windows device or Xbox console) and inviting kids or other parents to join. There are many features available to family members, so please carefully review the information provided when you agree to create or join a family and when you purchase Digital Goods for family access. By creating or joining a family, you agree to use the family in accordance with its purpose and won't use it in an unauthorized way to unlawfully gain access to another person's information. Microsoft Family Features are exclusive to Microsoft Services and are not transferable to other platforms. For example, Xbox-specific Family Safety settings will apply on Xbox console or via Xbox on PC or Mobile device but may not apply on other platforms.",
+      "words": [
+        [
+          "=",
+          "c. Microsoft Family Features. Parents and kids can use Microsoft family features, including Microsoft Family Safety, to build trust based on a shared understanding of what behaviors, websites, apps, games, physical locations, and spending is right in their family. Parents can create a family by going to https://account.microsoft.com/family (or by following the instructions on their Windows device or Xbox console) and inviting kids or other parents to join. There are many features available to family members, so please carefully review the information provided when you agree to create or join a family and when you purchase Digital Goods for family access. By creating or joining a family, you agree to use the family in accordance with its purpose and won't use it in an unauthorized way to unlawfully gain access to another person's information."
+        ],
+        [
+          "+",
+          " Microsoft Family Features are exclusive to Microsoft Services and are not transferable to other platforms. For example, Xbox-specific Family Safety settings will apply on Xbox console or via Xbox on PC or Mobile device but may not apply on other platforms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Group Messaging"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "iii. Outlook.com Storage Allocation. If you exceed your Outlook.com mailbox storage quota or your Microsoft storage quota that is provided to you under a free or paid subscription, you will be unable to send or receive messages until you remove excess content or move to a new subscription with sufficient storage. If you fail to remove excess content or obtain sufficient additional storage after receiving notice from Microsoft, we reserve the right to delete or disable access to Your Content. Read more about Microsoft storage quotas here ."
+    },
+    {
+      "kind": "add",
+      "after": "Microsoft Cashback",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "l. Microsoft Cashback. The Microsoft Cashback program (\"Cashback\") allows Microsoft customers to earn cash back awards when shopping with participating retailers using certain Microsoft products and services like Bing.com and Microsoft Edge. By enrolling in Cashback or activating a Cashback offer, you accept and agree to the Cashback Terms & Conditions (https://www.microsoft.com/bing/rebates-terms). Certain eligibility criteria, restrictions, and other limitations apply to your participation in Cashback; for more information, see the Cashback FAQ (https://www.bing.com/rebates/faq).",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft Rewards"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "iv. Requirements. You need a valid Microsoft account and you must reside in one of the geographic areas listed in the FAQ (\" Regions \") to activate your Rewards Account and to earn, redeem, or otherwise use Points. You may open and use only one Rewards Account, even if you have multiple email addresses. Each household is limited to six Rewards Accounts. The Rewards Program is solely for your personal and noncommercial use. Use of a virtual private network (VPN) or other technology or service that can be used to mask or obfuscate your geographic location may result in cancellation of your Rewards Account and forfeiture of your accrued Points."
+    },
+    {
+      "kind": "change",
+      "before": "v. Earning Points. You may be presented with opportunities to earn Points for certain qualifying activities (\" Offers \"), such as Searches, Acquisitions, use of certain Microsoft products and services, and other opportunities from Microsoft. You must have an active Rewards Account to take advantage of such Offers. Eligible Offers may vary by Region and may only be available for a certain time or subject to other limitations. You must comply with all terms and conditions of a particular Offer to earn Points awarded with that Offer. You may be presented with Offers directly on the Rewards Dashboard or when you use certain Microsoft products and services.",
+      "after": "v. Earning Points. You may be presented with opportunities to earn Points for certain qualifying activities (\" Offers \"), such as Searches, Acquisitions, use of certain Microsoft products and services, and other opportunities from Microsoft. You must have an active Rewards Account to take advantage of such Offers. After completing requirements for certain Offers, you may be required to claim the Points on the Rewards Dashboard before the Points are earned and added to your Rewards Account. Failure to claim the Points within the time specified by Microsoft may result in the Points being forfeited. Eligible Offers may vary by Region and may only be available for a certain time or subject to other limitations. You must comply with all terms and conditions of a particular Offer to earn Points awarded with that Offer. You may be presented with Offers directly on the Rewards Dashboard or when you use certain Microsoft products and services. From time to time, Microsoft may offer or award you additional Points in its sole discretion and with or without prior notice, including for what Microsoft determines to be good-faith Searches and other interactions with Microsoft services.",
+      "words": [
+        [
+          "=",
+          "v. Earning Points. You may be presented with opportunities to earn Points for certain qualifying activities (\" Offers \"), such as Searches, Acquisitions, use of certain Microsoft products and services, and other opportunities from Microsoft. You must have an active Rewards Account to take advantage of such Offers"
+        ],
+        [
+          "+",
+          ". After completing requirements for certain Offers, you may be required to claim the Points on the Rewards Dashboard before the Points are earned and added to your Rewards Account. Failure to claim the Points within the time specified by Microsoft may result in the Points being forfeited"
+        ],
+        [
+          "=",
+          ". Eligible Offers may vary by Region and may only be available for a certain time or subject to other limitations. You must comply with all terms and conditions of a particular Offer to earn Points awarded with that Offer. You may be presented with Offers directly on the Rewards Dashboard or when you use certain Microsoft products and services."
+        ],
+        [
+          "+",
+          " From time to time, Microsoft may offer or award you additional Points in its sole discretion and with or without prior notice, including for what Microsoft determines to be good-faith Searches and other interactions with Microsoft services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "vi. For purposes of the Rewards Program, a \" Search \" is the act of an individual user manually entering text for the good faith purpose of obtaining Bing search results for such user's own research purposes and does not include any query entered by a bot, macro, or other automated or fraudulent means of any kind; and an \" Acquisition \" is the process of purchasing goods or downloading and acquiring a license for digital content directly from Microsoft, whether free or paid. Points are not offered for every Acquisition from Microsoft, and certain restrictions may apply.",
+      "after": "vi. For purposes of the Rewards Program, a \" Search \" is the act of an individual user manually entering text for the good faith purpose of obtaining Bing search results for such user's own research purposes; a \"Search\" does not include queries not intended or used for genuine good-faith personal research purposes or a query entered by a bot, macro, or other automated or fraudulent means of any kind. For purposes of the Rewards Program, an \" Acquisition \" is the process of purchasing goods or downloading and acquiring a license for digital content directly from Microsoft, whether free or paid. Points are not offered for every Acquisition from Microsoft, and certain restrictions may apply.",
+      "words": [
+        [
+          "=",
+          "vi. For purposes of the Rewards Program, a \" Search \" is the act of an individual user manually entering text for the good faith purpose of obtaining Bing search results for such user's own research purposes"
+        ],
+        [
+          "+",
+          ";"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "a \"Search\""
+        ],
+        [
+          "=",
+          " does not include "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "queries not intended or used for genuine good-faith personal research purposes or a"
+        ],
+        [
+          "=",
+          " query entered by a bot, macro, or other automated or fraudulent means of any kind"
+        ],
+        [
+          "-",
+          ";"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "For purposes of the Rewards Program,"
+        ],
+        [
+          "=",
+          " an \" Acquisition \" is the process of purchasing goods or downloading and acquiring a license for digital content directly from Microsoft, whether free or paid. Points are not offered for every Acquisition from Microsoft, and certain restrictions may apply."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "vii. Restrictions & Limitations on Points. Points are awarded by Microsoft to individual Rewards Accounts and cannot be transferred to any other person or entity. Notwithstanding the foregoing, Microsoft may from time to time in its sole discretion permit you (i) to share your Points within your household (limits may apply), (ii) to contribute your Points to support a nonprofit organization listed on the Redemption Page, or (iii) depending on your Region and subject to other terms and conditions, to redeem all or some of your Points for points in certain other rewards or loyalty programs, including programs operated by Microsoft or authorized third parties. Points are and remain at all times the property of Microsoft, and do not constitute your personal property; they have no cash value, and you may not obtain any cash or money in exchange for them. Points are awarded to you on a promotional basis only. You cannot purchase Points. Microsoft may limit the quantity of Points or Rewards that can be earned or redeemed per person, per household, or over a set period (e.g., a day) provided that you are not disadvantaged in breach of good faith; please refer to the FAQ for currently applicable limitations. Unless an Offer or Redemption Option explicitly states otherwise, Points earned in the Program are not valid in, and may not be used in combination with, any other program offered by Microsoft or third parties. Unredeemed Points associated with your Rewards Account expire if you do not earn or redeem any Points in your Rewards Account for 18 consecutive months."
+    },
+    {
+      "kind": "change",
+      "before": "viii. Redemptions Redemption Options will be made available to you on the Redemption Page and on certain other Microsoft sites and pages. You must earn and have available in your Rewards Account all of the Points required for a Redemption Option before you can redeem your Points for that Redemption Option. There may be a limited number of a particular Reward available, and those Rewards will be delivered on a first-come, first-served basis. You may be required to provide additional information, like your mailing address and a telephone number (other than a VOIP or toll-free number), and you may also be asked to enter a fraud-prevention code or sign additional legal documents to redeem Points for certain Redemption Options. Once you redeem your Points, you cannot cancel or return the Redemption Option for a refund of Points except in the case of defective products or as required by applicable law. If you select a Redemption Option that is out of stock or unavailable for other reasons, we may substitute a Redemption Option of comparable value or refund your points at our sole discretion.",
+      "after": "viii. Redemptions. Redemption Options will be made available to you on the Redemption Page and on certain other Microsoft sites and pages. You must earn and have available in your Rewards Account all of the Points required for a Redemption Option before you can redeem your Points for that Redemption Option. There may be a limited number of a particular Reward available, and those Rewards will be delivered on a first-come, first-served basis. You may be required to provide additional information, like your mailing address and a telephone number (other than a VOIP or toll-free number), and you may also be asked to enter a fraud-prevention code or sign additional legal documents to redeem Points for certain Redemption Options. Once you redeem your Points, you cannot cancel or return the Redemption Option for a refund of Points except in the case of defective products or as required by applicable law. If you select a Redemption Option that is out of stock or unavailable for other reasons, we may substitute a Redemption Option of comparable value or refund your points at our sole discretion.",
+      "words": [
+        [
+          "=",
+          "viii. Redemptions"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " Redemption Options will be made available to you on the Redemption Page and on certain other Microsoft sites and pages. You must earn and have available in your Rewards Account all of the Points required for a Redemption Option before you can redeem your Points for that Redemption Option. There may be a limited number of a particular Reward available, and those Rewards will be delivered on a first-come, first-served basis. You may be required to provide additional information, like your mailing address and a telephone number (other than a VOIP or toll-free number), and you may also be asked to enter a fraud-prevention code or sign additional legal documents to redeem Points for certain Redemption Options. Once you redeem your Points, you cannot cancel or return the Redemption Option for a refund of Points except in the case of defective products or as required by applicable law. If you select a Redemption Option that is out of stock or unavailable for other reasons, we may substitute a Redemption Option of comparable value or refund your points at our sole discretion."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "ix. Microsoft may update or discontinue offering specific Redemption Options at any time for any reason. Some Redemption Options may have age or Region eligibility requirements, or other terms or conditions on their redemption or use. Any such requirements or conditions will be included in the relevant redemption offer. You are responsible for all federal, state, and local taxes and any other costs of accepting and using the Redemption Option. Rewards will be emailed to the email address associated with your Microsoft account, so keep your email address up to date. Rewards that are undeliverable will not be reissued and are therefore forfeited. Rewards may not be resold. You may redeem no more than 550,000 Points per calendar year in the Rewards Program."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Azure"
+    },
+    {
+      "kind": "change",
+      "before": "m. Azure. Your use of the Azure service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Microsoft Azure Legal Information page at https://azure.microsoft.com/en-us/support/legal/ .",
+      "after": "n. Azure. Your use of the Azure service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Microsoft Azure Legal Information page at https://azure.microsoft.com/en-us/support/legal/ .",
+      "words": [
+        [
+          "-",
+          "m"
+        ],
+        [
+          "+",
+          "n"
+        ],
+        [
+          "=",
+          ". Azure. Your use of the Azure service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Microsoft Azure Legal Information page at https://azure.microsoft.com/en-us/support/legal/ ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft Soundscape"
+    },
+    {
+      "kind": "change",
+      "before": "n. Microsoft Soundscape. You acknowledge that Microsoft Soundscape (1) is not designed, intended, or made available as a medical device, and (2) is not designed or intended to be a substitute for professional medical advice, diagnosis, treatment, or judgment and should not be used to replace or as a substitute for professional medical advice, diagnosis, treatment, or judgment.",
+      "after": "o. Microsoft Soundscape. You acknowledge that Microsoft Soundscape (1) is not designed, intended, or made available as a medical device, and (2) is not designed or intended to be a substitute for professional medical advice, diagnosis, treatment, or judgment and should not be used to replace or as a substitute for professional medical advice, diagnosis, treatment, or judgment.",
+      "words": [
+        [
+          "-",
+          "n"
+        ],
+        [
+          "+",
+          "o"
+        ],
+        [
+          "=",
+          ". Microsoft Soundscape. You acknowledge that Microsoft Soundscape (1) is not designed, intended, or made available as a medical device, and (2) is not designed or intended to be a substitute for professional medical advice, diagnosis, treatment, or judgment and should not be used to replace or as a substitute for professional medical advice, diagnosis, treatment, or judgment."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Power Platform"
+    },
+    {
+      "kind": "change",
+      "before": "o. Power Platform. Your use of the Power Platform service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Power Platform Legal Information page at Microsoft Power Platform (https://powerplatform.microsoft.com/en-us/business-applications/legal/).",
+      "after": "p. Power Platform. Your use of the Power Platform service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Power Platform Legal Information page at Microsoft Power Platform (https://powerplatform.microsoft.com/en-us/business-applications/legal/).",
+      "words": [
+        [
+          "-",
+          "o"
+        ],
+        [
+          "+",
+          "p"
+        ],
+        [
+          "=",
+          ". Power Platform. Your use of the Power Platform service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Power Platform Legal Information page at Microsoft Power Platform (https://powerplatform.microsoft.com/en-us/business-applications/legal/)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Dynamics 365"
+    },
+    {
+      "kind": "change",
+      "before": "p. Dynamics 365. Your use of the Dynamics 365 service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Dynamics 365 Legal Information page at Microsoft Dynamics 365 (https://dynamics.microsoft.com/business-applications/legal/).",
+      "after": "q. Dynamics 365. Your use of the Dynamics 365 service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Dynamics 365 Legal Information page at Microsoft Dynamics 365 (https://dynamics.microsoft.com/business-applications/legal/).",
+      "words": [
+        [
+          "-",
+          "p"
+        ],
+        [
+          "+",
+          "q"
+        ],
+        [
+          "=",
+          ". Dynamics 365. Your use of the Dynamics 365 service is governed by the terms and conditions of the separate agreement under which you obtained the services, as detailed on the Dynamics 365 Legal Information page at Microsoft Dynamics 365 (https://dynamics.microsoft.com/business-applications/legal/)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Copilot AI Experiences",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "r. Copilot AI Experiences. Your use of Copilot AI Experiences (except Copilot with commercial data protection) is governed by the supplemental terms and conditions under which you obtained those services as detailed at Copilot - Terms of Use (bing.com) (https://www.bing.com/new/termsofuse#content-policy) together with these Terms. If you are a Microsoft Copilot with commercial data protection user, please visit this page to review the terms of use that apply to you, together with these Terms: https://aka.ms/BCETermsOfUse .",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "AI Services"
+    },
+    {
+      "kind": "add",
+      "after": "i. Assistive AI. AI services are not designed, intended, or to be used as substitutes for professional advice.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "i. Reverse Engineering. You may not use the AI services to discover any underlying components of the models, algorithms, and systems. For example, you may not try to determine and remove the weights of models.",
+      "after": "ii. Reverse Engineering. You may not use the AI services to discover any underlying components of the models, algorithms, and systems. For example, you may not try to determine and remove the weights of models or extract any parts of the AI services from your device.",
+      "words": [
+        [
+          "-",
+          "i"
+        ],
+        [
+          "+",
+          "ii"
+        ],
+        [
+          "=",
+          ". Reverse Engineering. You may not use the AI services to discover any underlying components of the models, algorithms, and systems. For example, you may not try to determine and remove the weights of models"
+        ],
+        [
+          "+",
+          " or extract any parts of the AI services from your device"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "algorithm"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "ii. Extracting Data. Unless explicitly permitted, you may not use web scraping, web harvesting, or web data extraction methods to extract data from the AI services.",
+      "after": "iii. Extracting Data. Unless explicitly permitted, you may not use web scraping, web harvesting, or web data extraction methods to extract data from the AI services.",
+      "words": [
+        [
+          "-",
+          "ii"
+        ],
+        [
+          "+",
+          "iii"
+        ],
+        [
+          "=",
+          ". Extracting Data. Unless explicitly permitted, you may not use web scraping, web harvesting, or web data extraction methods to extract data from the AI services."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "iii. Limits on use of data from the AI Services. You may not use the AI services, or data from the AI services, to create, train, or improve (directly or indirectly) any other AI service.",
+      "after": "iv. Limits on use of data from the AI Services. You may not use the AI services, or data from the AI services, to create, train, or improve (directly or indirectly) any other AI service.",
+      "words": [
+        [
+          "-",
+          "iii"
+        ],
+        [
+          "+",
+          "iv"
+        ],
+        [
+          "=",
+          ". Limits on use of data from the AI Services. You may not use the AI services, or data from the AI services, to create, train, or improve (directly or indirectly) any other AI service."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "iv. Use of Your Content. As part of providing the AI services, Microsoft will process and store your inputs to the service as well as output from the service, for purposes of monitoring for and preventing abusive or harmful uses or outputs of the service.",
+      "after": "v. Use of Your Content. As part of providing the AI services, Microsoft will process and store your inputs to the service as well as output from the service, for purposes of monitoring for and preventing abusive or harmful uses or outputs of the service.",
+      "words": [
+        [
+          "-",
+          "iv"
+        ],
+        [
+          "+",
+          "v"
+        ],
+        [
+          "=",
+          ". Use of Your Content. As part of providing the AI services, Microsoft will process and store your inputs to the service as well as output from the service, for purposes of monitoring for and preventing abusive or harmful uses or outputs of the service."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "vi. Ownership of Content. Microsoft doesn't claim ownership of any content you provide, post, input, or submit to, or receive from, the AI services (including feedback and suggestions). You'll need to make your own determination regarding the intellectual property rights you have in output content and its usability, taking into account, among other things, your usage scenario(s) and the laws of the relevant jurisdiction. You warrant and represent that you own or otherwise control all of the rights to your content as described in these Terms including, without limitation, all the rights necessary for you to provide, post, upload, input, or submit the content.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "vii. Content credentials. When you use AI to generate certain content with our AI services, Microsoft stores information about its creation and associates this information and the content with a content credential. You may not create content with the purpose of removing or altering content credentials or other provenance methods, marks or signals that indicate that an output was generated by the AI services or otherwise use the AI services to create content for the purpose of misleading others about whether an output was generated by the AI services.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "v. Third party claims. You are solely responsible for responding to any third-party claims regarding Your use of the AI services in compliance with applicable laws (including, but not limited to, copyright infringement or other claims relating to content output during Your use of the AI services).",
+      "after": "viii. Third-party claims. You are solely responsible for responding to any third-party claims regarding Your use of the AI services in compliance with applicable laws (including, but not limited to, copyright infringement or other claims relating to content output during Your use of the AI services).",
+      "words": [
+        [
+          "-",
+          "v"
+        ],
+        [
+          "+",
+          "viii"
+        ],
+        [
+          "=",
+          ". "
+        ],
+        [
+          "-",
+          "Third party"
+        ],
+        [
+          "+",
+          "Third-party"
+        ],
+        [
+          "=",
+          " claims. You are solely responsible for responding to any third-party claims regarding Your use of the AI services in compliance with applicable laws (including, but not limited to, copyright infringement or other claims relating to content output during Your use of the AI services)."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Binding Arbitration and Class Action Waiver"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The arbitrator rules on all issues except that a court has exclusive authority: (i) to decide arbitrability, as well as formation, existence, scope, validity, and enforceability of this arbitration agreement; (ii) to decide whether the parties have complied with the pre-arbitration requirements (including the individualized Notice of Dispute and Demand for Arbitration forms); (iii) to enforce the prohibition on class, representative, private attorney-general, or combined actions or proceedings, or public injunctive relief; and (iv) to enjoin an arbitration from proceeding if it does not comply with this section 15."
+    },
+    {
+      "kind": "change",
+      "before": "If your Notice of Dispute involves claims similar to those of at least 24 other customers, and if you and those other customers are represented by the same lawyers, or by lawyers who are coordinating with each other, you and we agree that these claims will be \"Related Cases.\" Related Cases may only be filed in batches of up to 50 individual arbitrations at a time, and those individual arbitrations will be resolved in the following manner: (i) for the first batch, each side may select up to 25 of these Related Cases to be filed and resolved in individual arbitrations under this section 15; (ii) none of the other Related Cases may be filed or prosecuted in arbitration until the first batch of up to 50 individual arbitrations is resolved; and (iii) if, after that first batch, the parties are unable to informally resolve the remaining Related Cases, a second batch of Related Cases may be filed, where each side may select up to 25 of the Related Cases to be resolved in individual arbitrations under this section 15. This process of batched individual arbitrations will continue until the parties resolve all Related Cases informally or through individual arbitrations. A court has exclusive authority to enforce this paragraph, including whether it applies to a given set of claims, and to enjoin the filing or prosecution of arbitrations that do not comply with this paragraph.",
+      "after": "If your Notice of Dispute involves claims similar to those of at least 24 other customers, and if you and those other customers are represented by the same lawyers, or by lawyers who are coordinating with each other, you and we agree that these claims will be \"Related Cases.\" You and we agree that the AAA's Mass Arbitration Supplementary Rules in effect when the Demand for Arbitration is filed, as modified by this section 15, will apply to Related Cases. Related Cases may only be filed in batches of up to 50 individual arbitrations at a time, and those individual arbitrations will be resolved in the following manner: (i) for the first batch, each side may select up to 25 of these Related Cases to be filed and resolved in individual arbitrations under this section 15; (ii) none of the other Related Cases may be filed or prosecuted in arbitration until the first batch of up to 50 individual arbitrations is resolved; and (iii) if, after that first batch, the parties are unable to resolve the remaining Related Cases, a second batch of Related Cases may be filed, where each side may select up to 25 of the Related Cases to be resolved in individual arbitrations under this section 15. This process of batched individual arbitrations will continue until the parties resolve all Related Cases informally or through individual arbitrations. A court has exclusive authority to enforce this paragraph, including whether it applies to a given set of claims, and to enjoin the filing or prosecution of arbitrations that do not comply with this paragraph.",
+      "words": [
+        [
+          "=",
+          "If your Notice of Dispute involves claims similar to those of at least 24 other customers, and if you and those other customers are represented by the same lawyers, or by lawyers who are coordinating with each other, you and we agree that these claims will be \"Related Cases.\""
+        ],
+        [
+          "+",
+          " You and we agree that the AAA's Mass Arbitration Supplementary Rules in effect when the Demand for Arbitration is filed, as modified by this section 15, will apply to Related Cases."
+        ],
+        [
+          "=",
+          " Related Cases may only be filed in batches of up to 50 individual arbitrations at a time, and those individual arbitrations will be resolved in the following manner: (i) for the first batch, each side may select up to 25 of these Related Cases to be filed and resolved in individual arbitrations under this section 15; (ii) none of the other Related Cases may be filed or prosecuted in arbitration until the first batch of up to 50 individual arbitrations is resolved; and (iii) if, after that first batch, the parties are unable to "
+        ],
+        [
+          "-",
+          "informally "
+        ],
+        [
+          "=",
+          "resolve the remaining Related Cases, a second batch of Related Cases may be filed, where each side may select up to 25 of the Related Cases to be resolved in individual arbitrations under this section 15. This process of batched individual arbitrations will continue until the parties resolve all Related Cases informally or through individual arbitrations. A court has exclusive authority to enforce this paragraph, including whether it applies to a given set of claims, and to enjoin the filing or prosecution of arbitrations that do not comply with this paragraph."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "i. Disputes Involving Less Than $75,000. We will promptly reimburse your filing fees and pay the AAA's and arbitrator's fees and expenses if: (i) the dispute involves less than $75,000; and before initiating arbitration (ii) you complied with all pre-arbitration requirements in this section 15, including, if applicable, the Related Cases paragraph. Otherwise, the AAA rules will govern payment of filing fees and the AAA's and arbitrator's fees and expenses. If, at the conclusion of the arbitration, the arbitrator awards you more than our last written offer made before the arbitrator was appointed, we will: pay you (i) the amount of the award or $1,000 (whichever is more); and; (ii) for any reasonable attorney's fees you incurred; and any reasonable expenses (including expert witness fees and costs) that your attorney accrued in connection with your individual arbitration.",
+      "after": "In addition, if the dispute is not part of the Related Cases described above, the dispute involves less than $75,000, and before initiating arbitration you complied with all pre-arbitration requirements in this section 15, then (1) we will promptly reimburse your filing fees and pay the AAA's and arbitrator's fees and expenses; and (2) if, at the conclusion of the arbitration, the arbitrator awards you more than our last written offer made before the arbitrator was appointed, we will: pay you (i) the amount of the award or $1,000 (whichever is more); and; (ii) for any reasonable attorney's fees you incurred; and any reasonable expenses (including expert witness fees and costs) that your attorney accrued in connection with your individual arbitration.",
+      "words": [
+        [
+          "-",
+          "i."
+        ],
+        [
+          "+",
+          "In"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Disputes"
+        ],
+        [
+          "+",
+          "addition,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Involving"
+        ],
+        [
+          "+",
+          "if"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Less"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Than"
+        ],
+        [
+          "+",
+          "dispute is not part of the Related Cases described above, the dispute involves less than"
+        ],
+        [
+          "=",
+          " $75,000"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "and before initiating arbitration you complied with all pre-arbitration requirements in this section 15, then (1) we"
+        ],
+        [
+          "=",
+          " will promptly reimburse your filing fees and pay the AAA's and arbitrator's fees and expenses"
+        ],
+        [
+          "-",
+          " if: (i) the dispute involves less than $75,000"
+        ],
+        [
+          "=",
+          "; and "
+        ],
+        [
+          "-",
+          "before initiating arbitration "
+        ],
+        [
+          "=",
+          "("
+        ],
+        [
+          "-",
+          "ii"
+        ],
+        [
+          "+",
+          "2"
+        ],
+        [
+          "=",
+          ") "
+        ],
+        [
+          "-",
+          "you complied with all pre-arbitration requirements in this section 15, including, "
+        ],
+        [
+          "=",
+          "if"
+        ],
+        [
+          "-",
+          " applicable, the Related Cases paragraph. Otherwise, the AAA rules will govern payment of filing fees and the AAA's and arbitrator's fees and expenses. If"
+        ],
+        [
+          "=",
+          ", at the conclusion of the arbitration, the arbitrator awards you more than our last written offer made before the arbitrator was appointed, we will: pay you (i) the amount of the award or $1,000 (whichever is more); and; (ii) for any reasonable attorney's fees you incurred; and any reasonable expenses (including expert witness fees and costs) that your attorney accrued in connection with your individual arbitration."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "ii. Disputes Involving $75,000 or More. The AAA rules will govern payment of filing fees and the AAA's and arbitrator's fees and expenses.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "f. Rejecting Future Arbitration Changes. You may reject any change we make to section 15 (except address changes) by personally signing and sending us notice within 30 days of the change by U.S. Mail to the address in section 15.b. If you do, the most recent version of section 15 before the change you rejected will apply."
+    }
+  ]
+}

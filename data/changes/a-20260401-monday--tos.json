@@ -1,0 +1,48 @@
+{
+  "id": "a-20260401-monday--tos",
+  "app_id": "monday",
+  "app_name": "monday.com",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://monday.com/l/legal/tos/",
+  "detected_at": "2026-04-01T01:20:02Z",
+  "previous_check": "2026-03-01",
+  "wayback_url": "https://web.archive.org/web/20260401012002/https://monday.com/l/legal/tos/",
+  "previous_wayback_url": "https://web.archive.org/web/20260301033742/https://monday.com/l/legal/tos/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "1 paragraph added. Changed wording mentions “AI”.",
+  "excerpt": "2.7. Responsibility for Third Party Agents . If you authorize and/or instruct any third party automated systems, AI agents, scripts, or other third party tools to access, or use the Services under or in connection with your Account (\" Third Party Agents \") then such use and actions taken by any such Third Party…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "2.6. Customer Responsible for Users . Customer is solely liable and responsible for understanding the settings, privileges and controls for the Services and for controlling whom Customer permits to become a User and what are the settings and privileges for such User, including without limitation, the right for a User to invite or add other Users (either paid or unpaid), the right to incur charges on the Account, the right to access, modify or share boards, etc. Customer is responsible for the activities of all of its Users, including Order Forms they may place and how Users use the Customer Data, even if those Users are not from Customer's organization or domain. Further, Customer acknowledges that any action taken by a User of Customer's Account, is deemed by us as an authorized action by Customer, hence Customer shall have no claim in this regard."
+    },
+    {
+      "kind": "add",
+      "after": "2.7. Responsibility for Third Party Agents . If you authorize and/or instruct any third party automated systems, AI agents, scripts, or other third party tools to access, or use the Services under or in connection with your Account (\" Third Party Agents \") then such use and actions taken by any such Third Party Agents are deemed to be authorized by you and are made at your request and/or instruction, including but not limited to registration to the Services, creation of an Account and/or any Upgrades to the Services. You acknowledge and agree that you are responsible for (i) ensuring that the appropriate User type is assigned to such Third Party Agents; (ii) the activities of such Third Party Agents within the Account and compliance with these Terms , including the Acceptable Use Policy , and (iii) instructing each Customer Agent that its use of the Services is subject to compliance with these Terms , including the Acceptable Use Poilcy . You represent and warrant that you have the authority to enable such Third Party Agents to access the Services and to bind yourself and, if applicable, the employer or other entity you represent to these Terms. Any such access to the Services by such Third Party Agents is provided at monday.com 's sole discretion and may be suspended, limited, or terminated at any time, with or without notice.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "3. Your Customer Data ."
+    }
+  ]
+}

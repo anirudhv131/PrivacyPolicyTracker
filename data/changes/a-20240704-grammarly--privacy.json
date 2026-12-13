@@ -1,0 +1,1671 @@
+{
+  "id": "a-20240704-grammarly--privacy",
+  "app_id": "grammarly",
+  "app_name": "Grammarly",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.grammarly.com/privacy-policy",
+  "detected_at": "2024-07-04T10:38:49Z",
+  "previous_check": "2024-06-01",
+  "wayback_url": "https://web.archive.org/web/20240704103849/https://www.grammarly.com/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20240601054914/https://www.grammarly.com/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "improve our services",
+    "model training",
+    "models"
+  ],
+  "summary": "8 paragraphs added, 29 paragraphs edited, 24 paragraphs removed. Changed wording mentions “improve our services”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "Building and improving our products. We're continually developing new methods to make our products smarter, faster, more secure, and more helpful. Our privacy-preserving uses of personal data are core to continually improving Grammarly's product offerings and maintaining a high-quality product experience. For…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 8,
+    "removed": 24,
+    "edited": 29
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "change",
+      "before": "We don't and will not sell your data. ( read more )",
+      "after": "We do not and will not sell your data ( read more ).",
+      "words": [
+        [
+          "=",
+          "We "
+        ],
+        [
+          "-",
+          "don't"
+        ],
+        [
+          "+",
+          "do not"
+        ],
+        [
+          "=",
+          " and will not sell your data"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          " ( read more )"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We offer a free product and hope you'll purchase one of our paid products. That's how we make money. ( read more )",
+      "after": "We offer a free product and hope you'll purchase one of our paid products. That's how we make money ( read more ).",
+      "words": [
+        [
+          "=",
+          "We offer a free product and hope you'll purchase one of our paid products. That's how we make money"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          " ( read more )"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "When you sign up for and use our products, we process your account and-if applicable-payment information. ( read more )",
+      "after": "When you sign up for and use our products, we process your account and-if applicable-payment information ( read more ).",
+      "words": [
+        [
+          "=",
+          "When you sign up for and use our products, we process your account and-if applicable-payment information"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          " ( read more )"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To provide you with writing suggestions, we process your text. To provide you with an optimized product, we also process some additional information, such as the type of device you're using. ( read more )",
+      "after": "To provide you with writing suggestions, we process your text. To provide you with an optimized product, we also process some additional information, such as the type of device you're using ( read more ).",
+      "words": [
+        [
+          "=",
+          "To provide you with writing suggestions, we process your text. To provide you with an optimized product, we also process some additional information, such as the type of device you're using"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          " ( read more )"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you join a Grammarly Business or Grammarly for Education team account, your use of our products is governed by your organization's policies. ( read more )",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We use a small number of trusted third parties to help provide our products. ( read more )",
+      "after": "We have stringent security mechanisms in place to protect your data and maintain your privacy ( read more ).",
+      "words": [
+        [
+          "=",
+          "We "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "have"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "stringent"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "small"
+        ],
+        [
+          "+",
+          "security"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "number"
+        ],
+        [
+          "+",
+          "mechanisms"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "trusted third parties"
+        ],
+        [
+          "+",
+          "place"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "help"
+        ],
+        [
+          "+",
+          "protect"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "provide"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "products."
+        ],
+        [
+          "+",
+          "and maintain your privacy"
+        ],
+        [
+          "=",
+          " ( read more )"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you join a Grammarly Business or Grammarly for Education team account, your use of our products is governed by your organization's policies ( read more ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We use a small number of trusted third parties to help provide our products ( read more ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can exercise your region-specific rights (like GDPR and CCPA rights). ( read more )",
+      "after": "You can exercise your region-specific rights (like GDPR and CCPA rights) ( read more ).",
+      "words": [
+        [
+          "=",
+          "You can exercise your region-specific rights (like GDPR and CCPA rights)"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          " ( read more )"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Table of Contents"
+    },
+    {
+      "kind": "same",
+      "text": "How Does Grammarly Make Money?"
+    },
+    {
+      "kind": "change",
+      "before": "What Information Does Grammarly Process or Collect?",
+      "after": "What Types of Personal Data Does Grammarly Collect?",
+      "words": [
+        [
+          "=",
+          "What "
+        ],
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "Types of Personal Data"
+        ],
+        [
+          "=",
+          " Does Grammarly "
+        ],
+        [
+          "-",
+          "Process or "
+        ],
+        [
+          "=",
+          "Collect?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Account information when you sign up for an account, which includes your email address, password, name, and email preferences. If you sign up through a third-party service, like Google or Apple, we'll collect the information from them that you authorize."
+    },
+    {
+      "kind": "change",
+      "before": "Payment information if you are a paying customer, which includes payment transaction history and limited payment card information. If you use PayPal, the Google Play Store, the Apple App Store or another payment processor to finalize and pay for your order, you will provide your payment information directly to those providers, not us.",
+      "after": "Payment information if you are a paying customer, which includes payment transaction history and limited payment card information. If you use PayPal, the Google Play Store, the Apple App Store, or another payment processor to finalize and pay for your order, you will provide your payment information directly to those providers, not us.",
+      "words": [
+        [
+          "=",
+          "Payment information if you are a paying customer, which includes payment transaction history and limited payment card information. If you use PayPal, the Google Play Store, the Apple App Store"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or another payment processor to finalize and pay for your order, you will provide your payment information directly to those providers, not us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Log data and device information , which includes internet protocol (IP) address, browser type and version, time zone setting and location, browser plug-in types and versions, and operating system and platform."
+    },
+    {
+      "kind": "change",
+      "before": "Sales and support data , which is the personal information you share with us when you interact with our customer support and sales teams.",
+      "after": "Sales and support data , which is the personal data you share with us when you interact with our customer support and sales teams.",
+      "words": [
+        [
+          "=",
+          "Sales and support data , which is the personal "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " you share with us when you interact with our customer support and sales teams."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "User content , which consists of all the text and documents that you upload, enter, or otherwise transmit when you use our products. For information on how we use, process, protect, and store user content, please see How Does Grammarly Use Personal Information and How Does Grammarly Secure and Store Personal Information?",
+      "after": "User content , which consists of all the text and documents that you upload, enter, or otherwise transmit to us when you use our products. For information on how we use, process, protect, and store user content, please see For What Purposes Does Grammarly Use Personal Data and How Does Grammarly Secure and Store Personal Data?",
+      "words": [
+        [
+          "=",
+          "User content , which consists of all the text and documents that you upload, enter, or otherwise transmit"
+        ],
+        [
+          "+",
+          " to us"
+        ],
+        [
+          "=",
+          " when you use our products. For information on how we use, process, protect, and store user content, please see "
+        ],
+        [
+          "-",
+          "How"
+        ],
+        [
+          "+",
+          "For What Purposes"
+        ],
+        [
+          "=",
+          " Does Grammarly Use Personal "
+        ],
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          " and How Does Grammarly Secure and Store Personal "
+        ],
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          "?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Usage data , which includes information about how you use and interact with our products. For example, we collect usage data to provide you with weekly activity reports.",
+      "after": "Usage data includes information about how you use and interact with our products. For example, we collect usage data to provide you with weekly activity reports, personalized insights on how to optimize your use of our products, and performance optimization in the sites and applications you use our products in. For more information on the types of usage data we collect and how we process it, please see our Technical Specifications .",
+      "words": [
+        [
+          "=",
+          "Usage data"
+        ],
+        [
+          "-",
+          " , which"
+        ],
+        [
+          "=",
+          " includes information about how you use and interact with our products. For example, we collect usage data to provide you with weekly activity reports"
+        ],
+        [
+          "+",
+          ", personalized insights on how to optimize your use of our products, and performance optimization in the sites and applications you use our products in"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          " For more information on the types of usage data we collect and how we process it, please see our Technical Specifications ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Cookie information and other identifiers to enable our systems to recognize your browser or device and provide, protect, and improve our products. For more information, see our Cookie Policy . Note that our products currently do not respond to Do Not Track requests.",
+      "after": "Cookie information and other identifiers to enable our systems to recognize your browser or device and provide, protect, and improve our products. For more information, see our Cookie Policy.",
+      "words": [
+        [
+          "=",
+          "Cookie information and other identifiers to enable our systems to recognize your browser or device and provide, protect, and improve our products. For more information, see our Cookie Policy"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " Note that our products currently do not respond to Do Not Track requests."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Third-party information , such as data about organizations, industries, lists of companies that are customers, website visitors, marketing campaigns, and other matters related to our business from affiliates and subsidiaries, our partners, or others that we use to make our information better or more useful. This data may be combined with the other information we collect and might include aggregate-level data, such as which IP addresses correspond to zip codes or countries. Or it might be more specific: for example, how well an online marketing or email campaign performed."
+    },
+    {
+      "kind": "same",
+      "text": "Names of user contacts in the Grammarly Keyboard (on-device storage only) to make appropriate spelling suggestions. The Grammarly Keyboard may request or obtain access to your contacts' names on your device. For instance, Grammarly will not try to autocorrect names in your list of contacts. These names will be stored solely on your device within the Grammarly Keyboard app and are never sent to Grammarly servers."
+    },
+    {
+      "kind": "change",
+      "before": "Other information you provide directly to us. You may have the option to submit additional information as you use our products. For example, you may choose to participate in surveys where you can provide feedback on the product.",
+      "after": "Other information you provide directly to us. You may have the option to submit additional information as you use our products. For example, you may choose to participate in surveys where you can provide feedback on our products.",
+      "words": [
+        [
+          "=",
+          "Other information you provide directly to us. You may have the option to submit additional information as you use our products. For example, you may choose to participate in surveys where you can provide feedback on "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "product"
+        ],
+        [
+          "+",
+          "products"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "How Does Grammarly Use Personal Information?",
+      "after": "For What Purposes Does Grammarly Use Personal Data?",
+      "words": [
+        [
+          "-",
+          "How"
+        ],
+        [
+          "+",
+          "For What Purposes"
+        ],
+        [
+          "=",
+          " Does Grammarly Use Personal "
+        ],
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          "?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Providing Grammarly products to you. We use data to operate our products and provide a rich, interactive experience. For example, we process your user content to show you appropriate writing suggestions.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Personalizing Grammarly for you. We use personal information to tailor your Grammarly experience and enhance your communication abilities. For example, if you set up a personal dictionary, we will customize your suggestions to account for your personal dictionary.",
+      "after": "Providing and tailoring our products to you. We use your personal data to operate our products and provide a rich, interactive, and personalized experience. For example, we process your user content and usage data to show you appropriate writing suggestions, personalize our writing suggestions based on the content and context of your writing, and offer tips on optimizing your use of our products. As another example, if you set up a personal dictionary, we will customize your suggestions to account for your personal dictionary. For more details about what you instruct us to do with your personal data when you use our products, please see our Technical Specifications .",
+      "words": [
+        [
+          "-",
+          "Personalizing"
+        ],
+        [
+          "+",
+          "Providing"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Grammarly"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "tailoring our products to"
+        ],
+        [
+          "=",
+          " you. We use "
+        ],
+        [
+          "+",
+          "your "
+        ],
+        [
+          "=",
+          "personal "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "tailor"
+        ],
+        [
+          "+",
+          "operate our products and provide a rich, interactive, and personalized experience. For example, we process"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "Grammarly"
+        ],
+        [
+          "+",
+          "user"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "experience"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "enhance"
+        ],
+        [
+          "+",
+          "usage data to show you appropriate writing suggestions, personalize our writing suggestions based on the content and context of"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "communication"
+        ],
+        [
+          "+",
+          "writing,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "abilities"
+        ],
+        [
+          "+",
+          "and offer tips on optimizing your use of our products"
+        ],
+        [
+          "=",
+          ". "
+        ],
+        [
+          "-",
+          "For"
+        ],
+        [
+          "+",
+          "As another"
+        ],
+        [
+          "=",
+          " example, if you set up a personal dictionary, we will customize your suggestions to account for your personal dictionary."
+        ],
+        [
+          "+",
+          " For more details about what you instruct us to do with your personal data when you use our products, please see our Technical Specifications ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Providing support to you. We need personal information to resolve issues that you encounter with our products. For example, if you contact our support team, we may need access to account information in order to respond to your request.",
+      "after": "Providing support to you. We use your personal data to communicate with you and resolve any issues that you may encounter with our products. For example, if you contact our support team, we may need access to account information in order to respond to your request.",
+      "words": [
+        [
+          "=",
+          "Providing support to you. We "
+        ],
+        [
+          "-",
+          "need"
+        ],
+        [
+          "+",
+          "use your"
+        ],
+        [
+          "=",
+          " personal "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "+",
+          "communicate with you and "
+        ],
+        [
+          "=",
+          "resolve"
+        ],
+        [
+          "+",
+          " any"
+        ],
+        [
+          "=",
+          " issues that you"
+        ],
+        [
+          "+",
+          " may"
+        ],
+        [
+          "=",
+          " encounter with our products. For example, if you contact our support team, we may need access to account information in order to respond to your request."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Troubleshooting and debugging our products. We need data to resolve technical issues that arise with our products. For example, we use log data to track outages.",
+      "after": "Troubleshooting and debugging our products. We use personal data to resolve technical issues that arise with our products. For example, we use log data to track outages.",
+      "words": [
+        [
+          "=",
+          "Troubleshooting and debugging our products. We "
+        ],
+        [
+          "-",
+          "need"
+        ],
+        [
+          "+",
+          "use personal"
+        ],
+        [
+          "=",
+          " data to resolve technical issues that arise with our products. For example, we use log data to track outages."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Building and improving our products. We're continually developing new methods to make our products smarter, faster, more secure, and more helpful. We use data to help us do so. For example, we refer to usage data to help us decide what new features to build.",
+      "after": "Building and improving our products. We're continually developing new methods to make our products smarter, faster, more secure, and more helpful. Our privacy-preserving uses of personal data are core to continually improving Grammarly's product offerings and maintaining a high-quality product experience. For example, we refer to usage data to help us decide what new features to build. You are in control of whether your text data is used for training and improvement of our models, as described in our Technical Specifications . For more information about how we build and improve our products, please see our Technical Specifications .",
+      "words": [
+        [
+          "=",
+          "Building and improving our products. We're continually developing new methods to make our products smarter, faster, more secure, and more helpful. "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "Our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "privacy-preserving uses of personal"
+        ],
+        [
+          "=",
+          " data "
+        ],
+        [
+          "+",
+          "are core "
+        ],
+        [
+          "=",
+          "to "
+        ],
+        [
+          "-",
+          "help"
+        ],
+        [
+          "+",
+          "continually"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "us"
+        ],
+        [
+          "+",
+          "improving"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "do"
+        ],
+        [
+          "+",
+          "Grammarly's"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "so"
+        ],
+        [
+          "+",
+          "product offerings and maintaining a high-quality product experience"
+        ],
+        [
+          "=",
+          ". For example, we refer to usage data to help us decide what new features to build."
+        ],
+        [
+          "+",
+          " You are in control of whether your text data is used for training and improvement of our models, as described in our Technical Specifications . For more information about how we build and improve our products, please see our Technical Specifications ."
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Processing payments. If you are a paying customer, we need payment information to enable your transaction."
+    },
+    {
+      "kind": "change",
+      "before": "Promoting our products. We use data to send promotional communications. For example, depending on your location, we may use account information to send you marketing emails about new products or offers, from which you can unsubscribe.",
+      "after": "Promoting our products. We use personal data to send promotional communications. For example, depending on your location and consent settings, we may use account information to send you marketing emails about new products or offers, from which you can unsubscribe.",
+      "words": [
+        [
+          "=",
+          "Promoting our products. We use"
+        ],
+        [
+          "+",
+          " personal"
+        ],
+        [
+          "=",
+          " data to send promotional communications. For example, depending on your location"
+        ],
+        [
+          "+",
+          " and consent settings"
+        ],
+        [
+          "=",
+          ", we may use account information to send you marketing emails about new products or offers, from which you can unsubscribe."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Complying with legal obligations and protecting against harm. We use personal data to: (a) comply with applicable laws, regulations, legal processes, and governmental requests or (b) protect ourselves or our users from fraud, abuse, or other illegal or potentially harmful activities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Ensuring our and our users' safety and security. We need personal information to protect Grammarly against fraud and abuse. For example, we may need to use your account information to verify your activity and protect against malicious, deceptive, or illegal activity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Supporting and selling our products . We use sales and support data to promote and sell our products to you and to provide you with support. Some of these activities are provided by service providers with whom we have contracted.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Complying with legal obligations. We use personal information where required by law or where we believe it is necessary to protect our or others' legal rights. For example, we may process account information to help you exercise your data protection rights.",
+      "after": "Complying with legal obligations. We use personal data where required by law or where we believe it is necessary to protect our or others' legal rights. For example, we may process account information to help you exercise your data protection rights.",
+      "words": [
+        [
+          "=",
+          "Complying with legal obligations. We use personal "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " where required by law or where we believe it is necessary to protect our or others' legal rights. For example, we may process account information to help you exercise your data protection rights."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Evaluating and entering into business transactions. If we take steps to enter into a reorganization, restructuring, merger, acquisition, or whole or partial sale or transfer of our business or assets (\" Business Transaction \"), we may also use your personal data to evaluate and give effect to that business transaction.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How Does Grammarly Secure and Store Personal Information?"
+    },
+    {
+      "kind": "change",
+      "before": "With Whom Does Grammarly Share Personal Information?",
+      "after": "To Whom Does Grammarly Disclose Personal Data?",
+      "words": [
+        [
+          "-",
+          "With"
+        ],
+        [
+          "+",
+          "To"
+        ],
+        [
+          "=",
+          " Whom Does Grammarly "
+        ],
+        [
+          "-",
+          "Share"
+        ],
+        [
+          "+",
+          "Disclose"
+        ],
+        [
+          "=",
+          " Personal "
+        ],
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          "?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Trusted service providers. We use service providers like Amazon Web Services to provide, protect, promote, and improve our products. These trusted third parties are bound by agreements that require them to follow our data privacy and security requirements and only use your data in the way we tell them to.",
+      "after": "Trusted service providers. We use service providers like Amazon Web Services to provide services that allow us to serve our users. These trusted third parties are bound by agreements that require them to follow our data privacy and security requirements and only use your data in the way we tell them to.",
+      "words": [
+        [
+          "=",
+          "Trusted service providers. We use service providers like Amazon Web Services to provide"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "protect,"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "promote,"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "allow"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "improve"
+        ],
+        [
+          "+",
+          "us to serve"
+        ],
+        [
+          "=",
+          " our "
+        ],
+        [
+          "-",
+          "products"
+        ],
+        [
+          "+",
+          "users"
+        ],
+        [
+          "=",
+          ". These trusted third parties are bound by agreements that require them to follow our data privacy and security requirements and only use your data in the way we tell them to."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Government agencies, regulators, and other authorized third parties. We may disclose your information to governmental agencies, regulators, and other third parties if we determine that such disclosure is reasonably necessary to (a) comply with any applicable law, regulation, legal process, or appropriate governmental request; (b) protect any person from death or serious bodily injury; (c) prevent fraud, harm, or abuse of Grammarly or our users; or (d) perform a task carried out in the public interest.",
+      "after": "Government agencies, regulators, and other authorized third parties. We may disclose your information to governmental agencies, regulators, and other third parties if we determine that such disclosure is reasonably necessary to (a) comply with any applicable law, regulation, legal process, or appropriate governmental request and (b) protect ourselves or our users from fraud, abuse, or other illegal or potentially harmful activities.",
+      "words": [
+        [
+          "=",
+          "Government agencies, regulators, and other authorized third parties. We may disclose your information to governmental agencies, regulators, and other third parties if we determine that such disclosure is reasonably necessary to (a) comply with any applicable law, regulation, legal process, or appropriate governmental request"
+        ],
+        [
+          "-",
+          ";"
+        ],
+        [
+          "+",
+          " and"
+        ],
+        [
+          "=",
+          " (b) protect "
+        ],
+        [
+          "-",
+          "any person from death or serious bodily injury; (c) prevent fraud, harm, or abuse of Grammarly"
+        ],
+        [
+          "+",
+          "ourselves"
+        ],
+        [
+          "=",
+          " or our users"
+        ],
+        [
+          "-",
+          ";"
+        ],
+        [
+          "+",
+          " from fraud, abuse,"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "(d)"
+        ],
+        [
+          "+",
+          "other"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "perform"
+        ],
+        [
+          "+",
+          "illegal"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "task"
+        ],
+        [
+          "+",
+          "potentially"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "carried"
+        ],
+        [
+          "+",
+          "harmful"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "out in the public interest"
+        ],
+        [
+          "+",
+          "activities"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "An acquirer of Grammarly's business or assets. In case of a merger, sale, or reorganization of all or part of our business, information covered by this policy may be transferred in connection with that deal. We'll notify you (for example, via a message to the email address associated with your account) of any such deal and outline your choices in that event.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Organization IT administrators and representatives. When you join a Grammarly Business or Grammarly for Education team account, the administrator of that team may access and control your Grammarly account (see Notice to End Users on a Grammarly Business or Grammarly for Education Team Account below). If you created an account using an email address belonging to your employer or organization, we may share your email address with the administrators or representatives of that employer or organization to, for example, allow them to invite you to a Grammarly Business team or reach out to them about purchasing Grammarly Business.",
+      "after": "Organization IT administrators and representatives. When you join a Grammarly Business or Grammarly for Education team account, the administrator of that team may access and control your Grammarly account (see Notice to End Users on a Grammarly Business or Grammarly for Education Team Account below ). If you created an account using an email address belonging to your employer or organization, we may share your email address with the administrators or representatives of that employer or organization to, for example, allow them to invite you to a Grammarly Business team or reach out to them about purchasing Grammarly Business.",
+      "words": [
+        [
+          "=",
+          "Organization IT administrators and representatives. When you join a Grammarly Business or Grammarly for Education team account, the administrator of that team may access and control your Grammarly account (see Notice to End Users on a Grammarly Business or Grammarly for Education Team Account below"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "). If you created an account using an email address belonging to your employer or organization, we may share your email address with the administrators or representatives of that employer or organization to, for example, allow them to invite you to a Grammarly Business team or reach out to them about purchasing Grammarly Business."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Other users. If you join a Grammarly Business or Grammarly for Education team account or create an account with an email address belonging to your employer or organization, we may suggest you as a potential collaborator to other users of that organization."
+    },
+    {
+      "kind": "add",
+      "after": "An acquirer of Grammarly's business or assets. We may disclose personal data to manage or give effect to any Business Transaction that our business decides to enter into. We'll notify you (for example, via a message to the email address associated with your account) of any business transaction involving your personal data and outline your choices in that event.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "With your consent or otherwise at your direction. If you consent to share your personal information or otherwise direct us, we may do so.",
+      "after": "With your consent or otherwise at your direction. If you consent to us disclosing your personal data to a particular recipient or otherwise direct us to do so, we may do so.",
+      "words": [
+        [
+          "=",
+          "With your consent or otherwise at your direction. If you consent to "
+        ],
+        [
+          "-",
+          "share"
+        ],
+        [
+          "+",
+          "us disclosing"
+        ],
+        [
+          "=",
+          " your personal "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data to a particular recipient"
+        ],
+        [
+          "=",
+          " or otherwise direct us"
+        ],
+        [
+          "+",
+          " to do so"
+        ],
+        [
+          "=",
+          ", we may do so."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Does Grammarly Collect Personal Information from Children?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Exercising Your Data Rights"
+    },
+    {
+      "kind": "change",
+      "before": "Request a personal data report. You can submit an access request for your data by submitting a support ticket through this link .",
+      "after": "Request a personal data report. You can submit an access request for your data by using your account settings ;",
+      "words": [
+        [
+          "=",
+          "Request a personal data report. You can submit an access request for your data by "
+        ],
+        [
+          "-",
+          "submitting"
+        ],
+        [
+          "+",
+          "using"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "support"
+        ],
+        [
+          "+",
+          "account"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "ticket"
+        ],
+        [
+          "+",
+          "settings"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "through this link ."
+        ],
+        [
+          "+",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Correct or update your data. You can update your name, email address, and language preference through your Grammarly account settings. If you registered for Grammarly using Google or Facebook, or if you otherwise have problems updating this information, please submit a support ticket .",
+      "after": "Correct or update your data. You can update your name, email address, and language preferences through your Grammarly account settings. If you registered for Grammarly using Google or Facebook, or if you otherwise have problems updating this information, please submit a support ticket .",
+      "words": [
+        [
+          "=",
+          "Correct or update your data. You can update your name, email address, and language "
+        ],
+        [
+          "-",
+          "preference"
+        ],
+        [
+          "+",
+          "preferences"
+        ],
+        [
+          "=",
+          " through your Grammarly account settings. If you registered for Grammarly using Google or Facebook, or if you otherwise have problems updating this information, please submit a support ticket ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Stop us from processing your personal information. You can ask us to stop using your personal information for marketing emails by clicking \"unsubscribe\" on the emails you receive. In order to stop all processing of your personal information, you can delete your account .",
+      "after": "Stop us from using your personal data for marketing emails. You can ask us to stop using your personal data for marketing emails by clicking \"unsubscribe\" on the emails you receive or via your account settings;",
+      "words": [
+        [
+          "=",
+          "Stop us from "
+        ],
+        [
+          "-",
+          "processing"
+        ],
+        [
+          "+",
+          "using"
+        ],
+        [
+          "=",
+          " your personal "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data for marketing emails"
+        ],
+        [
+          "=",
+          ". You can ask us to stop using your personal "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " for marketing emails by clicking \"unsubscribe\" on the emails you receive"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "In"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "order to stop all processing of your personal information, you can delete"
+        ],
+        [
+          "+",
+          "via"
+        ],
+        [
+          "=",
+          " your account "
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          "settings;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Delete your data. You can remove your personal information from Grammarly by deleting your account .",
+      "after": "Delete your data. You can remove your personal data from Grammarly by deleting your account .",
+      "words": [
+        [
+          "=",
+          "Delete your data. You can remove your personal "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " from Grammarly by deleting your account ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Move your data out of Grammarly. You can download the documents you've stored in your Grammarly account by following the steps here . You can download your billing receipts by following the instructions here and download a copy of your document statistics by following the instructions here ."
+    },
+    {
+      "kind": "add",
+      "after": "Notice to End Users on a Grammarly Business or Grammarly for Education Team Account",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Access information related to your account, such as usage data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Control your account, including restricting or terminating your access to it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Lodge a complaint. If you're based in the EEA, Switzerland, or the UK and think that we haven't complied with data protection laws, you have a right to lodge a complaint with your local supervisory authority.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "What Other Policies Apply to the Use of Grammarly's Products?",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When and How Will Grammarly Update this Policy?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contact Information"
+    },
+    {
+      "kind": "remove",
+      "before": "Additional Information for Users in Specific Regions and Teams",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Notice to End Users on a Grammarly Business or Grammarly for Education Team Account",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Access information in and related to your account, such as usage data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Control your account, including restricting or terminating your access to it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "European, Swiss, and UK Users",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For users in the EEA, you can contact VeraSafe at VeraSafe Ireland Ltd, Unit 3D North Point House, North Point Business Park, New Mallow Road, Cork T23AT2P, Ireland.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For users in the UK, you can contact VeraSafe at VeraSafe United Kingdom Ltd., 37 Albert Embankment, London SE1 7TL, United Kingdom.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Performance of a contract when we provide you with our products or communicate with you about them. This includes when we use your personal information to take and handle orders, deliver products, and process payments.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Our legitimate business interests and the interests of our customers when we detect and prevent fraud and abuse in order to protect the security of our customers, ourselves, or others, when we improve our products, and when we promote our paid products to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your consent when we ask for your consent to process your personal information for a specific purpose that we communicate to you. When you consent to our processing your personal information for a specified purpose, you may withdraw your consent at any time, and we will stop processing your data for that purpose.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Compliance with a legal obligation when we use your personal information to comply with laws. For instance, we collect place of establishment and bank account information for identity verification purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Users in California, Nevada, and Brazil",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Provide access to and a copy of certain information we hold about you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Provide you with a summary of the categories of personal information we have collected or disclosed about you in the last twelve months; the categories of sources of such information; the business or commercial purpose for collecting or selling such information; and the categories of third parties with whom we shared such information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Delete certain information we have about you.",
+      "ai_terms": []
+    }
+  ]
+}

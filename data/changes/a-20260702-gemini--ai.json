@@ -1,0 +1,488 @@
+{
+  "id": "a-20260702-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2026-07-02T03:14:02Z",
+  "previous_check": "2026-06-02",
+  "wayback_url": "https://web.archive.org/web/20260702031402/https://support.google.com/gemini/answer/13594961",
+  "previous_wayback_url": "https://web.archive.org/web/20260602010832/https://support.google.com/gemini/answer/13594961",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "model training",
+    "models"
+  ],
+  "summary": "6 paragraphs added, 6 paragraphs edited. Changed wording mentions “AI”, “model training”, “models”.",
+  "excerpt": "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services. You can also use temporary chats , which are not used to…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 6,
+    "removed": 0,
+    "edited": 6
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Information about steps our technologies take to do tasks for you or respond to your prompts, like model thinking steps"
+    },
+    {
+      "kind": "change",
+      "before": "Information from your Connected Apps and other Google services you use with Gemini Apps (such as your Search or YouTube history, or your page context and URL from Chrome)",
+      "after": "Information from your Connected Apps (including third-party services such as Model Context Protocol server tools) and other Google services you use with Gemini Apps (such as your Search or YouTube history, or your page context and URL from Chrome)",
+      "words": [
+        [
+          "=",
+          "Information from your Connected Apps"
+        ],
+        [
+          "+",
+          " (including third-party services such as Model Context Protocol server tools)"
+        ],
+        [
+          "=",
+          " and other Google services you use with Gemini Apps (such as your Search or YouTube history, or your page context and URL from Chrome)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information about the apps on your device (for example, to help you get things done using your apps)"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Manage public links in Your Public Links ."
+    },
+    {
+      "kind": "change",
+      "before": "Manage Gemini Apps' access to other apps and data in Apps settings.",
+      "after": "Manage Gemini Apps' access to other apps and data (including third-party services such as Model Context Protocol server tools) in Connected Apps settings.",
+      "words": [
+        [
+          "=",
+          "Manage Gemini Apps' access to other apps and data "
+        ],
+        [
+          "+",
+          "(including third-party services such as Model Context Protocol server tools) "
+        ],
+        [
+          "=",
+          "in"
+        ],
+        [
+          "+",
+          " Connected"
+        ],
+        [
+          "=",
+          " Apps settings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Manage info you have asked Gemini to save ."
+    },
+    {
+      "kind": "change",
+      "before": "Manage your remote browser profile data in the Remote Browser Data setting.",
+      "after": "Manage your Gemini Spark settings .",
+      "words": [
+        [
+          "=",
+          "Manage your "
+        ],
+        [
+          "-",
+          "remote"
+        ],
+        [
+          "+",
+          "Gemini"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "browser"
+        ],
+        [
+          "+",
+          "Spark"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "profile"
+        ],
+        [
+          "+",
+          "settings"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "data in the Remote Browser Data setting"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Learn more about how to manage personalization features, including personalization with Memory and Personal Intelligence ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Supervise Gemini's web browsing and tasks closely and interrupt if needed."
+    },
+    {
+      "kind": "add",
+      "after": "Google does not monitor or secure data from custom third-party Connected Apps. Choosing to connect them may expose your data, passwords, devices, and accounts to unauthorized access.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Don't rely on Gemini Apps for diagnosis, treatment, medical advice, or legal, financial, or other professional help. Its output is for informational purposes only."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The Gemini app on iOS."
+    },
+    {
+      "kind": "add",
+      "after": "Gemini app on MacOS",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini in the Google Messages app in specific locations ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How you can control what's shared with reviewers"
+    },
+    {
+      "kind": "change",
+      "before": "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services. Even if your Keep Activity setting is off, Google still uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.",
+      "after": "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services. You can also use temporary chats , which are not used to improve Google AI with help from human reviewers. Learn more about temporary chats .",
+      "words": [
+        [
+          "=",
+          "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services. "
+        ],
+        [
+          "-",
+          "Even"
+        ],
+        [
+          "+",
+          "You"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "if"
+        ],
+        [
+          "+",
+          "can"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "also"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Keep"
+        ],
+        [
+          "+",
+          "use"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Activity"
+        ],
+        [
+          "+",
+          "temporary"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "setting"
+        ],
+        [
+          "+",
+          "chats"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "is"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "off,"
+        ],
+        [
+          "+",
+          "which are not used to improve"
+        ],
+        [
+          "=",
+          " Google "
+        ],
+        [
+          "-",
+          "still uses your chats to respond to you and help protect Google, our users, and the public, including"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " with help from human reviewers."
+        ],
+        [
+          "+",
+          " Learn more about temporary chats ."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Even if your Keep Activity setting is off or you use temporary chats, Google still uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Google needs to retain these chats to respond to you, to help protect Google, our users, and the public, and to process any feedback you choose to provide."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "protect Google, our users, and the public. For example, Google stores your chats with your account for 72 hours so it is available in case of a potential system failure."
+    },
+    {
+      "kind": "change",
+      "before": "Temporary chats are not used to train Google's AI models. If Keep Activity is off and you don't submit feedback, Google also does not use your future chats to improve its AI models.",
+      "after": "Temporary chats are not used to train Google's AI models. If Keep Activity is off and you don't submit feedback, Google also does not use your future chats to improve its AI models. Learn how to start a temporary chat .",
+      "words": [
+        [
+          "=",
+          "Temporary chats are not used to train Google's AI models. If Keep Activity is off and you don't submit feedback, Google also does not use your future chats to improve its AI models."
+        ],
+        [
+          "+",
+          " Learn how to start a temporary chat ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "If Keep Activity is off and you choose to submit feedback, Google collects and uses the following data to help maintain and improve Gemini Apps:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "This setting is separate from your settings in other services. For example, turning this off doesn't turn off the Gemini for Home setting to improve Google services with voice, audio, and Gemini Live recordings. You can turn that setting off in your Google Home History ."
+    },
+    {
+      "kind": "change",
+      "before": "Gemini Apps use your info and instructions to customize your experience and help you get things done, like completing scheduled actions and tasks. This data remains saved until you choose to delete it. You can stop saving info and instructions anytime. Learn more .",
+      "after": "Gemini Apps use your instructions (\"Saved info\" in some regions) to customize your experience and help you get things done, like completing scheduled actions and tasks. This data remains saved until you choose to delete it. You can stop saving instructions anytime. Learn more .",
+      "words": [
+        [
+          "=",
+          "Gemini Apps use your "
+        ],
+        [
+          "+",
+          "instructions (\"Saved "
+        ],
+        [
+          "=",
+          "info"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "instructions"
+        ],
+        [
+          "+",
+          "some regions)"
+        ],
+        [
+          "=",
+          " to customize your experience and help you get things done, like completing scheduled actions and tasks. This data remains saved until you choose to delete it. You can stop saving "
+        ],
+        [
+          "-",
+          "info and "
+        ],
+        [
+          "=",
+          "instructions anytime. Learn more ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini can personalize your experience and help you get things done (like tasks) by referencing your chats in Gemini Apps Activity and using them to generate personalized insights. Learn how to turn this Memory feature on or off ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you ask Gemini Apps to change shared content or control shared devices in other services, those actions may be visible to anyone with access to that shared content or device."
+    },
+    {
+      "kind": "add",
+      "after": "Before connecting a custom third-party Model Context Protocol (MCP) server to add a custom connected app, make sure you trust that third-party and understand the supported actions. Google does not control, monitor, or secure these servers.",
+      "ai_terms": [
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Eligible users with Personal Intelligence can connect some Google apps to Gemini to get new, more personalized experiences previously unavailable in Gemini through Connected Apps. Learn more about personalization with your data from Connected Apps ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you use the beta Gemini Spark feature, Gemini may use a remote browser or remote computer to help complete your tasks and execute code. This feature is only available when Keep Activity is on. Learn more about Gemini Spark ."
+    },
+    {
+      "kind": "add",
+      "after": "When you use the beta Gemini Spark feature on macOS, Gemini can also interact directly with local files you choose to add to your connected folders. For example, Gemini can edit and organize your local files for you. Learn more about Gemini Spark on macOS .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What data is processed"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Your chats are not deleted but you can manage them anytime in Gemini Apps Activity"
+    },
+    {
+      "kind": "add",
+      "after": "Gemini Spark on macOS will no longer have access to local files in your connected folders",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini will automatically resume paused tasks and schedules"
+    }
+  ]
+}

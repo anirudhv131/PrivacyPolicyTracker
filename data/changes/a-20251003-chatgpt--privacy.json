@@ -1,0 +1,1114 @@
+{
+  "id": "a-20251003-chatgpt--privacy",
+  "app_id": "chatgpt",
+  "app_name": "ChatGPT",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://openai.com/policies/privacy-policy/",
+  "detected_at": "2025-10-03T18:02:49Z",
+  "previous_check": "2025-09-02",
+  "wayback_url": "https://web.archive.org/web/20251003180249/https://openai.com/policies/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20250902000003/https://openai.com/policies/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "improve our services",
+    "legitimate interest",
+    "model training",
+    "models"
+  ],
+  "summary": "68 paragraphs added, 15 paragraphs edited, 29 paragraphs removed. Changed wording mentions “improve our services”, “legitimate interest”, “model training”, “models”.",
+  "excerpt": "A note about accuracy: Services like ChatGPT generate responses by reading a user's request and, in response, predicting the words most likely to appear next. In some cases, the words most likely to appear next may not be the most factually accurate. For this reason, you should not rely on the factual accuracy of…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 68,
+    "removed": 29,
+    "edited": 15
+  },
+  "blocks": [
+    {
+      "kind": "change",
+      "before": "For individuals in the European Economic Area, United Kingdom, and Switzerland, you can read this version ⁠ of our Privacy Policy",
+      "after": "For individuals outside the European Economic Area, United Kingdom, and Switzerland, you can read this version ⁠ of our Privacy Policy",
+      "words": [
+        [
+          "=",
+          "For individuals "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "outside"
+        ],
+        [
+          "=",
+          " the European Economic Area, United Kingdom, and Switzerland, you can read this version ⁠ of our Privacy Policy"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We at OpenAI OpCo, LLC (together with our affiliates, \"OpenAI\", \"we\", \"our\" or \"us\") respect your privacy and are strongly committed to keeping secure any information we obtain from you or about you. This Privacy Policy describes our practices with respect to Personal Data that we collect from or about you when you use our website, applications, and services (collectively, \"Services\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For information about how we collect and use training information to develop our language models that power ChatGPT and other Services, and your choices with respect to that information, please see this help center article ⁠ (opens in a new window) ."
+    },
+    {
+      "kind": "add",
+      "after": "If you live in the European Economic Area (EEA) or Switzerland, OpenAI Ireland Limited, with its registered office at 1st Floor, The Liffey Trust Centre, 117-126 Sheriff Street Upper, Dublin 1, D01 YC43, Ireland, is the controller and is responsible for the processing of your Personal Data as described in this Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you live in the UK, OpenAI OpCo, LLC, with its registered office at 1960 Bryant Street, San Francisco, California 94110, United States, is the controller and is responsible for the processing of your Personal Data as described in this Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We collect personal data relating to you (\"Personal Data\") as follows:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may use Personal Data for the following purposes:"
+    },
+    {
+      "kind": "change",
+      "before": "To provide, analyze, and maintain our Services, for example to respond to your questions for ChatGPT;",
+      "after": "To provide analyze, and maintain our Services, for example to respond to your questions for ChatGPT;",
+      "words": [
+        [
+          "=",
+          "To provide"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " analyze, and maintain our Services, for example to respond to your questions for ChatGPT;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To improve and develop our Services and conduct research, for example to develop new product features;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "In some cases, the length of time we retain data depends on your settings. For example, ChatGPT temporary chats will not appear in your history and will be kept up to 30 days for safety purposes. You can find more information on data controls here ⁠ (opens in a new window) ."
+    },
+    {
+      "kind": "change",
+      "before": "Depending on where you live, you may have certain statutory rights in relation to your Personal Data. For example, you may have the right to:",
+      "after": "You have the following statutory rights in relation to your Personal Data:",
+      "words": [
+        [
+          "-",
+          "Depending on where you live, you may"
+        ],
+        [
+          "+",
+          "You"
+        ],
+        [
+          "=",
+          " have "
+        ],
+        [
+          "-",
+          "certain"
+        ],
+        [
+          "+",
+          "the following"
+        ],
+        [
+          "=",
+          " statutory rights in relation to your Personal Data"
+        ],
+        [
+          "-",
+          ". For example, you may have the right to"
+        ],
+        [
+          "=",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Access your Personal Data and information relating to how it is processed."
+    },
+    {
+      "kind": "same",
+      "text": "Delete your Personal Data from our records."
+    },
+    {
+      "kind": "change",
+      "before": "Update or correct your Personal Data.",
+      "after": "Rectify or update your Personal Data.",
+      "words": [
+        [
+          "-",
+          "Update"
+        ],
+        [
+          "+",
+          "Rectify"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "correct"
+        ],
+        [
+          "+",
+          "update"
+        ],
+        [
+          "=",
+          " your Personal Data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Transfer your Personal Data to a third party (right to data portability)."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Withdraw your consent-where we rely on consent as the legal basis for processing at any time."
+    },
+    {
+      "kind": "remove",
+      "before": "Object to how we process your Personal Data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Lodge a complaint with your local data protection authority.",
+      "after": "Lodge a complaint with your local data protection authority (see below).",
+      "words": [
+        [
+          "=",
+          "Lodge a complaint with your local data protection authority"
+        ],
+        [
+          "+",
+          " (see below)"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You have the following rights to object:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Object to our processing of your Personal Data for direct marketing at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Object to how we process your Personal Data when our processing is based on legitimate interests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can exercise some of these rights through your OpenAI account. If you are unable to exercise your rights through your account, please submit your request through privacy.openai.com ⁠ (opens in a new window) or to dsar@openai.com ⁠ . You can contact our data protection officer at privacy@openai.com ⁠ .",
+      "after": "You can exercise some of these rights through your OpenAI account. If you are unable to exercise your rights through your account, please submit your request through privacy.openai.com ⁠ (opens in a new window) or send it to dsar@openai.com ⁠ .",
+      "words": [
+        [
+          "=",
+          "You can exercise some of these rights through your OpenAI account. If you are unable to exercise your rights through your account, please submit your request through privacy.openai.com ⁠ (opens in a new window) or "
+        ],
+        [
+          "+",
+          "send it "
+        ],
+        [
+          "=",
+          "to dsar@openai.com ⁠ ."
+        ],
+        [
+          "-",
+          " You can contact our data protection officer at privacy@openai.com ⁠ ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We hope that we are able to address any questions or concerns you may have. If you have any unresolved complaints with us or our Data Protection Officer, you can reach out to the Irish Data Protection Commission ⁠ (opens in a new window) as our lead supervisory authority, or your local supervisory authority ⁠ (opens in a new window) . For any unresolved complaints relating to the UK you can reach out to the Information Commissioner's Office ⁠ (opens in a new window) and for Switzerland, to the Federal Data Protection and Information Commissioner ⁠ (opens in a new window) .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "A note about accuracy: Services like ChatGPT generate responses by reading a user's request and, in response, predicting the words most likely to appear next. In some cases, the words most likely to appear next may not be the most factually accurate. For this reason, you should not rely on the factual accuracy of output from our models. If you notice that ChatGPT output contains factually inaccurate information about you and you would like to request a correction or removal of the information, you can submit these requests through privacy.openai.com ⁠ (opens in a new window) or to dsar@openai.com ⁠ , and we will consider your request based on applicable law and the technical capabilities of our models.",
+      "after": "A note about accuracy: Services like ChatGPT generate responses by reading a user's request and, in response, predicting the words most likely to appear next. In some cases, the words most likely to appear next may not be the most factually accurate. For this reason, you should not rely on the factual accuracy of output from our models. If you notice that ChatGPT output contains factually inaccurate information about you and you would like to request a correction or removal of the information, you can submit these requests through privacy.openai.com or to dsar@openai.com ⁠ , and we will consider your request based on applicable law and the technical capabilities of our models.",
+      "words": [
+        [
+          "=",
+          "A note about accuracy: Services like ChatGPT generate responses by reading a user's request and, in response, predicting the words most likely to appear next. In some cases, the words most likely to appear next may not be the most factually accurate. For this reason, you should not rely on the factual accuracy of output from our models. If you notice that ChatGPT output contains factually inaccurate information about you and you would like to request a correction or removal of the information, you can submit these requests through privacy.openai.com "
+        ],
+        [
+          "-",
+          "⁠ (opens in a new window) "
+        ],
+        [
+          "=",
+          "or to dsar@openai.com ⁠ , and we will consider your request based on applicable law and the technical capabilities of our models."
+        ]
+      ],
+      "ai_terms": [
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "For information on how to exercise your rights with respect to data we have collected from the internet to train our models, please see this help center article ⁠ (opens in a new window) .",
+      "after": "For information on how to exercise your rights with respect to data we have collected from the internet to train our models, please see this notice ⁠ (opens in a new window) .",
+      "words": [
+        [
+          "=",
+          "For information on how to exercise your rights with respect to data we have collected from the internet to train our models, please see this "
+        ],
+        [
+          "-",
+          "help center article"
+        ],
+        [
+          "+",
+          "notice"
+        ],
+        [
+          "=",
+          " ⁠ (opens in a new window) ."
+        ]
+      ],
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "OpenAI processes your Personal Data for the purposes described in this Privacy Policy on servers located in various jurisdictions, including processing and storing your Personal Data in our facilities and servers in the United States. While data protection law varies by country, we apply the protections described in this policy to your Personal Data regardless of where it is processed, and only transfer that data pursuant to legally valid transfer mechanisms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Our Services are not directed to, or intended for, children under 13. We do not knowingly collect Personal Data from children under 13. If you have reason to believe that a child under 13 has provided Personal Data to OpenAI through the Services, please email us at privacy@openai.com ⁠ . We will investigate any notification and, if appropriate, delete the Personal Data from our systems. Users under 18 must have permission from their parent or guardian to use our Services."
+    },
+    {
+      "kind": "same",
+      "text": "We implement commercially reasonable technical, administrative, and organizational measures designed to protect Personal Data from loss, misuse, and unauthorized access, disclosure, alteration, or destruction. However, no Internet or email transmission is ever fully secure or error free. Therefore, you should take special care in deciding what information you provide to the Services. In addition, we are not responsible for circumvention of any privacy settings or security measures contained on the Service, or third-party websites."
+    },
+    {
+      "kind": "add",
+      "after": "Purpose of processing",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Type of Personal Data processed, depending on the processing activity",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legal basis, depending on the process activity",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To provide, analyze, and maintain our Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "User Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communication Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information You Provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Log Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Some U.S. state privacy laws require specific disclosures. The following table provides additional information about the categories of Personal Data we collect and how we use and disclose that information. You can read more about the Personal Data we collect and where we collect it from in \"Personal Data we collect\" above, how we use Personal Data in \"How we use Personal Data\" above, and how we retain Personal Data in \"Security and Retention\" below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Category of Personal Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Use of Personal Data",
+      "after": "Usage Data",
+      "words": [
+        [
+          "-",
+          "Use of Personal"
+        ],
+        [
+          "+",
+          "Usage"
+        ],
+        [
+          "=",
+          " Data"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies and Similar Technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Where necessary to perform a contract with you, such as processing a user's prompts to provide a response.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To improve and develop our Services and conduct research",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "User Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communication Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information You Provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data We Receive From Other Sources",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Log Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies and Similar Technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "See here ⁠ (opens in a new window) for more specific information on the data used to train our models.",
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Where necessary for our legitimate interests and those of third parties and broader society, including in developing, improving, or promoting our Services, such as when we train and improve our models. See here ⁠ (opens in a new window) for more information.",
+      "ai_terms": [
+        "improve our services",
+        "legitimate interest",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Disclosure of Personal Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We collect the following information, as described above:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Identifiers, such as your name, contact details, IP address, and other device identifiers",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Commercial information, such as your transaction history",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Network activity information, such as Content and how you interact with our Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Communication information, such as your contact information when you send us email",
+      "after": "To communicate with you, including to send you information about our Services and events",
+      "words": [
+        [
+          "-",
+          "Communication"
+        ],
+        [
+          "+",
+          "To"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "communicate with you"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "including"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "send"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "contact"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " information "
+        ],
+        [
+          "-",
+          "when"
+        ],
+        [
+          "+",
+          "about"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "send"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "us"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "email"
+        ],
+        [
+          "+",
+          "events"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Geolocation data, such as the general area from which your device accesses our Services based on information like its IP address, or precise location information you choose to provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your account credentials and payment information",
+      "after": "Account Information",
+      "words": [
+        [
+          "-",
+          "Your"
+        ],
+        [
+          "+",
+          "Account"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "account credentials and payment information"
+        ],
+        [
+          "+",
+          "Information"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communication Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Social Media Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information You Provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Log Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies and Similar Technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We use this information for the following purposes, as described above:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Provide, analyze, and maintain our Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Improve and develop our Services and conduct research",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Communicate with you, including to send you information about our Services and events",
+      "after": "Where necessary to perform a contract with you, such as processing your contact information to send you a technical announcement about the Services.",
+      "words": [
+        [
+          "-",
+          "Communicate"
+        ],
+        [
+          "+",
+          "Where necessary to perform a contract"
+        ],
+        [
+          "=",
+          " with you, "
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "such as processing your contact information"
+        ],
+        [
+          "=",
+          " to send you "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "a technical announcement"
+        ],
+        [
+          "=",
+          " about "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " Services"
+        ],
+        [
+          "-",
+          " and events"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your consent when we ask for it to process your Personal Data for a specific purpose that we communicate to you, such as processing your contact information to send you certain forms of marketing communications.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Prevent fraud, illegal activity, or misuses of our Services, and to protect the security of our systems and Services",
+      "after": "To prevent fraud, illegal activity, or misuses of our Services, and to protect the security of our systems and Services",
+      "words": [
+        [
+          "-",
+          "Prevent"
+        ],
+        [
+          "+",
+          "To prevent"
+        ],
+        [
+          "=",
+          " fraud, illegal activity, or misuses of our Services, and to protect the security of our systems and Services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "User Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communication Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Social Media Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information You Provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data We Receive From Other Sources",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Log Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies and Similar Technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Where necessary to comply with a legal obligation.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Where we are not under a specific legal obligation, where necessary for our legitimate interests and those of third parties, including in protecting our Services from abuse, fraud, or security risks, such as processing data from security partners to protect against fraud, abuse and security threats in our Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Comply with legal obligations and protect the rights, privacy, safety, or property of our users, OpenAI, or third parties",
+      "after": "To comply with legal obligations and to protect the rights, privacy, safety, or property of our users, OpenAI, or third parties",
+      "words": [
+        [
+          "-",
+          "Comply"
+        ],
+        [
+          "+",
+          "To comply"
+        ],
+        [
+          "=",
+          " with legal obligations and"
+        ],
+        [
+          "+",
+          " to"
+        ],
+        [
+          "=",
+          " protect the rights, privacy, safety, or property of our users, OpenAI, or third parties"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "User Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communication Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Social Media Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information You Provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data We Receive From Other Sources",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Log Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies and Similar Technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Where necessary to comply with a legal obligation, such as retaining transaction information to comply with record-keeping obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Where we are not under a specific legal obligation, where necessary for our legitimate interests and those of third parties and broader society, including in protecting our or our affiliates', users', or third parties' rights, safety, and property, such as analyzing log data to identify fraud and abuse in our Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "OpenAI processes your Personal Data on servers located outside of the EEA, Switzerland and the UK for the purposes described in this Privacy Policy. This includes processing and storing your Personal Data in our facilities and servers in the United States. While data protection law varies by country and these countries may not offer the same level of data protection as your home country, we apply the protections described in this policy to your Personal Data regardless of where it is processed. When transferring Personal Data outside of the EEA, Switzerland or the UK, we rely on the following transfer mechanisms to comply with applicable data protection law:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We rely on the European Commission's adequacy decisions ⁠ (opens in a new window) pursuant to Article 45(1) GDPR when transferring your Personal Data to any country that has been considered to provide an adequate level of protection.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For other jurisdictions, we rely on the Standard Contractual Clauses (\"SCCs\") as approved by the European Commission pursuant to Article 46(2)(c) GDPR and on the UK Data Transfer Addendum.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For more information or to obtain a copy of the appropriate safeguards we have in place when transferring Personal Data, please contact us at privacy@openai.com ⁠ .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We may disclose this information in the following circumstances, as described above:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Vendors, service providers, and affiliates to process in accordance with our instructions",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Government authorities or other third parties for the legal reasons described above",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Parties involved in Transactions",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Business account administrators for the reasons described above",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Other users and third parties you interact or share information with",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Depending on where you live and subject to applicable exceptions, you may have the following privacy rights in relation to your Personal Data:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The right to know information about our processing of your Personal Data, including the right to access your Personal Data, often in a portable format;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The right to request deletion of your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The right to correct your Personal Data; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The right to be free from discrimination relating to the exercise of any of your privacy rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We don't \"sell\" Personal Data or \"share\" Personal Data for cross-contextual behavioral advertising, and we do not process Personal Data for \"targeted advertising\" purposes (as those terms are defined under state privacy laws). We also don't process sensitive Personal Data for the purposes of inferring characteristics about a consumer.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Exercising Your Rights. You can exercise privacy rights described in this section by submitting a request through privacy.openai.com ⁠ (opens in a new window) or to dsar@openai.com ⁠ . Review our California privacy rights reporting ⁠ .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Verification. In order to protect your Personal Data from unauthorized access, change, or deletion, we may require you to verify your credentials before you can submit a request to know, correct, or delete Personal Data. If you do not have an account with us, or if we suspect fraudulent or malicious activity, we may ask you to provide additional Personal Data for verification. If we cannot verify your identity, we will not be able to honor your request.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Authorized Agents. You may also submit a rights request through an authorized agent. If you do so, the agent must present signed written permission to act on your behalf and you may also be required to independently verify your identity with us. Authorized agent requests can be submitted to dsar@openai.com.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Appeals. Depending on where you live, you may have the right to appeal a decision we make relating to requests to exercise your rights. To appeal a decision, please send your request to dsar@openai.com ⁠ .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may update this Privacy Policy from time to time. When we do, we will publish an updated version and effective date on this page, unless another type of notice is required by applicable law."
+    },
+    {
+      "kind": "change",
+      "before": "Please contact support ⁠ (opens in a new window) if you have any questions or concerns not already addressed in this Privacy Policy.",
+      "after": "Please contact support ⁠ (opens in a new window) if you have any questions or concerns not already addressed in this Privacy Policy. Alternatively, you can write to us at privacy@openai.com ⁠ or the address above under Section 1 (Data Controller).",
+      "words": [
+        [
+          "=",
+          "Please contact support ⁠ (opens in a new window) if you have any questions or concerns not already addressed in this Privacy Policy."
+        ],
+        [
+          "+",
+          " Alternatively, you can write to us at privacy@openai.com ⁠ or the address above under Section 1 (Data Controller)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can contact our Data Protection Officer at dpo@openai.com ⁠ in matters related to Personal Data processing.",
+      "ai_terms": []
+    }
+  ]
+}

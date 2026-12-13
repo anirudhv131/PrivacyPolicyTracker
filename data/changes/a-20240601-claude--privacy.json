@@ -1,0 +1,278 @@
+{
+  "id": "a-20240601-claude--privacy",
+  "app_id": "claude",
+  "app_name": "Claude",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.anthropic.com/legal/privacy",
+  "detected_at": "2024-06-01T09:17:55Z",
+  "previous_check": "2024-05-01",
+  "wayback_url": "https://web.archive.org/web/20240601091755/https://www.anthropic.com/legal/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20240501105840/https://www.anthropic.com/legal/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "3 paragraphs added, 5 paragraphs edited, 3 paragraphs removed. Changed wording mentions “AI”.",
+  "excerpt": "You can find information on our Subprocessor List about the third parties Anthropic engages to help us process personal data provided to us where Anthropic acts as a data processor, such as with respect to personal data we receive, process, store, or host when you use Anthropic's AI services as or through a…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 3,
+    "removed": 3,
+    "edited": 5
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Anthropic is an AI safety and research company working to build reliable, interpretable, and steerable AI systems."
+    },
+    {
+      "kind": "change",
+      "before": "This Privacy Policy explains how we collect, use, disclose, and process your personal data when you use our website and other places where Anthropic may act as a data controller and link to this Privacy Policy-for example, when you interact with Claude.ai or other products as a consumer for personal use (\" Services \").",
+      "after": "This Privacy Policy explains how we collect, use, disclose, and process your personal data when you use our website and other places where Anthropic may act as a data controller and link to this Privacy Policy-for example, when you interact with Claude.ai or other products as a consumer for personal use (\" Services \") or when Anthropic operates and provides our commercial customers and their end users with access to our commercial products, such as the Claude Team plan (\" Commercial Services \").",
+      "words": [
+        [
+          "=",
+          "This Privacy Policy explains how we collect, use, disclose, and process your personal data when you use our website and other places where Anthropic may act as a data controller and link to this Privacy Policy-for example, when you interact with Claude.ai or other products as a consumer for personal use (\" Services \")"
+        ],
+        [
+          "+",
+          " or when Anthropic operates and provides our commercial customers and their end users with access to our commercial products, such as the Claude Team plan (\" Commercial Services \")"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "This Privacy Policy does not apply where Anthropic acts as a data processor and processes personal data on behalf of commercial customers using Anthropic's Commercial Services - for example, when a commercial customer or their end user includes personal data in Inputs (defined below). In those cases, the commercial customer is the controller, and you can review their policies for more information about how they handle your personal data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Policy also describes your privacy rights. More information about your rights, and how to exercise them, is set out in the \"Rights and Choices\" section."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We will only use your personal data when the law allows us to. Usually, we rely on the following grounds under European data protection laws (our \" Legal Bases \"):"
+    },
+    {
+      "kind": "change",
+      "before": "Where we need it to perform a contract with you. For example, we process Identity and Contact Data, Inputs, Outputs and Payment Information in order to provide Services to you.",
+      "after": "Where we need it to perform a contract with you. For example, we process Identity and Contact Data, Inputs, Outputs and Payment Information in order to provide Services to you. In circumstances where we do not have a contract with you, such as where you are an end user of our Commercial Services, we instead rely on our legitimate interests.",
+      "words": [
+        [
+          "=",
+          "Where we need it to perform a contract with you. For example, we process Identity and Contact Data, Inputs, Outputs and Payment Information in order to provide Services to you."
+        ],
+        [
+          "+",
+          " In circumstances where we do not have a contract with you, such as where you are an end user of our Commercial Services, we instead rely on our legitimate interests."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "providing, maintaining and improving our products and services;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "With an individuals' consent. Anthropic will otherwise disclose personal data when an individual gives us permission or directs us to disclose this information."
+    },
+    {
+      "kind": "add",
+      "after": "You can find information on our Subprocessor List about the third parties Anthropic engages to help us process personal data provided to us where Anthropic acts as a data processor, such as with respect to personal data we receive, process, store, or host when you use Anthropic's AI services as or through a commercial customer.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "4. Rights and Choices"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "9. Contact Information"
+    },
+    {
+      "kind": "add",
+      "after": "If you live in the European Economic Area (EEA), UK or Switzerland (the \" European Region \"), the data controller responsible for your personal data is Anthropic Ireland, Limited. If you live outside the European Region, the data controller responsible for your personal data is Anthropic PBC.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The data controller responsible for your personal data is Anthropic PBC. If you have any questions about this Privacy Policy, or have any questions, complaints or requests regarding your personal data, you can contact us as described below:",
+      "after": "If you have any questions about this Privacy Policy, or have any questions, complaints or requests regarding your personal data, you can contact us as described below:",
+      "words": [
+        [
+          "-",
+          "The data controller responsible for your personal data is Anthropic PBC. "
+        ],
+        [
+          "=",
+          "If you have any questions about this Privacy Policy, or have any questions, complaints or requests regarding your personal data, you can contact us as described below:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Anthropic PBC with a registered address at 548 Market St, PMB 90375, San Francisco, CA 94104 (United States)."
+    },
+    {
+      "kind": "change",
+      "before": "Anthropic Limited with a registered address at 9th Floor 107 Cheapside, London EC2V 6DN (United Kingdom).",
+      "after": "Anthropic Ireland, Limited with a registered address at 6th Floor, South Bank House, Barrow Street. Dublin 4, D04 TR29 (Ireland).",
+      "words": [
+        [
+          "=",
+          "Anthropic"
+        ],
+        [
+          "+",
+          " Ireland,"
+        ],
+        [
+          "=",
+          " Limited with a registered address at "
+        ],
+        [
+          "-",
+          "9th"
+        ],
+        [
+          "+",
+          "6th"
+        ],
+        [
+          "=",
+          " Floor"
+        ],
+        [
+          "-",
+          " 107 Cheapside"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "London"
+        ],
+        [
+          "+",
+          "South"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "EC2V"
+        ],
+        [
+          "+",
+          "Bank"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "6DN"
+        ],
+        [
+          "+",
+          "House, Barrow Street. Dublin 4, D04 TR29"
+        ],
+        [
+          "=",
+          " ("
+        ],
+        [
+          "-",
+          "United Kingdom"
+        ],
+        [
+          "+",
+          "Ireland"
+        ],
+        [
+          "=",
+          ")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can email us at privacy@anthropic.com .",
+      "after": "You can email us at privacy@anthropic.com and contact our Data Protection Officer at dpo@anthropic.com .",
+      "words": [
+        [
+          "=",
+          "You can email us at privacy@anthropic.com "
+        ],
+        [
+          "+",
+          "and contact our Data Protection Officer at dpo@anthropic"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          "com ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please note that you have the right to lodge a complaint with the supervisory authority in the EU country in which you live or work. A full list of EU supervisory authorities' contact details is available here . If you live or work in the UK, you have the right to lodge a complaint with the UK Information Commissioner's Office ."
+    },
+    {
+      "kind": "remove",
+      "before": "10. When This Privacy Policy Applies",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "This Privacy Policy does not apply where Anthropic acts as a data processor and processes personal data on behalf of commercial customers of Anthropic's AI services, unless otherwise specified in this Privacy Policy. In those cases, the commercial customer is the controller, and you can review their privacy policy for more information about how they handle your personal data.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "You can find information on our Subprocessor List about the third parties Anthropic engages to help us process personal data provided to us where Anthropic acts as a data processor, such as with respect to personal data we receive, process, store, or host when you use Anthropic's AI services as or through a commercial customer.",
+      "ai_terms": [
+        "AI"
+      ]
+    }
+  ]
+}

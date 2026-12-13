@@ -1,0 +1,203 @@
+{
+  "id": "a-20240722-asana--tos",
+  "app_id": "asana",
+  "app_name": "Asana",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://asana.com/terms/terms-of-service",
+  "detected_at": "2024-07-22T17:16:04Z",
+  "previous_check": "2024-05-05",
+  "wayback_url": "https://web.archive.org/web/20240722171604/https://asana.com/terms/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20240505160340/https://asana.com/terms/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "machine learning",
+    "models"
+  ],
+  "summary": "6 paragraphs edited. Changed wording mentions “AI”, “artificial intelligence”, “machine learning”, “models”.",
+  "excerpt": "6.4 Artificial Intelligence. If you use any AI or machine learning features and functionality (including third-party models) provided by Asana (collectively, \" Asana AI \"), you agree to:",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 6
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "could otherwise cause damage to Asana or any third party."
+    },
+    {
+      "kind": "change",
+      "before": "6.4 Artificial Intelligence. If you use any AI or machine learning features and functionality (including third-party models) provided by Asana (collectively, \" Asana Intelligence \"), you agree to:",
+      "after": "6.4 Artificial Intelligence. If you use any AI or machine learning features and functionality (including third-party models) provided by Asana (collectively, \" Asana AI \"), you agree to:",
+      "words": [
+        [
+          "=",
+          "6.4 Artificial Intelligence. If you use any AI or machine learning features and functionality (including third-party models) provided by Asana (collectively, \" Asana "
+        ],
+        [
+          "-",
+          "Intelligence"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " \"), you agree to:"
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "implement appropriate human oversight and safeguards to mitigate potential risks associated with your use of Asana Intelligence (i.e., impacts on a person's fundamental rights, health or safety);",
+      "after": "implement appropriate human oversight and safeguards to mitigate potential risks associated with your use of Asana AI (i.e., impacts on a person's fundamental rights, health or safety);",
+      "words": [
+        [
+          "=",
+          "implement appropriate human oversight and safeguards to mitigate potential risks associated with your use of Asana "
+        ],
+        [
+          "-",
+          "Intelligence"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " (i.e., impacts on a person's fundamental rights, health or safety);"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "remain responsible for all decisions made, advice given, actions taken, and failures to take action based on your use of Asana Intelligence;",
+      "after": "remain responsible for all decisions made, advice given, actions taken, and failures to take action based on your use of Asana AI;",
+      "words": [
+        [
+          "=",
+          "remain responsible for all decisions made, advice given, actions taken, and failures to take action based on your use of Asana "
+        ],
+        [
+          "-",
+          "Intelligence"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "provide information about your intended use of Asana Intelligence and compliance with this Acceptable Use Policy upon request; and",
+      "after": "provide information about your intended use of Asana AI and compliance with this Acceptable Use Policy upon request; and",
+      "words": [
+        [
+          "=",
+          "provide information about your intended use of Asana "
+        ],
+        [
+          "-",
+          "Intelligence"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " and compliance with this Acceptable Use Policy upon request; and"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "evaluate Asana Intelligence outputs for accuracy and appropriateness in light of the probabilistic nature of AI and potential for producing inaccurate content.",
+      "after": "evaluate Asana AI outputs for accuracy and appropriateness in light of the probabilistic nature of AI and potential for producing inaccurate content.",
+      "words": [
+        [
+          "=",
+          "evaluate Asana "
+        ],
+        [
+          "-",
+          "Intelligence"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " outputs for accuracy and appropriateness in light of the probabilistic nature of AI and potential for producing inaccurate content."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "More information on Asana Intelligence features and how to manage them can be found in the Asana Guide .",
+      "after": "More information on Asana AI features and how to manage them can be found in the Asana Guide .",
+      "words": [
+        [
+          "=",
+          "More information on Asana "
+        ],
+        [
+          "-",
+          "Intelligence"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " features and how to manage them can be found in the Asana Guide ."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "6.5 Acceptable Use Violations. If we reasonably believe a violation of this Acceptable Use Policy has occurred or may occur in the near future in a manner that may disrupt the Service or Websites for our Customers or other users, we may suspend or terminate your access to the Service and Websites, without any liability to us and in addition to any other remedies that may be available to us. Asana reserves the right to notify the applicable Account Administrator of the foregoing."
+    }
+  ]
+}

@@ -1,0 +1,1282 @@
+{
+  "id": "a-20240701-microsoft-365--privacy",
+  "app_id": "microsoft-365",
+  "app_name": "Microsoft 365",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://privacy.microsoft.com/en-us/privacystatement",
+  "detected_at": "2024-07-01T03:16:36Z",
+  "previous_check": "2024-06-01",
+  "wayback_url": "https://web.archive.org/web/20240701031636/https://privacy.microsoft.com/en-us/privacystatement",
+  "previous_wayback_url": "https://web.archive.org/web/20240601002953/https://privacy.microsoft.com/en-US/privacystatement",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "generative AI",
+    "machine learning"
+  ],
+  "summary": "12 paragraphs added, 26 paragraphs edited, 12 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “generative AI”, “machine learning”.",
+  "excerpt": "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 12,
+    "removed": 12,
+    "edited": 26
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "You have choices when it comes to the technology you use and the data you share. When we ask you to provide personal data, you can decline. Many of our products require some personal data to provide you with a service. If you choose not to provide data -required to provide you with a product or feature, you cannot use that product or feature. Likewise, where we need to collect personal data by law or to enter into or carry out a contract with you, and you do not provide the data, we will not be able to enter into the contract; or if this relates to an existing product you are using, we may have to suspend or cancel it. We will notify you if this is the case at the time. Where providing the data is optional, and you choose not to share personal data, features like personalization that use such data will not work for you."
+    },
+    {
+      "kind": "change",
+      "before": "Microsoft collects data from you, through our interactions with you and through our products for a variety of purposes described below, including to operate effectively and provide you with the best experiences with our products. You provide some of this data directly, such as when you create a Microsoft account, administer your organizationâs licensing account, submit a search query to Bing, register for a Microsoft event, speak a voice command to Cortana, upload a document to OneDrive, sign up for Microsoft 365, or contact us for support. We get some of it by collecting data about your interactions, use, and experience with our products and communications.",
+      "after": "Microsoft collects data from you, through our interactions with you and through our products for a variety of purposes described below, including to operate effectively and provide you with the best experiences with our products. You provide some of this data directly, such as when you create a Microsoft account, administer your organizationâs licensing account, submit a search query to Bing, register for a Microsoft event, upload a document to OneDrive, sign up for Microsoft 365, or contact us for support. We get some of it by collecting data about your interactions, use, and experience with our products and communications.",
+      "words": [
+        [
+          "=",
+          "Microsoft collects data from you, through our interactions with you and through our products for a variety of purposes described below, including to operate effectively and provide you with the best experiences with our products. You provide some of this data directly, such as when you create a Microsoft account, administer your organizationâs licensing account, submit a search query to Bing, register for a Microsoft event, "
+        ],
+        [
+          "-",
+          "speak a voice command to Cortana, "
+        ],
+        [
+          "=",
+          "upload a document to OneDrive, sign up for Microsoft 365, or contact us for support. We get some of it by collecting data about your interactions, use, and experience with our products and communications."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We rely on a variety of legal reasons and permissions (sometimes called âlegal basesâ) to process data, including with your consent, a balancing of legitimate interests, necessity to enter into and perform contracts, and compliance with legal obligations, for a variety of purposes described below."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Location data . Data about your deviceâs location, which can be either precise or imprecise. For example, we collect location data using Global Navigation Satellite System (GNSS) (e.g., GPS) and data about nearby cell towers and Wi-Fi hotspots. Location can also be inferred from a deviceâs IP address or data in your account profile that indicates where it is located with less precision, such as at a city or postal code level."
+    },
+    {
+      "kind": "change",
+      "before": "Other input . Other inputs provided when you use our products. For example, data such as the buttons you press on an Xbox wireless controller using the Xbox network, skeletal tracking data when you use Kinect, and other sensor data, like the number of steps you take, when you use devices that have applicable sensors. And, if you use Spend, at your direction, we also collect financial transaction data from your credit card issuer to provide the service. If you attend an in-store event, we collect the data you provide to us when registering for or during the event and if you enter into a prize promotion, we collect the data you input into the entry form.",
+      "after": "Other input . Other inputs provided when you use our products. For example, data such as the buttons you press on an Xbox wireless controller using the Xbox network, skeletal tracking data when you use Kinect, and other sensor data, like the number of steps you take, when you use devices that have applicable sensors. If you attend an in-store event, we collect the data you provide to us when registering for or during the event and if you enter into a prize promotion, we collect the data you input into the entry form.",
+      "words": [
+        [
+          "=",
+          "Other input . Other inputs provided when you use our products. For example, data such as the buttons you press on an Xbox wireless controller using the Xbox network, skeletal tracking data when you use Kinect, and other sensor data, like the number of steps you take, when you use devices that have applicable sensors. "
+        ],
+        [
+          "-",
+          "And, if you use Spend, at your direction, we also collect financial transaction data from your credit card issuer to provide the service. "
+        ],
+        [
+          "=",
+          "If you attend an in-store event, we collect the data you provide to us when registering for or during the event and if you enter into a prize promotion, we collect the data you input into the entry form."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Content . Content of your files and communications you input, upload, receive, create, and control. For example, if you transmit a file using Skype to another Skype user, we need to collect the content of that file to display it to you and the other user. If you receive an email using Outlook.com, we need to collect the content of that email to deliver it to your inbox, display it to you, enable you to reply to it, and store it for you until you choose to delete it. Other content we collect when providing products to you include:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "In carrying out these purposes, we combine data we collect from different contexts (for example, from your use of two Microsoft products) or obtain from third parties to give you a more seamless, consistent, and personalized experience, to make informed business decisions, and for other legitimate purposes."
+    },
+    {
+      "kind": "change",
+      "before": "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial intelligence or AI), we manually review some of the predictions and inferences produced by the automated methods against the underlying data from which the predictions and inferences were made. For instance, with your permission and for the purpose of improving our speech recognition technologies , we manually review short snippets of voice data that we have taken steps to de-identify. This manual review may be conducted by Microsoft employees or vendors who are working on Microsoftâs behalf.",
+      "after": "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial intelligence or AI), we manually review some of the output produced by the automated methods against the underlying data.",
+      "words": [
+        [
+          "=",
+          "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial intelligence or AI), we manually review some of the "
+        ],
+        [
+          "-",
+          "predictions and inferences"
+        ],
+        [
+          "+",
+          "output"
+        ],
+        [
+          "=",
+          " produced by the automated methods against the underlying data"
+        ],
+        [
+          "-",
+          " from which the predictions and inferences were made"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " For instance, with your permission and for the purpose of improving our speech recognition technologies , we manually review short snippets of voice data that we have taken steps to de-identify. This manual review may be conducted by Microsoft employees or vendors who are working on Microsoftâs behalf."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft uses the data we collect to provide you rich, interactive experiences. In particular, we use data to:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We also use the data to operate our business, which includes analyzing our performance, meeting our legal obligations, developing our workforce, and doing research."
+    },
+    {
+      "kind": "change",
+      "before": "For these purposes, we combine data we collect from different contexts (for example, from your use of two Microsoft products). For example, Cortana may use information from your calendar to suggest action items in a heads-up email, and Microsoft Store uses information about the apps and services you use to make personalized app recommendations. However, we have built in technological and procedural safeguards designed to prevent certain data combinations where required by law. For example, where required by law, we store data we collect from you when you are unauthenticated (not signed in) separately from any account information that directly identifies you, such as your name, email address, or phone number.",
+      "after": "For these purposes, we combine data we collect from different contexts (for example, from your use of two Microsoft products). For example, Microsoft Store uses information about the apps and services you use to make personalized app recommendations. However, we have built in technological and procedural safeguards designed to prevent certain data combinations where required by law. For example, where required by law, we store data we collect from you when you are unauthenticated (not signed in) separately from any account information that directly identifies you, such as your name, email address, or phone number.",
+      "words": [
+        [
+          "=",
+          "For these purposes, we combine data we collect from different contexts (for example, from your use of two Microsoft products). For example,"
+        ],
+        [
+          "-",
+          " Cortana may use information from your calendar to suggest action items in a heads-up email, and"
+        ],
+        [
+          "=",
+          " Microsoft Store uses information about the apps and services you use to make personalized app recommendations. However, we have built in technological and procedural safeguards designed to prevent certain data combinations where required by law. For example, where required by law, we store data we collect from you when you are unauthenticated (not signed in) separately from any account information that directly identifies you, such as your name, email address, or phone number."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial intelligence or AI), we manually review some of the predictions and inferences produced by the automated methods against the underlying data from which the predictions and inferences were made. For instance, with your permission and for the purpose of improving our speech recognition technologies , we manually review short snippets of voice data that we have taken steps to de-identify. This manual review may be conducted by Microsoft employees or vendors who are working on Microsoftâs behalf.",
+      "after": "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial intelligence or AI), we manually review some of the output produced by the automated methods against the underlying data.",
+      "words": [
+        [
+          "=",
+          "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial intelligence or AI), we manually review some of the "
+        ],
+        [
+          "-",
+          "predictions and inferences"
+        ],
+        [
+          "+",
+          "output"
+        ],
+        [
+          "=",
+          " produced by the automated methods against the underlying data"
+        ],
+        [
+          "-",
+          " from which the predictions and inferences were made"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " For instance, with your permission and for the purpose of improving our speech recognition technologies , we manually review short snippets of voice data that we have taken steps to de-identify. This manual review may be conducted by Microsoft employees or vendors who are working on Microsoftâs behalf."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "When we process personal data about you, we do so with your consent and/or as required to provide the products you use, operate our business, meet our contractual and legal obligations, protect the security of our systems and our customers, or fulfill other legitimate interests of Microsoft as described in this section and in the Reasons we share personal data section of this privacy statement. When we transfer personal data from the European Economic Area, we do so based on a variety of legal mechanisms, as described in the Where we store and process personal data section of this privacy statement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legal compliance . We process data to comply with law. For example, we use the age of our customers to assist us in meeting our obligations to protect childrenâs privacy. We also process contact information and credentials to help customers exercise their data protection rights."
+    },
+    {
+      "kind": "change",
+      "before": "Research. With appropriate technical and organizational measures to safeguard individualsâ rights and freedoms, we use data to conduct research, including for public interest and scientific purposes.",
+      "after": "Research. With appropriate technical and organizational measures to safeguard individualsâ rights and freedoms, we use data to conduct research, including advanced machine learning and artificial intelligence capabilities for the benefit of the public interest and scientific purposes.",
+      "words": [
+        [
+          "=",
+          "Research. With appropriate technical and organizational measures to safeguard individualsâ rights and freedoms, we use data to conduct research, including "
+        ],
+        [
+          "+",
+          "advanced machine learning and artificial intelligence capabilities "
+        ],
+        [
+          "=",
+          "for"
+        ],
+        [
+          "+",
+          " the benefit of the"
+        ],
+        [
+          "=",
+          " public interest and scientific purposes."
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We share your personal data with your consent or to complete any transaction or provide any product you have requested or authorized. We also share data with Microsoft-controlled affiliates and subsidiaries; with vendors working on our behalf; when required by law or to respond to legal process; to protect our customers; to protect lives; to maintain the security of our products; and to protect the rights and property of Microsoft and its customers."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Comply with applicable law or respond to valid legal process, including from law enforcement or other government agencies."
+    },
+    {
+      "kind": "change",
+      "before": "Protect our customers, for example, to prevent spam or attempts to defraud users of our products, or to help prevent the loss of life or serious injury of anyone.",
+      "after": "Protect the safety of our customers, organizations, and the public â for example, to prevent spam or attempts to defraud or otherwise cause harm, or to detect, prevent, and combat harmful or illegal behavior including the creation and sharing of harmful or illegal content.",
+      "words": [
+        [
+          "=",
+          "Protect"
+        ],
+        [
+          "+",
+          " the safety of"
+        ],
+        [
+          "=",
+          " our customers,"
+        ],
+        [
+          "+",
+          " organizations, and the public â"
+        ],
+        [
+          "=",
+          " for example, to prevent spam or attempts to defraud "
+        ],
+        [
+          "-",
+          "users"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "otherwise"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "cause"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "products"
+        ],
+        [
+          "+",
+          "harm"
+        ],
+        [
+          "=",
+          ", or to "
+        ],
+        [
+          "-",
+          "help"
+        ],
+        [
+          "+",
+          "detect,"
+        ],
+        [
+          "=",
+          " prevent"
+        ],
+        [
+          "+",
+          ", and combat harmful or illegal behavior including"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "loss"
+        ],
+        [
+          "+",
+          "creation and sharing"
+        ],
+        [
+          "=",
+          " of "
+        ],
+        [
+          "-",
+          "life"
+        ],
+        [
+          "+",
+          "harmful"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "serious"
+        ],
+        [
+          "+",
+          "illegal"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "injury of anyone"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Operate and maintain the security of our products, including to prevent or stop an attack on our computer systems or networks."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Bing. If you are signed into Bing, you can view and clear your stored search and chat history on your privacy dashboard . If you are not signed into Bing, you can view and clear stored search history associated to your device in your Bing settings ."
+    },
+    {
+      "kind": "remove",
+      "before": "Cortana. You can control some of the data Cortana accesses or stores in your Cortana settings .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft account. If you wish to access, edit, or remove the profile information and payment information in your Microsoft account, change your password, add security information or close your account, you can do so by visiting the Microsoft account website ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To opt out of receiving personalized advertising from Microsoft, visit our opt-out page . When you opt out, your preference is stored in a cookie that is specific to the web browser you are using. The opt-out cookie has an expiration date of five years. If you delete the cookies on your device, you need to opt out again."
+    },
+    {
+      "kind": "change",
+      "before": "You can also link your opt-out choice with your personal Microsoft account. It will then apply on any device where you use that account and will continue to apply until someone signs in with a different personal Microsoft account on that device. If you delete the cookies on your device, you will need to sign in again for the settings to apply.",
+      "after": "You can also link your opt-out choice with your personal Microsoft account. It will then apply on any device where you use that account and will continue to apply until someone signs in with a different personal Microsoft account on that device. If you delete the cookies on your device, you will need to sign in again for the settings to apply. You can view our third party ad partners on the U.S. State Data Privacy Laws Notice , and opt-out of data sharing with third parties at our opt-out page.",
+      "words": [
+        [
+          "=",
+          "You can also link your opt-out choice with your personal Microsoft account. It will then apply on any device where you use that account and will continue to apply until someone signs in with a different personal Microsoft account on that device. If you delete the cookies on your device, you will need to sign in again for the settings to apply."
+        ],
+        [
+          "+",
+          " You can view our third party ad partners on the U.S. State Data Privacy Laws Notice , and opt-out of data sharing with third parties at our opt-out page."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For Microsoft-controlled advertising that appears in apps on Windows, you may use the opt-out linked to your personal Microsoft account, or opt out of interest-based advertising by turning off the advertising ID in Windows settings."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For users under the age of 13 or as specified by law in their jurisdiction, certain Microsoft products and services will either block users under that age or will ask them to obtain consent or authorization from a parent or guardian before they can use it, including when creating an account to access Microsoft services. We will not knowingly ask children under that age to provide more data than is required to provide for the product."
+    },
+    {
+      "kind": "change",
+      "before": "Once parental consent or authorization is granted, the child's account is treated much like any other account. Learn more about personal and school accounts in the Microsoft account section of the Privacy Statement and Microsoft Family Safety in the product-specific section. The child can access communication services, like Outlook and Skype, and can freely communicate and share data with other users of all ages. Parents or guardians can change or revoke the consent choices previously made. Learn more about parental consent and Microsoft child accounts . As the organizer of a Microsoft family group, the parent or guardian can manage a childâs information and settings on their Family Safety page and view and delete a childâs data on their privacy dashboard . Select Learn more below for more information about how to access and delete child data and information about children and Xbox profiles.",
+      "after": "Once parental consent or authorization is granted, the child's account is treated much like any other account. Learn more about personal and school accounts in the Microsoft account section of the Privacy Statement and Microsoft Family Safety in the product-specific section. The child can access communication services, like Outlook and Skype, and can freely communicate and share data with other users of all ages. Parents or guardians can change or revoke the consent choices previously made. Learn more about parental consent and Microsoft child accounts . As the organizer of a Microsoft family group, the parent or guardian can manage their childâs information and settings on their Family Safety page and view and delete a childâs data on their privacy dashboard . Accounts that require parental consent to be created are automatically included as part of the family group of the individual who provided the consent for account creation. For child accounts that do not require parental consent to be created, (e.g., for children who are over the age at which parental consent is legally required), the parent or guardian may still use a family group, but must add the child account to their family group after the account is created. Select Learn more below for more information about how to access and delete child data and information about children and Xbox profiles.",
+      "words": [
+        [
+          "=",
+          "Once parental consent or authorization is granted, the child's account is treated much like any other account. Learn more about personal and school accounts in the Microsoft account section of the Privacy Statement and Microsoft Family Safety in the product-specific section. The child can access communication services, like Outlook and Skype, and can freely communicate and share data with other users of all ages. Parents or guardians can change or revoke the consent choices previously made. Learn more about parental consent and Microsoft child accounts . As the organizer of a Microsoft family group, the parent or guardian can manage "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "their"
+        ],
+        [
+          "=",
+          " childâs information and settings on their Family Safety page and view and delete a childâs data on their privacy dashboard . "
+        ],
+        [
+          "+",
+          "Accounts that require parental consent to be created are automatically included as part of the family group of the individual who provided the consent for account creation. For child accounts that do not require parental consent to be created, (e.g., for children who are over the age at which parental consent is legally required), the parent or guardian may still use a family group, but must add the child account to their family group after the account is created. "
+        ],
+        [
+          "=",
+          "Select Learn more below for more information about how to access and delete child data and information about children and Xbox profiles."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For users under the age of 13 or as specified by law in their jurisdiction, certain Microsoft products and services will either block users under that age or will ask them to obtain consent or authorization from a parent or guardian before they can use it, including when creating an account to access Microsoft services. We will not knowingly ask children under that age to provide more data than is required to provide for the product."
+    },
+    {
+      "kind": "same",
+      "text": "Once parental consent or authorization is granted, the child's account is treated much like any other account. The child can access communication services, like Outlook and Skype, and can freely communicate and share data with other users of all ages. Learn more about parental consent and Microsoft child accounts ."
+    },
+    {
+      "kind": "change",
+      "before": "Parents or guardians can change or revoke the consent choices previously made. As the organizer of a Microsoft family group, the parent or guardian can manage a childâs information and settings on their Family Safety page and view and delete a childâs data on their privacy dashboard . See below for more information about how to access and delete child data.",
+      "after": "Parents or guardians can change or revoke the consent choices previously made. As the organizer of a Microsoft family group, the parent or guardian can manage their childâs information and settings on their Family Safety page and view and delete a childâs data on their privacy dashboard . Accounts that require parental consent to be created are automatically included as part of the family group of the individual who provided the consent for account creation. For child accounts that do not require parental consent to be created (e.g., for children who are over the age at which parental consent is legally required), the parent or guardian may still use a family group, but must add the child account to their family group after the account is created. See below for more information about how to access and delete child data.",
+      "words": [
+        [
+          "=",
+          "Parents or guardians can change or revoke the consent choices previously made. As the organizer of a Microsoft family group, the parent or guardian can manage "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "their"
+        ],
+        [
+          "=",
+          " childâs information and settings on their Family Safety page and view and delete a childâs data on their privacy dashboard . "
+        ],
+        [
+          "+",
+          "Accounts that require parental consent to be created are automatically included as part of the family group of the individual who provided the consent for account creation. For child accounts that do not require parental consent to be created (e.g., for children who are over the age at which parental consent is legally required), the parent or guardian may still use a family group, but must add the child account to their family group after the account is created. "
+        ],
+        [
+          "=",
+          "See below for more information about how to access and delete child data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Below is additional information about the collection of data from children, including more details as related to Xbox."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Captioning . During Xbox real-time (âpartyâ) chat, players may activate a voice-to-text feature that lets them view that chat as text. If a player activates this feature, Microsoft uses the resulting text data to provide captioning of chat for players who need it. This data may also be used to provide a safe gaming environment and enforce the Community Standards for Xbox ."
+    },
+    {
+      "kind": "change",
+      "before": "Data use . Microsoft uses the data we collect to improve gaming products and experiencesâ making it safer and more fun over time. Data we collect also enables us to provide your child with curated experiences. This includes connecting them to games, content, services, and recommendations.",
+      "after": "Data use . Microsoft uses the data we collect when your child uses Xbox to improve gaming products and experiencesâ making it safer and more fun over time. Data we collect also enables us to provide your child with curated experiences. This includes connecting them to games, content, services, and recommendations.",
+      "words": [
+        [
+          "=",
+          "Data use . Microsoft uses the data we collect"
+        ],
+        [
+          "+",
+          " when your child uses Xbox"
+        ],
+        [
+          "=",
+          " to improve gaming products and experiencesâ making it safer and more fun over time. Data we collect also enables us to provide your child with curated experiences. This includes connecting them to games, content, services, and recommendations."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Xbox data viewable by others . When your child is using the Xbox network, their online presenceâ ̄(which can be set to âappear offlineâ or âblockedâ), gamertag, game play statistics, and achievements are visible to other players on the network. Depending onâ ̄how you set your childâs Xbox safety settings, theyâ ̄might share information when playing or communicating with others on the Xbox network."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Managing child settings . As the organizer of a Microsoft family group, you can manage a childâs information and settings on their Family Safety page, as well as their Xbox profile privacy settings from their Xbox Privacy & online safety page ."
+    },
+    {
+      "kind": "change",
+      "before": "You can also use the Xbox Family Settings app to manage your childâs experience on the Xbox Network including: spending for Microsoft and Xbox stores, viewing your childâs Xbox activity, and setting age ratings and the amount of screen time.",
+      "after": "You can also use the Xbox Family Settings app to manage your childâs experience on the Xbox Network including: spending for Microsoft and Xbox stores, viewing your childâs Xbox activity, and setting age ratings and the amount of screen time. Xbox-specific Family Safety settings will apply on Xbox console or via Xbox on PC or mobile device but may not be applied on other platforms.",
+      "words": [
+        [
+          "=",
+          "You can also use the Xbox Family Settings app to manage your childâs experience on the Xbox Network including: spending for Microsoft and Xbox stores, viewing your childâs Xbox activity, and setting age ratings and the amount of screen time."
+        ],
+        [
+          "+",
+          " Xbox-specific Family Safety settings will apply on Xbox console or via Xbox on PC or mobile device but may not be applied on other platforms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Learn more about managing Xbox profiles at Xbox online safety and privacy settings ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Please note that recent changes to the CCPA and other state data privacy laws are set to take effect in 2023; however, the rules implementing some of these laws have not yet been finalized. We are continuously working to better comply with these laws, and we will update our processes and disclosures as these implementing rules are finalized."
+    },
+    {
+      "kind": "change",
+      "before": "Please also see our U.S. State Data Privacy Laws Notice and our Washington State Consumer Health Data Privacy Policy for additional information about the data we collect, process, share and disclose, and your rights under applicable U.S. state data privacy laws.",
+      "after": "Please also see our U.S. State Data Privacy Laws Notice and our Consumer Health Data Privacy Policy for additional information about the data we collect, process, share and disclose, and your rights under applicable U.S. state data privacy laws.",
+      "words": [
+        [
+          "=",
+          "Please also see our U.S. State Data Privacy Laws Notice and our"
+        ],
+        [
+          "-",
+          " Washington State"
+        ],
+        [
+          "=",
+          " Consumer Health Data Privacy Policy for additional information about the data we collect, process, share and disclose, and your rights under applicable U.S. state data privacy laws."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Sale . We do not sell your personal data. So, we do not offer an opt-out to the sale of personal data."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft allows advertising companies to collect information about your interactions with our websites in order to deliver personalized ads on Microsoftâs behalf. These companies include: Meta, LinkedIn, Google, and Adobe."
+    },
+    {
+      "kind": "remove",
+      "before": "Microsoft leverages the power of artificial intelligence (AI) in many of our products and services, including by incorporating generative AI features such as Microsoft Copilot capabilities. Microsoftâs development and use of AI is subject to Microsoftâs AI Principles and Microsoftâs Responsible AI Standard , and Microsoftâs collection and use of personal data in developing and deploying AI features is consistent with the commitments outlined in this privacy statement. Product-specific details provide additional relevant information. You can find out more about how Microsoft uses AI here .",
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Advertising allows us to provide, support, and improve some of our products. Microsoft does not use what you say in email, human-to-human chat, video calls or voice mail, or your documents, photos, or other personal files to target ads to you. We use other data, detailed below, for advertising on our Microsoft properties and on third-party properties. For example:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We offer various means for you to control your personal data that Microsoft has obtained, and to exercise your data protection rights. You can do so by contacting Microsoft at our web form or the information above, or by using the various tools we provide. Please see the How to access and control your personal data section for additional details."
+    },
+    {
+      "kind": "add",
+      "after": "Microsoft leverages the power of artificial intelligence (AI) in many of our products and services, including by incorporating generative AI features such as Microsoft Copilot capabilities. Microsoftâs deployment and use of AI is subject to Microsoftâs AI Principles and Microsoftâs Responsible AI Standard , and Microsoftâs collection and use of personal data in developing and deploying AI features is consistent with commitments outlined in this privacy statement. Product-specific details provide additional relevant information. You can find out more about how Microsoft uses AI here .",
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Microsoft Copilot capabilities. Microsoft Copilot is Microsoftâs everyday AI companion, and is designed to help you achieve more through a single experience that runs across devices, understanding relevant context on the web, on your PC, and across apps to bring you the right skills at the right time. With the help of Copilot, users can start a draft of a new Word document, generate a PowerPoint presentation, quickly find the answers to complex search queries online, find relevant documents or other personal content, or be inspired to create new songs, stories, images, or other content, among other tasks. Copilot is a family of services, and Microsoftâs collection and use of data may differ depending on the service and the intended functionality in a given scenario.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "The Copilot website and app (available on iOS and Android) is the core of the consumer Copilot experience. Within this core experience, users can search the web, create text, images, songs, or other outputs, or engage with other features, such as plugins. On the website and in the app, users enter âpromptsâ that provide instructions to Copilot (e.g., âGive me recommendations for a restaurant that accommodates parties of 10 near meâ). In order to provide a relevant response, Copilot will use this prompt, along with the userâs location, language, and similar settings, to formulate a helpful response. In some markets, authenticated users can choose to allow Copilot to have access to prior prompt history to better personalize the product. The consumer Copilot product uses the data collected to provide and improve the Copilot services, including to provide relevant advertising. Users who are signed-in to their account can manage their prompt history in product and on the Microsoft Privacy Dashboard, and can adjust their location, language, and other settings in the product.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Copilot also appears as an assistant within other Microsoft consumer products, such as Bing and Microsoft Edge. In those situations, data processing activities generally align with those productsâ primary uses. For example, Copilot in Bingâs use and collection of personal data is consistent with Bingâs core web search offering as described in the Search and Browse section of this privacy statement. More information about Copilot in Bing is available at Copilot in Bing: Our approach to Responsible AI . In Microsoft Edge, Copilot appears in the sidebar experience and can help the user complete tasks related to the webpages they visit (e.g., âsummarize this pageâ). This data is used consistent with the Microsoft Edge section of this privacy statement.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Copilot Pro is another consumer Copilot offering, and offers subscribers priority access to the very latest models, improved image creation abilities, and access to Copilot in Microsoft Word, PowerPoint, OneNote, Excel, and Outlook. The main Copilot Pro website and app has similar data collection, use, and controls as consumer Copilot, as described above. When Copilot is integrated with Microsoft 365 products, Copilot data collection is consistent with how data collection and use is described in the Productivity and Communications section of this privacy statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "There are also Copilot offerings designed for enterprise users. When enabled by an eligible enterprise, users logged in with their Entra ID who want to access consumer Copilot services are offered Copilot with Commercial Data Protection, which minimizes data collection and use consistent with the expectations of enterprise users. More information on Copilot with Commercial Data Protection is available here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Microsoft Copilot for Microsoft 365 enterprise offers enterprise-grade data protection along with access to the corporate graph, Copilot within Microsoft 365 and Teams, and additional customization features. Data collection and use in Copilot for Microsoft 365 enterprise is consistent with the practices described in the Enterprise and Developer Products section of this privacy statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Enterprise and Developer Products are Microsoft products and related software offered to and designed primarily for use by organizations and developers. They include:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can also learn more about our Enterprise and Developer Productsâ features and settings, including choices that impact your privacy or your end usersâ privacy, in product documentation."
+    },
+    {
+      "kind": "change",
+      "before": "If any of the terms below are not defined in this Privacy Statement or the Product Terms, they have the definitions below.",
+      "after": "If any of the terms below are not defined in this Privacy Statement or the Product Terms , they have the definitions below.",
+      "words": [
+        [
+          "=",
+          "If any of the terms below are not defined in this Privacy Statement or the Product Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", they have the definitions below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "General . When a customer tries, purchases, uses, or subscribes to Enterprise and Developer Products, or obtains support for or professional services with such products, Microsoft receives data from you and collects and generates data to provide the service (including improving, securing, and updating the service), conduct our business operations, and communicate with the customer. For example:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft Family Safety can help parents and guardians to create a safer environment for their family group with digital content filtering, screen time limits, spending for Microsoft and Xbox stores, setting age ratings for apps and games, and location sharing. To learn about how Microsoft collects and uses childrenâs data, see the Collection of data from children section of the Privacy Statement. If you are using Microsoft Family Safety in Windows, see the Windows security and safety features section of the Privacy Statement for additional information."
+    },
+    {
+      "kind": "add",
+      "after": "To enable Family Safety controls on a child account, the child account must be part of a family group. Accounts that require parental consent to be created are automatically included as part of the family group of the individual who consented to the child accountâs creation. For accounts that do not require parental consent to be created, the parent or guardian must add the account to their family group in order to use Family Safety controls.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you have enabled family activity reporting for a child, Microsoft will collect details about how the child uses their devices, such as search, web, app, and game activity, and provide parents with reports of that child's online activities. Activity reports are routinely deleted from Microsoft servers."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft apps included with the Surface Duo . The diagnostic data options for the core Surface Duo experience are configured when you initially set up your Surface Duo and can be changed in the Surface Duoâs Settings under the Diagnostic Data section."
+    },
+    {
+      "kind": "change",
+      "before": "The other Microsoft apps on your Surface Duo may prompt you to enable functionality to enable the full experience of the app or you may be asked to allow optional diagnostic data collection. You can change the settings for these apps in the Surface Duo Settings under the app name. More information about these apps is available in the Productivity and communications products and Search, Microsoft Edge, and artificial intelligence sections of this Privacy Statement.",
+      "after": "The other Microsoft apps on your Surface Duo may prompt you to enable functionality to enable the full experience of the app or you may be asked to allow optional diagnostic data collection. You can change the settings for these apps in the Surface Duo Settings under the app name. More information about these apps is available in the Productivity and communications products and Search and Browse sections of this Privacy Statement.",
+      "words": [
+        [
+          "=",
+          "The other Microsoft apps on your Surface Duo may prompt you to enable functionality to enable the full experience of the app or you may be asked to allow optional diagnostic data collection. You can change the settings for these apps in the Surface Duo Settings under the app name. More information about these apps is available in the Productivity and communications products and Search"
+        ],
+        [
+          "-",
+          ", Microsoft Edge,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "artificial intelligence"
+        ],
+        [
+          "+",
+          "Browse"
+        ],
+        [
+          "=",
+          " sections of this Privacy Statement."
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "To learn about the data LinkedIn collects and how it is used and shared, please see LinkedInâs Privacy Policy ."
+    },
+    {
+      "kind": "change",
+      "before": "Search and artificial intelligence products connect you with information and intelligently sense, process, and act on informationâlearning and adapting over time.",
+      "after": "Search and browse products connect you with information and intelligently sense, process, and act on informationâlearning and adapting over time. For more information on artificial intelligence and Copilot capabilities in Microsoftâs search products, please see Artificial Intelligence and Microsoft Copilot capabilities section above.",
+      "words": [
+        [
+          "=",
+          "Search and "
+        ],
+        [
+          "-",
+          "artificial intelligence"
+        ],
+        [
+          "+",
+          "browse"
+        ],
+        [
+          "=",
+          " products connect you with information and intelligently sense, process, and act on informationâlearning and adapting over time."
+        ],
+        [
+          "+",
+          " For more information on artificial intelligence and Copilot capabilities in Microsoftâs search products, please see Artificial Intelligence and Microsoft Copilot capabilities section above."
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Bing services include search and mapping services, as well as other apps and programs described in this section. Bing services collect and process data in many forms, including text that has been inked or typed, voice data, and images. Bing services are also included within other Microsoft services, such as Microsoft 365, Cortana, and certain features in Windows (which we refer to as Bing-powered experiences).",
+      "after": "Bing services include search and mapping services, as well as other apps and programs described in this section. Bing services collect and process data in many forms, including text that has been inked or typed, voice data, and images. Bing services are also included within other Microsoft services, such as Microsoft 365, and certain features in Windows (which we refer to as Bing-powered experiences).",
+      "words": [
+        [
+          "=",
+          "Bing services include search and mapping services, as well as other apps and programs described in this section. Bing services collect and process data in many forms, including text that has been inked or typed, voice data, and images. Bing services are also included within other Microsoft services, such as Microsoft 365, "
+        ],
+        [
+          "-",
+          "Cortana, "
+        ],
+        [
+          "=",
+          "and certain features in Windows (which we refer to as Bing-powered experiences)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you conduct a search, or use a feature of a Bing-powered experience that involves conducting a search or entering a command on your behalf, Microsoft will collect the searches or commands you provide (which may be in the form of text, voice data, or an image), along with your IP address, location, the unique identifiers contained in our cookies or similar technologies, the time and date of your search, and your browser configuration. For example, if you use Bing voice-enabled services, your voice input and performance data associated with the speech functionality will be sent to Microsoft. To learn more about how Microsoft manages your voice data, see Speech recognition technologies . And, if you use Bing image-enabled services, the image you provide will be sent to Microsoft. When you use Bing-powered experiences, such as Bing Lookup to search a particular word or phrase within a webpage or document, that word or phrase is sent to Bing along with some surrounding content in order to provide contextually relevant search results."
+    },
+    {
+      "kind": "change",
+      "before": "AI-powered Bing search . Bing search now includes an AI-enhanced web search functionality, using Microsoft Copilot in Bing, which supports users by providing relevant search results, reviewing and summarizing from across the web, refining research queries through the chat experience, and sparking creativity by helping users create content. Copilot in Bingâs use and collection of personal data is consistent with Bingâs core web search offering as described in this section. More information about Copilot in Bing is available at Copilot in Bing: Our approach to Responsible AI .",
+      "after": "AI-enhanced Bing search . Bing search now includes an AI-enhanced web search functionality, using Microsoft Copilot in Bing, which supports users by providing relevant search results, reviewing and summarizing from across the web, refining research queries through the chat experience, and sparking creativity by helping users create content. Copilot in Bingâs use and collection of personal data is consistent with Bingâs core web search offering as described in this section. More information about Copilot in Bing is available at Copilot in Bing: Our approach to Responsible AI .",
+      "words": [
+        [
+          "-",
+          "AI-powered"
+        ],
+        [
+          "+",
+          "AI-enhanced"
+        ],
+        [
+          "=",
+          " Bing search . Bing search now includes an AI-enhanced web search functionality, using Microsoft Copilot in Bing, which supports users by providing relevant search results, reviewing and summarizing from across the web, refining research queries through the chat experience, and sparking creativity by helping users create content. Copilot in Bingâs use and collection of personal data is consistent with Bingâs core web search offering as described in this section. More information about Copilot in Bing is available at Copilot in Bing: Our approach to Responsible AI ."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Search suggestions . For the search suggestions feature, the characters that you type into a Bing-powered experience (such as search and site suggestions in the Microsoft Edge browser) to conduct a search and what you click on will be sent to Microsoft. This allows us to provide you with relevant suggestions as you type your searches. To turn this feature on or off, while using Bing Search, go to Bing Settings . There are other methods to control this feature in other Bing-powered experiences, such as the Microsoft Edge browser. Search Suggestions cannot be turned off in the search box in Windows 10 and Windows 11. If you choose, you can always hide the search box or icon on the taskbar."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Sharing data from Bing and Bing-powered experiences with third parties . We share some de-identified data (data where the identity of a specific person is not known) from Bing and Bing-powered experiences with selected third parties. Before we do so, we run the data through a process designed to remove certain sensitive data that users may have included in the search terms themselves (such as social security numbers or credit card numbers). Additionally, we require these third parties to keep the data secure and to not use the data for purposes other than for which it is provided."
+    },
+    {
+      "kind": "remove",
+      "before": "Cortana is your personal productivity assistant in Microsoft 365. As a digital assistant, Cortana is designed to help you achieve more with less effort so you can focus on what matters and can answer a wide range of questions about things such as weather, sports, stocks, and general information. When you ask questions, the data Cortana collects depends on whether you are using the consumer or enterprise version.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "This section applies to the consumer version of Cortana experiences in Windows 10 and Windows 11. If you are using Cortana with an account provided by an organization, such as a work or school account, see the Notice to end users section of this privacy statement. Learn more about the enterprise version of Cortana in Microsoft 365 .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you ask Cortana a question, whether you are speaking or typing, Cortana collects that question as a text string. To answer your questions Cortana uses the Bing service. For information about the data Bing collects, see the Bing section of this privacy statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "By default, if you speak your question, Cortana also collects speech transcription data and does not collect voice clips. You have the option to provide your consent and allow Microsoft to collect voice clips. If you choose to opt in and allow Microsoft to collect voice clips, the voice clip files are stored and anonymized and will not be associated with your Microsoft account or any other Microsoft IDs. This anonymous data is used to improve the product. For more information about Microsoft and your voice data, see the Speech Recognition Technologies section of this privacy statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Cortana legacy . Cortana in Windows 10 version 1909 and earlier collects user query data (a text transcription of the question the user asked), which is anonymized and used for product maintenance. Cortana in Windows 10 version 1909 also uses the Bing service to answer your questions. For information about the data Bing collects, see the Bing section of the Privacy Statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Learn more about Cortana and privacy .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Whenever you use a web browser to access the internet, data about your device (\"standard device data\") is sent to the websites you visit and online services you use. Standard device data includes your device's IP address, browser type and language, access times, and referring website addresses. This data might be logged on those websites' or online servicesâ web servers. Which data is logged and how that data is used depends on the privacy practices of the websites you visit and web services you use. Certain features in Microsoft Edge, such as when you open a new tab in the browser, connect you to Microsoft Start Content and your experiences with such content is covered by the Microsoft Start section of this privacy statement. Additionally, Microsoft Edge sends a unique browser ID to certain websites to enable us to develop aggregate data used to improve browser features and services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The advertising ID setting does not apply to other methods of interest-based advertising delivered by Microsoft or third parties, such as cookies used to provide interest-based display ads on websites. Third-party products accessed through or installed on Windows may also deliver other forms of interest-based advertising subject to their own privacy policies. Microsoft delivers other forms of interest-based ads in certain Microsoft products, both directly and by partnering with third-party ad providers. For more information on how Microsoft uses data for advertising, see the How we use personal data section of this statement."
+    },
+    {
+      "kind": "change",
+      "before": "Microsoft collects Windows diagnostic data to solve problems and to keep Windows up to date, secure, and operating properly. It also helps us improve Windows and related Microsoft products and services and, for customers who have turned on the âTailored experiencesâ setting, to provide more relevant tips and recommendations to tailor Microsoft and third-party products and services for Windows to the customerâs needs. This data is transmitted to Microsoft and stored with one or more unique identifiers that can help us recognize an individual user on an individual device and understand the device's service issues and use patterns.",
+      "after": "Microsoft collects Windows diagnostic data to solve problems and to keep Windows up to date, secure, and operating properly. It also helps us improve Windows and related Microsoft products and services and, for customers who have turned on the âTailored experiencesâ setting, to provide more relevant tips and recommendations to tailor Microsoft and third-party products and services for Windows to the customerâs needs. While the device is running, diagnostic data is collected and periodically transmitted to Microsoft and stored along with one or more unique identifiers that can help us recognize an individual user on an individual device and understand the device's service issues and use patterns.",
+      "words": [
+        [
+          "=",
+          "Microsoft collects Windows diagnostic data to solve problems and to keep Windows up to date, secure, and operating properly. It also helps us improve Windows and related Microsoft products and services and, for customers who have turned on the âTailored experiencesâ setting, to provide more relevant tips and recommendations to tailor Microsoft and third-party products and services for Windows to the customerâs needs. "
+        ],
+        [
+          "-",
+          "This"
+        ],
+        [
+          "+",
+          "While the device is running, diagnostic"
+        ],
+        [
+          "=",
+          " data is"
+        ],
+        [
+          "+",
+          " collected and periodically"
+        ],
+        [
+          "=",
+          " transmitted to Microsoft and stored"
+        ],
+        [
+          "+",
+          " along"
+        ],
+        [
+          "=",
+          " with one or more unique identifiers that can help us recognize an individual user on an individual device and understand the device's service issues and use patterns."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "There are two levels of diagnostic and activity data: Required diagnostic data and Optional diagnostic data. Certain product documentation and other materials refer to Required diagnostic data as Basic diagnostic data and to Optional diagnostic data as Full diagnostic data."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Voice data that is captioned is only processed on your device and is not shared to the cloud or with Microsoft. Learn more about live captions ."
+    },
+    {
+      "kind": "change",
+      "before": "Windows location service . Microsoft operates a location service that helps determine the precise geographic location of a specific Windows device. Depending on the capabilities of the device, the deviceâs location can be determined with varying degrees of accuracy and may in some cases be determined precisely. When you have enabled location on a Windows device, or you have given permission for Microsoft apps to access location information on non-Windows devices, data about cell towers and Wi-Fi access points and their locations is collected by Microsoft and added to the location database after removing any data identifying the person or device from which it was collected. This de-identified location information is used to improve Microsoft's location services and, in some instances, shared with our location service provider partners, currently HERE (see https://www.here.com/ ) and Skyhook (see https://www.skyhook.com ) to improve the location services of the provider.",
+      "after": "Windows location service . Microsoft operates a location service that helps determine the precise geographic location of a specific Windows device. Depending on the capabilities of the device, the deviceâs location can be determined with varying degrees of accuracy and may in some cases be determined precisely. When you have enabled location on a Windows device, or you have given permission for Microsoft apps to access location information on non-Windows devices, data about cell towers and Wi-Fi access points and their locations is collected by Microsoft and added to the location database after removing any data identifying the person or device from which it was collected. This de-identified location information is used to improve Microsoft's location services.",
+      "words": [
+        [
+          "=",
+          "Windows location service . Microsoft operates a location service that helps determine the precise geographic location of a specific Windows device. Depending on the capabilities of the device, the deviceâs location can be determined with varying degrees of accuracy and may in some cases be determined precisely. When you have enabled location on a Windows device, or you have given permission for Microsoft apps to access location information on non-Windows devices, data about cell towers and Wi-Fi access points and their locations is collected by Microsoft and added to the location database after removing any data identifying the person or device from which it was collected. This de-identified location information is used to improve Microsoft's location services"
+        ],
+        [
+          "-",
+          " and, in some instances, shared with our location service provider partners, currently HERE (see https://www"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          "here.com/ ) and Skyhook (see https://www.skyhook.com ) to improve the location services of the provider."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Windows services and features, apps running on Windows, and websites opened in Windows browsers can access the deviceâs location through Windows if your settings allow them to do so. Some features and apps request location permission when you first install Windows, some ask the first time you use the app, and others ask every time you access the deviceâs location. For information about certain Windows apps that use the deviceâs location, see the Windows apps section of this privacy statement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Office Enterprise â Android Devices. Link to Windows allows you to insert photos into web and desktop versions of select Microsoft 365 apps, such as PowerPoint, Excel, and Word directly from your mobile phone. This requires your IT Administrator to have enabled Optional Connected Experiences for Microsoft Office applications and you will need to associate your mobile device with your work or school account and provide Photos permission to your account. After onboarding, your session will last 15 minutes to enable you to transfer your Photos from your mobile device. To use this feature again, you will need to scan your QR code. Link to Windows does not collect your work or school account information or information about your Enterprise. In order to provide this service, Microsoft uses a cloud service to relay your files for the purpose of inserting the photos into web and desktop version of select Microsoft 365 apps, such as PowerPoint, Excel, and Word files."
+    },
+    {
+      "kind": "add",
+      "after": "Cross-device experiences in Windows allow you to access your mobile device from your PC using your Microsoft Account. These can be managed under âMobile Devicesâ in the Bluetooth & Devices section in your Windows PC Settings. As part of providing these features, Microsoft collects performance usage and device data, including information about the hardware capabilities of your mobile and Windows devices. You can turn this feature on or off at any time in your Windows PC Settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Use your mobile device as a connected camera. This feature allows you to use your mobile deviceâs camera in apps or products on Windows that support camera functionality. You can enable this feature under âMobile Devicesâ in the Bluetooth & Devices section in the Settings on your PC. Microsoft does not record or store your camera sessions or any of the information displayed by your camera in any of the applications or products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Get new photo notifications from your mobile device. This feature allows you to receive notifications from your linked mobile device on your Windows PC. These photos are temporarily stored on your Windows PC while you are editing or opening those photos. You will need to initiate saving to your PC to store those photos until you decide to delete them. We never store your photos on our servers or change or delete any photos on your mobile device.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Device encryption . Device encryption helps protect the data stored on your device by encrypting it using BitLocker Drive Encryption technology. When device encryption is on, Windows automatically encrypts the drive Windows is installed on and generates a recovery key. The BitLocker recovery key for your personal device is automatically backed up online in your personal Microsoft OneDrive account. Microsoft doesn't use your individual recovery keys for any purpose."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can turn off online speech recognition at any time. This will stop any apps that rely on the Online speech recognition setting from sending your voice data to Microsoft. If you are using a HoloLens or Windows Mixed Reality headset, you can also turn off device-based speech recognition at any time. This will stop the device from listening for your voice input. Learn more about speech recognition in Windows ."
+    },
+    {
+      "kind": "change",
+      "before": "Voice Activation . Windows provides supported apps with the ability to respond and take action based on voice keywords that are specific to that appâfor example allowing Cortana to listen and respond when you say âCortana.â",
+      "after": "Voice Activation . Windows provides supported apps with the ability to respond and take action based on voice keywords that are specific to that app.",
+      "words": [
+        [
+          "=",
+          "Voice Activation . Windows provides supported apps with the ability to respond and take action based on voice keywords that are specific to that "
+        ],
+        [
+          "-",
+          "appâfor example allowing Cortana to listen and respond when you say âCortana"
+        ],
+        [
+          "+",
+          "app"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          "â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If youâve given permission for an app to listen for voice keywords, Windows will be actively listening to the microphone for these keywords. Once a keyword is recognized, the app will have access to your voice recording, can process the recording, take action, and respond, such as with a spoken answer. The app may send the voice recording to its own services in the cloud to process the commands. Each app should ask you for permission before accessing voice recordings."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Voice typing . In Windows 11, dictation has been updated and renamed as voice typing. Voice typing may use both device-based and online speech recognition technologies to power its speech-to-text transcription service. You can also choose to contribute voice clips to help improve voice typing. If you choose not to contribute voice clips, you can still use voice typing. You can change your selection anytime in the voice typing settings. Microsoft will not store, sample, or listen to your voice recordings without your permission. Learn more about Microsoft and your voice data ."
+    },
+    {
+      "kind": "change",
+      "before": "Voice access . Windows enables everyone, including people with mobility disabilities, to control their PC and author text using their voice. For example, voice access supports scenarios like opening and switching between apps, browsing the web, and reading and authoring mail. Voice access leverages modern, on-device speech recognition to accurately recognize speech and is supported without an internet connection. Learn more about voice access .",
+      "after": "Voice access . Windows enables everyone, including people with mobility disabilities, to control their PC and author text using their voice. For example, voice access supports scenarios like opening and switching between apps, browsing the web, and reading and authoring mail. Voice access leverages modern, on-device speech recognition to accurately recognize speech and is supported without an internet connection. When a user invokes voice access it uses the device microphone. Learn more about voice access .",
+      "words": [
+        [
+          "=",
+          "Voice access . Windows enables everyone, including people with mobility disabilities, to control their PC and author text using their voice. For example, voice access supports scenarios like opening and switching between apps, browsing the web, and reading and authoring mail. Voice access leverages modern, on-device speech recognition to accurately recognize speech and is supported without an internet connection. "
+        ],
+        [
+          "+",
+          "When a user invokes voice access it uses the device microphone. "
+        ],
+        [
+          "=",
+          "Learn more about voice access ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Inking & Typing Personalization . Your typed and handwritten words are collected to provide you with a custom word list, better character recognition to help you type and write on your device, and text suggestions that appear as you type or write."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Website Pin to Taskbar . Allows you to pin your favorite websites to the Windows taskbar. Websites will be able to see which of their webpages you have pinned, so they can provide you a notification badge letting you know there is something new for you to check out on their websites."
+    },
+    {
+      "kind": "change",
+      "before": "Some Microsoft browser information saved on your device will be synced across other devices when you sign in with your Microsoft account. For instance, in Internet Explorer, this information includes your browsing history and favorites; and in Microsoft Edge, it includes your favorites, reading lists, autofill form entries (such as your name, address, and phone number), and may include data for extensions that you have installed. As an example, if you sync your Microsoft Edge reading list across devices, copies of the content you choose to save to your reading list will be sent to each synced device for later viewing. You can disable syncing in Internet Explorer by going to Start > Settings > Accounts > Sync your settings . (For more information, see the Sync settings section of this privacy statement.) You can also disable syncing of Microsoft Edge browser information by turning off the sync option in Microsoft Edge Settings.",
+      "after": "Some Microsoft browser information saved on your device will be synced across other devices when you sign in with your Microsoft account so you can access your data on all your signed-in browsers across your devices. For instance, in Internet Explorer, this information includes your browsing history and favorites; and in Microsoft Edge, it includes your favorites, reading lists, autofill form entries (such as your name, address, and phone number), and may include data for extensions that you have installed. As an example, if you sync your Microsoft Edge reading list across devices, copies of the content you choose to save to your reading list will be sent to each synced device for later viewing. You can disable syncing in Internet Explorer by going to Start > Settings > Accounts > Sync your settings . (For more information, see the Sync settings section of this privacy statement.) You can also disable syncing of Microsoft Edge browser information by turning off the sync option in Microsoft Edge Settings.",
+      "words": [
+        [
+          "=",
+          "Some Microsoft browser information saved on your device will be synced across other devices when you sign in with your Microsoft account"
+        ],
+        [
+          "+",
+          " so you can access your data on all your signed-in browsers across your devices"
+        ],
+        [
+          "=",
+          ". For instance, in Internet Explorer, this information includes your browsing history and favorites; and in Microsoft Edge, it includes your favorites, reading lists, autofill form entries (such as your name, address, and phone number), and may include data for extensions that you have installed. As an example, if you sync your Microsoft Edge reading list across devices, copies of the content you choose to save to your reading list will be sent to each synced device for later viewing. You can disable syncing in Internet Explorer by going to Start > Settings > Accounts > Sync your settings . (For more information, see the Sync settings section of this privacy statement.) You can also disable syncing of Microsoft Edge browser information by turning off the sync option in Microsoft Edge Settings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft Edge and Internet Explorer use your search queries and browsing history to provide you with faster browsing and more relevant search results. These features include:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Search and site suggestions in Microsoft Edge automatically sends the information you type into the browser address bar to Bing (even if you have selected another default search provider) to offer search recommendations as you type each character."
+    },
+    {
+      "kind": "change",
+      "before": "You can turn off these features at any time. In order to provide search results, Microsoft Edge and Internet Explorer send your search queries, standard device information, and location (if you have location enabled) to your default search provider. If Bing is your default search provider, we use this data as described in the Bing section of this privacy statement.",
+      "after": "You can turn off these features at any time. In order to provide search results, Microsoft Edge and Internet Explorer send your search queries, standard device information, and location (if you have location enabled) to your default search provider when the app is used. If Bing is your default search provider, we use this data as described in the Bing section of this privacy statement.",
+      "words": [
+        [
+          "=",
+          "You can turn off these features at any time. In order to provide search results, Microsoft Edge and Internet Explorer send your search queries, standard device information, and location (if you have location enabled) to your default search provider"
+        ],
+        [
+          "+",
+          " when the app is used"
+        ],
+        [
+          "=",
+          ". If Bing is your default search provider, we use this data as described in the Bing section of this privacy statement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Cortana can assist you with your web browsing in Microsoft Edge with features such as Ask Cortana. You can disable Cortana assistance in Microsoft Edge at any time in Microsoft Edge Settings. To learn more about how Cortana uses data and how you can control that, go to the Cortana section of this privacy statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "A number of Microsoft apps are included with Windows and others are available in Microsoft Store. Some of those apps include:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Movies & TV can also display and play local video files stored on your PC. To do this, it needs access to the video library on your device."
+    },
+    {
+      "kind": "change",
+      "before": "Windows Media Player Legacy. Windows Media Player Legacy allows you to play CDs and other digital content (such as video and audio files), rip CDs, and manage your media library. To enrich your experience when you play content in your library, Windows Media Player Legacy displays related media information, such as album title, song titles, album art, artist, and composer. To augment your media information, Windows Media Player Legacy will send a request to Microsoft which contains standard computer information, an identifier for the media content, and the media information already contained in your Windows Media Player Legacy library (including information you may have edited or entered yourself) so that Microsoft can recognize the track and then return additional information that is available.",
+      "after": "Windows Media Player Legacy. When you use Windows Media Player Legacy, it can read media content such as video, audio, and picture files which allows you to play CDs and other digital content (such as video and audio files), rip CDs, and manage your media library. To enrich your experience when you play content in your library, Windows Media Player Legacy displays related media information, such as album title, song titles, album art, artist, and composer. To augment your media information, Windows Media Player Legacy will send a request to Microsoft which contains standard computer information, an identifier for the media content, and the media information already contained in your Windows Media Player Legacy library (including information you may have edited or entered yourself) so that Microsoft can recognize the track and then return additional information that is available.",
+      "words": [
+        [
+          "=",
+          "Windows Media Player Legacy. "
+        ],
+        [
+          "+",
+          "When you use "
+        ],
+        [
+          "=",
+          "Windows Media Player Legacy"
+        ],
+        [
+          "+",
+          ", it can read media content such as video, audio, and picture files which"
+        ],
+        [
+          "=",
+          " allows you to play CDs and other digital content (such as video and audio files), rip CDs, and manage your media library. To enrich your experience when you play content in your library, Windows Media Player Legacy displays related media information, such as album title, song titles, album art, artist, and composer. To augment your media information, Windows Media Player Legacy will send a request to Microsoft which contains standard computer information, an identifier for the media content, and the media information already contained in your Windows Media Player Legacy library (including information you may have edited or entered yourself) so that Microsoft can recognize the track and then return additional information that is available."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Windows Media Player Legacy also allows you to play back content that is streamed to you over a network. To provide this service, it is necessary for Windows Media Player Legacy to communicate with a streaming media server. These servers are typically operated by non-Microsoft content providers. During playback of streaming media, Windows Media Player Legacy will send a log to the streaming media server or other web server(s) if the streaming media server requests it. The log includes such details as: connection time, IP address, operating system version, Windows Media Player Legacy version, Player identification number (Player ID), date, and protocol. To protect your privacy, Windows Media Player Legacy defaults to sending a Player ID that is different for each session."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Xbox consoles are devices you can use to find and play games, movies, music, and other digital entertainment. When you sign in to Xbox experiencesâin apps or on a consoleâwe also assign a unique identifier to your device. When your Xbox console is connected to the internet, for instance, and you sign in to the console, we identify which console and which version of the consoleâs operating system youâre using."
+    },
+    {
+      "kind": "remove",
+      "before": "Xbox continues to provide new experiences in client apps that are connected to and backed by services such as the Xbox network and cloud gaming. When signed in to an Xbox experience, we collect required data to help keep these experiences reliable, up to date, secure, and performing as expected.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Data we collect about your use of Xbox services, games, apps, and consoles includes:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you sign in to use Xbox on another device capable of accessing the Xbox network, and that device includes a storage device (hard drive or memory unit), usage data will be stored on the storage device and sent to Microsoft the next time you sign in to Xbox, even if youâve been playing offline."
+    },
+    {
+      "kind": "add",
+      "after": "Data we collect enables us to provide you with our services and with curated experiences. This includes connecting you to games, content, and services, as well as presenting you with offers, discounts, and recommendations. To change your settings for these recommendations, visit Xbox online safety and privacy settings page.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Camera and Microphone . While using Xbox, players can use the deviceâs capabilities such as the microphone, camera and screen recording to improve their gaming experience. When an Xbox game is played in the Windows Game Bar, the camera and microphone may be used, including to read photos and videos and to capture and record screenshots."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Captioning . During Xbox real-time (âpartyâ) chat, players may activate a voice-to-text feature that lets them view that chat as text. If a player activates this feature, all voice communication in the party is captioned for the player. Microsoft uses the resulting text data to provide captioning of chat for players who need it, as well as the other purposes described in this statement."
+    },
+    {
+      "kind": "remove",
+      "before": "Data use . Microsoft uses the data we collect to improve gaming products and experiencesâmaking them safer and more fun over time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Data we collect also enables us to provide you with curated experiences. This includes connecting you to games, content, and services, as well as presenting you with offers, discounts, and recommendations. To change your settings for these recommendations, visit Xbox online safety and privacy settings page.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Xbox data viewable by others . Your gamertag, game and play statistics, achievements, presence (whether you are currently signed in to Xbox), content you share, and other data about your activity on Xbox can be seen by:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft Start (formerly known as MSN or Microsoft News) is a content service that includes news, weather, sports, and finance. The Microsoft Start app is available on various platforms, including iOS and Android. The Microsoft Start service is also included within other Microsoft services, including the Microsoft Edge browser and widgets on Windows."
+    },
+    {
+      "kind": "change",
+      "before": "When you install the Microsoft Start, MSN Weather, or Microsoft News apps, we collect data that tells us if the app was installed properly, the installation date, the app version, and other data about your device such as the operating system and browser. This data is collected on a regular basis to help us determine the number of app users and identify performance issues associated with different app versions, operating systems, and browsers.",
+      "after": "When you install the Microsoft Start, MSN Weather, or Microsoft News apps, we collect data that tells us if the app was installed properly, the installation date, the app version, and other data about your device such as the operating system and browser. This data is collected on a regular basis to help us determine the number of app users and identify performance issues associated with different app versions, operating systems, and browsers. When you use the weather app, we use your location to provide you with relevant weather content.",
+      "words": [
+        [
+          "=",
+          "When you install the Microsoft Start, MSN Weather, or Microsoft News apps, we collect data that tells us if the app was installed properly, the installation date, the app version, and other data about your device such as the operating system and browser. This data is collected on a regular basis to help us determine the number of app users and identify performance issues associated with different app versions, operating systems, and browsers."
+        ],
+        [
+          "+",
+          " When you use the weather app, we use your location to provide you with relevant weather content."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We also collect data about how you interact with Microsoft Start content, such as usage frequency and articles viewed, to provide you with relevant content. Microsoft Start provides an enhanced experience when you sign in with your Microsoft account, including allowing you to customize your interests and favorites. We use your location to provide you with relevant content such as local weather and news. You can manage personalization through Microsoft Start and Bing settings, as well as through settings in other Microsoft services that include Microsoft Start services. We also use the data we collect to provide you with advertisements that may be of interest to you. You can opt out of interest-based advertising through the advertising links within Microsoft Start services, or by visiting the Microsoft opt-out page ."
+    }
+  ]
+}

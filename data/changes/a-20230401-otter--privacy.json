@@ -1,0 +1,346 @@
+{
+  "id": "a-20230401-otter--privacy",
+  "app_id": "otter",
+  "app_name": "Otter.ai",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://otter.ai/privacy-policy",
+  "detected_at": "2023-04-01T22:07:14Z",
+  "previous_check": "2023-03-06",
+  "wayback_url": "https://web.archive.org/web/20230401220714/https://otter.ai/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20230306041321/https://otter.ai/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "artificial intelligence",
+    "de-identified data",
+    "improve our services",
+    "model training",
+    "models"
+  ],
+  "summary": "3 paragraphs added, 8 paragraphs edited, 3 paragraphs removed. Changed wording mentions “artificial intelligence”, “de-identified data”, “improve our services”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "Improve and monitor the Services . We use information we automatically collect or generate about you when you use the Services, as well as information about your device such as device manufacturer, model and operating system, and the amount of free space on your device, to analyze the use of and improve our…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 3,
+    "removed": 3,
+    "edited": 8
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Provide you with the Services . We use your audio recordings, usage information and platform information in order to provide you with the Services. In addition, we use your communication information to facilitate support (e.g. retrieval of a forgotten password). We do so in accordance with our contractual obligations to you in order to provide you with the Services."
+    },
+    {
+      "kind": "change",
+      "before": "Improve and monitor the Services . We use information we automatically collect or generate about you when you use the Services, as well as information about your device such as device manufacturer, model and operating system, and the amount of free space on your device, to analyze the use of and improve our Services. We train our proprietary artificial intelligence technology on aggregated, de-identified audio recordings. Only with your explicit permission (e.g. when you rate the transcript quality and check the box to give Otter.ai permission to access the conversation for training and product improvement purposes) will we manually review certain audio recordings to further refine our model training data.",
+      "after": "Improve and monitor the Services . We use information we automatically collect or generate about you when you use the Services, as well as information about your device such as device manufacturer, model and operating system, and the amount of free space on your device, to analyze the use of and improve our Services. We train our proprietary artificial intelligence technology on de-identified audio recordings. We also train our technology on transcriptions to provide more accurate services, which may contain Personal Information. We obtain explicit permission (e.g. when you rate the transcript quality and check the box to give Otter.ai and its third-party service provider(s) permission to access the conversation for training and product improvement purposes) Â for manual review of specific audio recordings to further refine our model training data.",
+      "words": [
+        [
+          "=",
+          "Improve and monitor the Services . We use information we automatically collect or generate about you when you use the Services, as well as information about your device such as device manufacturer, model and operating system, and the amount of free space on your device, to analyze the use of and improve our Services. We train our proprietary artificial intelligence technology on "
+        ],
+        [
+          "-",
+          "aggregated, "
+        ],
+        [
+          "=",
+          "de-identified audio recordings. "
+        ],
+        [
+          "-",
+          "Only"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "also"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "train our technology on transcriptions to provide more accurate services, which may contain Personal Information. We obtain"
+        ],
+        [
+          "=",
+          " explicit permission (e.g. when you rate the transcript quality and check the box to give Otter.ai "
+        ],
+        [
+          "+",
+          "and its third-party service provider(s) "
+        ],
+        [
+          "=",
+          "permission to access the conversation for training and product improvement purposes) "
+        ],
+        [
+          "-",
+          "will"
+        ],
+        [
+          "+",
+          "Â"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "we"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "manually"
+        ],
+        [
+          "+",
+          "manual"
+        ],
+        [
+          "=",
+          " review "
+        ],
+        [
+          "-",
+          "certain"
+        ],
+        [
+          "+",
+          "of specific"
+        ],
+        [
+          "=",
+          " audio recordings to further refine our model training data."
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence",
+        "de-identified data",
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Communicate with you . If you contact us, we will use your contact information to communicate with you and, if applicable, your usage information to support your use of the Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "4. WITH WHOM WE SHARE YOUR PERSONAL INFORMATION"
+    },
+    {
+      "kind": "add",
+      "after": "Third party services are not owned or controlled by Otter.ai and third parties may have their own policies and practices for collection, use and sharing of information. Please refer to third party privacy and security policies for more information before using such services. Third parties include vendors and service providers we rely on the provision of the Services. We share your Personal Information with selected third parties, including:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We share your Personal Information with selected third parties, including:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Other users who see your Personal Information (such as your username and email) and any other information you choose to share with them through the Services."
+    },
+    {
+      "kind": "remove",
+      "before": "Vendors and service providers we rely on for the provision of the Services , for example:",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "â¢ Cloud service providers who we rely on for compute and data storage, including Amazon Web Services, based in the United States.",
+      "after": "Cloud service providers who we rely on for compute and data storage, including Amazon Web Services, based in the United States. â",
+      "words": [
+        [
+          "-",
+          "â¢ "
+        ],
+        [
+          "=",
+          "Cloud service providers who we rely on for compute and data storage, including Amazon Web Services, based in the United States."
+        ],
+        [
+          "+",
+          " â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "â¢ Platform support providers who help us manage and monitor the Services, including Amplitude, which is based in the U.S. and provides user event data for our Services.",
+      "after": "Platform support providers who help us manage and monitor the Services, including Amplitude, which is based in the U.S. and provides user event data for our Services.",
+      "words": [
+        [
+          "-",
+          "â¢ "
+        ],
+        [
+          "=",
+          "Platform support providers who help us manage and monitor the Services, including Amplitude, which is based in the U.S. and provides user event data for our Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data labeling service providers who provide annotation services and use the data we share to create training and evaluation data for Otterâs product features.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Artificial intelligence service providers that provide backend support for certain Otter product features.",
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "â¢ Mobile advertising tracking providers who help us measure our advertising effectiveness, including AppsFlyer which is based in Israel.",
+      "after": "Mobile advertising tracking providers who help us measure our advertising effectiveness, including AppsFlyer which is based in Israel. â",
+      "words": [
+        [
+          "-",
+          "â¢ "
+        ],
+        [
+          "=",
+          "Mobile advertising tracking providers who help us measure our advertising effectiveness, including AppsFlyer which is based in Israel."
+        ],
+        [
+          "+",
+          " â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "â¢ Analytics providers who provide analytics, segmentation and mobile measurement services and help us understand our user base. We work with a number of analytics providers, including Google LLC, which is based in the U.S. You can learn about Googleâs practices by going to https://www.google.com/policies/privacy/partners/ , and opt-out of them by downloading the Google Analytics opt-out browser add-on, available at https://tools.google.com/dlpage/gaoptout .",
+      "after": "Analytics providers who provide analytics, segmentation and mobile measurement services and help us understand our user base. We work with a number of analytics providers, including Google LLC, which is based in the U.S. You can learn about Googleâs practices by going to https://www.google.com/policies/privacy/partners/ , and opt-out of them by downloading the Google Analytics opt-out browser add-on, available at https://tools.google.com/dlpage/gaoptout . â",
+      "words": [
+        [
+          "-",
+          "â¢ "
+        ],
+        [
+          "=",
+          "Analytics providers who provide analytics, segmentation and mobile measurement services and help us understand our user base. We work with a number of analytics providers, including Google LLC, which is based in the U.S. You can learn about Googleâs practices by going to https://www.google.com/policies/privacy/partners/ , and opt-out of them by downloading the Google Analytics opt-out browser add-on, available at https://tools.google.com/dlpage/gaoptout ."
+        ],
+        [
+          "+",
+          " â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "â¢ Advertising Partners : We work with third party advertising partners to show you ads that we think may interest you. Some of our advertising partners are members of the Network Advertising Initiative ( http://optout.networkadvertising.org/ ) or the Digital Advertising Alliance ( http://optout.aboutads.info/ ). If you do not wish to receive personalized ads, please visit their opt-out pages to learn about how you may opt out of receiving web-based personalized ads from member companies. You can access any settings offered by your mobile operating system to limit ad tracking, or you can install the AppChoices mobile app to learn more about how you may opt out of personalized ads in mobile apps.",
+      "after": "Advertising Partners : We work with third party advertising partners to show you ads that we think may interest you. Some of our advertising partners are members of the Network Advertising Initiative ( http://optout.networkadvertising.org/ ) or the Digital Advertising Alliance ( http://optout.aboutads.info/ ). If you do not wish to receive personalized ads, please visit their opt-out pages to learn about how you may opt out of receiving web-based personalized ads from member companies. You can access any settings offered by your mobile operating system to limit ad tracking, or you can install the AppChoices mobile app to learn more about how you may opt out of personalized ads in mobile apps. â",
+      "words": [
+        [
+          "-",
+          "â¢ "
+        ],
+        [
+          "=",
+          "Advertising Partners : We work with third party advertising partners to show you ads that we think may interest you. Some of our advertising partners are members of the Network Advertising Initiative ( http://optout.networkadvertising.org/ ) or the Digital Advertising Alliance ( http://optout.aboutads.info/ ). If you do not wish to receive personalized ads, please visit their opt-out pages to learn about how you may opt out of receiving web-based personalized ads from member companies. You can access any settings offered by your mobile operating system to limit ad tracking, or you can install the AppChoices mobile app to learn more about how you may opt out of personalized ads in mobile apps."
+        ],
+        [
+          "+",
+          " â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Providers of integrated third-party programs, apps or platforms , such as Google Calendar and Apple iCal. When you connect third party platforms to our Services, you authorize us to share designated information and data created and/or uploaded by you to our servers with these third-party programs on your behalf."
+    },
+    {
+      "kind": "remove",
+      "before": "Third party services are not owned or controlled by Otter.ai and third parties may have their own policies and practices for collection, use and sharing of information. Please refer to third party privacy and security policies for more information before using such services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Payment processors , such as Stripe. These payment processors are responsible for the processing of your Personal Information, and may use your Personal Information for their own purposes in accordance with their privacy policies. More information is available here: https://stripe.com/gb/privacy .",
+      "after": "â Payment processors , such as Stripe. These payment processors are responsible for the processing of your Personal Information, and may use your Personal Information for their own purposes in accordance with their privacy policies. More information is available here: https://stripe.com/gb/privacy . â",
+      "words": [
+        [
+          "+",
+          "â "
+        ],
+        [
+          "=",
+          "Payment processors , such as Stripe. These payment processors are responsible for the processing of your Personal Information, and may use your Personal Information for their own purposes in accordance with their privacy policies. More information is available here: https://stripe.com/gb/privacy ."
+        ],
+        [
+          "+",
+          " â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Law enforcement agencies, public authorities or other judicial bodies and organizations. We disclose Personal Information if we are legally required to do so, or if we have a good faith belief that such use is reasonably necessary to comply with a legal obligation, process or request; enforce our terms of service and other agreements, policies, and standards, including investigation of any potential violation thereof; detect, prevent or otherwise address security, fraud or technical issues; or protect the rights, property or safety of us, our users, a third party or the public as required or permitted by law (including exchanging information with other companies and organizations for the purposes of fraud protection). For more information, please see Otter's Data Request Policy .",
+      "after": "Law enforcement agencies, public authorities or other judicial bodies and organizations. We disclose Personal Information if we are legally required to do so, or if we have a good faith belief that such use is reasonably necessary to comply with a legal obligation, process or request; enforce our terms of service and other agreements, policies, and standards, including investigation of any potential violation thereof; detect, prevent or otherwise address security, fraud or technical issues; or protect the rights, property or safety of us, our users, a third party or the public as required or permitted by law (including exchanging information with other companies and organizations for the purposes of fraud protection). For more information, please see Otter's Data Request Policy . â",
+      "words": [
+        [
+          "=",
+          "Law enforcement agencies, public authorities or other judicial bodies and organizations. We disclose Personal Information if we are legally required to do so, or if we have a good faith belief that such use is reasonably necessary to comply with a legal obligation, process or request; enforce our terms of service and other agreements, policies, and standards, including investigation of any potential violation thereof; detect, prevent or otherwise address security, fraud or technical issues; or protect the rights, property or safety of us, our users, a third party or the public as required or permitted by law (including exchanging information with other companies and organizations for the purposes of fraud protection). For more information, please see Otter's Data Request Policy ."
+        ],
+        [
+          "+",
+          " â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Change of corporate ownership. If we are involved in a merger, acquisition, bankruptcy, reorganization, partnership, asset sale or other transaction, we may disclose your Personal Information as part of that transaction."
+    }
+  ]
+}

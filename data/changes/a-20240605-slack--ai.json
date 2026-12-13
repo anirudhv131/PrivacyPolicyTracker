@@ -1,0 +1,171 @@
+{
+  "id": "a-20240605-slack--ai",
+  "app_id": "slack",
+  "app_name": "Slack",
+  "category": "workplace",
+  "doc_type": "ai",
+  "doc_label": "Privacy Principles (AI/ML)",
+  "url": "https://slack.com/trust/data-management/privacy-principles",
+  "detected_at": "2024-06-05T20:11:23Z",
+  "previous_check": "2024-05-11",
+  "wayback_url": "https://web.archive.org/web/20240605201123/https://slack.com/trust/data-management/privacy-principles",
+  "previous_wayback_url": "https://web.archive.org/web/20240511202251/https://slack.com/trust/data-management/privacy-principles",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "ML",
+    "artificial intelligence",
+    "generative AI",
+    "large language model",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "4 paragraphs added, 2 paragraphs edited. Changed wording mentions “AI”, “ML”, “artificial intelligence”, “generative AI”, “large language model”. It appears to cover training on user content.",
+  "excerpt": "Machine Learning (ML) and Artificial Intelligence (AI) are useful tools that we use in limited ways to enhance our product mission. We do not develop LLMs or other generative models using customer data. To develop non-generative AI/ML models for features such as emoji and channel recommendations, our systems…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 4,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Our mission is to build a product that makes work life simpler, more pleasant and more productive. Our guiding principle as we build this product is that the privacy and security of Customer Data is sacrosanct, as detailed in our Privacy Policy , Security Documentation and SPARC and the Slack Terms ."
+    },
+    {
+      "kind": "change",
+      "before": "Machine Learning (ML) and Artificial Intelligence (AI) are useful tools that we use in limited ways to enhance our product mission. To develop AI/ML models, our systems analyze Customer Data (e.g. messages, content, and files) submitted to Slack as well as Other Information (including usage information) as defined in our Privacy Policy and in your customer agreement. To ensure the privacy and security of Customer Data in this particular context, we have a few guiding principles:",
+      "after": "Machine Learning (ML) and Artificial Intelligence (AI) are useful tools that we use in limited ways to enhance our product mission. We do not develop LLMs or other generative models using customer data. To develop non-generative AI/ML models for features such as emoji and channel recommendations, our systems analyze Customer Data (e.g. messages, content, and files) submitted to Slack as well as Other Information (including usage information) as defined in our Privacy Policy and in your customer agreement. To ensure the privacy and security of Customer Data in this particular context, we have a few guiding principles:",
+      "words": [
+        [
+          "=",
+          "Machine Learning (ML) and Artificial Intelligence (AI) are useful tools that we use in limited ways to enhance our product mission. "
+        ],
+        [
+          "+",
+          "We do not develop LLMs or other generative models using customer data. "
+        ],
+        [
+          "=",
+          "To develop"
+        ],
+        [
+          "+",
+          " non-generative"
+        ],
+        [
+          "=",
+          " AI/ML models"
+        ],
+        [
+          "+",
+          " for features such as emoji and channel recommendations"
+        ],
+        [
+          "=",
+          ", our systems analyze Customer Data (e.g. messages, content, and files) submitted to Slack as well as Other Information (including usage information) as defined in our Privacy Policy and in your customer agreement. To ensure the privacy and security of Customer Data in this particular context, we have a few guiding principles:"
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "ML",
+        "artificial intelligence",
+        "generative AI",
+        "large language model",
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Data will not leak across workspaces. For any model that will be used broadly across all of our customers, we do not build or train these models in such a way that they could learn, memorize, or be able to reproduce some part of Customer Data."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Autocomplete: Slack might make suggestions to complete search queries or other text- for example autocompleting the phrase \"Customer Support\" after a user types the first several letters of this phrase. These suggestions are local and sourced from common public message phrases in the user's workspace. Our algorithm that picks from potential suggestions is trained globally on previously suggested and accepted completions. We protect data privacy by using rules to score the similarity between the typed text and suggestion in various ways, including only using the numerical scores and counts of past interactions in the algorithm."
+    },
+    {
+      "kind": "change",
+      "before": "Emoji Suggestion: Slack might suggest emoji reactions to messages using the content and sentiment of the message, the historic usage of the emoji, and the frequency of use of the emoji on the team in various contexts. For instance, if 🎉 is a common reaction to celebratory messages in a particular channel, we will suggest users react to new, similarly positive messages with 🎉. To do this while protecting Customer Data, we might use an etrnal model (not trained on Slack messages) to classify the sentiment of the message. Our model would then suggest an emoji only considering the frequency with which a particular emoji has been associated with messages of that sentiment in that workspace.",
+      "after": "Emoji Suggestion: Slack might suggest emoji reactions to messages using the content and sentiment of the message, the historic usage of the emoji, and the frequency of use of the emoji on the team in various contexts. For instance, if 🎉 is a common reaction to celebratory messages in a particular channel, we will suggest users react to new, similarly positive messages with 🎉. To do this while protecting Customer Data, we might use an external model (not trained on Slack messages) to classify the sentiment of the message. Our model would then suggest an emoji only considering the frequency with which a particular emoji has been associated with messages of that sentiment in that workspace.",
+      "words": [
+        [
+          "=",
+          "Emoji Suggestion: Slack might suggest emoji reactions to messages using the content and sentiment of the message, the historic usage of the emoji, and the frequency of use of the emoji on the team in various contexts. For instance, if 🎉 is a common reaction to celebratory messages in a particular channel, we will suggest users react to new, similarly positive messages with 🎉. To do this while protecting Customer Data, we might use an "
+        ],
+        [
+          "-",
+          "etrnal"
+        ],
+        [
+          "+",
+          "external"
+        ],
+        [
+          "=",
+          " model (not trained on Slack messages) to classify the sentiment of the message. Our model would then suggest an emoji only considering the frequency with which a particular emoji has been associated with messages of that sentiment in that workspace."
+        ]
+      ],
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "These types of thoughtful personalizations and improvements are only possible if we study and understand how our users interact with Slack."
+    },
+    {
+      "kind": "same",
+      "text": "Slack takes privacy seriously and our confidentiality obligations described in our customer agreements and Privacy Policy apply in each of these scenarios. Customers own their own Customer Data. Slack aggregates and disassociates Customer Data such that Slack's use of Customer Data to update the Services will never identify any of our customers or individuals as the source of any of these improvements to any third party, other than to Slack's affiliates or sub-processors."
+    },
+    {
+      "kind": "add",
+      "after": "Generative AI",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Generative AI is a newer category of AI systems that can generate content, such as text, in response to prompts a user enters. This AI category includes Large Language Models (LLMs). Slack uses generative AI in its Slack AI product offering, leveraging third-party LLMs.",
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "large language model",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Customers purchase Slack AI as an add-on, and the generative AI functionality is not included in the standard Slack offering. No Customer Data is used to train third-party LLM models. Slack does not train LLMs or other generative models on Customer Data, or share Customer Data with any LLM providers. Learn more about How We Built Slack AI To Be Secure and Private .",
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "large language model",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Slack AI uses off-the-shelf LLMs where the models are not updated by and don't in other ways retain Customer Data after a request to them. Additionally, because Slack AI hosts these models on its own AWS infrastructure, Customer Data never leaves Slack's trust boundary, and the providers of the LLM never have any access to the Customer Data.",
+      "ai_terms": [
+        "AI",
+        "large language model"
+      ]
+    }
+  ]
+}

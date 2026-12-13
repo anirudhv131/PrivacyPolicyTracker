@@ -1,0 +1,233 @@
+{
+  "id": "a-20241211-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2024-12-11T19:06:52Z",
+  "previous_check": "2024-11-02",
+  "wayback_url": "https://web.archive.org/web/20241211190652/https://support.google.com/gemini/answer/13594961",
+  "previous_wayback_url": "https://web.archive.org/web/20241102082317/https://support.google.com/gemini/answer/13594961",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "machine learning",
+    "models"
+  ],
+  "summary": "5 paragraphs added, 4 paragraphs edited. Changed wording mentions “machine learning”, “models”.",
+  "excerpt": "Google uses conversations (as well as feedback and related data) from Gemini Apps users to improve Google services so we can make them safer, more helpful, and work better for all users. These include the generative machine-learning models that power Gemini Apps and technologies that help reduce unintended…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 5,
+    "removed": 0,
+    "edited": 4
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "What does it mean that Gemini is a new and evolving technology?"
+    },
+    {
+      "kind": "add",
+      "after": "What happens when I ask Gemini Apps to save info?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What location information do Gemini Apps collect, why, and how is it used?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The Gemini app , including as your mobile assistant , on Android"
+    },
+    {
+      "kind": "change",
+      "before": "The Gemini tab in the Google app on iOS",
+      "after": "The Gemini app and the Gemini tab in the Google app on iOS",
+      "words": [
+        [
+          "=",
+          "The"
+        ],
+        [
+          "+",
+          " Gemini app and the"
+        ],
+        [
+          "=",
+          " Gemini tab in the Google app on iOS"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini in the Google Messages app in specific locations"
+    },
+    {
+      "kind": "change",
+      "before": "\"Gemini Apps\" are also sometimes referred to as the \"Gemini app\" or \"Gemini.\" If you have a work or school Google Account, your use of Gemini Apps may be subject to different data handling terms. Learn more about using Gemini Apps with a work or school Google Account.",
+      "after": "\"Gemini Apps\" are also sometimes referred to as the \"Gemini app\" or \"Gemini.\" If you have a work or school Google Account, your use of Gemini Apps may be subject to different data handling terms. Learn more about using Gemini Apps with a work or school Google Account .",
+      "words": [
+        [
+          "=",
+          "\"Gemini Apps\" are also sometimes referred to as the \"Gemini app\" or \"Gemini.\" If you have a work or school Google Account, your use of Gemini Apps may be subject to different data handling terms. Learn more about using Gemini Apps with a work or school Google Account"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "LLM experiences (Gemini Apps included) can hallucinate and present inaccurate information as factual."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To learn about how we keep our users' data private, safe, and secure, read our Privacy and Security Principles ."
+    },
+    {
+      "kind": "change",
+      "before": "We take your privacy seriously, and we do not sell your personal information to anyone. To help Gemini improve while protecting your privacy, we select a subset of conversations and use automated tools to help remove user identifying information (such as email addresses and phone numbers). These sample conversations are reviewed by trained reviewers and kept for up to three years, separately from your Google Account. Read the Gemini Apps Privacy Notice to learn more.",
+      "after": "We take your privacy seriously, and we do not sell your personal information to anyone. To help Gemini improve while protecting your privacy, we select a subset of conversations and use automated tools to help remove user identifying information (such as email addresses and phone numbers). These sample conversations are reviewed by trained reviewers (which include third parties) and kept for up to three years, separately from your Google Account. Read the Gemini Apps Privacy Notice to learn more.",
+      "words": [
+        [
+          "=",
+          "We take your privacy seriously, and we do not sell your personal information to anyone. To help Gemini improve while protecting your privacy, we select a subset of conversations and use automated tools to help remove user identifying information (such as email addresses and phone numbers). These sample conversations are reviewed by trained reviewers "
+        ],
+        [
+          "+",
+          "(which include third parties) "
+        ],
+        [
+          "=",
+          "and kept for up to three years, separately from your Google Account. Read the Gemini Apps Privacy Notice to learn more."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How you can control what's shared with reviewers"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How human review helps improve models"
+    },
+    {
+      "kind": "change",
+      "before": "Google uses conversations (as well as feedback and related data) from Gemini Apps users to improve Google products (such as the generative machine-learning models that power Gemini Apps), so we can make them safer, more helpful, and work better for all users. Human review is a necessary step of the model improvement process. Through their review, rating, and rewrites, humans help enable quality improvements of generative machine-learning models like the ones that power Gemini Apps.",
+      "after": "Google uses conversations (as well as feedback and related data) from Gemini Apps users to improve Google services so we can make them safer, more helpful, and work better for all users. These include the generative machine-learning models that power Gemini Apps and technologies that help reduce unintended activations of Gemini Apps. Human review is a necessary step of the model improvement process. Through their review, rating, and rewrites, human reviewers (which include third parties) help enable quality improvements of generative machine-learning models like the ones that power Gemini Apps.",
+      "words": [
+        [
+          "=",
+          "Google uses conversations (as well as feedback and related data) from Gemini Apps users to improve Google "
+        ],
+        [
+          "-",
+          "products (such as the generative machine-learning models that power Gemini Apps),"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          " so we can make them safer, more helpful, and work better for all users"
+        ],
+        [
+          "+",
+          ". These include the generative machine-learning models that power Gemini Apps and technologies that help reduce unintended activations of Gemini Apps"
+        ],
+        [
+          "=",
+          ". Human review is a necessary step of the model improvement process. Through their review, rating, and rewrites, "
+        ],
+        [
+          "-",
+          "humans"
+        ],
+        [
+          "+",
+          "human reviewers (which include third parties)"
+        ],
+        [
+          "=",
+          " help enable quality improvements of generative machine-learning models like the ones that power Gemini Apps."
+        ]
+      ],
+      "ai_terms": [
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "How we protect your privacy in this process"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We focused on addressing these areas before launching Gemini Apps. And with the broader field, we continue to research solutions. We at Google are committed to working to improve over time. Learn more ."
+    },
+    {
+      "kind": "add",
+      "after": "Information you've asked Gemini to save (for example, \"Remember that ...\") is used to provide more custom responses in Gemini Apps.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Info is saved until you delete it, and you can turn this setting off at any time. Learn how to delete saved info or turn off this setting .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Location & other permissions information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When data is shared with Google services, they automatically delete this shared information when it's no longer necessary for the purposes listed above, as explained in How Google retains data it collects . If you delete the relevant conversation from your Gemini Apps Activity, it doesn't delete the shared information from the other services."
+    },
+    {
+      "kind": "add",
+      "after": "How shared data is used & deleted by third-party apps & services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Third-party apps and services use the shared data consistent with their own privacy policies. Please review those carefully before you use a third-party app or service.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How to control & manage your data"
+    }
+  ]
+}

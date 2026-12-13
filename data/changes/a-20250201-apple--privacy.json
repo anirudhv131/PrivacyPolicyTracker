@@ -1,0 +1,52 @@
+{
+  "id": "a-20250201-apple--privacy",
+  "app_id": "apple",
+  "app_name": "Apple",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.apple.com/legal/privacy/en-ww/",
+  "detected_at": "2025-02-01T02:41:23Z",
+  "previous_check": "2025-01-01",
+  "wayback_url": "https://web.archive.org/web/20250201024123/https://www.apple.com/legal/privacy/en-ww/",
+  "previous_wayback_url": "https://web.archive.org/web/20250101003933/https://www.apple.com/legal/privacy/en-ww/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph added. Changed wording mentions “AI”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "To power features such as search and as a source for our foundational AI models, Apple uses Applebot, a web crawler, to crawl information that is publicly available on the internet. We have measures in place to reduce the amount of personal data we collect and make no attempt to connect data crawled to any…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Apple Partners. We may also validate the information you provide - for example, when creating an Apple Account, with a third party for security, and for fraud-prevention purposes."
+    },
+    {
+      "kind": "add",
+      "after": "To power features such as search and as a source for our foundational AI models, Apple uses Applebot, a web crawler, to crawl information that is publicly available on the internet. We have measures in place to reduce the amount of personal data we collect and make no attempt to connect data crawled to any individual Apple user, or to build profiles about individuals. Your private personal data is not used to train our foundational AI models. To exercise your right as an individual to opt out of processing, visit the Apple Intelligence Privacy Inquiries form . For more information about Applebot, visit support.apple.com/120320 .",
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "For research and development purposes, we may use datasets such as those that contain images, voices, or other data that could be associated with an identifiable person. When acquiring such datasets, we do so in accordance with applicable law, including law in the jurisdiction in which the dataset is hosted. When using such datasets for research and development, we do not attempt to reidentify individuals who may appear therein."
+    }
+  ]
+}

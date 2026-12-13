@@ -1,0 +1,370 @@
+{
+  "id": "a-20240401-deviantart--tos",
+  "app_id": "deviantart",
+  "app_name": "DeviantArt",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.deviantart.com/about/policy/service/",
+  "detected_at": "2024-04-01T01:55:58Z",
+  "previous_check": "2023-06-01",
+  "wayback_url": "https://web.archive.org/web/20240401015558/https://www.deviantart.com/about/policy/service",
+  "previous_wayback_url": "https://web.archive.org/web/20230601013745/https://www.deviantart.com/about/policy/service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "25 paragraphs added, 4 paragraphs edited, 7 paragraphs removed. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "30. Identifying where Your Content was created with Generative AI Programs or AI Tools",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 25,
+    "removed": 7,
+    "edited": 4
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "To register as a member of the Service or purchase products, you must be 13 years or lawfully permitted to enter into and form contracts under applicable law. In no event may minors submit Content to the Service. You agree that the information that you provide to us upon registration, at the time of purchase, and at all other times will be true, accurate, current and complete. You also agree that you will ensure that this information is kept accurate and up to date at all times. This is especially important with respect to your email address, since that is the primary way in which we will communicate with you about your account and your orders."
+    },
+    {
+      "kind": "add",
+      "after": "You may purchase any of the Core Membership plans offered at different rates and with different benefits, available here . To ensure uninterrupted service, your payment method may be charged up to 10 days before the renewal date. All payments are made in USD. International banks or credit card companies may charge a conversion or international transaction fee.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "14. Password"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "23. DeviantArt Protect"
+    },
+    {
+      "kind": "change",
+      "before": "DeviantArt enables you to use its DeviantArt Protect service (for qualifying images stored in Sta.sh or qualifying images submitted as deviations), in order to detect potential infringements of your images that you submitted or uploaded in the ways specified below. By using DeviantArt Protect, you agree and acknowledge the following:",
+      "after": "DeviantArt enables you to use its DeviantArt Protect service (for qualifying images submitted as deviations), in order to detect potential infringements of your images that you submitted. By using DeviantArt Protect, you agree and acknowledge the following:",
+      "words": [
+        [
+          "=",
+          "DeviantArt enables you to use its DeviantArt Protect service (for"
+        ],
+        [
+          "-",
+          " qualifying images stored in Sta.sh or"
+        ],
+        [
+          "=",
+          " qualifying images submitted as deviations), in order to detect potential infringements of your images that you submitted"
+        ],
+        [
+          "-",
+          " or uploaded in the ways specified below"
+        ],
+        [
+          "=",
+          ". By using DeviantArt Protect, you agree and acknowledge the following:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The DeviantArt Protect service is limited to detecting potentially similar or near-identical images to your images identified on DeviantArt or various blockchains (for more details on the specific platforms scanned, see our updated list ). There might be other similar images that we will not detect, and therefore, we encourage you to keep track of existing works on different platforms.",
+      "after": "The DeviantArt Protect service is limited to detecting potentially similar or near-identical images to your images identified on DeviantArt. There might be other similar images that we will not detect, and therefore, we encourage you to keep track of existing works.",
+      "words": [
+        [
+          "=",
+          "The DeviantArt Protect service is limited to detecting potentially similar or near-identical images to your images identified on DeviantArt"
+        ],
+        [
+          "-",
+          " or various blockchains (for more details on the specific platforms scanned, see our updated list )"
+        ],
+        [
+          "=",
+          ". There might be other similar images that we will not detect, and therefore, we encourage you to keep track of existing works"
+        ],
+        [
+          "-",
+          " on different platforms"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To use DeviantArt Protect, you will need to open an account with DeviantArt, and agree to these terms and to the DeviantArt general privacy policy ."
+    },
+    {
+      "kind": "same",
+      "text": "For images eligible for the DeviantArt Protect service, when a potential infringement is identified, we will send you a notice via email or via platform notification, of any potential similar image found. Upon receiving such a notice, you may choose if you wish to take action regarding such images or not (for example, by filing a DMCA takedown notice)."
+    },
+    {
+      "kind": "change",
+      "before": "We will not cause or initiate any legal procedures with respect to the similar images. If you believe that one of our results is infringing upon your image, we encourage you to enter the relevant platform, and submit a takedown notice independently. DeviantArt will not be responsible, in any event, for such procedures. All results are indicating some similarity, but in no event will we determine or suggest if such work is indeed infringing or not.",
+      "after": "We will not cause or initiate any legal procedures with respect to the similar images. If you believe that one of our results is infringing upon your image, we encourage you to file a DMCA takedown notice . DeviantArt will not be responsible, in any event, for such procedures. All results are indicating some similarity, but in no event will we determine or suggest if such work is indeed infringing or not.",
+      "words": [
+        [
+          "=",
+          "We will not cause or initiate any legal procedures with respect to the similar images. If you believe that one of our results is infringing upon your image, we encourage you to "
+        ],
+        [
+          "-",
+          "enter the relevant platform, and submit"
+        ],
+        [
+          "+",
+          "file"
+        ],
+        [
+          "=",
+          " a"
+        ],
+        [
+          "+",
+          " DMCA"
+        ],
+        [
+          "=",
+          " takedown notice "
+        ],
+        [
+          "-",
+          "independently"
+        ],
+        [
+          "=",
+          ". DeviantArt will not be responsible, in any event, for such procedures. All results are indicating some similarity, but in no event will we determine or suggest if such work is indeed infringing or not."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "DeviantArt Protect for images uploaded to Sta.sh: You can upload up to 10 images and up to 2GB for free coverage by the DeviantArt Protect service. To receive coverage of the DeviantArt Protect service for any additional images, you will need to upgrade for a relevant Core Membership. Find out more about our membership, pricing, storage and plans here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "DeviantArt Protect for images published on DeviantArt as deviations: For Core Members, we provide the DeviantArt Protect service for all images published as deviations. For non-Core users, we offer the DeviantArt Protect service for 90 days as of the day when the image was submitted as a deviation.",
+      "after": "For Core Members, we provide the DeviantArt Protect service for all images published as deviations. For non-Core users, we offer the DeviantArt Protect service for 90 days as of the day when the image was submitted as a deviation.",
+      "words": [
+        [
+          "-",
+          "DeviantArt Protect for images published on DeviantArt as deviations: "
+        ],
+        [
+          "=",
+          "For Core Members, we provide the DeviantArt Protect service for all images published as deviations. For non-Core users, we offer the DeviantArt Protect service for 90 days as of the day when the image was submitted as a deviation."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "24. Data Scraping & Machine Learning Activities"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you wish to sell your art on our platform, you must be a Core member of DeviantArt, excluding Commissioned work."
+    },
+    {
+      "kind": "add",
+      "after": "In order to withdraw earnings from the Platform, you must be a verified user of DeviantArt. DeviantArt offers its users the ability to withdraw earnings they have made on the platform to their private accounts or balances, via third parties (such as PayPal or Stripe, which may vary from time to time, at DeviantArt's sole discretion). Learn more about withdrawal methods, fees, and other important information here . Alternatively, any user may choose to convert their earnings to DeviantArt Points, which they may use across the platform, subject to the terms available here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In order to withdraw earnings from the Platform, you must be a verified user of DeviantArt.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "DeviantArt receives fees from each sale on the platform, in accordance with the Platform Fees available for your specific Core plan, available here ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Subscriptions: you can offer other users access to certain works you submit in a way that will only be visible for subscribers. For more information - read here ."
+    },
+    {
+      "kind": "add",
+      "after": "Exclusive Deviation: An Exclusive Deviation is a one-of-a-kind work (media, image, or video) that is published as a Deviation and offered for sale to an exclusive Owner (as defined below) on the DeviantArt platform.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Adoptables: you can offer other users to \"adopt\" a certain work of art you created by using Adoptables. This means the buyer's username will appear on the deviation. Adopting an adoptable does not give copyright ownership to its buyer or any other commercial rights (unless you voluntarily agree to do so in a specific agreement between you and the buyer).",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "i. As a seller:"
+    },
+    {
+      "kind": "add",
+      "after": "1. Before submitting a Deviation for sale as an \"Exclusive,\" you must make sure that you have all rights (including copyrights) to that work, and that you are the original and only owner of it at the time you offer it for sale.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "2. Once you list a Deviation for sale as an Exclusive, you may not make copies of it and offer them for sale on DeviantArt.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "3. When submitting a Deviation for sale as an \"Exclusive,\" you must select certain parameters for the sale of your Exclusive Deviation. For example, you may choose to offer your work for sale at a fixed price [in which case, the first DeviantArt user who makes a purchase request at that price will become the Owner (as defined below)]. Alternatively, you may choose to offer your Deviation for sale as accepting offers (with a minimum offer price) [in which case, other users of DeviantArt may submit their purchase offers, and at the end of the duration of the sale you may accept any offer you choose, qualified with the chosen parameters].",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "4. At all times, unless you specifically agree otherwise between yourself and the buyer, you shall be the sole owner of the intellectual property associated with your work.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "5. You may select to permit your Exclusive Deviation to be offered for resale on the DeviantArt platform, or to restrict such option. Learn more about Exclusive Resale here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "6. Even if your Exclusive Deviation is purchased, it will still be displayed in your profile Gallery. In such cases, both your username (as the Creator) and the purchaser's username (as the Owner, as defined below) will appear on the Deviation.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "7. If you wish to delete an Exclusive Deviation that was purchased, you must obtain consent from the current Owner before deleting.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "you will be required to choose some parameters for the sale of your work (for example, fix price / floor price / duration of sale / accept offers and other such parameters as may be available from time to time at DeviantArt's sole discretion). You are solely liable for choosing such parameters and DeviantArt has no responsibility over your choices. Once you choose the parameters you wish, you will not be able to change them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you wish to submit a work as adoptables and offer it for sale, you must follow the guidelines available here for events of fixed price sale or for accepting offers.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "It is prohibited to sell a certain work as an adoptable and then reupload it as premium download or as another adoptable.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "ii. As a buyer:"
+    },
+    {
+      "kind": "add",
+      "after": "1. When purchasing an Exclusive Deviation that was offered for sale at a fixed price, if you are the first to submit a purchase request that meets the criteria specified by the Seller, you will immediately become the \"Owner\" (as defined below) of that Deviation. If the work purchased is available for resale, follow the instructions below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "2. When purchasing an Exclusive Deviation that was offered for sale as accepting Offers (with a minimum price), you can submit as many offers as you wish for as long as the sale is still live. The Seller can choose to accept any offer they want, at their sole discretion (it does not have to be the highest offer). As long as the sale is live, you can withdraw your offer at any time. Once the sale duration is over, you can no longer withdraw your offer, and if the Seller chooses your offer as the accepted offer, you will immediately become the \"Owner\" (as defined below) of that Deviation. If the work purchased is available for resale, follow the instructions below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "3. When you purchase an Exclusive Deviation as a Buyer, either for a fixed price or for an Offer (minimum price), the purchased Exclusive Deviation may be displayed in the Exclusives tab on your DeviantArt profile. In such a case, it will be shown in your Profile for as long as you are listed as the Owner of it (as defined below). The Exclusive Deviation will also be shown on the Creator's profile Gallery. Both the Seller's username (as the Creator) and your username (as the Owner, as defined below) will appear on the Deviation.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "4. Unless otherwise specifically agreed between you and the Seller, the Seller shall be at all times the sole owner of the intellectual property associated with the Deviation purchased. Your rights to the work will be in accordance with the specifications and terms decided by the Seller.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Exclusive Ownership:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you become the \"Owner\" of a certain Exclusive Deviation that you purchased, it means that you are the current holder of that Deviation on the DeviantArt platform. This simply means that you are the owner of it, subject to the terms presented by the Exclusive Deviation Seller and these terms. Once an Exclusive Deviation is successfully purchased, both the Seller's username (as the Creator) and the Buyer's username (as the Owner) will appear on the Deviation. The Exclusive Deviation will be displayed both in the Seller's profile Gallery and in the Buyer's profile depending on their settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Resale:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "1. When resale is permitted, the Buyer can offer the Exclusive Deviation for resale. The Buyer then becomes the new \"Seller\" and chooses certain criteria under which the work will be resold (see \"As a Seller\" section above, excluding if the work is available for another resale or not). Resale must be made via the resale button on the DeviantArt platform. You may not upload a copy of your purchase and offer it for sale.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "2. When the Resale option is available, the original creator (namely, the original Seller) will receive the royalties specified here on any future resale purchases (minus applicable platform fees). This royalty will be handled automatically by the DeviantArt platform and paid directly to the original creator, and resale Sellers do not need to transfer any payments directly to the original creator themselves.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "3. When an Exclusive deviation is successfully purchased via resale, the new Buyer will become the current Owner (as defined above), and the chain of ownership will always appear on the Exclusive Deviation (namely, it will list the usernames of the creator, the previous owners, and the current owner), the date of purchase, and the purchase price.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "30. Identifying where Your Content was created with Generative AI Programs or AI Tools",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Where your Content is offered for sale on DeviantArt (including Commissions, Premium Downloads, Premium Galleries, Subscriptions, and Exclusives) and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your Content is not being offered for Sale on DeviantArt and was created using Generative AI Programs or AI Tools, we recommend that you clearly tag or label your Content using as \"Created using AI tools\".",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "With regards to the DreamUp Service , content generated using the DreamUp Service will automatically be tagged as created with DreamUp. For more information about the DreamUp service, read here or read the DreamUp policy .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Any content uploaded to the Site that has been tagged, labeled, or otherwise marked \"Created using AI tools\" via the functionality provided by the platform will be known as \"Created Using AI Tools Content.\" You are solely responsible for complying with the requirement to tag or label your content as \"Created Using AI Tools Content\" on DeviantArt.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Under this Agreement, your Content is considered to be created using Generative AI Programs or AI Tools where the primary or material portion of your Content is generated with Generative AI Programs or AI Tools, whether characters, backgrounds, or other major elements. Your Content is not considered to be created using Generative AI Programs or AI Tools merely for use of features that solely operate on your Content (e.g. content-aware fill) or that don't introduce material Generative AI elements into your work (e.g. AI based image upscaling).",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "When purchasing an adoptable, you are bound by the rights and obligation and terms of the sale available here . These guidelines specify your usage rights, resale rights, exclusivity rights and others, including associated terms (for example, publicly displaying the name of the purchaser or others). These guidelines and terms may change from time to time at DeviantArt's sole discretion. Please revisit the guidelines before making any purchase, to make sure you comply and are aware of the applicable terms.",
+      "ai_terms": []
+    }
+  ]
+}

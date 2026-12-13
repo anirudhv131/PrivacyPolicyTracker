@@ -1,0 +1,59 @@
+{
+  "id": "a-20250305-docusign--privacy",
+  "app_id": "docusign",
+  "app_name": "DocuSign",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.docusign.com/privacy",
+  "detected_at": "2025-03-05T07:57:34Z",
+  "previous_check": "2025-02-10",
+  "wayback_url": "https://web.archive.org/web/20250305075734/https://www.docusign.com/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20250210125309/https://www.docusign.com/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "ML",
+    "model training",
+    "models"
+  ],
+  "summary": "2 paragraphs added. Changed wording mentions “AI”, “ML”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "Google Integrations . Docusign's use and transfer of Customer Data via Google APIs meets the requirements set by Google under the Google API Services User Policy , including the Limited Use Requirements. Google Workspace APIs and Customer Data obtained through such APIs are not used to develop, improve, or train…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Third-Party Sources. Examples of third-party sources include marketers, partners, researchers, affiliates (companies under common ownership or control of Docusign), service providers, and others where they are legally allowed to share your personal information with us. For example, if you register for our Services on another website, the website may provide your personal information to us."
+    },
+    {
+      "kind": "add",
+      "after": "Third-Party Integrations . You may connect third party integrations to your Docusign account and the Services, which may access data or send information to and from your Docisign account. It is your responsibility to review any third party integrations you authorize. Certain features of third party integrations may use, transfer, and/or store Your Customer Data or information outside of the Services, and Docusign is not responsible for any such use, transfer, or storage. Please carefully review the permissions you grant to third party integrations. Docusign may collect information about what types of integrations you use in your account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Google Integrations . Docusign's use and transfer of Customer Data via Google APIs meets the requirements set by Google under the Google API Services User Policy , including the Limited Use Requirements. Google Workspace APIs and Customer Data obtained through such APIs are not used to develop, improve, or train generalized AI and/or ML models. For the avoidance of doubt, the additional restrictions contained in this paragraph shall only apply to Customer Data received through any Google products and services that you have linked with your Docusign account.",
+      "ai_terms": [
+        "AI",
+        "ML",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Other Customers. Other customers may give us your personal information. For example, if a customer wants you to sign an electronic document in our Services, he or she will give us your email address and name."
+    }
+  ]
+}

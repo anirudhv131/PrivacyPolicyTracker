@@ -1,0 +1,238 @@
+{
+  "id": "a-20260202-canva--privacy",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "detected_at": "2026-02-02T15:53:01Z",
+  "previous_check": "2026-01-01",
+  "wayback_url": "https://web.archive.org/web/20260202155301/https://www.canva.com/policies/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20260101040404/https://www.canva.com/policies/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "5 paragraphs added, 3 paragraphs edited, 5 paragraphs removed. Changed wording mentions “AI”.",
+  "excerpt": "AI Product Terms",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 5,
+    "removed": 5,
+    "edited": 3
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "What does this policy cover"
+    },
+    {
+      "kind": "change",
+      "before": "Welcome to Canva.. Our Privacy Policy explains how the Canva Contracting Entity (as defined in the Terms of Use) (\"Canva\", \"we\" or \"us\") and its affiliates collect, use, disclose, and protect information when you use Canva's services (the \"Service\") or interact with us, and your choices about the collection and use of your information. Capitalized terms that are not defined in this Privacy Policy have the meaning given to them in our Terms of Use ⁠ (opens in a new tab or window) . If you do not want your information processed in accordance with this Privacy Policy in general or any part of it, you should not use our Service. This policy applies to all users of the Service, including, but not limited to users of our Developer Portal ⁠ (opens in a new tab or window) .",
+      "after": "Welcome to Canva. Our Privacy Policy explains how the Canva Contracting Entity (as defined in the Terms of Use) (\"Canva\", \"we\" or \"us\") and its affiliates collect, use, disclose, and protect information when you use Canva's services (the \"Service\") or interact with us, and your choices about the collection and use of your information. Capitalized terms that are not defined in this Privacy Policy have the meaning given to them in our Terms of Use ⁠ (opens in a new tab or window) . If you do not want your information processed in accordance with this Privacy Policy in general or any part of it, you should not use our Service. This policy applies to all users of the Service, including, but not limited to users of our Developer Portal ⁠ (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "Welcome to Canva"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          ". Our Privacy Policy explains how the Canva Contracting Entity (as defined in the Terms of Use) (\"Canva\", \"we\" or \"us\") and its affiliates collect, use, disclose, and protect information when you use Canva's services (the \"Service\") or interact with us, and your choices about the collection and use of your information. Capitalized terms that are not defined in this Privacy Policy have the meaning given to them in our Terms of Use ⁠ (opens in a new tab or window) . If you do not want your information processed in accordance with this Privacy Policy in general or any part of it, you should not use our Service. This policy applies to all users of the Service, including, but not limited to users of our Developer Portal ⁠ (opens in a new tab or window) ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Summary: Welcome, here is our policy on privacy. This policy sets out how Canva and affiliates like Affinity collect and use the information that we collect about you when you use the Service. This policy also explains the choices that you can make about the way that we use your information."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "add",
+      "after": "Affinity Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Data Processing Addendum",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Fontsmith Collection End User License Agreement",
+      "after": "Canva Master Services Agreement",
+      "words": [
+        [
+          "-",
+          "Fontsmith"
+        ],
+        [
+          "+",
+          "Canva"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Collection"
+        ],
+        [
+          "+",
+          "Master"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "End User License"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " Agreement"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Beta Service Terms"
+    },
+    {
+      "kind": "same",
+      "text": "Contributor Agreement"
+    },
+    {
+      "kind": "remove",
+      "before": "Cookies Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Terms of Use",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canva for Education Additional Terms"
+    },
+    {
+      "kind": "remove",
+      "before": "Affinity Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canva's Content License Agreement"
+    },
+    {
+      "kind": "same",
+      "text": "Acceptable Use Policy"
+    },
+    {
+      "kind": "add",
+      "after": "Cookies Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Data Processing Addendum",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Feature-Specific Terms"
+    },
+    {
+      "kind": "add",
+      "after": "Terms of Use",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Canva Master Services Agreement",
+      "after": "Fontsmith Collection End User License Agreement",
+      "words": [
+        [
+          "-",
+          "Canva"
+        ],
+        [
+          "+",
+          "Fontsmith"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Master"
+        ],
+        [
+          "+",
+          "Collection"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "End User License"
+        ],
+        [
+          "=",
+          " Agreement"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Skip to end of footer"
+    }
+  ]
+}

@@ -1,0 +1,1434 @@
+{
+  "id": "a-20240701-claude--privacy",
+  "app_id": "claude",
+  "app_name": "Claude",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.anthropic.com/legal/privacy",
+  "detected_at": "2024-07-01T23:45:55Z",
+  "previous_check": "2024-06-01",
+  "wayback_url": "https://web.archive.org/web/20240701234555/https://www.anthropic.com/legal/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20240601091755/https://www.anthropic.com/legal/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "de-identified data",
+    "generative AI",
+    "model training",
+    "models"
+  ],
+  "summary": "14 paragraphs added, 28 paragraphs edited. Changed wording mentions “AI”, “de-identified data”, “generative AI”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "Personal data we collect or receive to train our models",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 14,
+    "removed": 0,
+    "edited": 28
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "This Privacy Policy also describes your privacy rights. More information about your rights, and how to exercise them, is set out in the \"Rights and Choices\" section."
+    },
+    {
+      "kind": "add",
+      "after": "If you are located in Canada, please read section 8 of the Privacy Policy which applies to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "1. Collection of Personal Data"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Personal data you provide to us directly"
+    },
+    {
+      "kind": "change",
+      "before": "Identity and Contact Data: Anthropic collects identifiers, such as your name, email address, and phone number when you sign up for an Anthropic account, or to receive information on our Services. We may also collect indirect identifiers (e.g., \"USER12345\").",
+      "after": "Identity and Contact Data: Anthropic collects identifiers, such as your name, email address, and phone number when you sign up for an Anthropic account, or to receive information on our Services. We may also collect or generate indirect identifiers (e.g., \"USER12345\").",
+      "words": [
+        [
+          "=",
+          "Identity and Contact Data: Anthropic collects identifiers, such as your name, email address, and phone number when you sign up for an Anthropic account, or to receive information on our Services. We may also collect "
+        ],
+        [
+          "+",
+          "or generate "
+        ],
+        [
+          "=",
+          "indirect identifiers (e.g., \"USER12345\")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Payment Information: We may collect your payment information if you choose to purchase access to Anthropic's products and services."
+    },
+    {
+      "kind": "same",
+      "text": "Inputs and Outputs: Our AI services allow you to prompt the Services in a variety of media including but not limited to the format of text, files and documents, photos and images, and other materials along with the metadata and other information contained therein ( \"Prompts\" or \"Inputs\" ), which generate responses ( \"Outputs\" or \"Completions\" ) based on your Inputs. If you include personal data in your Inputs, we will collect that information and this information may be reproduced in your Outputs."
+    },
+    {
+      "kind": "change",
+      "before": "Feedback on your use of our Services: We appreciate feedback, including ideas and suggestions for improvement or rating an Output in response to an Input. If you rate an Output in response to an Input-for example, by using the thumbs up/thumbs down icon-we will store the related conversation as part of your Feedback.",
+      "after": "Feedback on your use of our Services: We appreciate feedback, including ideas and suggestions for improvement or rating an Output in response to an Input (\" Feedback \"). If you rate an Output in response to an Input-for example, by using the thumbs up/thumbs down icon-we will store the related conversation as part of your Feedback.",
+      "words": [
+        [
+          "=",
+          "Feedback on your use of our Services: We appreciate feedback, including ideas and suggestions for improvement or rating an Output in response to an Input"
+        ],
+        [
+          "+",
+          " (\" Feedback \")"
+        ],
+        [
+          "=",
+          ". If you rate an Output in response to an Input-for example, by using the thumbs up/thumbs down icon-we will store the related conversation as part of your Feedback."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Communication Information: If you communicate with us, we collect your name, contact information, and the contents of any messages you send.",
+      "after": "Communication Information: If you communicate with us, including via our social media accounts, we collect your name, contact information, and the contents of any messages you send.",
+      "words": [
+        [
+          "=",
+          "Communication Information: If you communicate with us"
+        ],
+        [
+          "+",
+          ", including via our social media accounts"
+        ],
+        [
+          "=",
+          ", we collect your name, contact information, and the contents of any messages you send."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Personal data we receive automatically from your use of the Services"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Log and Troubleshooting Information. We collect information about how our Services are performing when you use them. This information includes log files. If you or your device experiences an error, we may collect information about the error, the time the error occurred, the feature being used, the state of the application when the error occurred, and any communications or content provided at the time the error occurred."
+    },
+    {
+      "kind": "change",
+      "before": "Cookies & Similar Technologies. We and our service providers use cookies, scripts, or similar technologies (\"cookies\") to manage the Services and to collect information about you and your use of the Services. These technologies help us to recognize you, customize or personalize your experience, market additional products or services to you, and analyze the use of our Services to make it more useful to you. For more details about how we use these technologies, and your opt-out controls and other options, please visit our Cookie Policy .",
+      "after": "Cookies & Similar Technologies. We and our service providers use cookies, scripts, or similar technologies (\" Cookies \") to manage the Services and to collect information about you and your use of the Services. These technologies help us to recognize you, customize or personalize your experience, market additional products or services to you, and analyze the use of our Services to make them safer and more useful to you. For more details about how we use these technologies, and your opt-out controls and other options, please visit our Cookie Policy .",
+      "words": [
+        [
+          "=",
+          "Cookies & Similar Technologies. We and our service providers use cookies, scripts, or similar technologies (\""
+        ],
+        [
+          "-",
+          "cookies"
+        ],
+        [
+          "+",
+          " Cookies "
+        ],
+        [
+          "=",
+          "\") to manage the Services and to collect information about you and your use of the Services. These technologies help us to recognize you, customize or personalize your experience, market additional products or services to you, and analyze the use of our Services to make "
+        ],
+        [
+          "-",
+          "it"
+        ],
+        [
+          "+",
+          "them safer and"
+        ],
+        [
+          "=",
+          " more useful to you. For more details about how we use these technologies, and your opt-out controls and other options, please visit our Cookie Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Personal data we receive indirectly to train our models",
+      "after": "Personal data we collect or receive to train our models",
+      "words": [
+        [
+          "=",
+          "Personal data we "
+        ],
+        [
+          "+",
+          "collect or "
+        ],
+        [
+          "=",
+          "receive"
+        ],
+        [
+          "-",
+          " indirectly"
+        ],
+        [
+          "=",
+          " to train our models"
+        ]
+      ],
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Anthropic obtains personal data from third party sources in order to train our models. We take steps to minimize the privacy impact on individuals through the training process. Learn more here .",
+      "after": "Anthropic obtains personal data from third party sources in order to train our models. Specifically, we train our models using data from three sources:",
+      "words": [
+        [
+          "=",
+          "Anthropic obtains personal data from third party sources in order to train our models. "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "Specifically,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "take"
+        ],
+        [
+          "+",
+          "we"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "steps"
+        ],
+        [
+          "+",
+          "train"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "minimize"
+        ],
+        [
+          "+",
+          "models"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "using"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "privacy"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "impact"
+        ],
+        [
+          "+",
+          "from"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "three"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "individuals through the training process. Learn more here ."
+        ],
+        [
+          "+",
+          "sources:"
+        ]
+      ],
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Publicly available information via the Internet",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Datasets that we license from third party businesses",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data that our users or crowd workers provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We take steps to minimize the privacy impact on individuals through the training process. Learn more here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "2. Uses of Personal Data and our Legal Bases under European data protection laws",
+      "after": "2. Uses of Personal Data Permitted Under Applicable Data Protection Laws",
+      "words": [
+        [
+          "=",
+          "2. Uses of Personal Data "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "Permitted"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "Under"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Legal"
+        ],
+        [
+          "+",
+          "Applicable"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Bases"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "under"
+        ],
+        [
+          "+",
+          "Protection"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "European data protection laws"
+        ],
+        [
+          "+",
+          "Laws"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We will only use your personal data when the law allows us to. Usually, we rely on the following grounds under European data protection laws (our \" Legal Bases \"):",
+      "after": "We will only use your personal data in accordance with applicable laws. We rely on the following grounds where permitted under and in accordance with data protection laws, such as in the European Union (our \" Legal Bases \"):",
+      "words": [
+        [
+          "=",
+          "We will only use your personal data "
+        ],
+        [
+          "-",
+          "when"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "accordance"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "law"
+        ],
+        [
+          "+",
+          "with"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "allows"
+        ],
+        [
+          "+",
+          "applicable"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "us to"
+        ],
+        [
+          "+",
+          "laws"
+        ],
+        [
+          "=",
+          ". "
+        ],
+        [
+          "-",
+          "Usually, we"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " rely on the following grounds "
+        ],
+        [
+          "+",
+          "where permitted "
+        ],
+        [
+          "=",
+          "under "
+        ],
+        [
+          "-",
+          "European"
+        ],
+        [
+          "+",
+          "and in accordance with"
+        ],
+        [
+          "=",
+          " data protection laws"
+        ],
+        [
+          "+",
+          ", such as in the European Union"
+        ],
+        [
+          "=",
+          " (our \" Legal Bases \"):"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Where we need it to perform a contract with you. For example, we process Identity and Contact Data, Inputs, Outputs and Payment Information in order to provide Services to you. In circumstances where we do not have a contract with you, such as where you are an end user of our Commercial Services, we instead rely on our legitimate interests."
+    },
+    {
+      "kind": "same",
+      "text": "providing, maintaining and improving our products and services;"
+    },
+    {
+      "kind": "change",
+      "before": "research and developing, including developing new products and features;",
+      "after": "research and development, including developing new products and features;",
+      "words": [
+        [
+          "=",
+          "research and "
+        ],
+        [
+          "-",
+          "developing"
+        ],
+        [
+          "+",
+          "development"
+        ],
+        [
+          "=",
+          ", including developing new products and features;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "marketing our products and services;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Where we need to comply with our legal obligations ."
+    },
+    {
+      "kind": "change",
+      "before": "We will not use your Inputs or Outputs to train our models, unless: (1) your conversations are flagged for Trust & Safety review (in which case we may use or analyze them to improve our ability to detect and enforce our Acceptable Use Policy , including training models for use by our Trust and Safety team, consistent with Anthropic's safety mission), or (2) you've explicitly reported the materials to us (for example via our feedback mechanisms), or (3) by otherwise explicitly opting in to training.",
+      "after": "We will not use your Inputs or Outputs to train our models, unless: (1) your conversations are flagged for Trust & Safety review (in which case we may use or analyze them to improve our ability to detect and enforce our Usage Policy , including training models for use by our Trust and Safety team, consistent with Anthropic's safety mission), or (2) you've explicitly reported the materials to us (for example via our feedback mechanisms), or (3) you've otherwise explicitly opted in to the use of your Inputs and Outputs for training purposes.",
+      "words": [
+        [
+          "=",
+          "We will not use your Inputs or Outputs to train our models, unless: (1) your conversations are flagged for Trust & Safety review (in which case we may use or analyze them to improve our ability to detect and enforce our "
+        ],
+        [
+          "-",
+          "Acceptable Use"
+        ],
+        [
+          "+",
+          "Usage"
+        ],
+        [
+          "=",
+          " Policy , including training models for use by our Trust and Safety team, consistent with Anthropic's safety mission), or (2) you've explicitly reported the materials to us (for example via our feedback mechanisms), or (3) "
+        ],
+        [
+          "-",
+          "by"
+        ],
+        [
+          "+",
+          "you've"
+        ],
+        [
+          "=",
+          " otherwise explicitly "
+        ],
+        [
+          "-",
+          "opting"
+        ],
+        [
+          "+",
+          "opted"
+        ],
+        [
+          "=",
+          " in to "
+        ],
+        [
+          "+",
+          "the use of your Inputs and Outputs for "
+        ],
+        [
+          "=",
+          "training"
+        ],
+        [
+          "+",
+          " purposes"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We use your personal data for the following purposes:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legal Basis"
+    },
+    {
+      "kind": "change",
+      "before": "To provide and facilitate the Services with you with respect to your Anthropic account, which are governed by our Terms of Service",
+      "after": "To provide, maintain and facilitate any products and services offered to you with respect to your Anthropic account, which are governed by our Terms of Service",
+      "words": [
+        [
+          "=",
+          "To provide"
+        ],
+        [
+          "+",
+          ", maintain"
+        ],
+        [
+          "=",
+          " and facilitate "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "any"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "products"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "and services offered to"
+        ],
+        [
+          "=",
+          " you with respect to your Anthropic account, which are governed by our Terms of Service"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Identity and Contact Data"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Feedback"
+    },
+    {
+      "kind": "add",
+      "after": "Inputs and Outputs",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contract"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Contract"
+    },
+    {
+      "kind": "change",
+      "before": "To prevent and investigate fraud, unlawful or criminal activity, unauthorized access to or use of personal data or Anthropic systems and networks, and to meet governmental and institutional policy obligations",
+      "after": "To prevent and investigate fraud, abuse, and violations of our Usage Policy , unlawful or criminal activity, unauthorized access to or use of personal data or Anthropic systems and networks, to protect our rights and the rights of others, and to meet legal, governmental and institutional policy obligations",
+      "words": [
+        [
+          "=",
+          "To prevent and investigate fraud"
+        ],
+        [
+          "+",
+          ", abuse, and violations of our Usage Policy "
+        ],
+        [
+          "=",
+          ", unlawful or criminal activity, unauthorized access to or use of personal data or Anthropic systems and networks, "
+        ],
+        [
+          "+",
+          "to protect our rights and the rights of others, "
+        ],
+        [
+          "=",
+          "and to meet"
+        ],
+        [
+          "+",
+          " legal,"
+        ],
+        [
+          "=",
+          " governmental and institutional policy obligations"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Identity and Contact Data"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Technical Information"
+    },
+    {
+      "kind": "add",
+      "after": "Inputs and Outputs",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Legal obligation"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "change",
+      "before": "To de-identify it and train our AI models",
+      "after": "To de-identify personal data and train our AI models",
+      "words": [
+        [
+          "=",
+          "To de-identify "
+        ],
+        [
+          "-",
+          "it"
+        ],
+        [
+          "+",
+          "personal data"
+        ],
+        [
+          "=",
+          " and train our AI models"
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Inputs and Outputs"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "change",
+      "before": "To enforce our Terms of Service and similar terms and agreements, including our Acceptable Use Policy .",
+      "after": "To enforce our Terms of Service and similar terms and agreements, including our Usage Policy .",
+      "words": [
+        [
+          "=",
+          "To enforce our Terms of Service and similar terms and agreements, including our "
+        ],
+        [
+          "-",
+          "Acceptable Use"
+        ],
+        [
+          "+",
+          "Usage"
+        ],
+        [
+          "=",
+          " Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Identity and Contact Data"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Contract"
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. How We Disclose Personal Data"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Third-Party Websites and Services: Our Services may involve integrations with, or may direct you to, websites, apps, and services managed by third parties. By interacting with these third parties, you are providing information directly to the third party and not Anthropic and subject to the third party's privacy policy. If you access third-party services, such as social media sites or other sites linked through the Services (e.g., if you follow a link to our Twitter account), these third-party services will be able to collect personal data about you, including information about your activity on the Services. If we link to a site or service via our Services, you should read their data usage policies or other documentation. Our linking to another site or service doesn't mean we endorse it or speak for that third party."
+    },
+    {
+      "kind": "change",
+      "before": "To comply with regulatory or legal requirements, safety and to enforce our terms. We may disclose personal data to governmental regulatory authorities as required by law, including for tax or accounting purposes, in response to their requests for such information or to assist in investigations. We may also disclose personal data to third parties in connection with claims, disputes or litigation, when otherwise required by law, or if we determine its disclosure is necessary to protect the health and safety of you or any other person, to protect against fraud or credit risk, or to enforce our legal rights or contractual commitments that you have made.",
+      "after": "Pursuant to regulatory or legal requirements, safety, rights of others, and to enforce our rights or our terms. We may disclose personal data to governmental regulatory authorities as required by law, including for legal, tax or accounting purposes, in response to their requests for such information or to assist in investigations. We may also disclose personal data to third parties in connection with claims, disputes or litigation, when otherwise permitted or required by law, or if we determine its disclosure is necessary to protect the health and safety of you or any other person, to protect against fraud or credit risk, to enforce our legal rights or the legal rights of others, to enforce contractual commitments that you have made, or as otherwise permitted or required by applicable law.",
+      "words": [
+        [
+          "-",
+          "To"
+        ],
+        [
+          "+",
+          "Pursuant"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "comply with"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " regulatory or legal requirements, safety"
+        ],
+        [
+          "+",
+          ", rights of others,"
+        ],
+        [
+          "=",
+          " and to enforce"
+        ],
+        [
+          "+",
+          " our rights or"
+        ],
+        [
+          "=",
+          " our terms. We may disclose personal data to governmental regulatory authorities as required by law, including for"
+        ],
+        [
+          "+",
+          " legal,"
+        ],
+        [
+          "=",
+          " tax or accounting purposes, in response to their requests for such information or to assist in investigations. We may also disclose personal data to third parties in connection with claims, disputes or litigation, when otherwise "
+        ],
+        [
+          "+",
+          "permitted or "
+        ],
+        [
+          "=",
+          "required by law, or if we determine its disclosure is necessary to protect the health and safety of you or any other person, to protect against fraud or credit risk, "
+        ],
+        [
+          "-",
+          "or "
+        ],
+        [
+          "=",
+          "to enforce our legal rights or "
+        ],
+        [
+          "+",
+          "the legal rights of others, to enforce "
+        ],
+        [
+          "=",
+          "contractual commitments that you have made"
+        ],
+        [
+          "+",
+          ", or as otherwise permitted or required by applicable law"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "With an individuals' consent. Anthropic will otherwise disclose personal data when an individual gives us permission or directs us to disclose this information.",
+      "after": "With an individual's consent. Anthropic will otherwise disclose personal data when an individual gives us permission or directs us to disclose this information.",
+      "words": [
+        [
+          "=",
+          "With an "
+        ],
+        [
+          "-",
+          "individuals'"
+        ],
+        [
+          "+",
+          "individual's"
+        ],
+        [
+          "=",
+          " consent. Anthropic will otherwise disclose personal data when an individual gives us permission or directs us to disclose this information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can find information on our Subprocessor List about the third parties Anthropic engages to help us process personal data provided to us where Anthropic acts as a data processor, such as with respect to personal data we receive, process, store, or host when you use Anthropic's AI services as or through a commercial customer.",
+      "after": "You can find information on our Subprocessor List about the third parties Anthropic engages to help us process personal data provided to us where Anthropic acts as a data processor, such as with respect to personal data we receive, process, store, or host when you use Anthropic's commercial services.",
+      "words": [
+        [
+          "=",
+          "You can find information on our Subprocessor List about the third parties Anthropic engages to help us process personal data provided to us where Anthropic acts as a data processor, such as with respect to personal data we receive, process, store, or host when you use Anthropic's "
+        ],
+        [
+          "-",
+          "AI"
+        ],
+        [
+          "+",
+          "commercial"
+        ],
+        [
+          "=",
+          " services"
+        ],
+        [
+          "-",
+          " as or through a commercial customer"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "4. Rights and Choices"
+    },
+    {
+      "kind": "change",
+      "before": "Subject to applicable law and depending on where you reside, you may have some rights regarding your personal data, as described further below. Anthropic will not discriminate based on the exercising of privacy rights you may have.",
+      "after": "Subject to applicable law and depending on where you reside, you may have some rights regarding your personal data, as described further below. We make efforts to respond to such requests. However, please be aware that these rights are limited, and that the process by which we may need to action your requests regarding our training dataset are complex. Anthropic will not discriminate based on the exercising of privacy rights you may have.",
+      "words": [
+        [
+          "=",
+          "Subject to applicable law and depending on where you reside, you may have some rights regarding your personal data, as described further below. "
+        ],
+        [
+          "+",
+          "We make efforts to respond to such requests. However, please be aware that these rights are limited, and that the process by which we may need to action your requests regarding our training dataset are complex. "
+        ],
+        [
+          "=",
+          "Anthropic will not discriminate based on the exercising of privacy rights you may have."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To exercise your rights, you or an authorized agent may submit a request by emailing us at privacy@anthropic.com . After we receive your request, we may verify it by requesting information sufficient to confirm your identity. You may also have the right to appeal requests that we deny by emailing privacy@anthropic.com ."
+    },
+    {
+      "kind": "same",
+      "text": "Right to know. You may have the right to know what personal data Anthropic processes about you, including the categories of personal data, the categories of sources from which it is collected, the business or commercial purposes for collection, and the categories of third parties to whom we disclose it."
+    },
+    {
+      "kind": "change",
+      "before": "Access & data portability. You may have the right to request a copy of the personal data Anthropic processes about you, subject to certain exceptions. In certain cases and subject to applicable law, you have the right to port your information.",
+      "after": "Access & data portability. You may have the right to request a copy of the personal data Anthropic processes about you, subject to certain exceptions and conditions. In certain cases and subject to applicable law, you have the right to port your information.",
+      "words": [
+        [
+          "=",
+          "Access & data portability. You may have the right to request a copy of the personal data Anthropic processes about you, subject to certain exceptions"
+        ],
+        [
+          "+",
+          " and conditions"
+        ],
+        [
+          "=",
+          ". In certain cases and subject to applicable law, you have the right to port your information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Deletion. You may have the right to request that we delete personal data collected from you and retained, subject to certain exceptions. Learn more here .",
+      "after": "Deletion. You may have the right to request that we delete personal data collected from you when you use our Services, subject to certain exceptions. You also are able to delete individual conversations , which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days. Learn more here .",
+      "words": [
+        [
+          "=",
+          "Deletion. You may have the right to request that we delete personal data collected from you "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "when"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "retained"
+        ],
+        [
+          "+",
+          "you use our Services"
+        ],
+        [
+          "=",
+          ", subject to certain exceptions. "
+        ],
+        [
+          "+",
+          "You also are able to delete individual conversations , which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days. "
+        ],
+        [
+          "=",
+          "Learn more here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Correction. You may have the right to request that we correct inaccurate personal data Anthropic retains about you, subject to certain exceptions. Please note that we cannot guarantee the factual accuracy of Outputs. If Outputs contain factually inaccurate personal data relating to you, you can submit a correction request and we will make a reasonable effort to correct this information-but due to the technical complexity of our large language models, it may not always be possible for us to do so."
+    },
+    {
+      "kind": "change",
+      "before": "Objection. You may have a right to object to processing of your personal data, including profiling conducted on grounds of public or legitimate interest. We will no longer process the personal data in case of such objection unless we demonstrate compelling legitimate grounds for the processing which override your interests, rights, and freedoms, or for the establishment, exercise or defense of legal claims. If we use your information for direct marketing, you can object and opt out of future direct marketing messages using the unsubscribe link in such communications.",
+      "after": "Objection. You may have a right to object to processing of your personal data, including profiling conducted on grounds of public or legitimate interest. In places where such a right applies, we will no longer process the personal data in case of such objection unless we demonstrate compelling legitimate grounds for the processing which override your interests, rights, and freedoms, or for the establishment, exercise or defense of legal claims. If we use your information for direct marketing, you can object and opt out of future direct marketing messages using the unsubscribe link in such communications.",
+      "words": [
+        [
+          "=",
+          "Objection. You may have a right to object to processing of your personal data, including profiling conducted on grounds of public or legitimate interest. "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "In places where such a right applies, we"
+        ],
+        [
+          "=",
+          " will no longer process the personal data in case of such objection unless we demonstrate compelling legitimate grounds for the processing which override your interests, rights, and freedoms, or for the establishment, exercise or defense of legal claims. If we use your information for direct marketing, you can object and opt out of future direct marketing messages using the unsubscribe link in such communications."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Restriction . You have the right to restrict our processing of your personal data in certain circumstances."
+    },
+    {
+      "kind": "change",
+      "before": "Withdrawal of consent. Where Anthropic's processing of your personal data is based on consent, per the table in Section 2 above, you have the right to withdraw your consent. The withdrawal of consent will not affect the lawfulness of processing based on consent before its withdrawal.",
+      "after": "Withdrawal of consent. Where Anthropic's processing of your personal data is based on consent, you have the right to withdraw your consent. The withdrawal of consent will not affect the lawfulness of processing based on consent before its withdrawal.",
+      "words": [
+        [
+          "=",
+          "Withdrawal of consent. Where Anthropic's processing of your personal data is based on consent"
+        ],
+        [
+          "-",
+          ", per the table in Section 2 above"
+        ],
+        [
+          "=",
+          ", you have the right to withdraw your consent. The withdrawal of consent will not affect the lawfulness of processing based on consent before its withdrawal."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Automated decision-making : Anthropic does not engage in decision making based solely on automated processing or profiling in a manner which produces a legal effect (i.e., impacts your legal rights) or significantly affects you in a similar way (e.g., significantly affects your financial circumstances or ability to access essential goods or services)."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Anthropic retains your personal data for as long as reasonably necessary for the purposes and criteria outlined in this Privacy Policy and explained further in our support center ."
+    },
+    {
+      "kind": "add",
+      "after": "When the personal data collected is no longer required by us, we and our service providers will perform the necessary procedures for destroying, deleting, erasing, or converting it into an anonymous form as permitted or required under applicable laws.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Aggregated or De-Identified Information"
+    },
+    {
+      "kind": "change",
+      "before": "We may process personal data in an aggregated or de-identified form to analyze the effectiveness of our Services, conduct research, study user behavior, and train our AI models. For instance:",
+      "after": "We may process personal data in an aggregated or de-identified form to analyze the effectiveness of our Services, conduct research, study user behavior, and train our AI models as permitted under applicable laws. For instance:",
+      "words": [
+        [
+          "=",
+          "We may process personal data in an aggregated or de-identified form to analyze the effectiveness of our Services, conduct research, study user behavior, and train our AI models"
+        ],
+        [
+          "+",
+          " as permitted under applicable laws"
+        ],
+        [
+          "=",
+          ". For instance:"
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "de-identified data",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "When you submit Feedback and provide us permission, we disassociate Inputs and Outputs from your user ID to use them for training and improving our models."
+    },
+    {
+      "kind": "change",
+      "before": "If our systems flag Inputs or Outputs for potentially violating our Acceptable Use Policy, we disassociate the content from your user ID to train our trust and safety classification models and internal generative models. However, we may re-identify the materials to enforce our Acceptable Use Policy with the responsible user if necessary.",
+      "after": "If our systems flag Inputs or Outputs for potentially violating our Usage Policy , we disassociate the content from your user ID to train our trust and safety classification models and internal generative models. However, we may re-identify the materials to enforce our Usage Policy with the responsible user if necessary.",
+      "words": [
+        [
+          "=",
+          "If our systems flag Inputs or Outputs for potentially violating our "
+        ],
+        [
+          "-",
+          "Acceptable Use"
+        ],
+        [
+          "+",
+          "Usage"
+        ],
+        [
+          "=",
+          " Policy"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", we disassociate the content from your user ID to train our trust and safety classification models and internal generative models. However, we may re-identify the materials to enforce our "
+        ],
+        [
+          "-",
+          "Acceptable Use"
+        ],
+        [
+          "+",
+          "Usage"
+        ],
+        [
+          "=",
+          " Policy with the responsible user if necessary."
+        ]
+      ],
+      "ai_terms": [
+        "generative AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "To improve user experience, we may analyze and aggregate general user behavior and usage data. This information does not identify individual users."
+    },
+    {
+      "kind": "same",
+      "text": "7. Children"
+    },
+    {
+      "kind": "change",
+      "before": "Our Services are not directed towards, and we do not knowingly collect, sell, or share any information about, children under the age of 18. If you become aware that a child under the age of 18 has provided any personal data to us while using our Services, please email us at privacy@anthropic.com and we will investigate the matter and, if appropriate, delete the personal data.",
+      "after": "Our Services are not directed towards, and we do not knowingly collect, use, disclose, sell, or share any information about, children under the age of 18. If you become aware that a child under the age of 18 has provided any personal data to us while using our Services, please email us at privacy@anthropic.com and we will investigate the matter and, if appropriate, delete the personal data.",
+      "words": [
+        [
+          "=",
+          "Our Services are not directed towards, and we do not knowingly collect"
+        ],
+        [
+          "+",
+          ", use, disclose"
+        ],
+        [
+          "=",
+          ", sell, or share any information about, children under the age of 18. If you become aware that a child under the age of 18 has provided any personal data to us while using our Services, please email us at privacy@anthropic.com and we will investigate the matter and, if appropriate, delete the personal data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "8. Supplemental Disclosures for Residents of Canada",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "These supplemental disclosures contain additional information relevant to residents of Canada. This content should be read in conjunction with the rest of our Privacy Policy. In case of conflict between our Privacy Policy and these supplemental disclosures, the supplemental disclosures shall prevail in relation to residents of Canada.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent. By expressly consenting to this Privacy Policy, you confirm you have read, understand, and consent to the collection, use, processing, and disclosure of your personal data in accordance with this Privacy Policy and understand that, in jurisdictions where it is available, Anthropic also relies on other lawful bases for the foregoing as more fully set out in this policy. We will only collect, use and disclose your personal data with your consent, unless otherwise permitted or required by law. Your consent may be given expressly or implied, depending on the circumstances and the sensitivity of the information involved. You may withdraw consent at any time, subject to legal or contractual restrictions and reasonable notice.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cross-jurisdictional Transfers. By providing us with personal data, you acknowledge and agree that your personal data may be transferred or disclosed to other jurisdictions for processing and storage outside of Canada, including to the United States and the countries listed on our Subprocessor List , where laws regarding the protection of personal data may be less stringent than the laws in your jurisdiction. Furthermore, we may disclose your personal data in these jurisdictions in response to legal processes or where we believe in good faith that disclosure is required or permitted by law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contact. If you have any questions or comments about our processing of your personal data, or to exercise your rights as outlined in Section 4. (\"Rights and Choices\"), please contact us at privacy@anthropic.com.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "8. Changes to Our Privacy Policy",
+      "after": "9. Changes to Our Privacy Policy",
+      "words": [
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "9"
+        ],
+        [
+          "=",
+          ". Changes to Our Privacy Policy"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Anthropic may update this Privacy Policy from time to time. We will notify you of any material changes to this Privacy Policy, as appropriate, and update the Effective Date at the top of https://www.anthropic.com/legal/privacy . We encourage you to review that page for updates when you access the Services."
+    },
+    {
+      "kind": "change",
+      "before": "9. Contact Information",
+      "after": "10. Contact Information",
+      "words": [
+        [
+          "-",
+          "9"
+        ],
+        [
+          "+",
+          "10"
+        ],
+        [
+          "=",
+          ". Contact Information"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you live in the European Economic Area (EEA), UK or Switzerland (the \" European Region \"), the data controller responsible for your personal data is Anthropic Ireland, Limited. If you live outside the European Region, the data controller responsible for your personal data is Anthropic PBC."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can email us at privacy@anthropic.com and contact our Data Protection Officer at dpo@anthropic.com ."
+    },
+    {
+      "kind": "change",
+      "before": "Please note that you have the right to lodge a complaint with the supervisory authority in the EU country in which you live or work. A full list of EU supervisory authorities' contact details is available here . If you live or work in the UK, you have the right to lodge a complaint with the UK Information Commissioner's Office .",
+      "after": "Please note that under many countries' laws, you have the right to lodge a complaint with the supervisory authority in the place in which you live or work. A full list of EU supervisory authorities' contact details is available here . If you live or work in the UK, you have the right to lodge a complaint with the UK Information Commissioner's Office .",
+      "words": [
+        [
+          "=",
+          "Please note that"
+        ],
+        [
+          "+",
+          " under many countries' laws,"
+        ],
+        [
+          "=",
+          " you have the right to lodge a complaint with the supervisory authority in the "
+        ],
+        [
+          "-",
+          "EU country"
+        ],
+        [
+          "+",
+          "place"
+        ],
+        [
+          "=",
+          " in which you live or work. A full list of EU supervisory authorities' contact details is available here . If you live or work in the UK, you have the right to lodge a complaint with the UK Information Commissioner's Office ."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

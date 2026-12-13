@@ -1,0 +1,215 @@
+{
+  "id": "a-20241001-wordpress-com--tos",
+  "app_id": "wordpress-com",
+  "app_name": "WordPress.com",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://wordpress.com/tos/",
+  "detected_at": "2024-10-01T05:15:30Z",
+  "previous_check": "2024-09-01",
+  "wayback_url": "https://web.archive.org/web/20241001051530/https://wordpress.com/tos/",
+  "previous_wayback_url": "https://web.archive.org/web/20240901012208/https://wordpress.com/tos/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "artificial intelligence"
+  ],
+  "summary": "31 paragraphs added, 2 paragraphs removed. Changed wording mentions “artificial intelligence”.",
+  "excerpt": "i. Artificial Intelligence",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 31,
+    "removed": 2,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "add",
+      "after": "The Gist",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Terms of Service"
+    },
+    {
+      "kind": "add",
+      "after": "1. Who's Who",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "2. Your Account",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "3. Minimum Age Requirements",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "4. Responsibility of Visitors and Users",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "a. Automattic Fees",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "b. Fees Collected by Website Owners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "6. Feedback",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "7. General Representation and Warranty",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "a. WordPress.com Websites and Accounts",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "b. Woo",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "c. WooPay",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "d. Jetpack",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "e. Jetpack CRM",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "f. VaultPress",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "g. Blaze and Blaze Pro",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "h. Ecommerce Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "i. Artificial Intelligence",
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "9. Copyright Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "10. Intellectual Property",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "11. Third-Party Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "12. Changes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "13. Termination",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "14. Disclaimers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "15. Jurisdiction and Applicable Law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "16. Limitation of Liability",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "17. Indemnification",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "18. US Economic Sanctions",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "19. Data Processing Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "20. Translation",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "21. Miscellaneous",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The Gist"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Automattic may assign its rights under the Agreement without condition. You may only assign your rights under the Agreement with our prior written consent."
+    },
+    {
+      "kind": "remove",
+      "before": "Print friendly version",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Change log",
+      "ai_terms": []
+    }
+  ]
+}

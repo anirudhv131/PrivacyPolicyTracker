@@ -1,0 +1,2505 @@
+{
+  "id": "a-20240401-microsoft-365--privacy",
+  "app_id": "microsoft-365",
+  "app_name": "Microsoft 365",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://privacy.microsoft.com/en-us/privacystatement",
+  "detected_at": "2024-04-01T00:10:38Z",
+  "previous_check": "2024-03-01",
+  "wayback_url": "https://web.archive.org/web/20240401001038/https://privacy.microsoft.com/en-us/privacystatement",
+  "previous_wayback_url": "https://web.archive.org/web/20240301000908/https://privacy.microsoft.com/en-us/privacystatement",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "machine learning"
+  ],
+  "summary": "45 paragraphs added, 28 paragraphs edited, 11 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “machine learning”.",
+  "excerpt": "Microsoft Journal is a Windows application specifically designed for touch-focused, pen-capable devices such as tablets and 2-in-1 devices. It provides users with freeform personal note-taking experience. The app leverages artificial intelligence (AI) and machine learning to better recognize your handwriting that…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 45,
+    "removed": 11,
+    "edited": 28
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Productivity and communications products are applications, software, and services you can use to create, store, and share documents, as well as communicate with others."
+    },
+    {
+      "kind": "change",
+      "before": "Microsoft 365, previous versions called Office 365, is a collection of subscription productivity services and applications including Word, Excel, PowerPoint, and Outlook, among others. Office is the one-time purchase version of these applications available on PC or Mac. Both Microsoft 365 and Office are comprised of client software applications and connected online services (or web apps in the case of Microsoft 365 for the web) that span many platforms and have numerous interdependent experiences. For more details about Outlook, see the Outlook section of this privacy statement.",
+      "after": "Microsoft 365, previous versions called Office 365, is a collection of subscription productivity services and applications including Word, Excel, PowerPoint, Outlook, and OneNote, among others. Office is the one-time purchase version of these applications available on PC or Mac and includes Access and Publisher. Both Microsoft 365 and Office are comprised of client software applications and connected online services (or web apps in the case of Microsoft 365 for the web) that span many platforms and have numerous interdependent experiences. For more details about Outlook, see the Outlook section of this privacy statement.",
+      "words": [
+        [
+          "=",
+          "Microsoft 365, previous versions called Office 365, is a collection of subscription productivity services and applications including Word, Excel, PowerPoint, "
+        ],
+        [
+          "+",
+          "Outlook, "
+        ],
+        [
+          "=",
+          "and "
+        ],
+        [
+          "-",
+          "Outlook"
+        ],
+        [
+          "+",
+          "OneNote"
+        ],
+        [
+          "=",
+          ", among others. Office is the one-time purchase version of these applications available on PC or Mac"
+        ],
+        [
+          "+",
+          " and includes Access and Publisher"
+        ],
+        [
+          "=",
+          ". Both Microsoft 365 and Office are comprised of client software applications and connected online services (or web apps in the case of Microsoft 365 for the web) that span many platforms and have numerous interdependent experiences. For more details about Outlook, see the Outlook section of this privacy statement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Various cloud-based Microsoft 365 services enable you to use your file content for designs and recommendations, collaborate with others within your documents, and provide you functionality from other Microsoft products, such as Bing and Cortana, and third-party connected products. If you work in an organization, your administrator may turn off or disable these connected services. You can access the privacy controls within your Microsoft 365 and Office apps. For more information, see Account Privacy Settings .",
+      "after": "Various cloud-based Microsoft 365 services enable you to use your file content for designs and recommendations, collaborate with others within your documents, and provide you functionality from other Microsoft products, such as Bing, and third-party connected products. If you work in an organization, your administrator may turn off or disable these connected services. You can access the privacy controls within your Microsoft 365 and Office apps. For more information, see Account Privacy Settings .",
+      "words": [
+        [
+          "=",
+          "Various cloud-based Microsoft 365 services enable you to use your file content for designs and recommendations, collaborate with others within your documents, and provide you functionality from other Microsoft products, such as Bing"
+        ],
+        [
+          "-",
+          " and Cortana"
+        ],
+        [
+          "=",
+          ", and third-party connected products. If you work in an organization, your administrator may turn off or disable these connected services. You can access the privacy controls within your Microsoft 365 and Office apps. For more information, see Account Privacy Settings ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Office Roaming Service . The Office Roaming Service helps keep your settings, including your privacy settings, up to date across your devices running Microsoft 365 or Office apps. When you sign in to your apps with either your Microsoft account or an account issued by your organization, the service syncs some of your customized settings to Microsoft servers. For example, the service syncs a list of most recently used documents or the last location viewed within a document. When you sign in to another device with the same account, the Office Roaming Service downloads your settings from Microsoft servers and applies them to the additional device. When you sign out of your apps, the service removes your settings from your device. Any changes you make to your customized settings are sent to Microsoft servers."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "See Copilot Pro: Microsoft 365 apps and your privacy for more information."
+    },
+    {
+      "kind": "add",
+      "after": "Other Productivity Apps . Microsoft provides several productivity apps separate from Microsoft 365 and Office, including Whiteboard (a free form digital canvas using touch, type, and pen), To Do (a cloud-based task management app), and Sticky Notes (a desktop notes app).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The apps use various cloud-based services to provide you with functionality from other Microsoft products, such as providing images from Bing in Whiteboard, recommending suggested tasks to add to My Day in To Do, and taking advantage of Sticky Notes' integration with Outlook.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Using device capabilities . Some Microsoft 365 applications make use of your device capabilities using certain features. In PowerPoint, the presentation recording feature can access your device microphone and camera to record presentations with audio and video. Your device microphone is also accessed via the Record audio feature and when using Speaker Coach. As you speak, Speaker Coach gives you on-screen guidance about pacing, inclusive language, use of profanity, filler words, and whether youâre reading the slide text. When creating a PowerPoint presentation, you can also use the Screenshot and Screen clipping features to capture screen contents. Some Microsoft 365 applications, PowerPoint, Word, and OneNote, provide Dictate, a connected experience which lets you use speech-to-text to author content using your microphone. In Word and OneNote, the Transcribe connected experience converts speech recorded directly in the app using your microphone or using a speech audio recording to a text transcript with each speaker individually separated. OneNote can insert photos or record video using your camera. All Microsoft 365 apps along with To Do and Whiteboard have sharing functionality that accesses your contacts to allow you to share your documents with others in your contacts list. Applications will not access your device capabilities until you begin using the feature.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can manage your microphone and camera access settings in the Windows Privacy Settings menu. Go to Start > Settings > Privacy or Privacy & Security . To learn more about how to control your privacy settings in apps, see Windows privacy settings that apps use .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This section applies to the Microsoft Family Safety M365 product, which allows a family group to connect through the Microsoft Family Safety app on their Windows, Xbox, or mobile devices. Please carefully review the information at Microsoft Family Safety if choosing to create or join a family group."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you delete an email or item from a mailbox in Outlook.com, the item generally goes into your Deleted Items folder where it remains for approximately 7 days unless you move it back to your inbox, you empty the folder, or the service empties the folder automatically, whichever comes first. When the Deleted Items folder is emptied, those emptied items remain in our system for up to 30 days before final deletion, unless we are legally required to retain the data for longer."
+    },
+    {
+      "kind": "change",
+      "before": "Outlook applications . Outlook client applications are software you install on your device that permits you to manage email, calendar items, files, contacts, and other data from email, file storage, and other services, like Exchange Online or Outlook.com, or servers, like Microsoft Exchange. You can use multiple accounts from different providers, including third-party providers, with Outlook applications.",
+      "after": "Outlook applications . Outlook client applications are software you install on your device that permits you to manage email, calendar items, files, contacts, and other data from email, file storage, and other services, like Exchange Online or Outlook.com, or servers, like Microsoft Exchange. You can use multiple accounts from different providers, including third-party providers, with Outlook applications, including the new Outlook for Windows app .",
+      "words": [
+        [
+          "=",
+          "Outlook applications . Outlook client applications are software you install on your device that permits you to manage email, calendar items, files, contacts, and other data from email, file storage, and other services, like Exchange Online or Outlook.com, or servers, like Microsoft Exchange. You can use multiple accounts from different providers, including third-party providers, with Outlook applications"
+        ],
+        [
+          "+",
+          ", including the new Outlook for Windows app "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To add an account, you must provide permission for Outlook to access data from the email or file storage services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you add an account provided by an organization (such as your employer or school), the owner of the organizational domain can implement policies and controls (for example, requiring multi-factor authentication or the ability to remotely wipe data from your device) that can affect your use of Outlook."
+    },
+    {
+      "kind": "add",
+      "after": "Using device capabilities . For Outlook clients that support it, the user can dictate the contents of an email and send using the Dictate feature. The Dictate feature may be configured to use the deviceâs microphone or any other microphone that a user may connect to their device, like a microphone-enabled pair of headphones. Outlook may also use your device location information to provide you with weather information for your current location as well as provide the ability to search for nearby locations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To learn more about the data the Outlook applications collect and process, please see the Microsoft 365 section of this privacy statement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Captioning . Certain Skype features include accessibility functionality such as captioning. During Skype calls, a call participant can activate a voice-to-text feature, which allows the user to view the audio chat as text. If a user activates this feature, other call participants will not receive a notification. Microsoft uses this voice and text data to provide captioning of audio for users."
+    },
+    {
+      "kind": "add",
+      "after": "Microsoft offers its family of Surface devices and accessories to provide a great computing experience, including surfing the web, watching and streaming videos, playing games, running apps like Excel, Word, and OneNote, and more. These include devices and accessories like Surface Laptops, Surface Studios, Surface Book, Surface Pro, Surface Headphones, Surface Earbuds, Surface Dock, Surface Keyboard, and more. As part of that experience, Microsoft collects certain diagnostic data, as described below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Diagnostic data . Microsoft collects diagnostic data as you use your Surface devices, Surface accessories, and Surface applications. Diagnostic data can include information about crashes, performance, and usage of Surface products. The data that is sent to Microsoft is used to help keep Surface secure, up to date, and performing as expected and can help us make other improvements to Surface.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "There are two levels of diagnostic and activity data: Required diagnostic data and Optional diagnostic data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Required diagnostic data is the minimum amount of data that we need to help keep Surface devices, Surface accessories, and the Surface applicationâ ̄secure, up-to-date, and performing as expected.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Optional diagnostic data is additional diagnostic and usage data about your Surface devices, Surface accessories, and the Surface application. If you choose to send optional diagnostic data to Microsoft, required diagnostic data is also included.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Required diagnostic data is always sent to Microsoft for all Surface devices, Surface accessories, and the Surface application. But you can choose whether to allow Surface to collect optional diagnostic data and send it to Microsoft. You can make that choice when you first set up your Surface device or change the setting at any time in the Surface app.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For more information, see Diagnostic data for Surface products and Diagnostic data in the Surface app . For a list of Surface required diagnostic data collected, see Required diagnostic data for Surface products .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The Surface Duo is a device featuring two screens that fits in your pocket for productivity on the go. Powered by the Google Android operating system, Surface Duo supports cellular and Wi-Fi connectivity and can be used for email, internet browsing, games, and business connectivity."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You may receive occasional notifications on your device alerting you to product updates and features that may be of interest to you. You can disable these notifications at any time in the SwiftKey Settings."
+    },
+    {
+      "kind": "change",
+      "before": "Windows is a personalized computing environment that enables you to seamlessly roam and access services, preferences, and content across your computing devices from phones to tablets to the Surface Hub. Rather than residing as a static software program on your device, key components of Windows are cloud-based, and both cloud and local elements of Windows are updated regularly, providing you with the latest improvements and features. In order to provide this computing experience, we collect data about you, your device, and the way you use Windows. And because Windows is personal to you, we give you choices about the personal data we collect and how we use it. Note that if your Windows device is managed by your organization (such as your employer or school), your organization may use centralized management tools provided by Microsoft or others to access and process your data and to control device settings (including privacy settings), device policies, software updates, data collection by us or the organization, or other aspects of your device. Additionally, your organization may use management tools provided by Microsoft or others to access and process your data from that device, including your interaction data, diagnostic data, and the contents of your communications and files. For more information about data collection in Windows, see Data collection summary for Windows . This statement discusses Windows 10 and Windows 11 and references to Windows in this section relate to those product versions. Earlier versions of Windows (including Windows Vista, Windows 7, Windows 8, and Windows 8.1) are subject to their own privacy statements.",
+      "after": "Windows is a personalized computing environment that enables you to seamlessly roam and access services, preferences, and content across your computing devices from phones to tablets to the Surface Hub. Rather than residing as a static software program on your device, key components of Windows are cloud-based, and both cloud and local elements of Windows are updated regularly, providing you with the latest improvements and features. In order to provide this computing experience, we collect data about you, your device, and the way you use Windows. And because Windows is personal to you, we give you choices about the personal data we collect and how we use it. Note that if your Windows device is managed by your organization (such as your employer or school), your organization may use centralized management tools provided by Microsoft or others to access and process your data and to control device settings (including privacy settings), device policies, software updates, data collection by us or the organization, or other aspects of your device. Additionally, your organization may use management tools provided by Microsoft or others to access and process your data from that device, including your interaction data, diagnostic data, and the contents of your communications and files.",
+      "words": [
+        [
+          "=",
+          "Windows is a personalized computing environment that enables you to seamlessly roam and access services, preferences, and content across your computing devices from phones to tablets to the Surface Hub. Rather than residing as a static software program on your device, key components of Windows are cloud-based, and both cloud and local elements of Windows are updated regularly, providing you with the latest improvements and features. In order to provide this computing experience, we collect data about you, your device, and the way you use Windows. And because Windows is personal to you, we give you choices about the personal data we collect and how we use it. Note that if your Windows device is managed by your organization (such as your employer or school), your organization may use centralized management tools provided by Microsoft or others to access and process your data and to control device settings (including privacy settings), device policies, software updates, data collection by us or the organization, or other aspects of your device. Additionally, your organization may use management tools provided by Microsoft or others to access and process your data from that device, including your interaction data, diagnostic data, and the contents of your communications and files."
+        ],
+        [
+          "-",
+          " For more information about data collection in Windows, see Data collection summary for Windows . This statement discusses Windows 10 and Windows 11 and references to Windows in this section relate to those product versions. Earlier versions of Windows (including Windows Vista, Windows 7, Windows 8, and Windows 8.1) are subject to their own privacy statements."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Windows Settings , formerly known as PC Settings, is an essential component of Microsoft Windows. It provides a convenient interface for adjusting user preferences, configuring the operating system, and managing connected devices so that you can manage user accounts, adjust network settings, and personalize various aspects of Windows. Windows provides a mechanism for apps to access various device capabilities such as the deviceâs camera, microphone, location, calendar, contacts, call history, messages and more, while controlling access to your personal data. Each capability has its own privacy settings page in Windows settings, so you can control which apps can use each capability. Here are some key features of Settings:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customization: You can personalize various aspects of Windows, including the look and feel, language settings, and privacy options. Windows settings uses your microphone when controlling the volume, camera when using integrated camera and location to change brightness at night time to help you customize your Windows.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Peripheral Management: Install and manage peripherals such as printers, monitors, and external drives.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Network Configuration: Adjust networking settings, including Wi-Fi, Ethernet, cellular and VPN connections and will use physical MAC address, IMEI and mobile number if device supports cellular.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Management: Add or remove user accounts, change account settings, and manage sign-in options.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "System-Level Options: Configure display settings, notifications, power options, manage list of installed apps and more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Privacy & security management: configure your privacy preferences such as location, collection of diagnostic data etc. Fine-tune which individual apps and services can access device capabilities by turning them on or off.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For more information about data collection in Windows, see Data collection summary for Windows . This statement discusses Windows 10 and Windows 11 and references to Windows in this section relate to those product versions. Earlier versions of Windows (including Windows Vista, Windows 7, Windows 8, and Windows 8.1) are subject to their own privacy statements.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you activate Windows, a specific product key is associated with the device on which your software is installed. The product key and data about the software and your device is sent to Microsoft to help validate your license to the software. This data may be sent again if there is a need to re-activate or validate your license. On phones running Windows, device and network identifiers, as well as device location at the time of the first power-up of the device, are also sent to Microsoft for the purpose of warranty registration, stock replenishment, and fraud prevention."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Tailored experiences include suggestions on how to customize and optimize Windows, as well as ads and recommendations for Microsoft and third-party products and services, features, apps, and hardware for your Windows experiences. For example, to help you get the most out of your device, we may tell you about features you may not know about or that are new. If you are having a problem with your Windows device, you may be offered a solution. You may be offered a chance to customize your lock screen with pictures, or to be shown more pictures of the kind you like, or fewer of the ones you do not. If you stream movies in your browser, you may be recommended an app from the Microsoft Store that streams more efficiently. Or, if you are running out of space on your hard drive, Windows may recommend you try OneDrive or purchase hardware to gain more space. Learn more about tailored experiences in Windows ."
+    },
+    {
+      "kind": "change",
+      "before": "Feedback Hub is a preinstalled app that provides a way to gather feedback on Microsoft products and installed first party and third-party apps. You can sign into Feedback Hub using either your personal Microsoft account or an account provided by your organization (such as your employer or school) that you use to sign into Microsoft products. Signing in with your work or school account allows you to submit feedback to Microsoft in association with your organization.",
+      "after": "Feedback Hub is a preinstalled app that provides a way to gather feedback on Microsoft products and installed first party and third-party apps. Feedback Hub reads the installed app list to determine apps for which feedback can be sent. Additionally, for HoloLens, Feedback Hub uses your camera and microphone when you choose to share surroundings and audio input. It also uses picture and document library to access screenshots and screen recordings that you attach for sending as part of feedback.",
+      "words": [
+        [
+          "=",
+          "Feedback Hub is a preinstalled app that provides a way to gather feedback on Microsoft products and installed first party and third-party apps. "
+        ],
+        [
+          "-",
+          "You"
+        ],
+        [
+          "+",
+          "Feedback Hub reads the installed app list to determine apps for which feedback"
+        ],
+        [
+          "=",
+          " can "
+        ],
+        [
+          "-",
+          "sign"
+        ],
+        [
+          "+",
+          "be"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "into"
+        ],
+        [
+          "+",
+          "sent. Additionally, for HoloLens,"
+        ],
+        [
+          "=",
+          " Feedback Hub "
+        ],
+        [
+          "-",
+          "using either"
+        ],
+        [
+          "+",
+          "uses"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "personal"
+        ],
+        [
+          "+",
+          "camera"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Microsoft"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "account"
+        ],
+        [
+          "+",
+          "microphone"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "when"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "an"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "account"
+        ],
+        [
+          "+",
+          "choose"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "provided"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "by"
+        ],
+        [
+          "+",
+          "share"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "surroundings"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "organization"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(such"
+        ],
+        [
+          "+",
+          "audio"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "input."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "It"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "employer"
+        ],
+        [
+          "+",
+          "also"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "uses"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "school)"
+        ],
+        [
+          "+",
+          "picture and document library to access screenshots and screen recordings"
+        ],
+        [
+          "=",
+          " that you "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "attach"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "sign"
+        ],
+        [
+          "+",
+          "sending"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "into"
+        ],
+        [
+          "+",
+          "as"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Microsoft"
+        ],
+        [
+          "+",
+          "part"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "products. Signing in with your work or school account allows you to submit"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " feedback"
+        ],
+        [
+          "-",
+          " to Microsoft in association with your organization"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Any feedback you provide whether using your work or school account or personal Microsoft account may be publicly viewable depending on the settings configured by your organizationâs administrators. Additionally, if feedback is provided using your work or school account, your feedback can be viewed through the Feedback Hub by your organizationâs administrators.",
+      "after": "You can sign into Feedback Hub using either your personal Microsoft account or an account provided by your organization (such as your employer or school) that you use to sign into Microsoft products. Signing in with your work or school account allows you to submit feedback to Microsoft in association with your organization. Any feedback you provide whether using your work or school account or personal Microsoft account may be publicly viewable depending on the settings configured by your organizationâs administrators. Additionally, if feedback is provided using your work or school account, your feedback can be viewed through the Feedback Hub or via admin center by your organizationâs administrators.",
+      "words": [
+        [
+          "+",
+          "You can sign into Feedback Hub using either your personal Microsoft account or an account provided by your organization (such as your employer or school) that you use to sign into Microsoft products. Signing in with your work or school account allows you to submit feedback to Microsoft in association with your organization. "
+        ],
+        [
+          "=",
+          "Any feedback you provide whether using your work or school account or personal Microsoft account may be publicly viewable depending on the settings configured by your organizationâs administrators. Additionally, if feedback is provided using your work or school account, your feedback can be viewed through the Feedback Hub "
+        ],
+        [
+          "+",
+          "or via admin center "
+        ],
+        [
+          "=",
+          "by your organizationâs administrators."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you submit feedback to Microsoft about a problem or add more details to a problem, diagnostic data will be sent to Microsoft to improve Microsoft products and services. Depending on your Diagnostic data settings in the Diagnostics & feedback section of the Windows settings app, Feedback Hub will either send diagnostic data automatically or you will have the option to send it to Microsoft at the time you provide feedback. Based on the category chosen when submitting feedback, there may be additional personal data collected that helps to further troubleshoot issues; for example, location related information when submitting feedback about location services or gaze related information when submitting feedback on Mixed Reality. Microsoft may also share your feedback along with the data collected when you submit your feedback with Microsoft partners (such as a device manufacturer, or firmware developer) to help them troubleshoot products and services that work with Windows and other Microsoft products and services. Learn more about diagnostic data in Windows ."
+    },
+    {
+      "kind": "add",
+      "after": "Live captions transcribe audio to help with the comprehension of spoken content. Live captions can generate captions from any audio containing speech, whether the audio is online, audio you have downloaded to your device, or audio received from your microphone. By default, transcribing microphone audio is disabled.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Voice data that is captioned is only processed on your device and is not shared to the cloud or with Microsoft. Learn more about live captions .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Windows location service . Microsoft operates a location service that helps determine the precise geographic location of a specific Windows device. Depending on the capabilities of the device, the deviceâs location can be determined with varying degrees of accuracy and may in some cases be determined precisely. When you have enabled location on a Windows device, or you have given permission for Microsoft apps to access location information on non-Windows devices, data about cell towers and Wi-Fi access points and their locations is collected by Microsoft and added to the location database after removing any data identifying the person or device from which it was collected. This de-identified location information is used to improve Microsoft's location services and, in some instances, shared with our location service provider partners, currently HERE (see https://www.here.com/ ) and Skyhook (see https://www.skyhook.com ) to improve the location services of the provider."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Recording . Some Windows devices have a recording feature that allows you to capture audio and video clips of your activity on the device, including your communications with others. If you choose to record a session, the recording will be saved locally on your device. In some cases, you may have the option to transmit the recording to a Microsoft product or service that broadcasts the recording publicly. Important: You should understand your legal responsibilities before recording and/or transmitting any communication. This may include obtaining the prior consent of everyone participating in the conversation or any other authorizations as required. Microsoft is not responsible for how you use recording features or your recordings."
+    },
+    {
+      "kind": "add",
+      "after": "Narrator is a built-in screen reader tool that helps you use Windows without a screen. Narrator offers intelligent image and page title description and web page summaries when you encounter undescribed images and ambiguous links.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you choose to get an image description by pressing Narrator + Ctrl + D, the image will be sent to Microsoft to perform analysis of the image and generate a description. Images are used only to generate the description and are not stored by Microsoft.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you choose to get page title descriptions by pressing Narrator + Ctrl + D, the URL of the site you are visiting will be sent to Microsoft to generate the page title description and to provide and improve Microsoft services, such as Bing services as described in the Bing section above.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you choose to get a list of popular links for a web page by pressing Narrator + double press of S, the URL of the site you are visiting will be sent to Microsoft to generate the summary of popular links and to provide and improve Microsoft services, such as Bing.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can disable these features at any time by going to Narrator>Get image descriptions, page titles and popular links in Settings in Windows.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can also send feedback about Narrator to help Microsoft diagnose and resolve problems with Narrator and improve Microsoft products and services, such as Windows. Verbal feedback can be submitted at any time in Narrator by using Narrator Key + Alt + F. When you use this command, the Feedback Hub app will launch, giving you the opportunity to submit verbal feedback. If you enable the setting âHelp Make Narrator Betterâ in the Windows settings app and submit verbal feedback through Feedback Hub, recent device and usage data, including event trace log (ETL) data, will be submitted along with your verbal feedback to improve Microsoft products and services, such as Windows.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Phone Link - Link to Windows The Phone Link feature lets you link your Android phone with your Microsoft Account, enabling a variety of cross-device experiences. You can use Phone Link to see recent photos from your Android phone on your Windows device; make and receive calls from your Android phone on your Windows device; view and send text messages from your Windows device; view, dismiss, or perform other actions to your Android phone notifications from your Windows device; share your phone screen on your Windows device through Phone Linkâs mirroring function; and instantly access Android apps installed on your Android phone on your Windows device.",
+      "after": "The Phone Link feature lets you link your Android phone with your Microsoft Account and your iPhone via Bluetooth to connect to your Windows PC. Your Android device will link with your Microsoft Account and your iPhone will link via Bluetooth, enabling a variety of cross-device experiences across all your Windows devices where you are signed in or connected via Bluetooth. You can use Phone Link to see recent photos from your Android phone on your Windows device; make and receive live calls from your Android phone on your Windows device; view and send text messages from your Windows device; view, dismiss, or perform other actions to your Android phone notifications from your Windows device; share your phone screen on your Windows device through Phone Linkâs mirroring function; and instantly access Android apps installed on your Android phone on your Windows device. You can use Phone Link to make and receive calls from your iPhone, view and send text messages, and view, dismiss, or perform other actions on your iPhone notification from your Windows device.",
+      "words": [
+        [
+          "-",
+          "Phone Link - Link to Windows "
+        ],
+        [
+          "=",
+          "The Phone Link feature lets you link your Android phone with your Microsoft Account"
+        ],
+        [
+          "+",
+          " and your iPhone via Bluetooth to connect to your Windows PC. Your Android device will link with your Microsoft Account and your iPhone will link via Bluetooth"
+        ],
+        [
+          "=",
+          ", enabling a variety of cross-device experiences"
+        ],
+        [
+          "+",
+          " across all your Windows devices where you are signed in or connected via Bluetooth"
+        ],
+        [
+          "=",
+          ". You can use Phone Link to see recent photos from your Android phone on your Windows device; make and receive"
+        ],
+        [
+          "+",
+          " live"
+        ],
+        [
+          "=",
+          " calls from your Android phone on your Windows device; view and send text messages from your Windows device; view, dismiss, or perform other actions to your Android phone notifications from your Windows device; share your phone screen on your Windows device through Phone Linkâs mirroring function; and instantly access Android apps installed on your Android phone on your Windows device."
+        ],
+        [
+          "+",
+          " You can use Phone Link to make and receive calls from your iPhone, view and send text messages, and view, dismiss, or perform other actions on your iPhone notification from your Windows device."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To use Phone Link, the Link to Windows app must be installed on your Android phone.",
+      "after": "To use Phone Link, Link to Windows must be installed on your Android device. You may also optionally download Phone Link to your iPhone.",
+      "words": [
+        [
+          "=",
+          "To use Phone Link, "
+        ],
+        [
+          "-",
+          "the "
+        ],
+        [
+          "=",
+          "Link to Windows"
+        ],
+        [
+          "-",
+          " app"
+        ],
+        [
+          "=",
+          " must be installed on your Android "
+        ],
+        [
+          "-",
+          "phone"
+        ],
+        [
+          "+",
+          "device"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          " You may also optionally download Phone Link to your iPhone."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To use Phone Link, you must log into your Microsoft account on the Phone Link feature on your Windows device and on the Link to Windows app on your Android phone. Your Android phone and your Windows device must be connected to the internet. Some features will require you to enable Bluetooth and pair your phone with your PC. To use the Calls feature, your Android phone must also have Bluetooth enabled.",
+      "after": "To use Phone Link, you must log into your Microsoft account on the Phone Link feature on your Windows device and on Link to Windows on your Android phone or Bluetooth enabled on your iPhone. Your Android phone and your Windows device must be connected to the internet. Some features will require you to enable Bluetooth and pair your phone with your PC. To use the Calls feature, your Android phone must also have Bluetooth enabled.",
+      "words": [
+        [
+          "=",
+          "To use Phone Link, you must log into your Microsoft account on the Phone Link feature on your Windows device and on "
+        ],
+        [
+          "-",
+          "the "
+        ],
+        [
+          "=",
+          "Link to Windows"
+        ],
+        [
+          "-",
+          " app"
+        ],
+        [
+          "=",
+          " on your Android phone"
+        ],
+        [
+          "+",
+          " or Bluetooth enabled on your iPhone"
+        ],
+        [
+          "=",
+          ". Your Android phone and your Windows device must be connected to the internet. Some features will require you to enable Bluetooth and pair your phone with your PC. To use the Calls feature, your Android phone must also have Bluetooth enabled."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "During setting up your Windows device, you can choose to link your phone with your Microsoft account. This is done by signing into Link to Windows on your Android phone, granting permissions and completing the onboarding experience. Once complete, Link to Windows will sync your data, such as your text messages, contacts, call history, photos, notifications, and other information, to all your Windows PCs where you have signed into your Microsoft account. See below for details on how your data is used.",
+      "after": "During setting up your Windows device, you can choose to link your phone with your Microsoft account. This is done by signing into Link to Windows on your Android phone, granting permissions and completing the onboarding experience. Once complete, Link to Windows will sync your data to all your Windows PCs where you have signed into your Microsoft account. See below for details on how your data is used.",
+      "words": [
+        [
+          "=",
+          "During setting up your Windows device, you can choose to link your phone with your Microsoft account. This is done by signing into Link to Windows on your Android phone, granting permissions and completing the onboarding experience. Once complete, Link to Windows will sync your data"
+        ],
+        [
+          "-",
+          ", such as your text messages, contacts, call history, photos, notifications, and other information,"
+        ],
+        [
+          "=",
+          " to all your Windows PCs where you have signed into your Microsoft account. See below for details on how your data is used."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "As part of providing Phone Linkâs features to you, Microsoft collects performance, usage, and device data that includes, for example, the hardware capabilities of your mobile phone and Windows device, the number and duration of your sessions on Phone Link, and the amount of time you spent during setup."
+    },
+    {
+      "kind": "change",
+      "before": "You can unlink your Android phone from your Windows device at any time by going into your Phone Link app settings and choosing to remove your Android phone. You can do the same from the app settings on the Link to Windows app on your Android phone. For detailed information, see our support page .",
+      "after": "You can unlink your Android phone from your Windows device at any time by going into your Phone Link settings and choosing to remove your Android phone. You can do the same from the settings in Link to Windows on your Android phone. For detailed information, see our support page .",
+      "words": [
+        [
+          "=",
+          "You can unlink your Android phone from your Windows device at any time by going into your Phone Link "
+        ],
+        [
+          "-",
+          "app "
+        ],
+        [
+          "=",
+          "settings and choosing to remove your Android phone. You can do the same from the "
+        ],
+        [
+          "-",
+          "app "
+        ],
+        [
+          "=",
+          "settings "
+        ],
+        [
+          "-",
+          "on the"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " Link to Windows"
+        ],
+        [
+          "-",
+          " app"
+        ],
+        [
+          "=",
+          " on your Android phone. For detailed information, see our support page ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can unlink your iPhone from your Windows device at any time by going into Phone Link settings and choosing to remove your iPhone. You can do the same from your iPhone by going into Settings > Bluetooth > Selecting your PC name > click on the (i) icon > and choosing Forget This Device . All users can remove the Bluetooth pairing by disabling the experiences.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Text Messages. Phone Link allows you to view text messages delivered to your Android phone on your Windows device and send text messages from your Windows device. Only text messages received and sent within the last 30 days are visible on your Windows device. These text messages are temporarily stored on your Windows device. We never store your text messages on our servers or change or delete any text messages on your Android phone. You can see messages sent via SMS (Short Message Service) and MMS (Multimedia Messaging Service) on Android devices, and messages sent via RCS (Rich Communication Services) on select Samsung devices on select mobile operator networks. To provide this functionality, Phone Link accesses the content of your text messages and the contact information of the individuals or businesses from whom you are receiving or sending text messages.",
+      "after": "Text Messages â Android devices. Phone Link allows you to view text messages delivered to your Android phone on your Windows device and send text messages from your Windows device. Only text messages received and sent within the last 30 days are visible on your Windows device. These text messages are temporarily stored on your Windows device. We never store your text messages on our servers or change or delete any text messages on your Android phone. You can see messages sent via SMS (Short Message Service), MMS (Multimedia Messaging Service) on Android devices, and messages sent via RCS (Rich Communication Services) on select Samsung devices on select mobile operator networks. To provide this functionality, Phone Link accesses the content of your text messages and the contact information of the individuals or businesses from whom you are receiving or sending text messages.",
+      "words": [
+        [
+          "=",
+          "Text Messages"
+        ],
+        [
+          "+",
+          " â Android devices"
+        ],
+        [
+          "=",
+          ". Phone Link allows you to view text messages delivered to your Android phone on your Windows device and send text messages from your Windows device. Only text messages received and sent within the last 30 days are visible on your Windows device. These text messages are temporarily stored on your Windows device. We never store your text messages on our servers or change or delete any text messages on your Android phone. You can see messages sent via SMS (Short Message Service)"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " MMS (Multimedia Messaging Service) on Android devices, and messages sent via RCS (Rich Communication Services) on select Samsung devices on select mobile operator networks. To provide this functionality, Phone Link accesses the content of your text messages and the contact information of the individuals or businesses from whom you are receiving or sending text messages."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Text Messages â iPhones. Phone Link allows you to view text messages delivered to your iPhone on your Windows devices and send text messages from your Windows device. Only text messages received and sent within your Bluetooth session or iMessage are visible on your Windows devices. These text messages are temporarily stored on your Windows device. We never store your text messages on our servers or change or delete any text messages on your iPhone. You can see messages sent via SMS (Short Message Service). To provide this functionality, Phone Link accesses the content of your text messages and the contact information of the individuals or businesses from whom you are receiving or sending text messages.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Calls. Phone Link allows you to make and receive calls from your Android phone on your Windows device. Through Phone Link, you can also view your recent calls on your Windows device. To activate this feature, you must enable certain permissions on both your Windows device and Android phone, such as call logs access and permission to make phone calls from your PC. These permissions can be revoked at any time under the Phone Link Settings page on your Windows device and your Android phone's settings. Only calls received and dialed within the last 30 days are visible under call logs on your Windows device. These call details are temporarily stored on your Windows device. We do not change or delete your call history on your Android phone.",
+      "after": "Calls â Android devices. Phone Link allows you to make and receive calls from your Android phone on your Windows device. Through Phone Link, you can also view your recent calls on your Windows device. To activate this feature, you must enable certain permissions on both your Windows device and Android phone, such as call logs access and permission to make phone calls from your PC. These permissions can be revoked at any time under the Phone Link Settings page on your Windows device and your Android phone's settings. Only calls received and dialed within the last 30 days are visible under call logs on your Windows device. These call details are temporarily stored on your Windows device. We do not change or delete your call history on your Android phone.",
+      "words": [
+        [
+          "=",
+          "Calls"
+        ],
+        [
+          "+",
+          " â Android devices"
+        ],
+        [
+          "=",
+          ". Phone Link allows you to make and receive calls from your Android phone on your Windows device. Through Phone Link, you can also view your recent calls on your Windows device. To activate this feature, you must enable certain permissions on both your Windows device and Android phone, such as call logs access and permission to make phone calls from your PC. These permissions can be revoked at any time under the Phone Link Settings page on your Windows device and your Android phone's settings. Only calls received and dialed within the last 30 days are visible under call logs on your Windows device. These call details are temporarily stored on your Windows device. We do not change or delete your call history on your Android phone."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Photos. Phone Link allows you to copy, share, edit, save, or delete photos from your Android phone on your Windows device. Only a limited number of your most recent photos from the Camera Roll and Screenshots folders on your Android phone will be visible on your Windows device at any given time. These photos are temporarily stored on your Windows device and as you take more photos on your Android phone, we remove the temporary copies of the older photos from your Windows device. We never store your photos on our servers or change or delete any photos on your Android phone.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Notifications. Phone Link allows you to view your Android phoneâs notifications on your Windows device. Through Phone Link, you can read and dismiss your Android phoneâs notifications from your Windows device or perform other actions related to the notifications. To activate this Phone Link feature, you must enable certain permissions, such as sync notifications, on both your Windows device and Android phone. These permissions can be revoked at any time under the Phone Link Settings page on your Windows device and your Android phoneâs settings. For detailed information, see our support page .",
+      "after": "Calls â iPhones. Phone Link allows you to make and receive calls from your iPhone on your Windows device. Through Phone Link, you can also view your recent calls on your Windows device. To activate this feature, you must enable Sync Contacts feature under Bluetooth settings on your iPhone. These call details are temporarily stored on your Windows device. We do not change or delete your call history on your iPhone.",
+      "words": [
+        [
+          "-",
+          "Notifications"
+        ],
+        [
+          "+",
+          "Calls â iPhones"
+        ],
+        [
+          "=",
+          ". Phone Link allows you to "
+        ],
+        [
+          "-",
+          "view"
+        ],
+        [
+          "+",
+          "make and receive calls from"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "Android phoneâs notifications"
+        ],
+        [
+          "+",
+          "iPhone"
+        ],
+        [
+          "=",
+          " on your Windows device. Through Phone Link, you can "
+        ],
+        [
+          "-",
+          "read"
+        ],
+        [
+          "+",
+          "also"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and dismiss"
+        ],
+        [
+          "+",
+          "view"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "Android"
+        ],
+        [
+          "+",
+          "recent"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "phoneâs"
+        ],
+        [
+          "+",
+          "calls"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "notifications from"
+        ],
+        [
+          "+",
+          "on"
+        ],
+        [
+          "=",
+          " your Windows device"
+        ],
+        [
+          "-",
+          " or perform other actions related to the notifications"
+        ],
+        [
+          "=",
+          ". To activate this"
+        ],
+        [
+          "-",
+          " Phone Link"
+        ],
+        [
+          "=",
+          " feature, you must enable "
+        ],
+        [
+          "-",
+          "certain"
+        ],
+        [
+          "+",
+          "Sync"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "permissions,"
+        ],
+        [
+          "+",
+          "Contacts"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "feature"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "under"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "sync"
+        ],
+        [
+          "+",
+          "Bluetooth"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "notifications,"
+        ],
+        [
+          "+",
+          "settings"
+        ],
+        [
+          "=",
+          " on "
+        ],
+        [
+          "-",
+          "both "
+        ],
+        [
+          "=",
+          "your "
+        ],
+        [
+          "-",
+          "Windows device and Android phone"
+        ],
+        [
+          "+",
+          "iPhone"
+        ],
+        [
+          "=",
+          ". These "
+        ],
+        [
+          "-",
+          "permissions"
+        ],
+        [
+          "+",
+          "call"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "can"
+        ],
+        [
+          "+",
+          "details"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "be"
+        ],
+        [
+          "+",
+          "are"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "revoked"
+        ],
+        [
+          "+",
+          "temporarily"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "at any time under the Phone Link Settings page"
+        ],
+        [
+          "+",
+          "stored"
+        ],
+        [
+          "=",
+          " on your Windows device"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "We do not change or delete"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "Android"
+        ],
+        [
+          "+",
+          "call"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "phoneâs"
+        ],
+        [
+          "+",
+          "history"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "settings"
+        ],
+        [
+          "+",
+          "on your iPhone"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " For detailed information, see our support page ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Phone Screen Mirroring. On supported devices , Phone Link allows you to view your Android phoneâs screen on your Windows device. Your Android phone screen will be visible on your Windows device as a pixel stream and any audio that you enable on your Android phone screen while it is linked to your Windows device through Phone Link will play through your Android phone.",
+      "after": "Photos â Android devices. Phone Link allows you to copy, share, edit, save, or delete photos from your Android phone on your Windows device. Only a limited number of your most recent photos from the Camera Roll and Screenshots folders on your Android phone will be visible on your Windows device at any given time. These photos are temporarily stored on your Windows device and as you take more photos on your Android phone, we remove the temporary copies of the older photos from your Windows device. We never store your photos on our servers or change or delete any photos on your Android phone.",
+      "words": [
+        [
+          "-",
+          "Phone"
+        ],
+        [
+          "+",
+          "Photos"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Screen"
+        ],
+        [
+          "+",
+          "â"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Mirroring. On supported"
+        ],
+        [
+          "+",
+          "Android"
+        ],
+        [
+          "=",
+          " devices"
+        ],
+        [
+          "-",
+          " ,"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " Phone Link allows you to "
+        ],
+        [
+          "-",
+          "view"
+        ],
+        [
+          "+",
+          "copy, share, edit, save, or delete photos from"
+        ],
+        [
+          "=",
+          " your Android "
+        ],
+        [
+          "-",
+          "phoneâs screen"
+        ],
+        [
+          "+",
+          "phone"
+        ],
+        [
+          "=",
+          " on your Windows device. "
+        ],
+        [
+          "-",
+          "Your"
+        ],
+        [
+          "+",
+          "Only a limited number of your most recent photos from the Camera Roll and Screenshots folders on your"
+        ],
+        [
+          "=",
+          " Android phone"
+        ],
+        [
+          "-",
+          " screen"
+        ],
+        [
+          "=",
+          " will be visible on your Windows device "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "at"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "any"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "pixel"
+        ],
+        [
+          "+",
+          "given"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "stream"
+        ],
+        [
+          "+",
+          "time. These photos are temporarily stored on your Windows device"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "any audio that"
+        ],
+        [
+          "+",
+          "as"
+        ],
+        [
+          "=",
+          " you "
+        ],
+        [
+          "-",
+          "enable"
+        ],
+        [
+          "+",
+          "take more photos"
+        ],
+        [
+          "=",
+          " on your Android phone"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "screen"
+        ],
+        [
+          "+",
+          "we"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "while"
+        ],
+        [
+          "+",
+          "remove"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "it"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "is"
+        ],
+        [
+          "+",
+          "temporary"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "linked"
+        ],
+        [
+          "+",
+          "copies"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "of the older photos from"
+        ],
+        [
+          "=",
+          " your Windows device"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "through"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Phone"
+        ],
+        [
+          "+",
+          "never"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Link"
+        ],
+        [
+          "+",
+          "store"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "will"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "play"
+        ],
+        [
+          "+",
+          "photos"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "through"
+        ],
+        [
+          "+",
+          "on our servers or change or delete any photos on"
+        ],
+        [
+          "=",
+          " your Android phone."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Notifications â Android devices. Phone Link allows you to view your Android phoneâs notifications on your Windows device. Through Phone Link, you can read and dismiss your Android phoneâs notifications from your Windows device or perform other actions related to the notifications. To activate this Phone Link feature, you must enable certain permissions, such as sync notifications, on both your Windows device and Android phone. These permissions can be revoked at any time under the Phone Link Settings page on your Windows device and your Android phoneâs settings. For detailed information, see our support page .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Notifications â iPhones. Phone Link allows you to view your iPhoneâs notifications on your Windows device. Through Phone Link, you can read and dismiss your iPhoneâs notifications from your Windows device or perform other actions related to the notifications. To activate this Phone Link feature, you must enable certain permissions such as sync notifications, on both your Windows device and iPhone. These permissions can be revoked at any time under the Phone Link Settings page on your Windows device and your iPhoneâs Bluetooth settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Apps mirroring. On supported devices, Phone Link allows you to use your Android apps that are installed on your Android phone on your Windows device. For example, you can launch a music app in your Windows session and listen to audio from that app on your PC speakers. Microsoft collects a list of your installed Android apps and recent activity to provide the service and show you your most recently used apps. Microsoft does not store what apps you have installed or any of the information displayed by the app in your experience with it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Content transfer. On supported devices, Phone Link allows you to copy and paste contents such as files, documents, photos, etc. between your Android phone and your Windows device. You can transfer content from your Android phone to your Windows device and from your Windows device to your Android phone by drag and drop contents between the devices.",
+      "after": "Phone Screen Mirroring â Android devices. On supported devices , Phone Link allows you to view your Android phoneâs screen on your Windows device. Your Android phone screen will be visible on your Windows device as a pixel stream and any audio that you enable on your Android phone screen while it is linked to your Windows device through Phone Link will play through your Android phone.",
+      "words": [
+        [
+          "-",
+          "Content"
+        ],
+        [
+          "+",
+          "Phone"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "transfer"
+        ],
+        [
+          "+",
+          "Screen Mirroring â Android devices"
+        ],
+        [
+          "=",
+          ". On supported devices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", Phone Link allows you to "
+        ],
+        [
+          "-",
+          "copy and paste contents such as files, documents, photos, etc. between"
+        ],
+        [
+          "+",
+          "view"
+        ],
+        [
+          "=",
+          " your Android "
+        ],
+        [
+          "-",
+          "phone"
+        ],
+        [
+          "+",
+          "phoneâs"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "screen on"
+        ],
+        [
+          "=",
+          " your Windows device. "
+        ],
+        [
+          "-",
+          "You"
+        ],
+        [
+          "+",
+          "Your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "can"
+        ],
+        [
+          "+",
+          "Android"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "transfer"
+        ],
+        [
+          "+",
+          "phone"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "content"
+        ],
+        [
+          "+",
+          "screen"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "will be visible on your Windows device as a pixel stream and any audio that you enable on"
+        ],
+        [
+          "=",
+          " your Android phone"
+        ],
+        [
+          "+",
+          " screen while it is linked"
+        ],
+        [
+          "=",
+          " to your Windows device "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "through"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "Phone"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "Link"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Windows"
+        ],
+        [
+          "+",
+          "will"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "device"
+        ],
+        [
+          "+",
+          "play"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "through"
+        ],
+        [
+          "=",
+          " your Android phone"
+        ],
+        [
+          "-",
+          " by drag and drop contents between the devices"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Apps mirroring â Android devices. On supported devices, Phone Link allows you to use your Android apps that are installed on your Android phone on your Windows device. For example, you can launch a music app in your Windows session and listen to audio from that app on your PC speakers. Microsoft collects a list of your installed Android apps and recent activity to provide the service and show you your most recently used apps. Microsoft does not store what apps you have installed or any of the information displayed by the app in your experience with it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Content transfer â Android devices. On supported devices, Phone Link allows you to copy and paste contents such as files, documents, photos, etc. between your Android phone and your Windows device. You can transfer content from your Android phone to your Windows device and from your Windows device to your Android phone by drag and drop contents between the devices.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Instant Hotspot. On supported devices, Link to Windows enables users to share mobile hotspot information with their paired PC over secure Bluetooth communication. Your PC application can then be connected to the internet through the Windows network flyout. Please note mobile data charges may apply depending on the mobile data plan you have.",
+      "after": "Instant Hotspot â Android devices. On supported devices, Link to Windows enables users to share mobile hotspot information with their paired PC over secure Bluetooth communication. Your PC can then be connected to the internet through the Windows network flyout. Please note mobile data charges may apply depending on the mobile data plan you have.",
+      "words": [
+        [
+          "=",
+          "Instant Hotspot"
+        ],
+        [
+          "+",
+          " â Android devices"
+        ],
+        [
+          "=",
+          ". On supported devices, Link to Windows enables users to share mobile hotspot information with their paired PC over secure Bluetooth communication. Your PC"
+        ],
+        [
+          "-",
+          " application"
+        ],
+        [
+          "=",
+          " can then be connected to the internet through the Windows network flyout. Please note mobile data charges may apply depending on the mobile data plan you have."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Contacts sync. Link to Windows allows you to sync your Android contacts into the Microsoft cloud to access them in other Microsoft products and services. You can enable this feature by going into Link to Windows settings and enabling âContacts syncâ feature. Your contacts information is stored online and associated with your Microsoft account. You may choose to disable sync and delete these contacts at any time. Learn more .",
+      "after": "Contacts sync â Android devices. Link to Windows allows you to sync your Android contacts into the Microsoft cloud to access them in other Microsoft products and services. You can enable this feature by going into Link to Windows settings and enabling âContacts syncâ feature. Your contacts information is stored online and associated with your Microsoft account. You may choose to disable sync and delete these contacts at any time. Learn more .",
+      "words": [
+        [
+          "=",
+          "Contacts sync"
+        ],
+        [
+          "+",
+          " â Android devices"
+        ],
+        [
+          "=",
+          ". Link to Windows allows you to sync your Android contacts into the Microsoft cloud to access them in other Microsoft products and services. You can enable this feature by going into Link to Windows settings and enabling âContacts syncâ feature. Your contacts information is stored online and associated with your Microsoft account. You may choose to disable sync and delete these contacts at any time. Learn more ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contacts sync â iPhone. Phone Link allows you to sync your contacts from your iPhone to access them for messaging and calling. You can enable this feature by going into Bluetooth settings on your iPhone and toggle on Sync Contacts under your PC name after connecting your iPhone to Phone Link. You may choose to disable syncing at any time by toggling off Sync Contacts.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Text-to-voice. Phone Link features include accessibility functionality such as text-to-voice. You can activate a text-to-voice feature, which allows you to hear the contents of a text message or notification as audio. If you activate this feature, your text messages and notifications will be read out loud as they are received."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you use cloud-based speech recognition technologies from Microsoft, whether enabled by the Online speech recognition setting or when you interact with HoloLens or voice typing, Microsoft collects and uses your voice recordings to provide the speech recognition service by creating a text transcription of the spoken words in the voice data. Microsoft will not store, sample, or listen to your voice recordings without your permission. To learn more about how Microsoft manages your voice data, see Speech recognition technologies ."
+    },
+    {
+      "kind": "change",
+      "before": "You can use device-based speech recognition without sending your voice data to Microsoft. However, Microsoft cloud-based speech recognition technologies provide more accurate recognition than the device-based speech recognition. When the online speech recognition setting is turned off, speech services that do not rely on the cloud and only use device-based recognitionâlike the live captions app, the Narrator app or the Windows Speech Recognition appâwill still work and Microsoft wonât collect any voice data.",
+      "after": "You can use device-based speech recognition without sending your voice data to Microsoft. However, Microsoft cloud-based speech recognition technologies provide more accurate recognition than the device-based speech recognition. When the online speech recognition setting is turned off, speech services that do not rely on the cloud and only use device-based recognitionâlike live captions, Narrator, or voice accessâwill still work and Microsoft wonât collect any voice data.",
+      "words": [
+        [
+          "=",
+          "You can use device-based speech recognition without sending your voice data to Microsoft. However, Microsoft cloud-based speech recognition technologies provide more accurate recognition than the device-based speech recognition. When the online speech recognition setting is turned off, speech services that do not rely on the cloud and only use device-based recognitionâlike "
+        ],
+        [
+          "-",
+          "the "
+        ],
+        [
+          "=",
+          "live captions"
+        ],
+        [
+          "-",
+          " app"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "the "
+        ],
+        [
+          "=",
+          "Narrator"
+        ],
+        [
+          "-",
+          " app"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "voice"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Windows Speech Recognition appâ"
+        ],
+        [
+          "+",
+          "accessâ"
+        ],
+        [
+          "=",
+          "will still work and Microsoft wonât collect any voice data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can turn off online speech recognition at any time. This will stop any apps that rely on the Online speech recognition setting from sending your voice data to Microsoft. If you are using a HoloLens or Windows Mixed Reality headset, you can also turn off device-based speech recognition at any time. This will stop the device from listening for your voice input. Learn more about speech recognition in Windows ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you sign into Windows with your Microsoft account or work or school account, Windows can store your settings, files, and device configuration data in Microsoftâs servers. Windows will only use the stored settings, files, and device configuration data to make it easier for you to migrate your experience on a different device."
+    },
+    {
+      "kind": "change",
+      "before": "You can turn off this feature and stop Windows from storing your settings, files, and configuration data from the Windows settings app. You can also delete the sync and backup data Windows has stored in the settings app.",
+      "after": "You can turn off this feature and stop Windows from storing your settings, files, and configuration data from the Windows settings. You can delete the data that has been backed up previously to your Microsoft account, by visiting your Microsoft Account Devices page .",
+      "words": [
+        [
+          "=",
+          "You can turn off this feature and stop Windows from storing your settings, files, and configuration data from the Windows settings"
+        ],
+        [
+          "-",
+          " app"
+        ],
+        [
+          "=",
+          ". You can "
+        ],
+        [
+          "-",
+          "also "
+        ],
+        [
+          "=",
+          "delete the "
+        ],
+        [
+          "-",
+          "sync and backup "
+        ],
+        [
+          "=",
+          "data "
+        ],
+        [
+          "-",
+          "Windows"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " has "
+        ],
+        [
+          "-",
+          "stored"
+        ],
+        [
+          "+",
+          "been"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "backed"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "up"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "settings"
+        ],
+        [
+          "+",
+          "previously"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "app"
+        ],
+        [
+          "+",
+          "to your Microsoft account, by visiting your Microsoft Account Devices page "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Learn moreâ ̄about Windows backup and sync settings ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Maps app . The Maps app provides location-based services and uses Bing services to process your searches within the Maps app. When the Maps app has access to your location, and you have enabled location-based services in Windows, when you use the â@â key to initiate a search in supported text boxes in Windows apps, Bing services collects the text you type after the â@â key to provide location-based suggestions. To learn more about these Bing-powered experiences, see the Bing section of this privacy statement. When the Maps app has access to your location, even when the app is not in use, Microsoft may collect de-identified location data from your device to improve Microsoft services. You can disable the Maps app's access to your location by turning off the location service or turning off the Maps app's access to the location service."
+    },
+    {
+      "kind": "change",
+      "before": "You can keep track of your favorite places and recent map searches in the Maps app. Your favorite places and search history will be included as search suggestions. If you're signed in with your Microsoft account, your favorite places, search history, and certain app settings will be synced across other devices and services (for example, Cortana). For more information, see the Sync and backup settings section of this privacy statement.",
+      "after": "You can keep track of your favorite places and recent map searches in the Maps app. Your favorite places and search history will be included as search suggestions. If you grant the Maps app access to your camera, youâll be able to capture the location of where your photos took place â for instance, a photo of your car will also tell you where your car is parked. You can also share your location with other people in your contacts. If you're signed in with your Microsoft account, your favorite places, search history, and certain app settings will be synced across other devices and services. For more information, see the Sync and backup settings section of this privacy statement.",
+      "words": [
+        [
+          "=",
+          "You can keep track of your favorite places and recent map searches in the Maps app. Your favorite places and search history will be included as search suggestions. If "
+        ],
+        [
+          "+",
+          "you grant the Maps app access to your camera, youâll be able to capture the location of where your photos took place â for instance, a photo of your car will also tell you where your car is parked. You can also share your location with other people in your contacts. If "
+        ],
+        [
+          "=",
+          "you're signed in with your Microsoft account, your favorite places, search history, and certain app settings will be synced across other devices and services"
+        ],
+        [
+          "-",
+          " (for example, Cortana)"
+        ],
+        [
+          "=",
+          ". For more information, see the Sync and backup settings section of this privacy statement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Camera app . If you allow the Camera app to use your location, location data is embedded in the photos and videos you take with your device. Other descriptive data, such as camera model and the date that the picture or video was taken, is also embedded in photos and videos. If you choose to share a photo or video, any embedded data will be accessible to the people and services you share with. Once enabled, you can always disable the Camera app's access to your location by turning off all access to the location service in your device's Settings menu or turning off the Camera app's access to the location service."
+    },
+    {
+      "kind": "change",
+      "before": "When the Camera app is open, it shows rectangles detected by the selected camera for areas in the image that are potentially used for image enhancement. The Camera app does not retain any image enhancing data. You can always change your camera access settings in the Camera appâs Settings menu or the Windows Settings menu.",
+      "after": "When the Camera app is open, it shows rectangles detected by the selected camera for areas in the image that are potentially used for image enhancement. The Camera app does not retain any image enhancing data. You can always change your camera access settings in the Windows Settings menu. The Camera app uses various device capabilities such as location, camera, microphone, video, and picture library. Please visit Microsoft Store to learn more.",
+      "words": [
+        [
+          "=",
+          "When the Camera app is open, it shows rectangles detected by the selected camera for areas in the image that are potentially used for image enhancement. The Camera app does not retain any image enhancing data. You can always change your camera access settings in the "
+        ],
+        [
+          "-",
+          "Camera appâs Settings menu or the "
+        ],
+        [
+          "=",
+          "Windows Settings menu."
+        ],
+        [
+          "+",
+          " The Camera app uses various device capabilities such as location, camera, microphone, video, and picture library. Please visit Microsoft Store to learn more."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Photos app . There are two versions of the Photos app available. The updated Photos app includes features like iCloud integration and local and cloud folder views. The previous legacy version of the Photos app includes features like Video Editor, the People tab, and Albums. You are using the updated Photos app if the âAboutâ section in the Photos app settings indicates the app is the âUpdatedâ Photos app. In some cases, a user may have both the updated Photos app and the Photos legacy version downloaded on their device."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "People app . The People app lets you see and interact with all your contacts in one place. When you add an account to the People app, your contacts from your account will be automatically added to the People app. You can add other accounts to the People app, including your social networks (such as Facebook and Twitter) and email accounts. When you add an account, we tell you what data the People app can import or sync with the particular service and let you choose what you want to add. Other apps you install may also sync data to the People app, including providing additional details to existing contacts. When you view a contact in the People app, information about your recent interactions with the contact (such as emails and calendar events, including from apps that the People app syncs data from) will be retrieved and displayed to you. You can remove an account from the People app at any time."
+    },
+    {
+      "kind": "change",
+      "before": "Mail and Calendar app . The Mail and Calendar app allows you to connect all your email, calendars, and files in one place, including those from third-party email and file storage providers. The app provides location-based services, such as weather information in your calendar, but you can disable the appâs use of your location. When you add an account to the Mail and Calendar app, your email, calendar items, files, contacts, and other settings from your account will automatically sync to your device and to Microsoft servers. At any time, you can remove an account or make changes to the data thatâs synced from your account. To configure an account, you must provide the app with the account credentials (such as user name and password), which will be sent over the internet to the third-party providerâs server. The app will first attempt to use a secure (SSL) connection to configure your account but will send this information unencrypted if your email provider does not support SSL. If you add an account provided by an organization (such as a company email address), the owner of the organizational domain can implement certain policies and controls (for example, multi-factor authentication or the ability to remotely wipe data from your device) that may affect your use of the app.",
+      "after": "Mail and Calendar app . The Mail and Calendar app allows you to connect all your email, calendars, and files in one place, including those from third-party email and file storage providers. The app provides location-based services, such as weather information in your calendar, but you can disable the appâs use of your location. When you add an account to the Mail and Calendar app, your email, calendar items, files, contacts, and other settings from your account will automatically sync to your device and to Microsoft servers. At any time, you can remove an account or make changes to the data thatâs synced from your account. To configure an account, you must provide the app with the account credentials (such as user name and password), which will be sent over the internet to the third-party providerâs server. The app will first attempt to use a secure (SSL) connection to configure your account but will send this information unencrypted if your email provider does not support SSL. If you add an account provided by an organization (such as a company email address), the owner of the organizational domain can implement certain policies and controls (for example, multi-factor authentication or the ability to remotely wipe data from your device) that may affect your use of the app. This app uses your device capabilities such as location, camera. Please visit Microsoft Store to learn more.",
+      "words": [
+        [
+          "=",
+          "Mail and Calendar app . The Mail and Calendar app allows you to connect all your email, calendars, and files in one place, including those from third-party email and file storage providers. The app provides location-based services, such as weather information in your calendar, but you can disable the appâs use of your location. When you add an account to the Mail and Calendar app, your email, calendar items, files, contacts, and other settings from your account will automatically sync to your device and to Microsoft servers. At any time, you can remove an account or make changes to the data thatâs synced from your account. To configure an account, you must provide the app with the account credentials (such as user name and password), which will be sent over the internet to the third-party providerâs server. The app will first attempt to use a secure (SSL) connection to configure your account but will send this information unencrypted if your email provider does not support SSL. If you add an account provided by an organization (such as a company email address), the owner of the organizational domain can implement certain policies and controls (for example, multi-factor authentication or the ability to remotely wipe data from your device) that may affect your use of the app."
+        ],
+        [
+          "+",
+          " This app uses your device capabilities such as location, camera. Please visit Microsoft Store to learn more."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Windows Operator Messages (previously Microsoft Messaging) app . The Windows Operator Messages app receives and shows account-related SMS texts from your mobile operator about your data plan (such as your billing and data limits) on your PC or device. These messages are stored locally on your device. From your device, you can also access, view, and delete these messages. This app uses your device capabilities such as Contacts. Please visit Microsoft Store on Windows to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Clock app is your hub for time management and focus on Windows. When users sign in with their Microsoft account they can enable Microsoft To Do which is a cloud connected experience. When the user turns on Focus Session, session data is stored locally and user can clear it by going to the clock settings page. Additionally, Focus Sessions supports connecting to Spotify accounts to listen to ambient audio to help users focus. Visit Microsoft Store to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Microsoft Journal is a Windows application specifically designed for touch-focused, pen-capable devices such as tablets and 2-in-1 devices. It provides users with freeform personal note-taking experience. The app leverages artificial intelligence (AI) and machine learning to better recognize your handwriting that processes data locally on your device. When connected to Microsoft 365 (subscription required), users can seamlessly access their M365 calendar and contacts within the app. All user created content is automatically saved at the default save location in the document library for future reference. Journal lets you access photos library and the device camera and microphone so that you can add them to a workbook. Learn about Journal app here or visit Microsoft Store to learn more.",
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "The Mobile plans app helps you get online easily and in more places on your Windows 10 PC and 11 LTE devices. Upon signing up for a data plan on your device, it establishes a connection with the mobile operator, enabling you to complete purchases through the mobile operatorâs online portal. You will need a supported SIM card in order to use this app. The Mobile Plan App will use your IMEI, IMSI, EID, ICCID, and Country (coarse location determined by Cellular Network ID or Wi-Fi Reverse IP) to determine which mobile operators are available in your area. The mobile operator may send notifications to users through the Mobile Plans App. This app uses your deviceâs capabilities such as its camera and microphone. Visit Microsoft Store to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Microsoft PC Manager is available in select regions and is a desktop tool aimed at boosting your PCâs performance. Based on your request, PC Manager will scan your device, and allows you to delete unneeded or temporary documents, optimize cache, stop or recover from unauthorized changes, or use other features such as health check, one-click boost, storage clean-up, file and pop-up management, and protection of your default settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "PC Manager will block pop-ups based on ad-block rules and the pop-up windows selected by you through custom block. If you agree to join the âMicrosoft PC Manager Pop-up Plan,â when you block pop-up windows through custom block, you can help us optimize the pop-up management feature of Microsoft PC Manager by taking screenshots of the pop-up and sending them to Microsoft. Microsoft does not collect information other than screenshots, Windows title, and the class of Windows. Screenshots sent are only retained for a short period of time and regularly deleted. You can manage your Pop-Up Plan preferences through the PC Manager settings at anytime. The feedback feature in PC Manager may also process personal data if you include it in the feedback you provide to Microsoft. The feedback from users is regularly deleted after processing. Visit Microsoft Store to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Snipping Tool is a handy utility in Windows that uses your microphone and pictures library to capture and store screenshots and screen recordings. The Snipping Tool includes a Text Action feature, which uses built-in optical character recognition (OCR) support. You can select and copy text directly from images using OCR. Additionally, you can use the Text Action feature to redact sensitive information from captured text. With clipboard integration items copied from the Snipping Tool are also copied to your clipboard. If you enable clipboard history across devices, the copied content can be used seamlessly across different devices. Users can manage their clipboard and snipping preferences through the Windows settings. Visit Microsoft Store to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Sound Recorder app is a versatile tool designed for capturing audio via your microphone in various scenarios. While recording, you can mark key moments to easily locate important sections later. You can also trim, adjust volume levels, or apply other modifications as needed, and playback your recordings. Your recordings are autosaved and stored in your Documents folder for easy access, and you can share your recorded audio with friends and family. Visit Microsoft Store to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Microsoft Clipchamp is a video editor designed to make video creation easy. It allows users to combine videos, images, and audio files, as well as add text and effects, and then save the finished video to their device, or store their videos in their personal OneDrive via their Microsoft account. Users can also add stock videos and stock music or sound effects, stickers, graphical elements, backgrounds, and more. Users can choose to allow Clipchamp to access their camera and microphone to record videos directly from their device. To provide a better experience, such as which language to display to you, Clipchamp will collect your imprecise location. Users can access Clipchamp with a personal or family Microsoft account via the Clipchamp app for Windows 10 or Windows 11 and in the Edge or Chrome browser at https://app.clipchamp.com .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Messaging app . When you sign in with a Microsoft account on your device, you can choose to back up your information, which will sync your SMS and MMS messages and store them in your Microsoft account. This allows you to retrieve the messages if you lose or change phones. After your initial device set-up, you can manage your messaging settings at any time. Turning off your SMS/MMS backup will not delete messages that have been previously backed up to your Microsoft account. To delete such messages, you must first delete them from your device prior to turning off backup. If you allow the Messaging app to use your location, you can attach a link to your current location to an outgoing message. Location information will be collected by Microsoft as described in the Windows Location services section of this privacy statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Narrator . Narrator is a screen-reading app that helps you use Windows without a screen. Narrator offers intelligent image and page title description and web page summaries when you encounter undescribed images and ambiguous links.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you choose to get an image description by pressing Narrator + Ctrl + D, the image will be sent to Microsoft to perform analysis of the image and generate a description. Images are used only to generate the description and are not stored by Microsoft.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you choose to get page title descriptions by pressing Narrator + Ctrl + D, the URL of the site you are visiting will be sent to Microsoft to generate the page title description and to provide and improve Microsoft services, such as Bing services as described in the Bing section above.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you choose to get a list of popular links for a web page by pressing Narrator + double press of S, the URL of the site you are visiting will be sent to Microsoft to generate the summary of popular links and to provide and improve Microsoft services, such as Bing.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can disable these features at any time by going to Narrator > Get image descriptions, page titles and popular links in the Windows setting app.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can also send feedback about Narrator to help Microsoft diagnose and resolve problems with Narrator and improve Microsoft products and services, such as Windows. Verbal feedback can be submitted at any time in Narrator by using Narrator Key + Alt + F. When you use this command, the Feedback Hub app will launch, giving you the opportunity to submit verbal feedback. If you enable the setting âHelp Make Narrator Betterâ in the Windows settings app and submit verbal feedback through Feedback Hub, recent device and usage data, including event trace log (ETL) data, will be submitted along with your verbal feedback to improve Microsoft products and services, such as Windows.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Live captions . Live captions transcribe audio to help with the comprehension of spoken content. Live captions can generate captions from any audio containing speech, whether the audio is online, audio you have downloaded to your device, or audio received from your microphone. By default, transcribing microphone audio is disabled.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Voice data that is captioned is only processed on your device and is not shared to the cloud or with Microsoft. Learn more about live captions .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Windows Media Player allows you to play CDs, DVDs, and other digital content (such as WMA and MP3 files), rip CDs, and manage your media library. To enrich your experience when you play content in your library, Windows Media player displays related media information, such as album title, song titles, album art, artist, and composer. To augment your media information, Windows Media player will send a request to Microsoft which contains standard computer information, an identifier for the media content, and the media information already contained in your Windows Media Player library (including information you may have edited or entered yourself) so that Microsoft can recognize the track and then return additional information that is available."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Social activity, including chat data and interactions with other gamers, and connections you make (friends you add and people who follow you) on the Xbox network."
+    },
+    {
+      "kind": "change",
+      "before": "If you use an Xbox console or Xbox app on another device capable of accessing the Xbox network, and that device includes a storage device (hard drive or memory unit), usage data will be stored on the storage device and sent to Microsoft the next time you sign in to Xbox, even if youâve been playing offline.",
+      "after": "If you sign in to use Xbox on another device capable of accessing the Xbox network, and that device includes a storage device (hard drive or memory unit), usage data will be stored on the storage device and sent to Microsoft the next time you sign in to Xbox, even if youâve been playing offline.",
+      "words": [
+        [
+          "=",
+          "If you "
+        ],
+        [
+          "+",
+          "sign in to "
+        ],
+        [
+          "=",
+          "use "
+        ],
+        [
+          "-",
+          "an "
+        ],
+        [
+          "=",
+          "Xbox"
+        ],
+        [
+          "-",
+          " console or Xbox app"
+        ],
+        [
+          "=",
+          " on another device capable of accessing the Xbox network, and that device includes a storage device (hard drive or memory unit), usage data will be stored on the storage device and sent to Microsoft the next time you sign in to Xbox, even if youâve been playing offline."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Camera and Microphone . While using Xbox, players can use the deviceâs capabilities such as the microphone, camera and screen recording to improve their gaming experience. When an Xbox game is played in the Windows Game Bar, the camera and microphone may be used, including to read photos and videos and to capture and record screenshots.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Xbox diagnostic data . Diagnostic data has two categories: required and optional."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Products and apps for Microsoft 365, SharePoint, Exchange, Access, and Project (2013 versions or later)."
+    },
+    {
+      "kind": "change",
+      "before": "We collect data about how you access and use Microsoft Store; the products you've viewed, purchased, or installed; the preferences you set for viewing apps in Microsoft Store; and any ratings, reviews, or problem reports you submit. Your Microsoft account is associated with your ratings and reviews; and if you write a review, the name and picture from your Microsoft account will be published with your review.",
+      "after": "We collect data about how you access and use Microsoft Store; the products you've viewed, purchased, or installed; the preferences you set for viewing apps in Microsoft Store; and any ratings, reviews, or problem reports you submit. Your Microsoft account is associated with your ratings and reviews; and if you write a review, the name and picture from your Microsoft account will be published with your review. Microsoft Store uses the region configured on your device to show relevant and eligible content and merchandising. Microsoft Store uses your device identifier to manage product rights tied to a specific device.",
+      "words": [
+        [
+          "=",
+          "We collect data about how you access and use Microsoft Store; the products you've viewed, purchased, or installed; the preferences you set for viewing apps in Microsoft Store; and any ratings, reviews, or problem reports you submit. Your Microsoft account is associated with your ratings and reviews; and if you write a review, the name and picture from your Microsoft account will be published with your review."
+        ],
+        [
+          "+",
+          " Microsoft Store uses the region configured on your device to show relevant and eligible content and merchandising. Microsoft Store uses your device identifier to manage product rights tied to a specific device."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Permission for Microsoft Store apps . Many apps you install from the Microsoft Store are designed to take advantage of specific hardware and software features of your device. An app's use of certain hardware and software features may give the app or its related service access to your data. For example, a photo editing app might access your device's camera to let you take a new photo or access photos or videos stored on your device for editing, and a restaurant guide might use your location to provide nearby recommendations. Information about the features that an app uses is provided on the app's product description page in Microsoft Store. Many of the features that Microsoft Store apps use can be turned on or off through your deviceâs privacy settings. In Windows, in many cases, you can choose which apps can use a particular feature. Go to Start > Settings > Privacy or Privacy & Security , select the feature (for example, Calendar), and then select which app permissions are on or off. The lists of apps in Windows privacy settings that can use hardware and software features will not include \"Classic Windows\" applications, and these applications are not affected by these settings."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Sideloaded apps and developer mode . Developer features such as the \"developer mode\" setting are intended for development use only. If you enable developer features, your device may become unreliable or unusable, and expose you to security risks. Downloading or otherwise acquiring apps from sources other than Microsoft Store, also known as \"sideloading\" apps, may make your device and personal data more vulnerable to attack or unexpected use by apps. Windows policies, notifications, permissions, and other features intended to help protect your privacy when apps access your data may not function as described in this statement for sideloaded apps or when developer features are enabled."
+    },
+    {
+      "kind": "change",
+      "before": "Microsoft Start is a content service that includes news, weather, sports, and finance. The Microsoft Start app is available on various platforms, including iOS and Android. The Microsoft Start service is also included within other Microsoft services, including the Microsoft Edge browser and widgets on Windows.",
+      "after": "Microsoft Start (formerly known as MSN or Microsoft News) is a content service that includes news, weather, sports, and finance. The Microsoft Start app is available on various platforms, including iOS and Android. The Microsoft Start service is also included within other Microsoft services, including the Microsoft Edge browser and widgets on Windows.",
+      "words": [
+        [
+          "=",
+          "Microsoft Start"
+        ],
+        [
+          "+",
+          " (formerly known as MSN or Microsoft News)"
+        ],
+        [
+          "=",
+          " is a content service that includes news, weather, sports, and finance. The Microsoft Start app is available on various platforms, including iOS and Android. The Microsoft Start service is also included within other Microsoft services, including the Microsoft Edge browser and widgets on Windows."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "When you install the Microsoft Start app, we collect data that tells us if the app was installed properly, the installation date, the app version, and other data about your device such as the operating system and browser. This data is collected on a regular basis to help us determine the number of Microsoft Start app users and identify performance issues associated with different app versions, operating systems, and browsers.",
+      "after": "When you install the Microsoft Start, MSN Weather, or Microsoft News apps, we collect data that tells us if the app was installed properly, the installation date, the app version, and other data about your device such as the operating system and browser. This data is collected on a regular basis to help us determine the number of app users and identify performance issues associated with different app versions, operating systems, and browsers.",
+      "words": [
+        [
+          "=",
+          "When you install the Microsoft Start"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "app"
+        ],
+        [
+          "+",
+          "MSN Weather, or Microsoft News apps"
+        ],
+        [
+          "=",
+          ", we collect data that tells us if the app was installed properly, the installation date, the app version, and other data about your device such as the operating system and browser. This data is collected on a regular basis to help us determine the number of "
+        ],
+        [
+          "-",
+          "Microsoft Start "
+        ],
+        [
+          "=",
+          "app users and identify performance issues associated with different app versions, operating systems, and browsers."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We also collect data about how you interact with Microsoft Start content, such as usage frequency and articles viewed, to provide you with relevant content. Microsoft Start provides an enhanced experience when you sign in with your Microsoft account, including allowing you to customize your interests and favorites. You can manage personalization through Microsoft Start and Bing settings, as well as through settings in other Microsoft services that include Microsoft Start services. We also use the data we collect to provide you with advertisements that may be of interest to you. You can opt out of interest-based advertising through the advertising links within Microsoft Start services, or by visiting the Microsoft opt-out page .",
+      "after": "We also collect data about how you interact with Microsoft Start content, such as usage frequency and articles viewed, to provide you with relevant content. Microsoft Start provides an enhanced experience when you sign in with your Microsoft account, including allowing you to customize your interests and favorites. We use your location to provide you with relevant content such as local weather and news. You can manage personalization through Microsoft Start and Bing settings, as well as through settings in other Microsoft services that include Microsoft Start services. We also use the data we collect to provide you with advertisements that may be of interest to you. You can opt out of interest-based advertising through the advertising links within Microsoft Start services, or by visiting the Microsoft opt-out page .",
+      "words": [
+        [
+          "=",
+          "We also collect data about how you interact with Microsoft Start content, such as usage frequency and articles viewed, to provide you with relevant content. Microsoft Start provides an enhanced experience when you sign in with your Microsoft account, including allowing you to customize your interests and favorites"
+        ],
+        [
+          "+",
+          ". We use your location to provide you with relevant content such as local weather and news"
+        ],
+        [
+          "=",
+          ". You can manage personalization through Microsoft Start and Bing settings, as well as through settings in other Microsoft services that include Microsoft Start services. We also use the data we collect to provide you with advertisements that may be of interest to you. You can opt out of interest-based advertising through the advertising links within Microsoft Start services, or by visiting the Microsoft opt-out page ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Previous versions of MSN Money allow you to access personal finance information from third-party financial institutions. MSN Money only displays this information and does not store it on our servers. Your sign-in credentials used to access your financial information from third parties are encrypted on your device and are not sent to Microsoft. These financial institutions, as well as any other third-party services you access through MSN services, are subject to their own terms and privacy policies."
+    }
+  ]
+}

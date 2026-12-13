@@ -1,0 +1,273 @@
+{
+  "id": "a-20240901-reddit--tos",
+  "app_id": "reddit",
+  "app_name": "Reddit",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.redditinc.com/policies/user-agreement",
+  "detected_at": "2024-09-01T01:16:58Z",
+  "previous_check": "2024-08-01",
+  "wayback_url": "https://web.archive.org/web/20240901011658/https://www.redditinc.com/policies/user-agreement",
+  "previous_wayback_url": "https://web.archive.org/web/20240801023012/https://www.redditinc.com/policies/user-agreement",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "2 paragraphs added, 5 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”, “machine learning”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "The Services may contain information, text, links, graphics, photos, videos, audio, streams, software, tools, or other materials (\" Content \"), including Content created with or submitted to the Services by you or through your Account (\" Your Content \"). We take no responsibility for and we do not expressly or…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 1,
+    "edited": 5
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Reddit User Agreement"
+    },
+    {
+      "kind": "change",
+      "before": "Effective February 15, 2024. Last Revised February 15, 2024",
+      "after": "Effective September 16, 2024. Last Revised August 16, 2024",
+      "words": [
+        [
+          "=",
+          "Effective "
+        ],
+        [
+          "-",
+          "February"
+        ],
+        [
+          "+",
+          "September"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "15"
+        ],
+        [
+          "+",
+          "16"
+        ],
+        [
+          "=",
+          ", 2024. Last Revised "
+        ],
+        [
+          "-",
+          "February"
+        ],
+        [
+          "+",
+          "August"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "15"
+        ],
+        [
+          "+",
+          "16"
+        ],
+        [
+          "=",
+          ", 2024"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We've updated our User Agreement. Please take a look before the changes take effect on September 16, 2024. This page is the updated User Agreement; for the version effective until September 16, 2024 click here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Reddit powers hundreds of thousands of distinct online communities. This User Agreement and your conduct make that possible."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5. Your Content"
+    },
+    {
+      "kind": "change",
+      "before": "The Services may contain information, text, links, graphics, photos, videos, audio, streams, software, tools, or other materials (\" Content \"), including Content created with or submitted to the Services by you or through your Account (\" Your Content \"). We take no responsibility for and we do not expressly or implicitly endorse, support, or guarantee the completeness, truthfulness, accuracy, or reliability of any of Your Content. By submitting Your Content to the Services, you represent and warrant that you have all rights, power, and authority necessary to grant the rights to Your Content contained within these Terms. Because you alone are responsible for Your Content, you may expose yourself to liability if you post or share Content without all necessary rights. You retain any ownership rights you have in Your Content, but you grant Reddit the following license to use that Content: When Your Content is created with or submitted to the Services, you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content and any name, username, voice, or likeness provided in connection with Your Content in all media formats and channels now known or later developed anywhere in the world. This license includes the right for us to make Your Content available for syndication, broadcast, distribution, or publication by other companies, organizations, or individuals who partner with Reddit. You also agree that we may remove metadata associated with Your Content, and you irrevocably waive any claims and assertions of moral rights or attribution with respect to Your Content. Any ideas, suggestions, and feedback about Reddit or our Services that you provide to us are entirely voluntary, and you agree that Reddit may use such ideas, suggestions, and feedback without compensation or obligation to you. Although we have no obligation to screen, edit, or monitor Your Content, we may, in our sole discretion, delete, deem your content ineligible for monetization, or remove Your Content, at any time and for any reason, including for violating these Terms, our Content Policy , or our other terms and policies , or if you otherwise create or are likely to create liability for us. For more information about Reddit's approach to content moderation, including how we enforce our Content Policy and how to appeal content moderation decisions, please visit our Help Center.",
+      "after": "The Services may contain information, text, links, graphics, photos, videos, audio, streams, software, tools, or other materials (\" Content \"), including Content created with or submitted to the Services by you or through your Account (\" Your Content \"). We take no responsibility for and we do not expressly or implicitly endorse, support, or guarantee the completeness, truthfulness, accuracy, or reliability of any of Your Content. By submitting Your Content to the Services, you represent and warrant that you have all rights, power, and authority necessary to grant the rights to Your Content contained within these Terms. Because you alone are responsible for Your Content, you may expose yourself to liability if you post or share Content without all necessary rights. You retain any ownership rights you have in Your Content, but you grant Reddit the following license to use that Content: When Your Content is created with or submitted to the Services, you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content and any name, username, voice, or likeness provided in connection with Your Content in all media formats and channels now known or later developed anywhere in the world. This license includes the right for us to make Your Content available for syndication, broadcast, distribution, or publication by other companies, organizations, or individuals who partner with Reddit. For example, this license includes the right to use Your Content to train AI and machine learning models, as further described in our Public Content Policy . You also agree that we may remove metadata associated with Your Content, and you irrevocably waive any claims and assertions of moral rights or attribution with respect to Your Content. Any ideas, suggestions, and feedback about Reddit or our Services that you provide to us are entirely voluntary, and you agree that Reddit may use such ideas, suggestions, and feedback without compensation or obligation to you. Although we have no obligation to screen, edit, or monitor Your Content, we may, in our sole discretion, delete, deem your content ineligible for monetization, or remove Your Content, at any time and for any reason, including for violating these Terms, our Content Policy , or our other terms and policies , or if you otherwise create or are likely to create liability for us. For more information about Reddit's approach to content moderation, including how we enforce our Content Policy and how to appeal content moderation decisions, please visit our Help Center.",
+      "words": [
+        [
+          "=",
+          "The Services may contain information, text, links, graphics, photos, videos, audio, streams, software, tools, or other materials (\" Content \"), including Content created with or submitted to the Services by you or through your Account (\" Your Content \"). We take no responsibility for and we do not expressly or implicitly endorse, support, or guarantee the completeness, truthfulness, accuracy, or reliability of any of Your Content. By submitting Your Content to the Services, you represent and warrant that you have all rights, power, and authority necessary to grant the rights to Your Content contained within these Terms. Because you alone are responsible for Your Content, you may expose yourself to liability if you post or share Content without all necessary rights. You retain any ownership rights you have in Your Content, but you grant Reddit the following license to use that Content: When Your Content is created with or submitted to the Services, you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content and any name, username, voice, or likeness provided in connection with Your Content in all media formats and channels now known or later developed anywhere in the world. This license includes the right for us to make Your Content available for syndication, broadcast, distribution, or publication by other companies, organizations, or individuals who partner with Reddit. "
+        ],
+        [
+          "+",
+          "For example, this license includes the right to use Your Content to train AI and machine learning models, as further described in our Public Content Policy . "
+        ],
+        [
+          "=",
+          "You also agree that we may remove metadata associated with Your Content, and you irrevocably waive any claims and assertions of moral rights or attribution with respect to Your Content. Any ideas, suggestions, and feedback about Reddit or our Services that you provide to us are entirely voluntary, and you agree that Reddit may use such ideas, suggestions, and feedback without compensation or obligation to you. Although we have no obligation to screen, edit, or monitor Your Content, we may, in our sole discretion, delete, deem your content ineligible for monetization, or remove Your Content, at any time and for any reason, including for violating these Terms, our Content Policy , or our other terms and policies , or if you otherwise create or are likely to create liability for us. For more information about Reddit's approach to content moderation, including how we enforce our Content Policy and how to appeal content moderation decisions, please visit our Help Center."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "6. Third-Party Content, Advertisements, and Promotions"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Reddit User Agreement if you live in the EEA, United Kingdom, or Switzerland"
+    },
+    {
+      "kind": "change",
+      "before": "Hello, redditors and people of the Internet! This Reddit User Agreement (\" Terms \") applies to your access to and use of the websites, mobile apps, widgets, APIs, emails, and other online products and services (collectively, the \" Services \") provided by Reddit, Inc. (\" Reddit ,\" \" we ,\" \" us ,\" or \" our \").",
+      "after": "Hello, redditors and people of the Internet! This Reddit User Agreement (\" Terms \") applies to your access to and use of the websites, mobile apps, widgets, APIs, emails, and other online products and services (collectively, the \" Services \") provided by Reddit Netherlands B.V. (\" Reddit ,\" \" we ,\" \" us ,\" or \" our \").",
+      "words": [
+        [
+          "=",
+          "Hello, redditors and people of the Internet! This Reddit User Agreement (\" Terms \") applies to your access to and use of the websites, mobile apps, widgets, APIs, emails, and other online products and services (collectively, the \" Services \") provided by Reddit"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Inc"
+        ],
+        [
+          "+",
+          "Netherlands B.V"
+        ],
+        [
+          "=",
+          ". (\" Reddit ,\" \" we ,\" \" us ,\" or \" our \")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Remember Reddit is for fun and is intended to be a place for your entertainment, but we still need some basic rules. In order to use the Services, you must have accepted these Terms, which are: (a) presented to you when you create an Account; and (b) available at all times when you access the Services. If you don't accept them, you may not access or use our Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5. Your Content"
+    },
+    {
+      "kind": "change",
+      "before": "The Services may contain information, text, links, graphics, photos, videos, audio, streams, software, tools, or other materials (\" Content \"), including Content created with or submitted to the Services by you or through your Account (\" Your Content \"). We take no responsibility for and we do not expressly or implicitly endorse, support, or guarantee the completeness, truthfulness, accuracy, or reliability of any of Your Content. By submitting Your Content to the Services, you represent and warrant that you have all rights, power, and authority necessary to grant the rights to Your Content contained within these Terms. Because you alone are responsible for Your Content, you may expose yourself to liability if you post or share Content without all necessary rights. You retain any ownership rights you have in Your Content, but you grant Reddit the following license to use that Content: When Your Content is created with or submitted to the Services, you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content and any name, username, voice, or likeness provided in connection with Your Content in all media formats and channels now known or later developed anywhere in the world. This license includes the right for us to make Your Content available for syndication, broadcast, distribution, or publication by other companies, organizations, or individuals who partner with Reddit. You also agree that we may remove metadata associated with Your Content, and you irrevocably waive any claims and assertions of moral rights or attribution with respect to Your Content. Any ideas, suggestions, and feedback about Reddit or our Services that you provide to us are entirely voluntary, and you agree that Reddit may use such ideas, suggestions, and feedback without compensation or obligation to you. Although we reserve the right to review, screen, edit, or monitor Your Content, we do not necessarily review all of it at the time it is submitted to the Services. However, we may, in our sole discretion, delete, deem your content ineligible for monetization, or remove Your Content at any time and for any reason, including for violating these Terms, our Content Policy , or our other terms and policies , or if you otherwise create or are likely to create liability for us. For more information about Reddit's approach to content moderation, including how we enforce our Content Policy and how to appeal content moderation decisions, please visit our Help Center.",
+      "after": "The Services may contain information, text, links, graphics, photos, videos, audio, streams, software, tools, or other materials (\" Content \"), including Content created with or submitted to the Services by you or through your Account (\" Your Content \"). We take no responsibility for and we do not expressly or implicitly endorse, support, or guarantee the completeness, truthfulness, accuracy, or reliability of any of Your Content. By submitting Your Content to the Services, you represent and warrant that you have all rights, power, and authority necessary to grant the rights to Your Content contained within these Terms. Because you alone are responsible for Your Content, you may expose yourself to liability if you post or share Content without all necessary rights. You retain any ownership rights you have in Your Content, but you grant Reddit the following license to use that Content: When Your Content is created with or submitted to the Services, you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content and any name, username, voice, or likeness provided in connection with Your Content in all media formats and channels now known or later developed anywhere in the world. This license includes the right for us to make Your Content available for syndication, broadcast, distribution, or publication by other companies, organizations, or individuals who partner with Reddit. For example, this license includes the right to use Your Content to train AI and machine learning models, as further described in our Public Content Policy . You also agree that we may remove metadata associated with Your Content, and you irrevocably waive any claims and assertions of moral rights or attribution with respect to Your Content. Any ideas, suggestions, and feedback about Reddit or our Services that you provide to us are entirely voluntary, and you agree that Reddit may use such ideas, suggestions, and feedback without compensation or obligation to you. Although we reserve the right to review, screen, edit, or monitor Your Content, we do not necessarily review all of it at the time it is submitted to the Services. However, we may, in our sole discretion, delete, deem your content ineligible for monetization, or remove Your Content at any time and for any reason, including for violating these Terms, our Content Policy , or our other terms and policies , or if you otherwise create or are likely to create liability for us. For more information about Reddit's approach to content moderation, including how we enforce our Content Policy and how to appeal content moderation decisions, please visit our Help Center.",
+      "words": [
+        [
+          "=",
+          "The Services may contain information, text, links, graphics, photos, videos, audio, streams, software, tools, or other materials (\" Content \"), including Content created with or submitted to the Services by you or through your Account (\" Your Content \"). We take no responsibility for and we do not expressly or implicitly endorse, support, or guarantee the completeness, truthfulness, accuracy, or reliability of any of Your Content. By submitting Your Content to the Services, you represent and warrant that you have all rights, power, and authority necessary to grant the rights to Your Content contained within these Terms. Because you alone are responsible for Your Content, you may expose yourself to liability if you post or share Content without all necessary rights. You retain any ownership rights you have in Your Content, but you grant Reddit the following license to use that Content: When Your Content is created with or submitted to the Services, you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content and any name, username, voice, or likeness provided in connection with Your Content in all media formats and channels now known or later developed anywhere in the world. This license includes the right for us to make Your Content available for syndication, broadcast, distribution, or publication by other companies, organizations, or individuals who partner with Reddit. "
+        ],
+        [
+          "+",
+          "For example, this license includes the right to use Your Content to train AI and machine learning models, as further described in our Public Content Policy . "
+        ],
+        [
+          "=",
+          "You also agree that we may remove metadata associated with Your Content, and you irrevocably waive any claims and assertions of moral rights or attribution with respect to Your Content. Any ideas, suggestions, and feedback about Reddit or our Services that you provide to us are entirely voluntary, and you agree that Reddit may use such ideas, suggestions, and feedback without compensation or obligation to you. Although we reserve the right to review, screen, edit, or monitor Your Content, we do not necessarily review all of it at the time it is submitted to the Services. However, we may, in our sole discretion, delete, deem your content ineligible for monetization, or remove Your Content at any time and for any reason, including for violating these Terms, our Content Policy , or our other terms and policies , or if you otherwise create or are likely to create liability for us. For more information about Reddit's approach to content moderation, including how we enforce our Content Policy and how to appeal content moderation decisions, please visit our Help Center."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "6. Third-Party Content, Advertisements, and Promotions"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "These Terms, together with the Privacy Policy and any other agreements expressly incorporated by reference into these Terms, constitute the entire agreement between you and us regarding your access to and use of the Services. Our failure to exercise or enforce any right or provision of these Terms will not operate as a waiver of such right or provision. If any part of these Terms is held to be invalid or unenforceable, the unenforceable part will be given effect to the greatest extent possible, and the remaining parts will remain in full force and effect. You may not assign or transfer any rights or obligations under these Terms without Reddit's prior written consent. Reddit may, without restriction, assign any of our rights and obligations under these Terms, at its sole discretion, with 30 days' prior notice. Your right to terminate these Terms at any time pursuant to Section 16 remains unaffected."
+    },
+    {
+      "kind": "change",
+      "before": "Headings are used in these Terms for reference only and will not be considered when interpreting them. For purposes of these Terms: (a) the words \"include,\" \"includes,\" and \"including\" will be deemed to be followed by the words \"without limitation;\" (b) the words \"such as,\" \"for example,\" \"e.g.,\" and any derivatives of those words will mean by way of example and the items that follow these words will not be deemed an exhaustive list; and (c) the word \"or\" is used in the inclusive sense of \"and/or\" and the terms \"or,\" \"any,\" and \"either\" are not exclusive. No ambiguity will be construed against any party based on a claim that the party drafted the language. These Terms are a legally-binding agreement between you and Reddit, Inc. If you have any questions about these Terms, please contact us .",
+      "after": "Headings are used in these Terms for reference only and will not be considered when interpreting them. For purposes of these Terms: (a) the words \"include,\" \"includes,\" and \"including\" will be deemed to be followed by the words \"without limitation;\" (b) the words \"such as,\" \"for example,\" \"e.g.,\" and any derivatives of those words will mean by way of example and the items that follow these words will not be deemed an exhaustive list; and (c) the word \"or\" is used in the inclusive sense of \"and/or\" and the terms \"or,\" \"any,\" and \"either\" are not exclusive. No ambiguity will be construed against any party based on a claim that the party drafted the language. These Terms are a legally-binding agreement between you and Reddit Netherlands B.V. If you have any questions about these Terms, please contact us .",
+      "words": [
+        [
+          "=",
+          "Headings are used in these Terms for reference only and will not be considered when interpreting them. For purposes of these Terms: (a) the words \"include,\" \"includes,\" and \"including\" will be deemed to be followed by the words \"without limitation;\" (b) the words \"such as,\" \"for example,\" \"e.g.,\" and any derivatives of those words will mean by way of example and the items that follow these words will not be deemed an exhaustive list; and (c) the word \"or\" is used in the inclusive sense of \"and/or\" and the terms \"or,\" \"any,\" and \"either\" are not exclusive. No ambiguity will be construed against any party based on a claim that the party drafted the language. These Terms are a legally-binding agreement between you and Reddit"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Inc"
+        ],
+        [
+          "+",
+          "Netherlands B.V"
+        ],
+        [
+          "=",
+          ". If you have any questions about these Terms, please contact us ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reddit Netherlands B.V. Euro Business Center Keizersgracht 62, 1015CS Amsterdam Netherlands",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Reddit, Inc. 303 2nd Street, Suite 500S San Francisco, CA 94107 United States",
+      "ai_terms": []
+    }
+  ]
+}

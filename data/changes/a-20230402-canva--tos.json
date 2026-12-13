@@ -1,0 +1,196 @@
+{
+  "id": "a-20230402-canva--tos",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.canva.com/policies/terms-of-use/",
+  "detected_at": "2023-04-02T15:25:45Z",
+  "previous_check": "2023-03-01",
+  "wayback_url": "https://web.archive.org/web/20230402152545/https://www.canva.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20230301032259/https://www.canva.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "14 paragraphs added, 13 paragraphs removed. Changed wording mentions “AI”.",
+  "excerpt": "AI Safety at Canva",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 14,
+    "removed": 13,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "add",
+      "after": "Canva Developer Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Canva Teachers' Print Day Terms and Conditions",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Trademark Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "AI Safety at Canva",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Mandatory Collection Notice",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canva Button Partner Agreement"
+    },
+    {
+      "kind": "add",
+      "after": "Policy Archives",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "License Agreements",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Intellectual Property Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Cookies Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Candidate Privacy Notice",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Cookies Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva Apps Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva Developer Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Acceptable Use Policy"
+    },
+    {
+      "kind": "add",
+      "after": "Data Processing",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Intellectual Property Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canva for Education Additional Terms"
+    },
+    {
+      "kind": "same",
+      "text": "Accessibility at Canva"
+    },
+    {
+      "kind": "add",
+      "after": "Canva Apps Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contributor Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Candidate Privacy Notice",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva Teachers' Print Day Terms and Conditions",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "remove",
+      "before": "Contributor Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Mandatory Collection Notice",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Magic Studio Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "License Agreements",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Data Processing",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Policy Archives",
+      "ai_terms": []
+    }
+  ]
+}

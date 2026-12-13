@@ -1,0 +1,190 @@
+{
+  "id": "a-20230601-canva--privacy",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "detected_at": "2023-06-01T04:39:06Z",
+  "previous_check": "2023-05-02",
+  "wayback_url": "https://web.archive.org/web/20230601043906/https://www.canva.com/policies/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20230502220802/https://www.canva.com/policies/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Low",
+  "direction": "removes AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "2 paragraphs added, 2 paragraphs edited, 13 paragraphs removed. Wording that mentioned “AI” was removed.",
+  "excerpt": "AI Safety at Canva",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 13,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "remove",
+      "before": "Canva Developer Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Cookies Policy"
+    },
+    {
+      "kind": "remove",
+      "before": "Canva Teachers' Print Day Terms and Conditions",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Trademark Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "AI Safety at Canva",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "AI Product Terms"
+    },
+    {
+      "kind": "change",
+      "before": "Mandatory Collection Notice",
+      "after": "Canva for Education Additional Terms",
+      "words": [
+        [
+          "-",
+          "Mandatory"
+        ],
+        [
+          "+",
+          "Canva"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Collection"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Notice"
+        ],
+        [
+          "+",
+          "Education Additional Terms"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data Processing Addendum",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva Button Partner Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Policy Archives",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "License Agreements",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Intellectual Property Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Acceptable Use Policy"
+    },
+    {
+      "kind": "remove",
+      "before": "Data Processing",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva for Education Additional Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Accessibility at Canva",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva Apps Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Contributor Agreement",
+      "after": "Canva's Content License Agreement",
+      "words": [
+        [
+          "-",
+          "Contributor"
+        ],
+        [
+          "+",
+          "Canva's Content License"
+        ],
+        [
+          "=",
+          " Agreement"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Canva for Teams Subscription Service Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Candidate Privacy Notice",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Terms of Use"
+    }
+  ]
+}

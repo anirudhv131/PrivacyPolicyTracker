@@ -1,0 +1,502 @@
+{
+  "id": "a-20261101-monday--privacy",
+  "app_id": "monday",
+  "app_name": "monday.com",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://monday.com/l/privacy/privacy-policy/",
+  "detected_at": "2026-11-01T15:50:14Z",
+  "previous_check": "2026-10-01",
+  "wayback_url": "https://web.archive.org/web/20261101155014/https://monday.com/l/privacy/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20261001071142/https://monday.com/l/privacy/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "improve our services",
+    "large language model",
+    "legitimate interest"
+  ],
+  "summary": "8 paragraphs added, 6 paragraphs edited, 3 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “improve our services”, “large language model”, “legitimate interest”.",
+  "excerpt": "Communications with our Customers, Users, Prospects and Technology Partners : Personal data contained in any forms and inquiries that you may submit to us, including support requests, interactions through social media channels and instant messaging apps, registrations to events that we host, organize or sponsor,…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 8,
+    "removed": 3,
+    "edited": 6
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Contact and profile information concerning our Customers, Users, Prospects and Technology Partners : Name, email, phone number, position, workplace, profile picture, login credentials, contractual and billing details, and any other information submitted by Account Admins and Users or otherwise available to us when they sign up or log in to the Platform (either directly or through their social media or organizational Single-Sign-On account), when creating their individual profile (\" User Profile \"), or by updating their account. We collect this information directly from you, or from other sources and third parties such as our Customer (your employer), Users and colleagues related to your organizational monday.com account, organizers of events or promotions that both you and us were involved in, and through the use of tools and channels commonly used for connecting between companies and individual professionals in order to explore potential business and employment opportunities, such as LinkedIn, ZoomInfo, Clearbit, Cognism and Lusha."
+    },
+    {
+      "kind": "change",
+      "before": "Communications with our Customers, Users, Prospects and Technology Partners : Personal data contained in any forms and inquiries that you may submit to us, including support requests, interactions through social media channels and instant messaging apps, registrations to events that we host, organize or sponsor, and participation in our online and offline communities and activities); surveys, feedback and testimonials received; expressed, presumed or identified needs, preferences, attributes and insights relevant to our potential or existing engagement; and sensory information including phone call and video conference recordings (e.g., with our customer experience or product consultants), as well as written correspondences, screen recordings, screenshots, documentation and related information that may be automatically recorded, tracked, transcribed and analyzed, for purposes including analytics, quality control and improvements, training, and record-keeping purposes.",
+      "after": "Communications with our Customers, Users, Prospects and Technology Partners : Personal data contained in any forms and inquiries that you may submit to us, including support requests, interactions through social media channels and instant messaging apps, registrations to events that we host, organize or sponsor, and participation in our online and offline communities and activities); surveys, feedback and testimonials received; expressed, presumed or identified needs, preferences, attributes and insights relevant to our potential or existing engagement; and sensory information including phone call and video conference recordings (e.g., with our customer experience or product consultants), as well as written correspondences, screen recordings, screenshots, documentation and related information that may be automatically recorded, tracked, transcribed and analyzed, including through artificial intelligence (\" AI \")-powered virtual agents and AI-assisted technologies where applicable, as permitted by applicable law and for purposes including analytics, quality control and improvements, training, and record-keeping purposes.",
+      "words": [
+        [
+          "=",
+          "Communications with our Customers, Users, Prospects and Technology Partners : Personal data contained in any forms and inquiries that you may submit to us, including support requests, interactions through social media channels and instant messaging apps, registrations to events that we host, organize or sponsor, and participation in our online and offline communities and activities); surveys, feedback and testimonials received; expressed, presumed or identified needs, preferences, attributes and insights relevant to our potential or existing engagement; and sensory information including phone call and video conference recordings (e.g., with our customer experience or product consultants), as well as written correspondences, screen recordings, screenshots, documentation and related information that may be automatically recorded, tracked, transcribed and analyzed, "
+        ],
+        [
+          "+",
+          "including through artificial intelligence (\" AI \")-powered virtual agents and AI-assisted technologies where applicable, as permitted by applicable law and "
+        ],
+        [
+          "=",
+          "for purposes including analytics, quality control and improvements, training, and record-keeping purposes."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "For the purposes of the California Consumer Privacy Act (\" CCPA \"), specifically in the last twelve (12) months, we have collected the following categories of Personal Information: Identifiers; Professional or Employment-Related Information; Internet or other Electronic Network Activity Information; Customer Records Information; Geolocation Information ; Inferences; and Audio, electronic, visual or similar Information . We do not use or disclose sensitive personal information as defined in the CCPA."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We use personal data as necessary for the performance of our Services (\" Performance of Contract \"); to comply with our legal and contractual obligations (\" Legal Obligations \"); and to support our legitimate interests in maintaining and improving our Services, e.g. in understanding how our Services are used and how our campaigns are performing, and gaining insights which help us dedicate our resources and efforts more efficiently; in marketing, advertising and selling our Services to you and others; providing customer services and technical support; and protecting and securing our Users, Customers, Prospects and Technology Partners, ourselves and our Services (\" Legitimate Interests \")."
+    },
+    {
+      "kind": "change",
+      "before": "If you reside or are using the Services in a territory governed by privacy laws under which \"consent\" is the only or most appropriate legal basis for processing personal data as described in this Privacy Policy (either in general, based on the types of personal data you expect or elect to process or have processed by us or via the Services, or due to the nature of such processing) (\" Consent \"), your acceptance of our Terms and of this Privacy Policy will be deemed as your consent to the processing of your personal data for all purposes detailed in this Privacy Policy, unless applicable law requires a different form of consent. If you wish to revoke such consent, please contact us at [email protected] .",
+      "after": "If you reside or are using the Services in a territory governed by privacy laws under which \"consent\" is the only or most appropriate legal basis for processing personal data as described in this Privacy Policy (either in general, based on the types of personal data you expect or elect to process or have processed by us or via the Services, or due to the nature of such processing) (\" Consent \"), your acceptance of our Terms and of this Privacy Policy will be deemed as your consent to the processing of your personal data for all purposes detailed in this Privacy Policy, unless applicable law requires a different form of consent. If you wish to revoke such consent, please contact us at [email protected] .Specifically, we use personal data for the following purposes (and in reliance on the legal bases for processing noted next to them, as appropriate):",
+      "words": [
+        [
+          "=",
+          "If you reside or are using the Services in a territory governed by privacy laws under which \"consent\" is the only or most appropriate legal basis for processing personal data as described in this Privacy Policy (either in general, based on the types of personal data you expect or elect to process or have processed by us or via the Services, or due to the nature of such processing) (\" Consent \"), your acceptance of our Terms and of this Privacy Policy will be deemed as your consent to the processing of your personal data for all purposes detailed in this Privacy Policy, unless applicable law requires a different form of consent. If you wish to revoke such consent, please contact us at [email protected] ."
+        ],
+        [
+          "+",
+          "Specifically, we use personal data for the following purposes (and in reliance on the legal bases for processing noted next to them, as appropriate):"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Specifically, we use personal data for the following purposes (and in reliance on the legal bases for processing noted next to them, as appropriate):",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Customer and User personal data"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To provide our Prospects, Users, Technology Partners and Customers with assistance and support, to test and monitor the Services, diagnose or fix technical issues, and to train our Customers' and Customer-facing staff (Performance of Contract; Legitimate Interests) ;"
+    },
+    {
+      "kind": "change",
+      "before": "To gain a better understanding of how Users, Prospects and Technology Partners evaluate, use, and interact with our Services, to utilize such information to continuously improve our Services, the overall performance, user-experience and value generated therefrom. We collect such information automatically through their usage of the Services, including through User's utilization of artificial intelligence capabilities in the Platform (Legitimate Interests) ;",
+      "after": "To gain a better understanding of how Users, Prospects and Technology Partners evaluate, use, and interact with our Services, to utilize such information to continuously improve our Services, the overall performance, user-experience and value generated therefrom. We collect such information automatically through their usage of the Services, including through User's utilization of artificial intelligence capabilities o n the Platform (Legitimate Interests) ;",
+      "words": [
+        [
+          "=",
+          "To gain a better understanding of how Users, Prospects and Technology Partners evaluate, use, and interact with our Services, to utilize such information to continuously improve our Services, the overall performance, user-experience and value generated therefrom. We collect such information automatically through their usage of the Services, including through User's utilization of artificial intelligence capabilities "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "o n"
+        ],
+        [
+          "=",
+          " the Platform (Legitimate Interests) ;"
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence",
+        "improve our services",
+        "legitimate interest"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "To create aggregated, statistical data, inferred non-personal data or anonymized or pseudonymized data (rendered non-personal), which we or others may use to provide and improve our respective Services, or for any other business purpose such as business intelligence (Legitimate Interests) ;"
+    },
+    {
+      "kind": "same",
+      "text": "To facilitate and optimize our marketing campaigns, ad management and sales operations, and to manage and deliver advertisements for our Services more effectively, including on other websites and applications. Such activities allow us to highlight the benefits of using our Services, and thereby to increase your engagement and overall satisfaction with our Services. This includes contextual, behavioral and interests-based advertising based on User, Prospect and Technology Partner activities, preferences or other data available to us or to our Services Providers (as defined below), and business partners (Legitimate Interests; Consent) ;"
+    },
+    {
+      "kind": "change",
+      "before": "To contact our Customers, Users, Prospects and Technology Partners with general or personalized Services-related messages, as well as promotional messages that may be of specific interest to them (Performance of Contract; Legitimate Interests; Consent) ;",
+      "after": "To contact our Customers, Users, Prospects and Technology Partners with general or personalized Services-related messages and calls, as well as promotional messages and calls that may be of specific interest to them (Performance of Contract; Legitimate Interests; Consent) To support and enhance our data security measures, including for the purposes of preventing and mitigating the risks of fraud, error or any illegal or prohibited activity (Performance of Contract; Legitimate Interests; Legal Obligation) ;",
+      "words": [
+        [
+          "=",
+          "To contact our Customers, Users, Prospects and Technology Partners with general or personalized Services-related messages"
+        ],
+        [
+          "+",
+          " and calls"
+        ],
+        [
+          "=",
+          ", as well as promotional messages"
+        ],
+        [
+          "+",
+          " and calls"
+        ],
+        [
+          "=",
+          " that may be of specific interest to them (Performance of Contract; Legitimate Interests; Consent) "
+        ],
+        [
+          "+",
+          "To support and enhance our data security measures, including for the purposes of preventing and mitigating the risks of fraud, error or any illegal or prohibited activity (Performance of Contract"
+        ],
+        [
+          "=",
+          ";"
+        ],
+        [
+          "+",
+          " Legitimate Interests; Legal Obligation) ;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To support and enhance our data security measures, including for the purposes of preventing and mitigating the risks of fraud, error or any illegal or prohibited activity (Performance of Contract; Legitimate Interests; Legal Obligation) ;",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To explore and pursue growth opportunities by facilitating a stronger local presence and tailored experiences, including through partnerships with local distributors, resellers, business partners and providers of professional services related to our Services (\" Partners \", as further described in Section 4 below) (Legitimate Interests) ;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For any other lawful purpose, or other purpose that you consent to in connection with provisioning our Services. (Legal Obligation; Consent) ."
+    },
+    {
+      "kind": "add",
+      "after": "Our use of AI: We may use AI-assisted technologies to support and assist our teams in carrying out the processing activities described above, such as analyzing how our Services are used, generating insights, summaries and recommendations, providing support, operating virtual agents and assistants that interact with Prospects, Users and Technology Partners, and recording, transcribing, summarizing and analyzing calls, meetings and communications. Where we use AI, we do so as permitted by applicable law, in accordance with this Privacy Policy, and to support the purposes described herein.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "With respect to personal data we obtain from Google OAuth API Scopes, used in our integration with certain Google Services (\" Integrated Google Services \"), our use of such personal data and data aggregated, anonymized, or derived therefrom (\" Restricted personal data \"), is limited to the following purposes, in adherence with the Limited Use requirements as detailed in Google API Services Data Policy (version of September 3, 2020):"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may disclose personal data in the following instances:"
+    },
+    {
+      "kind": "change",
+      "before": "Service Providers : We engage selected third-party companies and individuals as \"Service Providers\", to perform services on our behalf or complementary to our own. These include providers of Third Party Services (as defined in the Terms ), such as: hosting and server co-location services, communications and content delivery networks (CDNs), data and cyber security services, billing and payment processing services, fraud detection, investigation and prevention services, web and mobile analytics, email and communication distribution and monitoring services, session or activity recording services, call recording, analytics and transcription services, event production and hosting services, remote access services, performance measurement, data optimization and marketing services, social and advertising networks, content, lead generating and data enrichment providers, email, voicemails, video conferencing solutions, support and customer relation management systems, third-party customer support providers, and our legal, compliance and financial advisors and auditors.",
+      "after": "Service Providers : We engage selected third-party companies and individuals as \"Service Providers\", to perform services on our behalf or complementary to our own. These include providers of Third Party Services (as defined in the Terms ), such as: hosting and server co-location services, communications and content delivery networks (CDNs), data and cyber security services, billing and payment processing services, fraud detection, investigation and prevention services, web and mobile analytics, email and communication distribution and monitoring services, session or activity recording services, call recording, analytics and transcription services, event production and hosting services, remote access services, performance measurement, data optimization and marketing services, social and advertising networks, content, lead generating and data enrichment providers, email, voicemails, video conferencing solutions, support and customer relation management systems, third-party customer support providers, third-party AI and LLM providers, and our legal, compliance and financial advisors and auditors.",
+      "words": [
+        [
+          "=",
+          "Service Providers : We engage selected third-party companies and individuals as \"Service Providers\", to perform services on our behalf or complementary to our own. These include providers of Third Party Services (as defined in the Terms ), such as: hosting and server co-location services, communications and content delivery networks (CDNs), data and cyber security services, billing and payment processing services, fraud detection, investigation and prevention services, web and mobile analytics, email and communication distribution and monitoring services, session or activity recording services, call recording, analytics and transcription services, event production and hosting services, remote access services, performance measurement, data optimization and marketing services, social and advertising networks, content, lead generating and data enrichment providers, email, voicemails, video conferencing solutions, support and customer relation management systems, third-party customer support providers, "
+        ],
+        [
+          "+",
+          "third-party AI and LLM providers, "
+        ],
+        [
+          "=",
+          "and our legal, compliance and financial advisors and auditors."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "large language model"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Our Service Providers may have access to personal data, depending on each of their specific roles and purposes in facilitating and enhancing our Services or other activities, and may only use the data as determined in our agreements with them."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5. Cookies and Tracking Technologies"
+    },
+    {
+      "kind": "change",
+      "before": "Our Sites and Services (including some of our Services Providers) utilize \"cookies\", anonymous identifiers, pixels, container tags and other technologies in order for us to provide and monitor our Services and Sites, to ensure that they perform properly, to analyze our performance and marketing activities, and to personalize your experience. Such cookies and similar files or tags may also be temporarily placed on your device. Certain cookies and other technologies serve to recall personal data, such as an IP address, as indicated by a Prospect, User or Technology Partner. To learn more about our practices concerning cookies and tracking, please see our Cookie Policy . You may also use the \"Cookie settings\" feature available in our Services depending on your location and activity on our Services, as applicable.",
+      "after": "Our Sites and Services (including some of our Services Providers) utilize \"cookies\", anonymous identifiers, pixels, container tags and similar technologies to provide and monitor our Sites and Services, ensure their proper operation, analyze performance and marketing activities, and to personalize your experience. These technologies may be temporarily placed on your device and may collect or recall personal data, such as an IP address, as indicated by a Prospect, User or Technology Partner. To learn more about our practices concerning cookies and tracking, please see our Cookie Policy .",
+      "words": [
+        [
+          "=",
+          "Our Sites and Services (including some of our Services Providers) utilize \"cookies\", anonymous identifiers, pixels, container tags and "
+        ],
+        [
+          "-",
+          "other"
+        ],
+        [
+          "+",
+          "similar"
+        ],
+        [
+          "=",
+          " technologies"
+        ],
+        [
+          "-",
+          " in order for us"
+        ],
+        [
+          "=",
+          " to provide and monitor our "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "Sites"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "Sites"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          " to"
+        ],
+        [
+          "=",
+          " ensure "
+        ],
+        [
+          "-",
+          "that"
+        ],
+        [
+          "+",
+          "their"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "they"
+        ],
+        [
+          "+",
+          "proper"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "perform properly"
+        ],
+        [
+          "+",
+          "operation"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "to "
+        ],
+        [
+          "=",
+          "analyze"
+        ],
+        [
+          "-",
+          " our"
+        ],
+        [
+          "=",
+          " performance and marketing activities, and to personalize your experience. "
+        ],
+        [
+          "-",
+          "Such"
+        ],
+        [
+          "+",
+          "These"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "cookies and similar files or tags"
+        ],
+        [
+          "+",
+          "technologies"
+        ],
+        [
+          "=",
+          " may"
+        ],
+        [
+          "-",
+          " also"
+        ],
+        [
+          "=",
+          " be temporarily placed on your device"
+        ],
+        [
+          "-",
+          ". Certain cookies"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "other"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "technologies"
+        ],
+        [
+          "+",
+          "collect"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "serve to"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " recall personal data, such as an IP address, as indicated by a Prospect, User or Technology Partner. To learn more about our practices concerning cookies and tracking, please see our Cookie Policy ."
+        ],
+        [
+          "-",
+          " You may also use the \"Cookie settings\" feature available in our Services depending on your location and activity on our Services, as applicable."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Depending on your location and activity, you may manage your preferences through the \"Cookie settings\" feature. US residents may also opt out of cookies that may involve the \"sale\" or \"sharing\" of personal information by:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Selecting \"Do not sell or share my personal data\" in the cookie banner, where available, or adjusting the preferences accessible through the \"Cookie settings\" link in the website footer; or",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Enabling the Global Privacy Control (GPC) signal in each participating browser you use.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We do not respond to \"Do Not Track\" signals. However, most browsers allow you to manage, block or delete cookies. We recognize GPC signals as required by applicable law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Please note that we do not change our practices in response to a \"Do Not Track\" signal in the HTTP header from a browser or mobile application, however, most browsers allow you to control cookies, including whether or not to accept them and how to remove them. You may set most browsers to notify you if you receive a cookie, or to block or remove cookies altogether.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "6. Communications"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Updates and Amendments : We may update and amend this Privacy Policy from time to time by posting an amended version on our Services. The amended version will be effective as of the date it is published. When we make material changes to this Privacy Policy, we will give notice as appropriate under the circumstances, e.g., by displaying a prominent notice within the Services or by sending an email. Your continued use of the Services after the changes have been implemented will constitute your acceptance of the changes."
+    },
+    {
+      "kind": "add",
+      "after": "Sale and Sharing under US Data Protection Laws : Under some US data protection laws, like the CCPA, our disclosure of certain internet activity and device information with third parties through cookies may be considered a \"sale\" or \"sharing\" of personal information for targeted advertising. We do so in pursuit of the business and commercial purposes described in Section 2 above.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For the purposes of the CCPA, in the last 12 months we have \"sold\" or \"shared\" Internet or Other Electronic Network Activity Information, Geolocation Data, and Commercial Information with our analytics and advertising partners and service providers.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you have any questions or would like to exercise your rights under applicable US state laws , you can contact [email protected] .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Accessibility : Upon request, this Privacy Policy can be read by a screen reader. For more information, please contact [email protected] ."
+    }
+  ]
+}

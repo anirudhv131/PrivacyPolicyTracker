@@ -1,0 +1,67 @@
+{
+  "id": "a-20261009-monday--tos",
+  "app_id": "monday",
+  "app_name": "monday.com",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://monday.com/l/legal/tos/",
+  "detected_at": "2026-10-09T12:30:13Z",
+  "previous_check": "2026-09-08",
+  "wayback_url": "https://web.archive.org/web/20261009123013/https://monday.com/l/legal/tos/",
+  "previous_wayback_url": "https://web.archive.org/web/20260908063745/https://monday.com/l/legal/tos/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "1 paragraph edited. Changed wording mentions “AI”.",
+  "excerpt": "8.13. Usage Based Offerings . In addition to any other limitations set out in these Terms, certain Services, features, or functionalities (including, without limitation, automations, integrations, monday AI, or other consumption-based offerings) may be subject to usage limits or other consumption-based measures (\"…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "8.12. Payment through Partner . If Customer purchased Services from a monday.com authorized reseller, distributor or engages with an intermediary to fulfill its payment obligations hereunder to us which is approved by us (\" Partner \"), then to the extent there is any conflict between these Terms and the agreement entered between Customer and the respective Partner, including any purchase order (\" Partner Agreement \"), then, as between Customer and monday.com, these Terms shall prevail. Any rights granted to Customer and/or any of the other Users in such Partner Agreement which are not contained in these Terms, apply only as between Customer and the respective Partner. In that case, Customer must seek redress or realization or enforcement of such rights solely with the Partner and not monday.com. For clarity, Customer's and its Users' access to the Services is subject to our receipt from Partner of the payment of the applicable Fees paid by Customer to Partner. Customer hereby acknowledges that at any time, at our discretion, the billing of the Fees may be assigned to us, such that Customer shall pay us directly the respective Fees."
+    },
+    {
+      "kind": "change",
+      "before": "8.13. Usage Based Offerings . In addition to any other limitations set out in these Terms, certain Services, features, or functionalities (including, without limitation, automations, integrations, monday AI, or other consumption-based offerings) may be subject to usage limits or other consumption-based measures (\" Usage Based Offering(s) \"). The Usage Based Offering shall be subject to a usage balance (e.g. credits and/or bucket etc.) which will expire at the end of the usage period and do not roll over and such are non refundable (\" Usage Balance \"). monday.com's measurement of the Usage Based shall be final and binding. If Customer exceeds the applicable Usage Balance during the relevant period, monday.com may, at its sole discretion: (i) charge additional Fees; (ii) limit or suspend access to Usage Based Offering(s); and/or (iii) require Customer to Upgrade.",
+      "after": "8.13. Usage Based Offerings . In addition to any other limitations set out in these Terms, certain Services, features, or functionalities (including, without limitation, automations, integrations, monday AI, or other consumption-based offerings) may be subject to usage limits or other consumption-based measures (\" Usage Based Offering(s) \"). The Usage Based Offering shall be subject to a usage balance (e.g. credits and/or bucket etc.) which will expire at the end of the usage period and do not roll over and such are non refundable (\" Usage Balance \"). monday.com's measurement of the Usage Balance shall be final and binding. If Customer exceeds the applicable Usage Balance during the relevant period, monday.com may, at its sole discretion: (i) charge additional Fees; (ii) limit or suspend access to Usage Based Offering(s); and/or (iii) require Customer to Upgrade.",
+      "words": [
+        [
+          "=",
+          "8.13. Usage Based Offerings . In addition to any other limitations set out in these Terms, certain Services, features, or functionalities (including, without limitation, automations, integrations, monday AI, or other consumption-based offerings) may be subject to usage limits or other consumption-based measures (\" Usage Based Offering(s) \"). The Usage Based Offering shall be subject to a usage balance (e.g. credits and/or bucket etc.) which will expire at the end of the usage period and do not roll over and such are non refundable (\" Usage Balance \"). monday.com's measurement of the Usage "
+        ],
+        [
+          "-",
+          "Based"
+        ],
+        [
+          "+",
+          "Balance"
+        ],
+        [
+          "=",
+          " shall be final and binding. If Customer exceeds the applicable Usage Balance during the relevant period, monday.com may, at its sole discretion: (i) charge additional Fees; (ii) limit or suspend access to Usage Based Offering(s); and/or (iii) require Customer to Upgrade."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "9. Refund Policy; Chargeback."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "a-20261101-canva--tos",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.canva.com/policies/terms-of-use/",
+  "detected_at": "2026-11-01T15:48:39Z",
+  "previous_check": "2026-10-01",
+  "wayback_url": "https://web.archive.org/web/20261101154839/https://www.canva.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20261001070426/https://www.canva.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "2 paragraphs added, 2 paragraphs edited. Changed wording mentions “AI”.",
+  "excerpt": "6. Use of Products",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Terms of Use"
+    },
+    {
+      "kind": "change",
+      "before": "These Terms of Use are effective as of 19 August 2026. See previous versions of the Terms of Use and other policies in our Policy Archives ⁠ (opens in a new tab or window) .",
+      "after": "These Terms of Use are effective as of 30 October 2026. See previous versions of the Terms of Use and other policies in our Policy Archives ⁠ (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "These Terms of Use are effective as of "
+        ],
+        [
+          "-",
+          "19"
+        ],
+        [
+          "+",
+          "30"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "August"
+        ],
+        [
+          "+",
+          "October"
+        ],
+        [
+          "=",
+          " 2026. See previous versions of the Terms of Use and other policies in our Policy Archives ⁠ (opens in a new tab or window) ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Welcome to Canva! These Terms of Use (\"Terms\") apply to your (\"you\" or \"your\") use of Canva's visual communication platform (the \"Service\"). By using the Service, you agree that these terms will become a legally binding agreement between you and the Canva Contracting Entity identified in these Terms (\"Canva\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can purchase a domain from us via a third party or bring your own domain name. There are rules that apply to everyone's use of domain services and certain responsibilities you have in relation to your domain."
+    },
+    {
+      "kind": "change",
+      "before": "6. Use of AI Products",
+      "after": "6. Use of Products",
+      "words": [
+        [
+          "=",
+          "6. Use of "
+        ],
+        [
+          "-",
+          "AI "
+        ],
+        [
+          "=",
+          "Products"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Your use of certain Canva products and features may be subject to additional obligations and restrictions in the Feature Specific Terms ⁠ (opens in a new tab or window) .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You may use AI-powered features and functionality Canva may make available on the Service from time to time (collectively, \" AI Products\" ). Your use of AI Products is subject to additional obligations and restrictions in the AI Product Terms ⁠ (opens in a new tab or window) ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "add",
+      "after": "Canva's Electronic Signature Feature Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Print Marketplace Seller Terms"
+    }
+  ]
+}

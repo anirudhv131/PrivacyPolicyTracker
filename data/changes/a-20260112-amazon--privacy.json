@@ -1,0 +1,122 @@
+{
+  "id": "a-20260112-amazon--privacy",
+  "app_id": "amazon",
+  "app_name": "Amazon",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+  "detected_at": "2026-01-12T20:13:29Z",
+  "previous_check": "2025-12-08",
+  "wayback_url": "https://web.archive.org/web/20260112201329/https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+  "previous_wayback_url": "https://web.archive.org/web/20251208001148/https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "1 paragraph added, 1 paragraph edited, 2 paragraphs removed. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "Generative AI Development Disclosure",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 2,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Amazon.com Privacy Notice"
+    },
+    {
+      "kind": "change",
+      "before": "Last updated: June 30, 2025. View the prior version of this Privacy Notice.",
+      "after": "Last updated: December 31, 2025. View the prior version of this Privacy Notice.",
+      "words": [
+        [
+          "=",
+          "Last updated: "
+        ],
+        [
+          "-",
+          "June"
+        ],
+        [
+          "+",
+          "December"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "30"
+        ],
+        [
+          "+",
+          "31"
+        ],
+        [
+          "=",
+          ", 2025. View the prior version of this Privacy Notice."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We know that you care how information about you is used and shared, and we appreciate your trust that we will do so carefully and sensibly. This Privacy Notice describes how Amazon.com and its affiliates (collectively \"Amazon\") collect and process your personal information through Amazon products, services, stores, website and physical locations, devices and applications that reference this Privacy Notice (together \"Amazon Services\"). By using Amazon Services, you are consenting to the practices described in this Privacy Notice."
+    },
+    {
+      "kind": "remove",
+      "before": "Please read our Additional State-Specific Privacy Disclosures and Consumer Health Data Privacy Disclosure for additional information about the processing of your personal data and your rights under applicable U.S. state data privacy laws.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What Personal Information About Customers Does Amazon Collect?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Community Guidelines"
+    },
+    {
+      "kind": "add",
+      "after": "Generative AI Development Disclosure",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Examples of Information Collected"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "employ Product Availability Alerts , such as Available to Order Notifications."
+    },
+    {
+      "kind": "remove",
+      "before": "As a result of those actions, you might supply us with such information as:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "identifying information such as your name, address, and phone numbers;"
+    }
+  ]
+}

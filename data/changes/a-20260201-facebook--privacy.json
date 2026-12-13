@@ -1,0 +1,760 @@
+{
+  "id": "a-20260201-facebook--privacy",
+  "app_id": "facebook",
+  "app_name": "Facebook",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.facebook.com/privacy/policy/",
+  "detected_at": "2026-02-01T06:15:42Z",
+  "previous_check": "2025-12-01",
+  "wayback_url": "https://web.archive.org/web/20260201061542/https://www.facebook.com/privacy/policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20251201025600/https://www.facebook.com/privacy/policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence"
+  ],
+  "summary": "19 paragraphs added, 9 paragraphs edited, 14 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”.",
+  "excerpt": "Personalizing features, content and recommendations , such as your Facebook Feed , Instagram Feed , AI at Meta , Stories and ads.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 19,
+    "removed": 14,
+    "edited": 9
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "add",
+      "after": "Highlights",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Seeing if our Products are working correctly, such as troubleshooting, and fixing it when it's not working",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Personalizing features, content and recommendations , such as your Facebook Feed , Instagram Feed , AI at Meta , Stories and ads.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Highlights"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To personalize offers, ads and other sponsored or commercial content"
+    },
+    {
+      "kind": "change",
+      "before": "To develop and provide features and integrations",
+      "after": "To develop, provide and personalize features and integrations",
+      "words": [
+        [
+          "=",
+          "To develop"
+        ],
+        [
+          "+",
+          ", provide"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "provide"
+        ],
+        [
+          "+",
+          "personalize"
+        ],
+        [
+          "=",
+          " features and integrations"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To understand how people use and interact with Meta Company Products"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To promote the safety, security and integrity of Meta Products , users, employees, property and the public. Learn more ."
+    },
+    {
+      "kind": "remove",
+      "before": "Why and how we process your information",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Information categories we use (see ' What Information do we collect? ' for more information on each information category) The actual information we use depends on your factual circumstances, but could include any of the following:",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Personalize features and content (such as your Facebook Feed , Instagram Feed and Stories);",
+      "after": "Personalize features and content (such as your Facebook Feed , Instagram Feed , AI at Meta and Stories);",
+      "words": [
+        [
+          "=",
+          "Personalize features and content (such as your Facebook Feed , Instagram Feed "
+        ],
+        [
+          "+",
+          ", AI at Meta "
+        ],
+        [
+          "=",
+          "and Stories);"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Personalize the ads people see, and",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Make suggestions for you (such as people you may know, groups or events that you may be interested in or topics that you may want to follow) on and off our products.",
+      "after": "Make suggestions for you (such as people you may know, groups or events that you may be interested in or topics that you may want to follow) on and off our Products.",
+      "words": [
+        [
+          "=",
+          "Make suggestions for you (such as people you may know, groups or events that you may be interested in or topics that you may want to follow) on and off our "
+        ],
+        [
+          "-",
+          "products"
+        ],
+        [
+          "+",
+          "Products"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Content you create, like posts, comments or audio"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information from cookies and similar technologies"
+    },
+    {
+      "kind": "remove",
+      "before": "Providing ads on the Meta Company Products: Our ads system automatically processes information that we've collected and stored associated with you. Our ads system uses this information to understand your interests and your preferences and personalize your ads across the Meta Company Products. Our ads system prioritizes what ad to show you based on what audience advertisers want to reach. Then we match the ad to people who might be interested. Learn more about how our ads system works",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Age",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The gender you provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Information about ads we show you and how you engage with those ads",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Location information",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Device characteristics and device software",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To associate your accounts on Meta Company Products with your WhatsApp account in the same Accounts Center and share your information with WhatsApp."
+    },
+    {
+      "kind": "remove",
+      "before": "Note: the list below is about information from Meta. For information that WhatsApp shares with Meta see the WhatsApp Help Center article . Your activity and information you provide Friends, followers and other connections App, browser and device information",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Create and maintain your account and profile,"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Provide advertising products,"
+    },
+    {
+      "kind": "change",
+      "before": "Understand and enable creation of content like text, audio, images and videos, including through artificial intelligence technology we provide,",
+      "after": "Understand and enable creation of content like text, audio, images and videos, including through AI at Meta ,",
+      "words": [
+        [
+          "=",
+          "Understand and enable creation of content like text, audio, images and videos, including through "
+        ],
+        [
+          "-",
+          "artificial"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "intelligence"
+        ],
+        [
+          "+",
+          "at"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "technology"
+        ],
+        [
+          "+",
+          "Meta"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "we provide"
+        ],
+        [
+          "=",
+          ","
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Undertake analytics, and",
+      "after": "Undertake analytics,",
+      "words": [
+        [
+          "=",
+          "Undertake analytics,"
+        ],
+        [
+          "-",
+          " and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Facilitate your purchases and payments on Meta Pay or other Meta checkout experiences.",
+      "after": "Facilitate your purchases and payments on Meta Pay or other Meta checkout experiences, and",
+      "words": [
+        [
+          "=",
+          "Facilitate your purchases and payments on Meta Pay or other Meta checkout experiences"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ", and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "See if a product is working correctly,",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Troubleshoot and fix it when it's not,",
+      "after": "See if our Products are working correctly, such as troubleshooting, and fixing it when it's not working.",
+      "words": [
+        [
+          "-",
+          "Troubleshoot"
+        ],
+        [
+          "+",
+          "See if our Products are working correctly, such as troubleshooting,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "fix"
+        ],
+        [
+          "+",
+          "fixing"
+        ],
+        [
+          "=",
+          " it when it's not"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " working."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Test out new products and features to see if they work,",
+      "after": "Develop and improve products and features,",
+      "words": [
+        [
+          "-",
+          "Test"
+        ],
+        [
+          "+",
+          "Develop"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "out"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "new"
+        ],
+        [
+          "+",
+          "improve"
+        ],
+        [
+          "=",
+          " products and features"
+        ],
+        [
+          "-",
+          " to see if they work"
+        ],
+        [
+          "=",
+          ","
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Build and test out new products and features to see if they work,",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Get feedback on our ideas for products or features, and"
+    },
+    {
+      "kind": "change",
+      "before": "Conduct surveys and other research about what you like about our Products and brands and what we can do better.",
+      "after": "Conduct surveys and other research about what you like about our Products and brands and on what we can do better for Meta Products and brands.",
+      "words": [
+        [
+          "=",
+          "Conduct surveys and other research about what you like about our Products and brands and "
+        ],
+        [
+          "+",
+          "on "
+        ],
+        [
+          "=",
+          "what we can do better"
+        ],
+        [
+          "+",
+          " for Meta Products and brands"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Content you create, like posts, comments or audio"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content and messages, subject to applicable law"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information from cookies and similar technologies"
+    },
+    {
+      "kind": "add",
+      "after": "Public content you or others create or share, like posts, comments or audio on Meta Products",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Verify accounts and activity,"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content and messages, subject to applicable law"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content and messages, subject to applicable law"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information from cookies and similar technologies"
+    },
+    {
+      "kind": "remove",
+      "before": "Processing information subject to special protections under applicable laws that you provide so we can share it with those you choose, to provide, personalize and improve our Products and to undertake analytics. We'll collect, store, publish and apply automated, or sometimes manual (human), processing for these purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Any information with special protections that you choose to provide, such as your religious views, your sexual orientation, political views, health, racial or ethnic origin, philosophical beliefs or trade union membership, or as part of surveys you choose to participate in, and where you have given your explicit consent"
+    },
+    {
+      "kind": "remove",
+      "before": "Receiving and using information from third parties to tailor the ads you see: We'll use information that advertisers, businesses and other partners provide us about activity off Meta Company Products that we have associated with you to personalize ads that we show you on Meta Products, and on websites, apps and devices that use our advertising services. We receive this information whether or not you're logged in or have an account on our Products. See the for more information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information and content you provide, such as your name or email address"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Content you provide through our camera feature or your camera roll settings, or through our voice-enabled features"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content and messages, subject to applicable law"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content and messages, subject to applicable law"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information from cookies and similar technologies"
+    },
+    {
+      "kind": "remove",
+      "before": "Anonymizing your information In some cases, we anonymize information we have associated with you, such as your activity on and off our Products, and use the resulting information, for example, to provide and improve our Meta Products, including ads.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Content you create, like posts, comments or audio"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content, subject to applicable law"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information from cookies and similar technologies"
+    },
+    {
+      "kind": "remove",
+      "before": "For processing information when the law requires it: Where we are under an obligation to disclose information such as, for example, if we receive a valid legal request for certain information such as a search warrant, we will access, preserve and/or share your information with regulators, law enforcement or others. The way in which the information will be processed depends on the specific circumstances. See the \"How do we respond to legal requests, prevent harm and promote safety and integrity?\" section of the Meta Privacy Policy for more. \" Information for Law Enforcement Authorities \" provides information on the operational guidelines law enforcement needs to follow.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Content you create, like posts, comments or audio"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Metadata about content and messages, subject to applicable law"
+    },
+    {
+      "kind": "add",
+      "after": "Interactions with AI at Meta and related metadata. For example, information you or others exchange with AI at Meta like content and messages",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Types of content you view or interact with, and how you interact with it"
+    }
+  ]
+}

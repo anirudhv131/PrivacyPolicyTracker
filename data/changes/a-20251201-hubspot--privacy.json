@@ -1,0 +1,165 @@
+{
+  "id": "a-20251201-hubspot--privacy",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://legal.hubspot.com/privacy-policy",
+  "detected_at": "2025-12-01T00:14:42Z",
+  "previous_check": "2025-11-01",
+  "wayback_url": "https://web.archive.org/web/20251201001442/https://legal.hubspot.com/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20251101001049/https://legal.hubspot.com/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "artificial intelligence",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph added, 1 paragraph edited, 2 paragraphs removed. Changed wording mentions “AI”, “algorithm”, “artificial intelligence”, “machine learning”, “model training”. It appears to cover training on user content.",
+  "excerpt": "We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our AI models and similar products and services that rely on machine learning. You may opt out of having your Customer Data used to train our AI models by emailing privacy@hubspot.com .",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 2,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "2.3 To Improve and Develop Our Communication, Product and Services. We use the information you provide us, professional data, log files, and usage data about how you or your users interact with our product and services to develop and improve our products, services, and communications. For example, we use usage data to assess trends and usage across the product to help us determine what new features or integrations our users may be interested in."
+    },
+    {
+      "kind": "change",
+      "before": "We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our machine learning and artificial intelligence algorithms and models within the Subscription Service and similar products and services. You may opt out of having your Customer Data used for such purposes by emailing privacy@hubspot.com .",
+      "after": "We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our AI models and similar products and services that rely on machine learning. You may opt out of having your Customer Data used to train our AI models by emailing privacy@hubspot.com .",
+      "words": [
+        [
+          "=",
+          "We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our "
+        ],
+        [
+          "-",
+          "machine learning and artificial intelligence algorithms and"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " models"
+        ],
+        [
+          "-",
+          " within the Subscription Service"
+        ],
+        [
+          "=",
+          " and similar products and services"
+        ],
+        [
+          "+",
+          " that rely on machine learning"
+        ],
+        [
+          "=",
+          ". You may opt out of having your Customer Data used "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "train"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "purposes"
+        ],
+        [
+          "+",
+          "our AI models"
+        ],
+        [
+          "=",
+          " by emailing privacy@hubspot.com ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "HubSpot Terms Tip: Please see the \" Opt out of HubSpot's machine learning data use \" knowledge base article to learn more about how your Customer Data is being used to train HubSpot models.",
+      "ai_terms": [
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We may publish data about how our product and services are being used across our customer base. When we share statistical information externally in this way, the data will be aggregated and we will not identify individual users or customers. For example, we may publish blog posts on trends or insights into how users are interacting with our product."
+    },
+    {
+      "kind": "remove",
+      "before": "HubSpot Terms Tip: Please see the \" Opt out of HubSpot's machine learning data use \" knowledge base article to learn more about how your Customer Data is being used to train HubSpot models.",
+      "ai_terms": [
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "2.4 To Secure and Protect our Product and HubSpot Users. We use your account information to investigate and help prevent security incidents. We may also use this information to meet legal requirements. We use your information to verify user accounts, new product sign-ups, and to detect and prevent product abuse. This includes enforcing our Acceptable Use Policy ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "9.1.1 Children's Information In the Subscription Service. Our product, or the Subscription Service, allows our customers to collect children's information, which may be included in Customer Data, under our Customer Terms of Service . For more information about how we process data on behalf of our customers as a processor, review the 'Information We Process on Behalf of Customers When They Use the Subscription Service' subsection of this privacy policy."
+    },
+    {
+      "kind": "remove",
+      "before": "9.2 Third Party Dispute Resolution. If you have an unresolved privacy or data use concern that we have not addressed satisfactorily, please contact our U.S.-based third party dispute resolution provider (free of charge) at https://feedback-form.truste.com/watchdog/request .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10. GOOGLE PRODUCTS AND INTEGRATIONS"
+    }
+  ]
+}

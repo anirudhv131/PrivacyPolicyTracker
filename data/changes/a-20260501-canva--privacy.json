@@ -1,0 +1,411 @@
+{
+  "id": "a-20260501-canva--privacy",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "detected_at": "2026-05-01T11:39:01Z",
+  "previous_check": "2026-04-01",
+  "wayback_url": "https://web.archive.org/web/20260501113901/https://www.canva.com/policies/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20260401175044/https://www.canva.com/policies/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "improve our services",
+    "machine learning",
+    "model training"
+  ],
+  "summary": "4 paragraphs added, 4 paragraphs edited. Changed wording mentions “AI”, “algorithm”, “improve our services”, “machine learning”, “model training”. It appears to cover training on user content.",
+  "excerpt": "For Service improvement (including analytics and machine learning) : We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, including generating and storing that data as Memories, and to train our algorithms, models and AI products and services…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 4,
+    "removed": 0,
+    "edited": 4
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "change",
+      "before": "This Privacy Policy was last updated on March 16, 2026. See previous versions of the Privacy Policy in our Policy Archives. ⁠ (opens in a new tab or window)",
+      "after": "This Privacy Policy was last updated on April 15, 2026. See previous versions of the Privacy Policy in our Policy Archives. ⁠ (opens in a new tab or window)",
+      "words": [
+        [
+          "=",
+          "This Privacy Policy was last updated on "
+        ],
+        [
+          "-",
+          "March"
+        ],
+        [
+          "+",
+          "April"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "16"
+        ],
+        [
+          "+",
+          "15"
+        ],
+        [
+          "=",
+          ", 2026. See previous versions of the Privacy Policy in our Policy Archives. ⁠ (opens in a new tab or window)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The highlighted text is aimed to give a plain English summary of our Privacy Policy. Please ensure you read the main text, as the plain English summary is just a summary and doesn't capture all of the terms."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For data analytics: We use information about you to help us improve the Canva Service and our users' experience, including by monitoring aggregate metrics such as total number of visitors, traffic, and demographic patterns."
+    },
+    {
+      "kind": "change",
+      "before": "For Service improvement (including analytics and machine learning): We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy settings page under your privacy settings ⁠ (opens in a new tab or window) .",
+      "after": "For Service improvement (including analytics and machine learning) : We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, including generating and storing that data as Memories, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy controls page under your privacy settings ⁠ (opens in a new tab or window) . You can manage your Memories in your AI personalization settings ⁠ (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "For Service improvement (including analytics and machine learning)"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ": We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service"
+        ],
+        [
+          "+",
+          ", including generating and storing that data as Memories"
+        ],
+        [
+          "=",
+          ", and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy "
+        ],
+        [
+          "-",
+          "settings"
+        ],
+        [
+          "+",
+          "controls"
+        ],
+        [
+          "=",
+          " page under your privacy settings ⁠ (opens in a new tab or window) ."
+        ],
+        [
+          "+",
+          " You can manage your Memories in your AI personalization settings ⁠ (opens in a new tab or window) ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "algorithm",
+        "improve our services",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "These activities include, but are not limited to:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "MongoDB (Atlas) (data storage)"
+    },
+    {
+      "kind": "add",
+      "after": "Scene Group Ltd (Cavalry Software (as defined in the Cavalry by Canva Terms) and user support)",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Sentry (error monitoring)"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "(U.S. only): Canva Education has been certified compliant with the Children's Online Privacy Protection Act (COPPA) and the Family Educational Rights and Privacy Act (FERPA) by iKeepSafe ⁠ (opens in a new tab or window) . Teachers and parents may contact us on +1 855 228 9195 (toll free) with inquiries concerning our Privacy Policy and use of children's information."
+    },
+    {
+      "kind": "add",
+      "after": "COPPA data retention schedule (U.S. children under 13 using Canva Education) . For personal information collected online from children under 13 in the United States through Canva Education, our written data retention policy (as required by COPPA) is set out in our COPPA Data Retention Schedule for Canva Education ⁠ (opens in a new tab or window) , which forms part of this Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Summary: We've created a safe space for children, who are supervised by teachers, to use Canva. Our main Service at canva.com is not intended for children."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Our local representative in the EEA is European Data Protection Office (EDPO) with registered address at Ground Floor, 71 Lower Baggot Street, Dublin, D02 P593, Ireland."
+    },
+    {
+      "kind": "change",
+      "before": "Our local representative in the United Kingdom is European Data Protection Office UK (EDPO UK) with registered address at 8 Northumberland Avenue, London WC2N 5BY, United Kingdom.",
+      "after": "Our local representative in the United Kingdom is EDPO UK Ltd, Unit 33, Waterside, Schooner Court, 44-48 Wharf Road, London, N1 7UX, United Kingdom.",
+      "words": [
+        [
+          "=",
+          "Our local representative in the United Kingdom is "
+        ],
+        [
+          "-",
+          "European Data Protection Office"
+        ],
+        [
+          "+",
+          "EDPO"
+        ],
+        [
+          "=",
+          " UK "
+        ],
+        [
+          "-",
+          "(EDPO"
+        ],
+        [
+          "+",
+          "Ltd,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "UK)"
+        ],
+        [
+          "+",
+          "Unit"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "33,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "registered"
+        ],
+        [
+          "+",
+          "Waterside,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "address"
+        ],
+        [
+          "+",
+          "Schooner"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "at"
+        ],
+        [
+          "+",
+          "Court,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "44-48"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Northumberland"
+        ],
+        [
+          "+",
+          "Wharf"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Avenue"
+        ],
+        [
+          "+",
+          "Road"
+        ],
+        [
+          "=",
+          ", London"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "WC2N"
+        ],
+        [
+          "+",
+          "N1"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "5BY"
+        ],
+        [
+          "+",
+          "7UX"
+        ],
+        [
+          "=",
+          ", United Kingdom."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The EDPO and EDPO UK can both be contacted at privacy@edpo.com. If you are in the EEA, data subject request forms can be accessed at http://edpo.com/gdpr-data-request/. If you are in the UK, data subject request forms can be accessed at https://edpo.com/uk-gdpr-data-request/."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "add",
+      "after": "Children under 13 using Canva Education (U.S. COPPA) - data retention",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cavalry Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Fontsmith Collection End User License Agreement"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Canva Master Services Agreement"
+    },
+    {
+      "kind": "change",
+      "before": "Beta Service Terms",
+      "after": "Canva AI Beta Program Terms",
+      "words": [
+        [
+          "+",
+          "Canva AI "
+        ],
+        [
+          "=",
+          "Beta "
+        ],
+        [
+          "-",
+          "Service"
+        ],
+        [
+          "+",
+          "Program"
+        ],
+        [
+          "=",
+          " Terms"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Affinity Terms"
+    }
+  ]
+}

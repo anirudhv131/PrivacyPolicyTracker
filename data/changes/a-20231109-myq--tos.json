@@ -1,0 +1,1070 @@
+{
+  "id": "a-20231109-myq--tos",
+  "app_id": "myq",
+  "app_name": "myQ (Chamberlain)",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.myq.com/terms-of-use",
+  "detected_at": "2023-11-09T01:07:20Z",
+  "previous_check": "2023-10-10",
+  "wayback_url": "https://web.archive.org/web/20231109010720/https://www.myq.com/terms-of-use",
+  "previous_wayback_url": "https://web.archive.org/web/20231010133851/https://www.myq.com/terms-of-use",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "algorithm",
+    "neural network"
+  ],
+  "summary": "33 paragraphs added, 30 paragraphs edited, 8 paragraphs removed. Changed wording mentions “algorithm”, “neural network”.",
+  "excerpt": "NEUQUANT Neural-Net quantization algorithm by Anthony Dekker, 1994. See",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 33,
+    "removed": 8,
+    "edited": 30
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Rest of World License Agreement and Terms Of Use European Economic Area Resident License Agreement and Terms of Use"
+    },
+    {
+      "kind": "change",
+      "before": "This version is effective as of January 10, 2022.",
+      "after": "This version is effective as of January 10, 2023",
+      "words": [
+        [
+          "=",
+          "This version is effective as of January 10, "
+        ],
+        [
+          "-",
+          "2022."
+        ],
+        [
+          "+",
+          "2023"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "COMPATIBILITY NOTICE: The MyQ System is compatible with MyQ Hub and Gateways. Your use of certain older and new products may affect compatibility. For confirmation regarding expected compatibility with your devices, check www.chamberlain.com/smartphone-control-products/smartphone-connectivity before installation. These Terms govern all issues and rights with respect to compatibility.",
+      "after": "COMPATIBILITY NOTICE: The MyQ System is compatible with MyQ Hub and Gateways. Your use of certain older and new products may affect compatibility. For confirmation regarding expected compatibility with your devices, check https://www.chamberlain.com/smartphone-control-products/smartphone-connectivity before installation. These Terms govern all issues and rights with respect to compatibility.",
+      "words": [
+        [
+          "=",
+          "COMPATIBILITY NOTICE: The MyQ System is compatible with MyQ Hub and Gateways. Your use of certain older and new products may affect compatibility. For confirmation regarding expected compatibility with your devices, check "
+        ],
+        [
+          "+",
+          "https://"
+        ],
+        [
+          "=",
+          "www.chamberlain.com/smartphone-control-products/smartphone-connectivity before installation. These Terms govern all issues and rights with respect to compatibility."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "IMPORTANT WARNING: TO REDUCE THE RISK OF SERIOUS INJURY OR DEATH, YOU MUST NEVER PERMIT CHILDREN TO ACCESS, USE, OPERATE OR PLAY WITH ANY DEVICE OPERATED BY MyQ OR ANY CONTROLS THEREOF. EXCEPT AS EXPRESSLY PERMITTED BY THESE TERMS OF USE, YOU MUST NEVER USE THE MyQ SYSTEM WHILE DRIVING."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11. Language . These Terms may be provided in a language other than English as a convenience to you. Notwithstanding the existence of non-English language versions of this Agreement, you agree that the English language version is the only official version and in the event of a conflict between the English version and a version in any other language, the English version governs. MyQ® is a registered trademark of The Chamberlain Group, Inc. All other trademarks are the property of their respective owners."
+    },
+    {
+      "kind": "add",
+      "after": "###",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "EXHIBIT A"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "6. Android SDK 8.1"
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Copyright 2014 Google, Inc. All rights reserved."
+    },
+    {
+      "kind": "change",
+      "before": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+      "after": "Redistribution and use in source and binary forms, with or without modification, are",
+      "words": [
+        [
+          "=",
+          "Redistribution and use in source and binary forms, with or without modification, are"
+        ],
+        [
+          "-",
+          " permitted provided that the following conditions are met:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "permitted provided that the following conditions are met:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer."
+    },
+    {
+      "kind": "same",
+      "text": "Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution."
+    },
+    {
+      "kind": "change",
+      "before": "THIS SOFTWARE IS PROVIDED BY GOOGLE, INC. ''AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL GOOGLE, INC. OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "after": "THIS SOFTWARE IS PROVIDED BY GOOGLE, INC. ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL GOOGLE, INC. OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "words": [
+        [
+          "=",
+          "THIS SOFTWARE IS PROVIDED BY GOOGLE, INC. "
+        ],
+        [
+          "-",
+          "''AS"
+        ],
+        [
+          "+",
+          "``AS"
+        ],
+        [
+          "=",
+          " IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL GOOGLE, INC. OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The views and conclusions contained in the software and documentation are those of the authors and should not be interpreted as representing official policies, either expressed or implied, of Google, Inc.",
+      "after": "The views and conclusions contained in the software and documentation are those of the",
+      "words": [
+        [
+          "=",
+          "The views and conclusions contained in the software and documentation are those of the"
+        ],
+        [
+          "-",
+          " authors and should not be interpreted as representing official policies, either expressed or implied, of Google, Inc."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "authors and should not be interpreted as representing official policies, either expressed",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "or implied, of Google, Inc.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "---------------------------------------------------------------------------------------------"
+    },
+    {
+      "kind": "same",
+      "text": "License for third_party/disklrucache:"
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "---------------------------------------------------------------------------------------------"
+    },
+    {
+      "kind": "change",
+      "before": "License for third_party/gif_encoder/AnimatedGifEncoder.java and third_party/gif_encoder/LZWEncoder.java:",
+      "after": "License for third_party/gif_encoder/AnimatedGifEncoder.java and",
+      "words": [
+        [
+          "=",
+          "License for third_party/gif_encoder/AnimatedGifEncoder.java and"
+        ],
+        [
+          "-",
+          " third_party/gif_encoder/LZWEncoder.java:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "third_party/gif_encoder/LZWEncoder.java:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "No copyright asserted on the source code of this class. May be used for any purpose, however, refer to the Unisys LZW patent for restrictions on use of the associated LZWEncoder class. Please forward any corrections to kweiner@fmsware.com."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "License for third_party/gif_encoder/NeuQuant.java"
+    },
+    {
+      "kind": "change",
+      "before": "NEUQUANT Neural-Net quantization algorithm by Anthony Dekker, 1994. See \"Kohonen neural networks for optimal colour quantization\" in \"Network: Computation in Neural Systems\" Vol. 5 (1994) pp 351-367. for a discussion of the algorithm.",
+      "after": "NEUQUANT Neural-Net quantization algorithm by Anthony Dekker, 1994. See",
+      "words": [
+        [
+          "=",
+          "NEUQUANT Neural-Net quantization algorithm by Anthony Dekker, 1994. See"
+        ],
+        [
+          "-",
+          " \"Kohonen neural networks for optimal colour quantization\" in \"Network: Computation in Neural Systems\" Vol. 5 (1994) pp 351-367. for a discussion of the algorithm."
+        ]
+      ],
+      "ai_terms": [
+        "algorithm",
+        "neural network"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "\"Kohonen neural networks for optimal colour quantization\" in \"Network: Computation in Neural Systems\" Vol. 5 (1994) pp 351-367. for a discussion of the algorithm.",
+      "ai_terms": [
+        "algorithm",
+        "neural network"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Any party obtaining a copy of these files from the author, directly or indirectly, is granted, free of charge, a full and unrestricted irrevocable, world-wide, paid up, royalty-free, nonexclusive right and license to deal in this software and documentation files (the \"Software\"), including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons who receive copies from any such party to do so, with the only requirement being that this copyright notice remain intact."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "9. Powermock 1.7.3"
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+      "after": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and",
+      "words": [
+        [
+          "=",
+          "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and"
+        ],
+        [
+          "-",
+          " limitations under the License."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "limitations under the License.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10. Mockito 2.0"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11. AssertJ 3.8"
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Copyright (c) 2015 Twitter, Inc."
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "19. JASidePanels 1.3.2"
+    },
+    {
+      "kind": "add",
+      "after": "https://github.com/gotosleep/JASidePanels",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you happen to meet one of the copyright holders in a bar you are obligated to buy them one pint of beer.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "20. JVFloatLabeledTextField 1.2.0"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "This software contains components with separate copyright and license terms."
+    },
+    {
+      "kind": "change",
+      "before": "Your use of these components is subject to the terms and conditions of the following licenses.",
+      "after": "Your use of these components is subject to the terms and conditions of the",
+      "words": [
+        [
+          "=",
+          "Your use of these components is subject to the terms and conditions of the"
+        ],
+        [
+          "-",
+          " following licenses."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "following licenses.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For the Realm Platform Extensions component"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "MyQ® LICENSE AGREEMENT AND TERMS OF USE"
+    },
+    {
+      "kind": "change",
+      "before": "This version is effective as of May 23, 2018.",
+      "after": "This version is effective as of January 10, 2023.",
+      "words": [
+        [
+          "=",
+          "This version is effective as of "
+        ],
+        [
+          "-",
+          "May"
+        ],
+        [
+          "+",
+          "January"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "23"
+        ],
+        [
+          "+",
+          "10"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "2018"
+        ],
+        [
+          "+",
+          "2023"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "COMPATIBILITY NOTICE: The MyQ System is compatible with MyQ Hub and Gateways. Your use of certain older and new products may affect compatibility. For confirmation regarding expected compatibility with your devices, check https://www.chamberlain.com/smartphone-control-products/smartphone-connectivity before installation. These Terms govern all issues and rights with respect to compatibility."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "41. Android SDK 8.1"
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Copyright 2014 Google, Inc. All rights reserved."
+    },
+    {
+      "kind": "change",
+      "before": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+      "after": "Redistribution and use in source and binary forms, with or without modification, are",
+      "words": [
+        [
+          "=",
+          "Redistribution and use in source and binary forms, with or without modification, are"
+        ],
+        [
+          "-",
+          " permitted provided that the following conditions are met:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "permitted provided that the following conditions are met:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "THIS SOFTWARE IS PROVIDED BY GOOGLE, INC. ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL GOOGLE, INC. OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+    },
+    {
+      "kind": "change",
+      "before": "The views and conclusions contained in the software and documentation are those of the authors and should not be interpreted as representing official policies, either expressed or implied, of Google, Inc.",
+      "after": "The views and conclusions contained in the software and documentation are those of the",
+      "words": [
+        [
+          "=",
+          "The views and conclusions contained in the software and documentation are those of the"
+        ],
+        [
+          "-",
+          " authors and should not be interpreted as representing official policies, either expressed or implied, of Google, Inc."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "authors and should not be interpreted as representing official policies, either expressed",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "or implied, of Google, Inc.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "---------------------------------------------------------------------------------------------"
+    },
+    {
+      "kind": "same",
+      "text": "License for third_party/disklrucache:"
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "---------------------------------------------------------------------------------------------"
+    },
+    {
+      "kind": "change",
+      "before": "License for third_party/gif_encoder/AnimatedGifEncoder.java and third_party/gif_encoder/LZWEncoder.java:",
+      "after": "License for third_party/gif_encoder/AnimatedGifEncoder.java and",
+      "words": [
+        [
+          "=",
+          "License for third_party/gif_encoder/AnimatedGifEncoder.java and"
+        ],
+        [
+          "-",
+          " third_party/gif_encoder/LZWEncoder.java:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "third_party/gif_encoder/LZWEncoder.java:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "No copyright asserted on the source code of this class. May be used for any purpose, however, refer to the Unisys LZW patent for restrictions on use of the associated LZWEncoder class. Please forward any corrections to kweiner@fmsware.com."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Copyright (c) Google, Inc. All Rights Reserved."
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "same",
+      "text": "44. Powermock 1.7.3"
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+      "after": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and",
+      "words": [
+        [
+          "=",
+          "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and"
+        ],
+        [
+          "-",
+          " limitations under the License."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "limitations under the License.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "45. Mockito 2.0"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "46. AssertJ 3.8"
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "a) Subject to the terms of this Agreement, each Contributor hereby grants Recipient a non-exclusive, worldwide, royalty-free copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, distribute and sublicense the Contribution of such Contributor, if any, and such derivative works, in source code and object code form."
+    },
+    {
+      "kind": "change",
+      "before": "b) Subject to the terms of this Agreement, each Contributor hereby grants Recipient a non-exclusive, worldwide, royalty-free patent license under Licensed Patents to make, use, sell, offer to sell, import and otherwise transfer the Contribution of such Contributor, if any, in source code and object code form. This patent license shall apply to the combination of the Contribution and the Program if, at the time the Contribution is added by the Contributor, such addition of the Contribution causes such combination to be covered by the Licensed Patents. The patent license shall not apply to any other combinations which include the Contribution. No hardware per se is licensed hereunder.",
+      "after": "b) Subject to the terms of this Agreement, each Contributor hereby grants Recipient a non-exclusive, worldwide, royalty-free patent license under Licensed Patents to make, use, sell, offer to sell, import and otherwise transfer the Contribution of such Contributor, if any, in source code and object code form. This patent license shall apply to the combination of the Contribution and the Program if, at the time the Contribution is added by the Contributor, such addition of the Contribution causes such combination to be covered by the Licensed Patents. The patent license shall not apply to any other combinations which include the Contribution. No hardware per se is",
+      "words": [
+        [
+          "=",
+          "b) Subject to the terms of this Agreement, each Contributor hereby grants Recipient a non-exclusive, worldwide, royalty-free patent license under Licensed Patents to make, use, sell, offer to sell, import and otherwise transfer the Contribution of such Contributor, if any, in source code and object code form. This patent license shall apply to the combination of the Contribution and the Program if, at the time the Contribution is added by the Contributor, such addition of the Contribution causes such combination to be covered by the Licensed Patents. The patent license shall not apply to any other combinations which include the Contribution. No hardware per se is"
+        ],
+        [
+          "-",
+          " licensed hereunder."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "licensed hereunder.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "c) Recipient understands that although each Contributor grants the licenses to its Contributions set forth herein, no assurances are provided by any Contributor that the Program does not infringe the patent or other intellectual property rights of any other entity. Each Contributor disclaims any liability to Recipient for claims brought by any other entity based on infringement of intellectual property rights or otherwise. As a condition to exercising the rights and licenses granted hereunder, each Recipient hereby assumes sole responsibility to secure any other intellectual property rights needed, if any. For example, if a third party patent license is required to allow Recipient to distribute the Program, it is Recipient's responsibility to acquire that license before distributing the Program.",
+      "after": "c) Recipient understands that although each Contributor grants the licenses to its Contributions set forth herein, no assurances are provided by any Contributor that the Program does not infringe the patent or other intellectual property rights of any other entity. Each Contributor disclaims any liability to Recipient for claims brought by any other entity based on",
+      "words": [
+        [
+          "=",
+          "c) Recipient understands that although each Contributor grants the licenses to its Contributions set forth herein, no assurances are provided by any Contributor that the Program does not infringe the patent or other intellectual property rights of any other entity. Each Contributor disclaims any liability to Recipient for claims brought by any other entity based on"
+        ],
+        [
+          "-",
+          " infringement of intellectual property rights or otherwise. As a condition to exercising the rights and licenses granted hereunder, each Recipient hereby assumes sole responsibility to secure any other intellectual property rights needed, if any. For example, if a third party patent license is required to allow Recipient to distribute the Program, it is Recipient's responsibility to acquire that license before distributing the Program."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "infringement of intellectual property rights or otherwise. As a condition to exercising the rights and licenses granted hereunder, each Recipient hereby assumes sole responsibility to secure any other intellectual property rights needed, if any. For example, if a third party patent license is required to allow Recipient to distribute the Program, it is Recipient's responsibility to acquire that license before distributing the Program.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "d) Each Contributor represents that to its knowledge it has sufficient copyright rights in its Contribution, if any, to grant the copyright license set forth in this Agreement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "b) its license agreement:"
+    },
+    {
+      "kind": "add",
+      "after": "i) effectively disclaims on behalf of all Contributors all warranties and",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "conditions, express and implied, including warranties or conditions of title",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "i) effectively disclaims on behalf of all Contributors all warranties and conditions, express and implied, including warranties or conditions of and non-infringement, and implied warranties or conditions of merchantability and fitness for a particular purpose;",
+      "after": "and non-infringement, and implied warranties or conditions of merchantability",
+      "words": [
+        [
+          "-",
+          "i) effectively disclaims on behalf of all Contributors all warranties and conditions, express and implied, including warranties or conditions of "
+        ],
+        [
+          "=",
+          "and non-infringement, and implied warranties or conditions of merchantability"
+        ],
+        [
+          "-",
+          " and fitness for a particular purpose;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "and fitness for a particular purpose;",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "ii) effectively excludes on behalf of all Contributors all liability for damages, including direct, indirect, special, incidental and consequential damages, such as lost profits;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "All rights reserved."
+    },
+    {
+      "kind": "change",
+      "before": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+      "after": "Redistribution and use in source and binary forms, with or without modification,",
+      "words": [
+        [
+          "=",
+          "Redistribution and use in source and binary forms, with or without modification,"
+        ],
+        [
+          "-",
+          " are permitted provided that the following conditions are met:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "are permitted provided that the following conditions are met:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Copyright (c) 2015 Twitter, Inc."
+    },
+    {
+      "kind": "change",
+      "before": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0",
+      "after": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at",
+      "words": [
+        [
+          "=",
+          "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at"
+        ],
+        [
+          "-",
+          " http://www.apache.org/licenses/LICENSE-2.0"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "http://www.apache.org/licenses/LICENSE-2.0",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "54. JASidePanels 1.3.2"
+    },
+    {
+      "kind": "add",
+      "after": "https://github.com/gotosleep/JASidePanels",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you happen to meet one of the copyright holders in a bar you are obligated to buy them one pint of beer.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "55. JVFloatLabeledTextField 1.2.0"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "This software contains components with separate copyright and license terms."
+    },
+    {
+      "kind": "change",
+      "before": "Your use of these components is subject to the terms and conditions of the following licenses.",
+      "after": "Your use of these components is subject to the terms and conditions of the",
+      "words": [
+        [
+          "=",
+          "Your use of these components is subject to the terms and conditions of the"
+        ],
+        [
+          "-",
+          " following licenses."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "following licenses.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For the Realm Platform Extensions component"
+    }
+  ]
+}

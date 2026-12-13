@@ -1,0 +1,63 @@
+{
+  "id": "a-20250207-monday--tos",
+  "app_id": "monday",
+  "app_name": "monday.com",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://monday.com/l/legal/tos/",
+  "detected_at": "2025-02-07T14:56:35Z",
+  "previous_check": "2025-01-08",
+  "wayback_url": "https://web.archive.org/web/20250207145635/https://monday.com/l/legal/tos/",
+  "previous_wayback_url": "https://web.archive.org/web/20250108031318/https://monday.com/l/legal/tos/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "1 paragraph edited. Changed wording mentions “AI”.",
+  "excerpt": "1.6. Specific Services Terms . Some Services may be subject to additional terms specific to such Services, feature or functionality therein as identified in the relevant Services when enabling such Services and/or as designated and available on the Specific Services Terms (\" Specific Services Terms \"). By…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "1.5. Technical Support and Committed Uptime . To the extent you purchased an eligible enterprise tier subscription, you will be entitled, in relation to the Services, to priority support and an uptime commitment by monday.com, in accordance with the Service Level Agreement , as may be updated from time to time."
+    },
+    {
+      "kind": "change",
+      "before": "1.6. Specific Services Terms . Some Services may be subject to additional terms specific to such Services, feature or functionality therein as identified in the relevant Services when enabling such Services and/or as designated and available on the Specific Services Terms (\" Specific Services Terms \"). By accessing, enabling, using and/or purchasing any such Services subject to Specific Services Terms, such as the WorkCanvas Terms and Conditions , monday AI Beta Terms and Conditions, HIPAA Business Associate Agreement or such other Services, you agree and acknowledge that such terms are binding and governing your use of such Services.",
+      "after": "1.6. Specific Services Terms . Some Services may be subject to additional terms specific to such Services, feature or functionality therein as identified in the relevant Services when enabling such Services and/or as designated and available on the Specific Services Terms (\" Specific Services Terms \"). By accessing, enabling, using and/or purchasing any such Services subject to Specific Services Terms, such as the WorkCanvas Terms and Conditions , monday AI Terms and Conditions, HIPAA Business Associate Agreement or such other Services, you agree and acknowledge that such terms are binding and governing your use of such Services.",
+      "words": [
+        [
+          "=",
+          "1.6. Specific Services Terms . Some Services may be subject to additional terms specific to such Services, feature or functionality therein as identified in the relevant Services when enabling such Services and/or as designated and available on the Specific Services Terms (\" Specific Services Terms \"). By accessing, enabling, using and/or purchasing any such Services subject to Specific Services Terms, such as the WorkCanvas Terms and Conditions , monday AI "
+        ],
+        [
+          "-",
+          "Beta "
+        ],
+        [
+          "=",
+          "Terms and Conditions, HIPAA Business Associate Agreement or such other Services, you agree and acknowledge that such terms are binding and governing your use of such Services."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "1.7. Additional Services . You may purchase and/or receive additional services, subject to and as set forth in the Additional Services Terms (\" Additional Services \"), as may be updated from time to time."
+    }
+  ]
+}

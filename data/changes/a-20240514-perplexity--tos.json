@@ -1,0 +1,106 @@
+{
+  "id": "a-20240514-perplexity--tos",
+  "app_id": "perplexity",
+  "app_name": "Perplexity",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
+  "detected_at": "2024-05-14T22:52:13Z",
+  "previous_check": "2024-04-03",
+  "wayback_url": "https://web.archive.org/web/20240514225213/https://www.perplexity.ai/hub/legal/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20240403210137/https://www.perplexity.ai/hub/legal/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "2 paragraphs edited. Changed wording mentions “AI”.",
+  "excerpt": "Perplexity AI takes all allegations of copyright infringement seriously and will respond promptly to any notices that comply with applicable laws and are properly provided to us. If you believe that your work has been used in a manner that constitutes copyright infringement, please email us at support@perplexity.ai.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Perplexity AI acknowledges and respects the intellectual property rights of all individuals and entities, and expects all users of the Service to do the same. Any attempts to reverse engineer, copy, reproduce, or otherwise steal intellectual property from the Service will not be tolerated and may result in legal action."
+    },
+    {
+      "kind": "change",
+      "before": "Perplexity AI takes all allegations of copyright infringement seriously and will respond promptly to any notices that comply with applicable laws and are properly provided to us. If you believe that your work has been used in a manner that constitutes copyright infringement, please email us at [email protected] .",
+      "after": "Perplexity AI takes all allegations of copyright infringement seriously and will respond promptly to any notices that comply with applicable laws and are properly provided to us. If you believe that your work has been used in a manner that constitutes copyright infringement, please email us at support@perplexity.ai.",
+      "words": [
+        [
+          "=",
+          "Perplexity AI takes all allegations of copyright infringement seriously and will respond promptly to any notices that comply with applicable laws and are properly provided to us. If you believe that your work has been used in a manner that constitutes copyright infringement, please email us at "
+        ],
+        [
+          "-",
+          "[email protected] "
+        ],
+        [
+          "+",
+          "support@perplexity"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          "ai."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Limitation of Liability"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Contact Us"
+    },
+    {
+      "kind": "change",
+      "before": "If you have any questions about these Terms, please contact us at [email protected] .",
+      "after": "If you have any questions about these Terms, please contact us at support@perplexity.ai .",
+      "words": [
+        [
+          "=",
+          "If you have any questions about these Terms, please contact us at "
+        ],
+        [
+          "-",
+          "[email protected]"
+        ],
+        [
+          "+",
+          "support@perplexity.ai"
+        ],
+        [
+          "=",
+          " ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Terms of Service"
+    }
+  ]
+}

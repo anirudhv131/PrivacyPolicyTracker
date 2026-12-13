@@ -1,0 +1,151 @@
+{
+  "id": "a-20260901-deviantart--tos",
+  "app_id": "deviantart",
+  "app_name": "DeviantArt",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.deviantart.com/about/policy/service/",
+  "detected_at": "2026-09-01T02:46:27Z",
+  "previous_check": "2026-08-01",
+  "wayback_url": "https://web.archive.org/web/20260901024627/https://www.deviantart.com/about/policy/service",
+  "previous_wayback_url": "https://web.archive.org/web/20260801003325/https://www.deviantart.com/about/policy/service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "3 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "Where your Content is offered for sale on DeviantArt (including Premium Downloads, Premium Galleries, Subscriptions, and Exclusives, Arts & Crafts, and Originals) and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 1,
+    "edited": 3
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "21. Product Purchases from the DeviantArt Shop"
+    },
+    {
+      "kind": "change",
+      "before": "DeviantArt users may make certain products available for purchase through the DeviantArt Shop . For example, you may have the opportunity to purchase or commission \"Digital Artwork\" that a registered member has listed for sale through the Shop.",
+      "after": "DeviantArt users may make certain products available for purchase through the DeviantArt Shop . For example, you may have the opportunity to purchase \"Digital Artwork\" that a registered member has listed for sale through the Shop.",
+      "words": [
+        [
+          "=",
+          "DeviantArt users may make certain products available for purchase through the DeviantArt Shop . For example, you may have the opportunity to purchase "
+        ],
+        [
+          "-",
+          "or commission "
+        ],
+        [
+          "=",
+          "\"Digital Artwork\" that a registered member has listed for sale through the Shop."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "All payments are to be made in US dollars and prices are subject to change at any time."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "27. Intellectual Property."
+    },
+    {
+      "kind": "change",
+      "before": "For this purpose: (i) \" Content \" means text, graphics, images, audio, video, information, tools, descriptions of methods or techniques, applications, code or other similar materials; (ii) \" Seller Content \" means any Content a Seller posts, uploads, publishes, submits, offers as a Commission or transmits through the Platform, including but not limited to graphics, images, tutorials, tools, descriptions of methods or techniques, literary or visual story materials, digital files, applications or other materials made available by a Seller using the Platform.",
+      "after": "For this purpose: (i) \" Content \" means text, graphics, images, audio, video, information, tools, descriptions of methods or techniques, applications, code or other similar materials; (ii) \" Seller Content \" means any Content a Seller posts, uploads, publishes, submits, or transmits through the Platform, including but not limited to graphics, images, tutorials, tools, descriptions of methods or techniques, literary or visual story materials, digital files, applications or other materials made available by a Seller using the Platform.",
+      "words": [
+        [
+          "=",
+          "For this purpose: (i) \" Content \" means text, graphics, images, audio, video, information, tools, descriptions of methods or techniques, applications, code or other similar materials; (ii) \" Seller Content \" means any Content a Seller posts, uploads, publishes, submits, "
+        ],
+        [
+          "-",
+          "offers as a Commission "
+        ],
+        [
+          "=",
+          "or transmits through the Platform, including but not limited to graphics, images, tutorials, tools, descriptions of methods or techniques, literary or visual story materials, digital files, applications or other materials made available by a Seller using the Platform."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Seller Content: As a Seller, you grant DeviantArt a worldwide, nonexclusive, right and license, with a right to sublicense, to inspect, resize, publicly display, publicly perform, distribute, broadcast, and transmit and otherwise make Seller Content available in connection with the Platform. You acknowledge and agree that these license rights are granted on a royalty-free basis and that your sole compensation for the grant of these license rights, if any, will be in the form of the privilege of taking advantage of the Platform. Any transfer of ownership or license of rights in Content from a Seller to a Buyer occurs separately and is subject to these Terms."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "29. Works and Services offered for Sale"
+    },
+    {
+      "kind": "remove",
+      "before": "Commissions: DeviantArt allows its users to offer and purchase commissioned works, under the terms to be determined between buyer and seller, and subject to the terms specified here . You are required to read these terms before offering or buying commissioned works.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Premium Downloads: DeviantArt allows its users to offer and purchase Premium Downloads, subject to the terms specified here and in compliance with these Terms. You are required to read these terms before offering or buying premium downloads."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "31. Identifying where Your Content was created with Generative AI Programs or AI Tools"
+    },
+    {
+      "kind": "change",
+      "before": "Where your Content is offered for sale on DeviantArt (including Commissions, Premium Downloads, Premium Galleries, Subscriptions, and Exclusives) and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your Content is not being offered for Sale on DeviantArt and was created using Generative AI Programs or AI Tools, we recommend that you clearly tag or label your Content using as \"Created using AI tools\".",
+      "after": "Where your Content is offered for sale on DeviantArt (including Premium Downloads, Premium Galleries, Subscriptions, and Exclusives, Arts & Crafts, and Originals) and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your Content is not being offered for Sale on DeviantArt and was created using Generative AI Programs or AI Tools, we recommend that you clearly tag or label your Content using as \"Created using AI tools\".",
+      "words": [
+        [
+          "=",
+          "Where your Content is offered for sale on DeviantArt (including "
+        ],
+        [
+          "-",
+          "Commissions, "
+        ],
+        [
+          "=",
+          "Premium Downloads, Premium Galleries, Subscriptions, and Exclusives"
+        ],
+        [
+          "+",
+          ", Arts & Crafts, and Originals"
+        ],
+        [
+          "=",
+          ") and was created using Generative AI Programs or AI Tools, you must clearly tag or label your Content using as \"Created using AI tools\". Where your Content is not being offered for Sale on DeviantArt and was created using Generative AI Programs or AI Tools, we recommend that you clearly tag or label your Content using as \"Created using AI tools\"."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "With regards to the DreamUp Service , content generated using the DreamUp Service will automatically be tagged as created with DreamUp. For more information about the DreamUp service, read here or read the DreamUp policy ."
+    }
+  ]
+}

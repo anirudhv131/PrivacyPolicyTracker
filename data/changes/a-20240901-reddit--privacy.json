@@ -1,0 +1,1194 @@
+{
+  "id": "a-20240901-reddit--privacy",
+  "app_id": "reddit",
+  "app_name": "Reddit",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.reddit.com/policies/privacy-policy",
+  "detected_at": "2024-09-01T03:03:33Z",
+  "previous_check": "2024-08-01",
+  "wayback_url": "https://web.archive.org/web/20240901030333/https://www.reddit.com/policies/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20240801010744/https://www.reddit.com/policies/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "14 paragraphs added, 21 paragraphs edited, 7 paragraphs removed. Changed wording mentions “AI”.",
+  "excerpt": "When you submit content (e.g., a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see that content, the username associated with the content, and the date and time you originally submitted the content. That content and information may also…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 14,
+    "removed": 7,
+    "edited": 21
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Revisions"
+    },
+    {
+      "kind": "add",
+      "after": "August 16, 2024",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "February 15, 2024"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Introduction"
+    },
+    {
+      "kind": "change",
+      "before": "At Reddit, we believe that privacy is a right. We want to empower our users to be the masters of their identity. In this privacy policy, we want to help you understand how and why Reddit, Inc. (\"Reddit,\" \"we\" or \"us\") collects, uses, and shares information about you when you use our websites, mobile apps, widgets, APIs, emails, and other online products and services (collectively, the \"Services\") or when you otherwise interact with us or receive a communication from us.",
+      "after": "At Reddit, we believe that privacy is a right. We want to empower our users to be the masters of their identity. In this privacy policy, we want to help you understand how and why Reddit (\"Reddit,\" \"we\" or \"us\") collects, uses, and shares information about you when you use our websites, mobile apps, widgets, APIs, emails, and other online products and services (collectively, the \"Services\") or when you otherwise interact with us or receive a communication from us.",
+      "words": [
+        [
+          "=",
+          "At Reddit, we believe that privacy is a right. We want to empower our users to be the masters of their identity. In this privacy policy, we want to help you understand how and why Reddit"
+        ],
+        [
+          "-",
+          ", Inc."
+        ],
+        [
+          "=",
+          " (\"Reddit,\" \"we\" or \"us\") collects, uses, and shares information about you when you use our websites, mobile apps, widgets, APIs, emails, and other online products and services (collectively, the \"Services\") or when you otherwise interact with us or receive a communication from us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We want this privacy policy to empower you to make better choices about how you use Reddit. We'd love for you to read the whole policy, but if you don't, here is the TL;DR:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We've tried our best to make this as easy to understand as possible but sometimes privacy policies are still confusing. If you need help understanding this policy or anything about Reddit, just ask ."
+    },
+    {
+      "kind": "add",
+      "after": "Reddit Is a Public Platform",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Much of the information on the Services is public and accessible to everyone, even without an account. By using the Services, you are directing us to share this information publicly and freely.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you submit content (e.g., a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see that content, the username associated with the content, and the date and time you originally submitted the content. That content and information may also be available in search results on Internet search engines like Google or in responses provided by an AI chatbot like OpenAI's ChatGPT. You should take the public nature of the Services into consideration before posting.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Your Reddit account has a profile page that is public. Your profile contains information about your activities on the Services, such as your username, prior posts and comments, karma, trophies received, profile display name, about section, and social links, avatar or profile image, moderator, contributor, and Reddit Premium status, communities you are active in, and how long you have been a member of the Services (your cake day).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We offer social sharing features that let you share content or actions you take on our Services with other media. Your use of these features enables the sharing of certain information with your friends or the public, depending on the settings you establish with the third party that provides the social sharing feature. For more information about the purpose and scope of data collection and processing in connection with social sharing features, please visit the privacy policies of the third parties that provide these social sharing features (e.g., Tumblr , Facebook , and X ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reddit allows moderators to access Reddit content using moderator bots and tools. Reddit also allows other third parties to access public Reddit content using Reddit's developer services, including Reddit Embeds, our APIs, Developer Platform, and similar technologies. We limit third-party access to this content and require third parties to pay licensing fees for access to larger quantities of content. Reddit's Developer Terms are our standard terms governing how these services are used by third parties. Please review our public content policy here for more information about how your public content is publicly available and accessible to anyone with access to the internet.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What Information We Collect"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Account information"
+    },
+    {
+      "kind": "change",
+      "before": "You don't need an account to use Reddit. If you create a Reddit account, your account will have a username, which you provide or which is automatically generated. Your username is public, and it doesn't have to be related to your real name. You may need to provide a password, depending on whether you register using an email address, Single Sign-On (SSO) feature (such as Apple or Google), or phone number. If your account does not have a password, we may send you a SMS message for verification purposes. We may also ask you to select interests during account creation (e.g., history, nature, sports) to help generate a home feed for you, or to select communities (e.g., r/technology) to join.",
+      "after": "You don't need an account to use Reddit. If you create a Reddit account, your account will have a username, which you provide or which is automatically generated. Your username is public, and it doesn't have to be related to your real name. You may need to provide a password, depending on whether you register using an email address, Single Sign-On (SSO) feature (such as Apple or Google), or phone number. If your account does not have a password, we may send you a SMS message for verification purposes. We may also ask you to select interests during account creation (for example, history, nature, sports) to help generate a home feed for you, or to select communities (such as, r/technology) to join.",
+      "words": [
+        [
+          "=",
+          "You don't need an account to use Reddit. If you create a Reddit account, your account will have a username, which you provide or which is automatically generated. Your username is public, and it doesn't have to be related to your real name. You may need to provide a password, depending on whether you register using an email address, Single Sign-On (SSO) feature (such as Apple or Google), or phone number. If your account does not have a password, we may send you a SMS message for verification purposes. We may also ask you to select interests during account creation ("
+        ],
+        [
+          "-",
+          "e.g."
+        ],
+        [
+          "+",
+          "for example"
+        ],
+        [
+          "=",
+          ", history, nature, sports) to help generate a home feed for you, or to select communities ("
+        ],
+        [
+          "-",
+          "e.g."
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          ", r/technology) to join."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you use Reddit, you may also provide other information, such as a bio, gender, age, location, profile picture, or social link. This information is optional and may be removed at any time."
+    },
+    {
+      "kind": "same",
+      "text": "We also store your user account preferences and settings. We may ask for such information prior to you creating a username or account to help improve your experience exploring Reddit."
+    },
+    {
+      "kind": "change",
+      "before": "Content you submit",
+      "after": "Non-Public Content You Submit",
+      "words": [
+        [
+          "+",
+          "Non-Public "
+        ],
+        [
+          "=",
+          "Content "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "You"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "submit"
+        ],
+        [
+          "+",
+          "Submit"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We collect the content you submit to the Services. This includes your posts and comments including saved drafts, your messages with other users (e.g., private messages, chats, and modmail), and your reports and other communications with moderators and with us. Your content may include text, links, images, gifs, audio, videos, software, and tools.",
+      "after": "In addition to the public content you submit to the Services, we also collect non-public content. This includes your saved drafts of posts or comments, your messages with other users (such as private messages, chats, and modmail), and your reports and other communications with moderators and with us. Your content may include text, links, images, gifs, audio, videos, software, and tools.",
+      "words": [
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "In"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "collect"
+        ],
+        [
+          "+",
+          "addition to"
+        ],
+        [
+          "=",
+          " the"
+        ],
+        [
+          "+",
+          " public"
+        ],
+        [
+          "=",
+          " content you submit to the Services"
+        ],
+        [
+          "+",
+          ", we also collect non-public content"
+        ],
+        [
+          "=",
+          ". This includes your "
+        ],
+        [
+          "-",
+          "posts and comments including "
+        ],
+        [
+          "=",
+          "saved drafts"
+        ],
+        [
+          "+",
+          " of posts or comments"
+        ],
+        [
+          "=",
+          ", your messages with other users ("
+        ],
+        [
+          "-",
+          "e.g.,"
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          " private messages, chats, and modmail), and your reports and other communications with moderators and with us. Your content may include text, links, images, gifs, audio, videos, software, and tools."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Actions you take"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Transactional information"
+    },
+    {
+      "kind": "change",
+      "before": "If you purchase products or services from us or otherwise through the Services, you will have to provide payment information in order to complete your purchase. Reddit uses industry-standard payment processor services (e.g., Stripe) to handle payment information, and those services are subject to separate terms and conditions and privacy policies. We will collect information about the product or service you are purchasing (e.g., purchase dates, amounts paid or received, and expiration and renewal dates).",
+      "after": "If you purchase products or services from us or otherwise through the Services, you will have to provide payment information in order to complete your purchase. Reddit uses industry-standard payment processor services (such as Stripe) to handle payment information, and those services are subject to separate terms and conditions and privacy policies. We will collect information about the product or service you are purchasing (for example, purchase dates, amounts paid or received, and expiration and renewal dates).",
+      "words": [
+        [
+          "=",
+          "If you purchase products or services from us or otherwise through the Services, you will have to provide payment information in order to complete your purchase. Reddit uses industry-standard payment processor services ("
+        ],
+        [
+          "-",
+          "e.g.,"
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          " Stripe) to handle payment information, and those services are subject to separate terms and conditions and privacy policies. We will collect information about the product or service you are purchasing ("
+        ],
+        [
+          "-",
+          "e.g."
+        ],
+        [
+          "+",
+          "for example"
+        ],
+        [
+          "=",
+          ", purchase dates, amounts paid or received, and expiration and renewal dates)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may also collect public blockchain data and addresses, such as when you purchase or create a Collectible Avatar, receive or mint an NFT, or create a Reddit Vault. However, we never store Reddit Vault private key information."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Log and usage data"
+    },
+    {
+      "kind": "change",
+      "before": "We may log information when you access and use the Services. This may include your IP address, user-agent string, browser type, operating system, referral URLs, device information (e.g., device IDs), device settings, mobile carrier name, pages visited, links clicked, the requested URL, and search terms. Except for the IP address used to create your account, Reddit will delete any IP addresses collected after 100 days.",
+      "after": "We may log information when you access and use the Services. This may include your IP address, user-agent string, browser type, operating system, referral URLs, device information (such as device IDs), device settings, mobile carrier name, pages visited, links clicked, the requested URL, and search terms. Except for the IP address used to create your account, Reddit will delete any IP addresses collected after 100 days.",
+      "words": [
+        [
+          "=",
+          "We may log information when you access and use the Services. This may include your IP address, user-agent string, browser type, operating system, referral URLs, device information ("
+        ],
+        [
+          "-",
+          "e.g.,"
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          " device IDs), device settings, mobile carrier name, pages visited, links clicked, the requested URL, and search terms. Except for the IP address used to create your account, Reddit will delete any IP addresses collected after 100 days."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information collected from cookies and similar technologies"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Linked services"
+    },
+    {
+      "kind": "change",
+      "before": "If you authorize or link a third-party service (e.g., an unofficial mobile app client) to access your Reddit account, Reddit receives information about your use of that service when it uses that authorization. Linking services may also cause the other service to send us information about your account with that service. For example, if you sign in to Reddit with a third-party identity provider, that provider may share an email address with us. To learn how information is shared with linked services, see \"How Information About You Is Shared\" below.",
+      "after": "If you authorize or link a third-party service, such as an unofficial mobile app client, to access your Reddit account, Reddit receives information about your use of that service when it uses that authorization. Linking services may also cause the other service to send us information about your account with that service. For example, if you sign in to Reddit with a third-party identity provider, that provider may share an email address with us. To learn how information is shared with linked services, see \"How Information About You Is Shared\" below.",
+      "words": [
+        [
+          "=",
+          "If you authorize or link a third-party service"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(e.g.,"
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          " an unofficial mobile app client"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " to access your Reddit account, Reddit receives information about your use of that service when it uses that authorization. Linking services may also cause the other service to send us information about your account with that service. For example, if you sign in to Reddit with a third-party identity provider, that provider may share an email address with us. To learn how information is shared with linked services, see \"How Information About You Is Shared\" below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information collected from integrations"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We partner with service providers that perform audience measurement to learn demographic information about the population that uses Reddit. To provide this demographic information, these companies collect cookie information to recognize your device."
+    },
+    {
+      "kind": "change",
+      "before": "Information Collected from Advertisers and Potential Advertisers If you use Reddit Ads (Reddit's self-serve ads platform at ads.reddit.com), we collect some additional information. To sign up for Reddit Ads, you must provide your name, email address, and information about your company. Reddit may make information about your company public to comply with applicable law. If you purchase advertising services, you will need to provide transactional information as described above, and we may also require additional documentation to verify your identity. When using Reddit Ads, we may record a session replay of your visit for customer service, troubleshooting, and usability research purposes.",
+      "after": "Information Collected from Advertisers and Potential Advertisers Information Collected from Advertisers and Potential Advertisers If you use Reddit Ads (Reddit's self-serve ads platform at ads.reddit.com), on behalf of your business or organization, we collect some additional information. To sign up for Reddit Ads, you must provide your name, email address, and information about your company. Reddit may make information about your company public to comply with applicable law. If you purchase advertising services, you will need to provide transactional information as described above, and we may also require additional documentation to verify your identity. When using Reddit Ads, we may record a session replay of your visit for customer service, troubleshooting, and usability research purposes.",
+      "words": [
+        [
+          "+",
+          "Information Collected from Advertisers and Potential Advertisers "
+        ],
+        [
+          "=",
+          "Information Collected from Advertisers and Potential Advertisers If you use Reddit Ads (Reddit's self-serve ads platform at ads.reddit.com)"
+        ],
+        [
+          "+",
+          ", on behalf of your business or organization"
+        ],
+        [
+          "=",
+          ", we collect some additional information. To sign up for Reddit Ads, you must provide your name, email address, and information about your company. Reddit may make information about your company public to comply with applicable law. If you purchase advertising services, you will need to provide transactional information as described above, and we may also require additional documentation to verify your identity. When using Reddit Ads, we may record a session replay of your visit for customer service, troubleshooting, and usability research purposes."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information Collected from Reddit Pro Users If you sign up for Reddit Pro, on behalf of yourself, your business or organization, we may collect some additional information from you, including your profile type, name, industry category, website, and organization size, if applicable. If you request certain limited Reddit Pro features, we may request additional documentation to verify your identity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information Collected from Reddit Program Participants and Potential Participants If you sign up to participate in a Reddit Program (e.g., our Contributor Program), we collect, directly or indirectly through our providers, some additional information from you (e.g., your name, date of birth, address, email, tax, government ID, and payment information). This additional information is used and shared with our third-party payment and compliance providers to determine your eligibility to participate in the applicable Reddit Program, facilitate payments, and comply with law. Those providers and their services are subject to separate terms and conditions and privacy policies.",
+      "after": "Information Collected from Reddit Program Participants and Potential Participants If you sign up to participate in a Reddit Program (for example, our Contributor Program), we collect, directly or indirectly through our providers, some additional information from you (such as your name, date of birth, address, email, tax, government ID, and payment information). This additional information is used and shared with our third-party payment and compliance providers to determine your eligibility to participate in the applicable Reddit Program, facilitate payments, and comply with law. Those providers and their services are subject to separate terms and conditions and privacy policies.",
+      "words": [
+        [
+          "=",
+          "Information Collected from Reddit Program Participants and Potential Participants If you sign up to participate in a Reddit Program ("
+        ],
+        [
+          "-",
+          "e.g."
+        ],
+        [
+          "+",
+          "for example"
+        ],
+        [
+          "=",
+          ", our Contributor Program), we collect, directly or indirectly through our providers, some additional information from you ("
+        ],
+        [
+          "-",
+          "e.g.,"
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          " your name, date of birth, address, email, tax, government ID, and payment information). This additional information is used and shared with our third-party payment and compliance providers to determine your eligibility to participate in the applicable Reddit Program, facilitate payments, and comply with law. Those providers and their services are subject to separate terms and conditions and privacy policies."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How We Use Information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Provide customer service;"
+    },
+    {
+      "kind": "change",
+      "before": "Communicate with you about products, services, offers, promotions, events, and programs, and provide other news and information we think will be of interest to you (for information about how to opt out of these communications, see \"Your Choices\" below);",
+      "after": "Communicate with you about products, services, offers, promotions, events, and programs, and provide other news and information we think will be of interest to you (for information about how to opt out of these communications, see \"Your Choices\" below); and",
+      "words": [
+        [
+          "=",
+          "Communicate with you about products, services, offers, promotions, events, and programs, and provide other news and information we think will be of interest to you (for information about how to opt out of these communications, see \"Your Choices\" below);"
+        ],
+        [
+          "+",
+          " and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Monitor and analyze trends, usage, and activities in connection with our Services."
+    },
+    {
+      "kind": "remove",
+      "before": "Reddit Is a Public Platform",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Much of the information on the Services is public and accessible to everyone, even without an account. By using the Services, you are directing us to share this information publicly and freely.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you submit content (e.g., a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see that content, the username associated with the content, and the date and time you originally submitted the content. That content and information may also be available in search results on Internet search engines like Google. You should take the public nature of the Services into consideration before posting.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Reddit account has a profile page that is public. Your profile contains information about your activities on the Services, such as your username, prior posts and comments, karma, trophies received, profile display name, about section, and social links, avatar or profile image, moderator, contributor, and Reddit Premium status, communities you are active in, and how long you have been a member of the Services (your cake day).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We offer social sharing features that let you share content or actions you take on our Services with other media. Your use of these features enables the sharing of certain information with your friends or the public, depending on the settings you establish with the third party that provides the social sharing feature. For more information about the purpose and scope of data collection and processing in connection with social sharing features, please visit the privacy policies of the third parties that provide these social sharing features (e.g., Tumblr , Facebook , and X ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Reddit allows moderators to access Reddit content using moderator bots and tools. Reddit also allows other third parties to access public Reddit content using Reddit's developer services, including Reddit Embeds, our APIs, Developer Platform, and similar technologies. We limit third-party access to this content and require third parties to pay licensing fees for access to larger quantities of content. Reddit's Developer Terms are our standard terms governing how these services are used by third parties.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How We Share Information"
+    },
+    {
+      "kind": "change",
+      "before": "In addition to the information that is displayed publicly as described above, we may share information in the following ways:",
+      "after": "In addition to the content that is displayed publicly as described above, we may share information in the following ways:",
+      "words": [
+        [
+          "=",
+          "In addition to the "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " that is displayed publicly as described above, we may share information in the following ways:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "With your consent . We may share information about you with your consent or at your direction.",
+      "after": "With your consent . We may share information about you with your consent or at your direction. For example, at your direction through social sharing features that allow you to share content with third party sites like Tumblr and X.",
+      "words": [
+        [
+          "=",
+          "With your consent . We may share information about you with your consent or at your direction."
+        ],
+        [
+          "+",
+          " For example, at your direction through social sharing features that allow you to share content with third party sites like Tumblr and X."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "With linked services . If you link your Reddit account with a third-party service, Reddit will share the information you authorize with that third-party service. You can control this sharing as described in \"Your Rights and Choices\" below."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Deleting Your Account"
+    },
+    {
+      "kind": "change",
+      "before": "You may delete your account information at any time from the user preferences page. You can also submit a request to delete the personal information Reddit maintains about you by following the process described in the \"Your Rights - Data Subject and Consumer Information Requests\" section below. When you delete your account, your profile is no longer visible to other users and disassociated from content you posted under that account. Please note, however, that the posts, comments, and messages you submitted prior to deleting your account will still be visible to others unless you first delete the specific content. After you submit a request to delete your account, it may take up to 90 days for our purge script to complete deletion. We may also retain certain information about you for legitimate business purposes and/or if we believe doing so is in accordance with, or as required by, any applicable law.",
+      "after": "You may delete your account information at any time from the user preferences page. For more information, please visit our Help Center . When you delete your account, your profile is no longer visible to other users and disassociated from content you posted under that account. Please note, however, that the posts, comments, and messages you submitted prior to deleting your account will still be visible to others unless you first delete the specific content. After you submit a request to delete your account, our purge script commences the deletion process within 90 days. After running our purge script, Reddit will not be able to provide access to deleted data. We may also retain certain information about you for legitimate business purposes and/or if we believe doing so is in accordance with, or as required by, any applicable law.",
+      "words": [
+        [
+          "=",
+          "You may delete your account information at any time from the user preferences page. "
+        ],
+        [
+          "-",
+          "You"
+        ],
+        [
+          "+",
+          "For"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "can also submit a request to delete the personal"
+        ],
+        [
+          "+",
+          "more"
+        ],
+        [
+          "=",
+          " information"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Reddit"
+        ],
+        [
+          "+",
+          "please"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "maintains"
+        ],
+        [
+          "+",
+          "visit"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "about"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "Help"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "by"
+        ],
+        [
+          "+",
+          "Center"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "following the process described in the \"Your Rights - Data Subject and Consumer Information Requests\" section below"
+        ],
+        [
+          "=",
+          ". When you delete your account, your profile is no longer visible to other users and disassociated from content you posted under that account. Please note, however, that the posts, comments, and messages you submitted prior to deleting your account will still be visible to others unless you first delete the specific content. After you submit a request to delete your account, "
+        ],
+        [
+          "-",
+          "it"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "may"
+        ],
+        [
+          "+",
+          "purge"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "take"
+        ],
+        [
+          "+",
+          "script"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "up"
+        ],
+        [
+          "+",
+          "commences"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "the deletion process within"
+        ],
+        [
+          "=",
+          " 90 days"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "After running"
+        ],
+        [
+          "=",
+          " our purge script"
+        ],
+        [
+          "+",
+          ", Reddit will not be able"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "complete"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "deletion"
+        ],
+        [
+          "+",
+          "access to deleted data"
+        ],
+        [
+          "=",
+          ". We may also retain certain information about you for legitimate business purposes and/or if we believe doing so is in accordance with, or as required by, any applicable law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Controlling Linked Services' Access to Your Account"
+    },
+    {
+      "kind": "change",
+      "before": "You can review the services you have permitted to access your account and revoke access to individual services by visiting your account's Apps page (for third-party app authorizations) and the Connected Accounts section of your Account Settings (for Google Sign-In, Sign in with Apple, and connected Twitter accounts), and the Social links section of your Profile Settings .",
+      "after": "You can review the services you have permitted to access your account and revoke access to individual services by visiting your account's Apps page (for third-party app authorizations), the Connected Accounts section of your Account Settings (for Google Sign-In, Sign in with Apple, and connected X accounts), and the Social links section of your Profile Settings .",
+      "words": [
+        [
+          "=",
+          "You can review the services you have permitted to access your account and revoke access to individual services by visiting your account's Apps page (for third-party app authorizations)"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " the Connected Accounts section of your Account Settings (for Google Sign-In, Sign in with Apple, and connected "
+        ],
+        [
+          "-",
+          "Twitter"
+        ],
+        [
+          "+",
+          "X"
+        ],
+        [
+          "=",
+          " accounts), and the Social links section of your Profile Settings ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Controlling Personalized Advertising"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Controlling Location Information"
+    },
+    {
+      "kind": "change",
+      "before": "You can control how we use location information for feed and recommendations customization via the Safety and Privacy settings setting in your Account Settings.",
+      "after": "You can control how we use location information for feed and recommendations customization via the Location Customization setting in your Account Settings.",
+      "words": [
+        [
+          "=",
+          "You can control how we use location information for feed and recommendations customization via the "
+        ],
+        [
+          "-",
+          "Safety"
+        ],
+        [
+          "+",
+          "Location"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and Privacy settings"
+        ],
+        [
+          "+",
+          "Customization"
+        ],
+        [
+          "=",
+          " setting in your Account Settings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you have questions or are not able to submit a request to exercise your rights using the mechanisms above, you may also email us at redditdatarequests@reddit.com from the email address that you have verified with your Reddit account, or submit them here ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When we transfer the personal data of users in the EEA, UK and/or Switzerland, we rely on the Standard Contractual Clauses approved by the European Commission for such transfers or other transfer mechanisms deemed 'adequate' under applicable laws."
+    },
+    {
+      "kind": "add",
+      "after": "EU-U.S., UK Extension, and Swiss-U.S. Data Privacy Frameworks Disclosure",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reddit complies with the EU-U.S. Data Privacy Framework (EU-U.S. DPF) and the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF) as set forth by the U.S. Department of Commerce. Reddit has certified to the U.S. Department of Commerce that it adheres to the EU-U.S. Data Privacy Framework Principles (EU-U.S. DPF Principles) with regard to the processing of personal data received from the European Union and the United Kingdom in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF. Reddit has certified to the U.S. Department of Commerce that it adheres to the Swiss-U.S. Data Privacy Framework Principles (Swiss-U.S. DPF Principles) with regard to the processing of personal data received from Switzerland in reliance on the Swiss-U.S. DPF. If there is any conflict between the terms in this privacy policy and the EU-U.S. DPF Principles and/or the Swiss-U.S. DPF Principles, the Principles shall govern. To learn more about the Data Privacy Framework (DPF) Program, and to view our certification, please visit https://www.dataprivacyframework.gov/ .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reddit's compliance with the DPF is subject to the investigatory and enforcement powers of the U.S. Federal Trade Commission. In accordance with the DPF, Reddit is also liable for onward transfers to third parties that process personal information in a way that does not follow the DPF unless Reddit was not responsible for the event giving rise to any alleged damage.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In some situations, the DPF Framework gives you the right to invoke binding arbitration. You can do this to resolve complaints not resolved by other means, as described in Annex I to the DPF framework . In compliance with the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF and the Swiss-U.S. DPF , Reddit commits to refer unresolved complaints concerning our handling of personal data received in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF and the Swiss-U.S. DPF to JAMS, an alternative dispute resolution provider based in the United States. If you do not receive timely acknowledgment of your DPF Principles-related complaint from us, or if we have not addressed your DPF Principles-related complaint to your satisfaction, please visit https://www.jamsadr.com/dpf-dispute-resolution for more information or to file a complaint. The services of JAMS are provided at no cost to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Additional Information for EEA and UK Users"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Users in the EEA and UK have the right to request access to, rectification of, or erasure of their personal data; to data portability in certain circumstances; to request restriction of processing; to object to processing; and to withdraw consent for processing where they have previously provided consent. These rights can be exercised as described in the \"Your Rights and Choices section above. EEA users also have the right to lodge a complaint with their local supervisory authority."
+    },
+    {
+      "kind": "change",
+      "before": "As required by applicable law, we collect and process information about individuals in the EEA and UK only where we have a legal basis for doing so. Our legal bases depend on the Services you use and how you use them. We process your information on the following legal bases:",
+      "after": "As required by applicable law, we collect and process information about individuals in the EEA and UK only where we have a legal basis for doing so. Our legal bases depend on the Services you use and how you use them. We process your information where:",
+      "words": [
+        [
+          "=",
+          "As required by applicable law, we collect and process information about individuals in the EEA and UK only where we have a legal basis for doing so. Our legal bases depend on the Services you use and how you use them. We process your information "
+        ],
+        [
+          "-",
+          "on the following legal bases"
+        ],
+        [
+          "+",
+          "where"
+        ],
+        [
+          "=",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "It is necessary to fulfill our contract with you, including",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You have consented for us to do so for a specific purpose;",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We need to process the information to provide the Services, including to operate the Services, provide customer support and personalized features and to protect the safety and security of the Services;",
+      "after": "to provide, operate, and improve the Services, provide customer support, personalize features and to protect the safety and security of the Services;",
+      "words": [
+        [
+          "-",
+          "We need to process the information "
+        ],
+        [
+          "=",
+          "to provide"
+        ],
+        [
+          "-",
+          " the Services"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "operate,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "operate"
+        ],
+        [
+          "+",
+          "improve"
+        ],
+        [
+          "=",
+          " the Services, provide customer support"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and personalized"
+        ],
+        [
+          "+",
+          "personalize"
+        ],
+        [
+          "=",
+          " features and to protect the safety and security of the Services;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "It satisfies a legitimate interest (which is not overridden by your data protection interests), such as preventing fraud, ensuring network and information security, enforcing our rules and policies, protecting our legal rights and interests, research and development, personalizing the Services, and marketing and promoting the Services; or",
+      "after": "It satisfies a legitimate interest (which is not overridden by your data protection interests), such as preventing fraud, ensuring network and information security, enforcing our rules and policies, protecting our legal rights and interests, research and development, personalizing the Services, and marketing and promoting the Services;",
+      "words": [
+        [
+          "=",
+          "It satisfies a legitimate interest (which is not overridden by your data protection interests), such as preventing fraud, ensuring network and information security, enforcing our rules and policies, protecting our legal rights and interests, research and development, personalizing the Services, and marketing and promoting the Services;"
+        ],
+        [
+          "-",
+          " or"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You have consented for us to do so for a specific purpose; or",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We need to process your information to comply with our legal obligations."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Geolocation information based on your IP address."
+    },
+    {
+      "kind": "change",
+      "before": "Your messages with other users (e.g., private messages, chats, and modmail).",
+      "after": "Your messages with other users (for example, private messages, chats, and modmail).",
+      "words": [
+        [
+          "=",
+          "Your messages with other users ("
+        ],
+        [
+          "-",
+          "e.g."
+        ],
+        [
+          "+",
+          "for example"
+        ],
+        [
+          "=",
+          ", private messages, chats, and modmail)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Audiovisual information in pictures, audio, or video content submitted to Reddit."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For email inquiries, you may reach our Data Protection Office at dpo@reddit.com ."
+    },
+    {
+      "kind": "change",
+      "before": "Users in the European Economic Area may also contact us at:",
+      "after": "Users in the European Economic Area may contact us at:",
+      "words": [
+        [
+          "=",
+          "Users in the European Economic Area may "
+        ],
+        [
+          "-",
+          "also "
+        ],
+        [
+          "=",
+          "contact us at:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Reddit Netherlands B.V. Euro Business Center Keizersgracht 62, 1015CS Amsterdam Netherlands dpo@reddit.com"
+    },
+    {
+      "kind": "change",
+      "before": "United Kingdom Users may also contact us at:",
+      "after": "United Kingdom Users may contact us at:",
+      "words": [
+        [
+          "=",
+          "United Kingdom Users may "
+        ],
+        [
+          "-",
+          "also "
+        ],
+        [
+          "=",
+          "contact us at:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Reddit UK Limited, 5 New Street Square, London, United Kingdom, EC4A 3TW ukrepresentative@reddit.com"
+    }
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "id": "a-20250201-facebook--tos",
+  "app_id": "facebook",
+  "app_name": "Facebook",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.facebook.com/terms.php",
+  "detected_at": "2025-02-01T10:28:31Z",
+  "previous_check": "2025-01-01",
+  "wayback_url": "https://web.archive.org/web/20250201102831/https://www.facebook.com/terms.php",
+  "previous_wayback_url": "https://web.archive.org/web/20250101051453/https://www.facebook.com/terms.php",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "25 paragraphs added, 17 paragraphs edited, 10 paragraphs removed. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "Supplemental Terms: Some of the Products we offer are also governed by supplemental terms. If you use any of these Products, you will be provided with an opportunity to agree to supplemental terms that will become part of our agreement with you. For instance, if you access or use our Products for commercial or…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 25,
+    "removed": 10,
+    "edited": 17
+  },
+  "blocks": [
+    {
+      "kind": "remove",
+      "before": "View a printable version of the Terms of Service",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Terms of Service"
+    },
+    {
+      "kind": "add",
+      "after": "General information about how to report an issue to Facebook",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reporting a copyright infringement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reporting a trademark infringement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about intellectual property",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How to download your personal data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reporting an impostor account",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reporting a hacked account",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about abuse and harassment",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about privacy rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reporting functionality issues",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about usernames and web addresses",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reporting accounts of deceased users",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about login and password issues",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about page admin issues",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you choose to use our Products for free with ads, you allow us to show you ads that businesses and organizations pay us to promote on and off the Meta Products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you choose to subscribe to use our Products without ads, you won't see ads from us and we do not use your data for ads. The details of price, currency and payment period for the subscription for no ads will be provided to you before you complete your purchase.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "1. The services we provide",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "2. How our services are funded",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "3. Your commitments to Facebook and our community",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Provide for your account the same name that you use in everyday life."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You are a convicted sex offender."
+    },
+    {
+      "kind": "change",
+      "before": "We've previously disabled your account for violations of our Terms or the Community Standards , or other terms and policies that apply to your use of Facebook. If we disable your account for a violation of our Terms, the Community Standards, or other terms and policies, you agree not to create another account without our permission. Receiving permission to create a new account is provided at our sole discretion, and does not mean or imply that the disciplinary action was wrong or without cause.",
+      "after": "We've previously disabled your account for violations of our Terms, the Community Standards , or other terms and policies that apply to your use of Facebook. If we disable your account for a violation of our Terms, the Community Standards , or other terms and policies, you agree not to create another account without our permission. Receiving permission to create a new account is provided at our sole discretion, and does not mean or imply that the disciplinary action was wrong or without cause.",
+      "words": [
+        [
+          "=",
+          "We've previously disabled your account for violations of our Terms"
+        ],
+        [
+          "-",
+          " or"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " the Community Standards , or other terms and policies that apply to your use of Facebook. If we disable your account for a violation of our Terms, the Community Standards"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", or other terms and policies, you agree not to create another account without our permission. Receiving permission to create a new account is provided at our sole discretion, and does not mean or imply that the disciplinary action was wrong or without cause."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You are prohibited from receiving our products, services, or software under applicable laws."
+    },
+    {
+      "kind": "change",
+      "before": "That violates these Terms, the Community Standards , or other terms and policies that apply to your use of our Products.",
+      "after": "That breaches or attempts to circumvent these Terms, the Community Standards , and other terms and policies that apply to your use of our Products.",
+      "words": [
+        [
+          "=",
+          "That "
+        ],
+        [
+          "-",
+          "violates"
+        ],
+        [
+          "+",
+          "breaches or attempts to circumvent"
+        ],
+        [
+          "=",
+          " these Terms, the Community Standards , "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " other terms and policies that apply to your use of our Products."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "That is unlawful, misleading, discriminatory or fraudulent (or assists someone else in using our Products in such a way).",
+      "after": "That is unlawful, misleading, discriminatory, or fraudulent (or assists someone else in using our Products in such a way).",
+      "words": [
+        [
+          "=",
+          "That is unlawful, misleading, discriminatory"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or fraudulent (or assists someone else in using our Products in such a way)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "That you do not own or have the necessary rights to share."
+    },
+    {
+      "kind": "change",
+      "before": "That infringes or violates someone else's rights, including their intellectual property rights (such as by infringing another's copyright or trademark, or distributing or selling counterfeit or pirated goods), unless an exception or limitation applies under applicable law.",
+      "after": "That infringes or breaches someone else's rights, including their intellectual property rights (such as by infringing another's copyright or trademark, or distributing or selling counterfeit or pirated goods), unless an exception or limitation applies under applicable law.",
+      "words": [
+        [
+          "=",
+          "That infringes or "
+        ],
+        [
+          "-",
+          "violates"
+        ],
+        [
+          "+",
+          "breaches"
+        ],
+        [
+          "=",
+          " someone else's rights, including their intellectual property rights (such as by infringing another's copyright or trademark, or distributing or selling counterfeit or pirated goods), unless an exception or limitation applies under applicable law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may not upload viruses or malicious code, use the services to send spam, or do anything else that could disable, overburden, interfere with, or impair the proper working, integrity, operation, or appearance of our services, systemes, or Products.",
+      "after": "You may not upload viruses or malicious code, use the services to send spam, or do anything else that could disable, overburden, interfere with, or impair the proper working, integrity, operation, or appearance of our services, systems, or Products.",
+      "words": [
+        [
+          "=",
+          "You may not upload viruses or malicious code, use the services to send spam, or do anything else that could disable, overburden, interfere with, or impair the proper working, integrity, operation, or appearance of our services, "
+        ],
+        [
+          "-",
+          "systemes"
+        ],
+        [
+          "+",
+          "systems"
+        ],
+        [
+          "=",
+          ", or Products."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may not access or collect data from our Products using automated means (without our prior permission) or attempt to access data you do not have permission to access.",
+      "after": "You may not access or collect data from our Products using automated means (without our prior permission) or attempt to access data you do not have permission to access, regardless of whether such automated access or collection is undertaken while logged-in to a Facebook account. We also reserve all of our rights against text and data mining.",
+      "words": [
+        [
+          "=",
+          "You may not access or collect data from our Products using automated means (without our prior permission) or attempt to access data you do not have permission to access"
+        ],
+        [
+          "+",
+          ", regardless of whether such automated access or collection is undertaken while logged-in to a Facebook account"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          " We also reserve all of our rights against text and data mining."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You may not proxy, request, or collect Product usernames or passwords, or misappropriate access tokens."
+    },
+    {
+      "kind": "change",
+      "before": "You may not sell, license, or purchase any data obtained from us or our services, except as provided in the Platform Terms.",
+      "after": "Except as provided in the Platform Terms , you may not sell, license, or purchase any data obtained from us or our services, regardless of whether such data was obtained while logged-in to a Facebook account.",
+      "words": [
+        [
+          "-",
+          "You"
+        ],
+        [
+          "+",
+          "Except as provided in the Platform Terms , you"
+        ],
+        [
+          "=",
+          " may not sell, license, or purchase any data obtained from us or our services, "
+        ],
+        [
+          "-",
+          "except"
+        ],
+        [
+          "+",
+          "regardless"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "provided"
+        ],
+        [
+          "+",
+          "whether"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "such"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "was"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Terms"
+        ],
+        [
+          "+",
+          "obtained while logged-in to a Facebook account"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may not misuse any reporting, flagging, dispute, or appeals channel, such as by making fraudulent, duplicative, or groundless reports or appeals.",
+      "after": "You may not misuse any reporting, flagging, dispute, or appeals channel, such as by making fraudulent, duplicative, or groundless reports or appeals. Learn more about our policy on frequent submission of manifestly unfounded reports and complaints in our Misuse Policy .",
+      "words": [
+        [
+          "=",
+          "You may not misuse any reporting, flagging, dispute, or appeals channel, such as by making fraudulent, duplicative, or groundless reports or appeals."
+        ],
+        [
+          "+",
+          " Learn more about our policy on frequent submission of manifestly unfounded reports and complaints in our Misuse Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You may not do, or attempt to do, anything to circumvent, bypass, or override any technological measures that Meta uses to control or limit access to our Products or data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "where your content has been used by others in accordance with this license and they have not deleted it (in which case this license will continue to apply until that content is deleted);"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "investigate or identify illegal activity or violations of our terms and policies (for example, to identify or investigate misuse of our Products or systems);"
+    },
+    {
+      "kind": "change",
+      "before": "protect the safety, integrity, and security of our Products, systems, services, our employees, and users, and to defend ourselves;",
+      "after": "protect the safety, integrity, and security of our Products, systems, services, and users, and to defend ourselves;",
+      "words": [
+        [
+          "=",
+          "protect the safety, integrity, and security of our Products, systems, services, "
+        ],
+        [
+          "-",
+          "our employees, "
+        ],
+        [
+          "=",
+          "and users, and to defend ourselves;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "comply with legal obligations for the preservation of evidence, including data Meta Companies providing financial products and services preserve to comply with any record keeping obligations required by law; or"
+    },
+    {
+      "kind": "change",
+      "before": "comply with a request of a judicial or administrative authority, law enforcement or a government agency;",
+      "after": "comply with a request of a judicial or administrative authority, law enforcement, or a government agency;",
+      "words": [
+        [
+          "=",
+          "comply with a request of a judicial or administrative authority, law enforcement"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or a government agency;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Permission to use your name, profile picture, and information about your actions with ads and sponsored or commercial content: You give us permission to use your name and profile picture and information about actions you have taken on Facebook next to or in connection with ads, offers, and other sponsored or commercial content that we display across our Products, without any compensation to you. For example, we may show your friends that you are interested in an advertised event or have liked a Facebook Page created by a brand that has paid us to display its ads on Facebook. Ads and content like this can be seen only by people who have your permission to see the actions you've taken on Meta Products. You can learn more about your ad settings and preferences.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Permission to update software you use or download: If you download or use our software, you give us permission to download and install updates to the software where available.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "4. Additional provisions",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "These Terms (formerly known as the Statement of Rights and Responsibilities) make up the entire agreement between you and Meta Platforms, Inc. regarding your use of our Products. They supersede any prior agreements.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Some of the Products we offer are also governed by supplemental terms. If you use any of those Products, supplemental terms will be made available and will become part of our agreement with you. For instance, if you access or use our Products for commercial or business purposes, such as buying ads, selling products, developing apps, managing a group or Page for your business, or using our measurement services, you must agree to our Commercial Terms . If you post or share content containing music, you must comply with our Music Guidelines . To the extent any supplemental terms conflict with these Terms, the supplemental terms shall govern to the extent of the conflict.",
+      "after": "Supplemental Terms: Some of the Products we offer are also governed by supplemental terms. If you use any of these Products, you will be provided with an opportunity to agree to supplemental terms that will become part of our agreement with you. For instance, if you access or use our Products for commercial or business purposes, such as buying ads, selling products, developing apps, managing a group or Page for your business, or using our measurement services, you must agree to our Commercial Terms . If you post or share content containing music, you must comply with our Music Guidelines . If you have a subscription for no ads, then the No Ads Terms also apply. If you use Avatars, then the Avatar Terms also apply. If you use our AI products and features, the Meta AI Terms also apply. To the extent any supplemental terms conflict with these Terms, the supplemental terms shall govern to the extent of the conflict.",
+      "words": [
+        [
+          "+",
+          "Supplemental Terms: "
+        ],
+        [
+          "=",
+          "Some of the Products we offer are also governed by supplemental terms. If you use any of "
+        ],
+        [
+          "-",
+          "those"
+        ],
+        [
+          "+",
+          "these"
+        ],
+        [
+          "=",
+          " Products,"
+        ],
+        [
+          "+",
+          " you will be provided with an opportunity to agree to"
+        ],
+        [
+          "=",
+          " supplemental terms "
+        ],
+        [
+          "-",
+          "will be made available and"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " will become part of our agreement with you. For instance, if you access or use our Products for commercial or business purposes, such as buying ads, selling products, developing apps, managing a group or Page for your business, or using our measurement services, you must agree to our Commercial Terms . If you post or share content containing music, you must comply with our Music Guidelines . "
+        ],
+        [
+          "+",
+          "If you have a subscription for no ads, then the No Ads Terms also apply. If you use Avatars, then the Avatar Terms also apply. If you use our AI products and features, the Meta AI Terms also apply. "
+        ],
+        [
+          "=",
+          "To the extent any supplemental terms conflict with these Terms, the supplemental terms shall govern to the extent of the conflict."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "If any portion of these Terms is found to be unenforceable, the unenforceable portion will be deemed amended to the minimum extent necessary to make it enforceable, and if it can't be made enforceable, then it will be severed and the remaining portion will remain in full force and effect. If we fail to enforce any of these Terms, it will not be considered a waiver. Any amendment to or waiver of these Terms must be made in writing and signed by us.",
+      "after": "Severability: If any portion of these Terms is found to be unenforceable, the remaining portion will remain in full force and effect. If we fail to enforce any of these Terms, it will not be considered a waiver. Any amendment to or waiver of these Terms must be made in writing and signed by us.",
+      "words": [
+        [
+          "+",
+          "Severability: "
+        ],
+        [
+          "=",
+          "If any portion of these Terms is found to be unenforceable,"
+        ],
+        [
+          "-",
+          " the unenforceable portion will be deemed amended to the minimum extent necessary to make it enforceable, and if it can't be made enforceable, then it will be severed and"
+        ],
+        [
+          "=",
+          " the remaining portion will remain in full force and effect. If we fail to enforce any of these Terms, it will not be considered a waiver. Any amendment to or waiver of these Terms must be made in writing and signed by us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You will not transfer any of your rights or obligations under these Terms to anyone else without our consent.",
+      "after": "No Transfer: You will not transfer any of your rights or obligations under these Terms to anyone else without our consent.",
+      "words": [
+        [
+          "+",
+          "No Transfer: "
+        ],
+        [
+          "=",
+          "You will not transfer any of your rights or obligations under these Terms to anyone else without our consent."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may designate a person (called a legacy contact) to manage your account if it is memorialized. If you enable it in your settings, only your legacy contact or a person who you have identified in a valid will or similar legal document expressing clear consent to disclose your content to that person upon death or incapacity will be able to seek limited disclosure of information from your account after it is memorialized.",
+      "after": "Legacy Contact: You may designate a person (called a legacy contact) to manage your account if it is memorialized. If you enable it in your settings, only your legacy contact or a person who you have identified in a valid will or similar legal document expressing clear consent to disclose your content to that person upon death or incapacity will be able to seek limited disclosure of information from your account after it is memorialized.",
+      "words": [
+        [
+          "+",
+          "Legacy Contact: "
+        ],
+        [
+          "=",
+          "You may designate a person (called a legacy contact) to manage your account if it is memorialized. If you enable it in your settings, only your legacy contact or a person who you have identified in a valid will or similar legal document expressing clear consent to disclose your content to that person upon death or incapacity will be able to seek limited disclosure of information from your account after it is memorialized."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "These Terms do not confer any third-party beneficiary rights. All of our rights and obligations under these Terms are freely assignable by us in connection with a merger, acquisition, or sale of assets, or by operation of law or otherwise.",
+      "after": "No Third-party Beneficiaries: These Terms do not confer any third-party beneficiary rights. All of our contractual rights and obligations under these Terms are freely assignable by us in connection with a merger, acquisition, or sale of assets, or by operation of law or otherwise.",
+      "words": [
+        [
+          "+",
+          "No Third-party Beneficiaries: "
+        ],
+        [
+          "=",
+          "These Terms do not confer any third-party beneficiary rights. All of our"
+        ],
+        [
+          "+",
+          " contractual"
+        ],
+        [
+          "=",
+          " rights and obligations under these Terms are freely assignable by us in connection with a merger, acquisition, or sale of assets, or by operation of law or otherwise."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may need to change the username for your account in certain circumstances (for example, if someone else claims the username and it appears unrelated to the name you use in everyday life).",
+      "after": "User Name Change: We may change the username for your account in certain circumstances (for example, if someone else claims the username and it appears unrelated to the name you use in everyday life).",
+      "words": [
+        [
+          "+",
+          "User Name Change: "
+        ],
+        [
+          "=",
+          "We may"
+        ],
+        [
+          "-",
+          " need to"
+        ],
+        [
+          "=",
+          " change the username for your account in certain circumstances (for example, if someone else claims the username and it appears unrelated to the name you use in everyday life)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We always appreciate your feedback and other suggestions about our products and services. But we may use feedback and other suggestions without any restriction or obligation to compensate you, and we are under no obligation to keep them confidential.",
+      "after": "Feedback: We always appreciate your feedback and other suggestions about our products and services. But we may use feedback and other suggestions without any restriction, and we are under no obligation to keep them confidential.",
+      "words": [
+        [
+          "+",
+          "Feedback: "
+        ],
+        [
+          "=",
+          "We always appreciate your feedback and other suggestions about our products and services. But we may use feedback and other suggestions without any restriction"
+        ],
+        [
+          "-",
+          " or obligation to compensate you"
+        ],
+        [
+          "=",
+          ", and we are under no obligation to keep them confidential."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We reserve all rights not expressly granted to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "5. Other terms and policies that may apply to you",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Community Standards : These guidelines outline our standards regarding the content you post to Facebook and your activity on Facebook and other Meta Products."
+    },
+    {
+      "kind": "add",
+      "after": "How we apply our content policies : This provides information on the restrictions we may impose on the use of Facebook, including information on how we apply our content policies, procedures, measures and tools.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Misuse Policy : This policy sets out how we may suspend access to Facebook where we determine that you have frequently provided manifestly illegal content, or suspend processing reports or complaints where we determine that you have frequently submitted manifestly unfounded reports or complaints. You can also learn more about how we deal with repeated violations of our content policies here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Complaints Handling Process : This provides information on the rules of procedure of our internal complaints handling system.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Commercial Terms : These terms apply if you also access or use our Products for any commercial or business purpose, including advertising, operating an app on our Platform, using our measurement services, managing a group or a Page for a business, or selling goods or services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Advertising Policies : These policies apply to partners who advertise across the Meta Products and specify what types of ad content are allowed by partners who advertise across the Meta Products."
+    },
+    {
+      "kind": "add",
+      "after": "No Ads Terms : These Terms apply if you have a subscription for no ads.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Self-Serve Ad Terms : These terms apply when you use self-serve advertising interfaces to create, submit, or deliver advertising or other commercial or sponsored activity or content."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Recommendations Guidelines: The Facebook Recommendations Guidelines and Instagram Recommendations Guidelines outline our standards for recommending and not recommending content."
+    },
+    {
+      "kind": "add",
+      "after": "Recommender Systems' System Cards : This link sets out information on the main parameters of our recommender systems, as well as options for customizing your experience.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Live Policies : These policies apply to all content broadcast to Facebook Live."
+    },
+    {
+      "kind": "add",
+      "after": "Messaging services terms relevant for EU and EEA users: terms applicable to the messaging, voice and video calling services included in Facebook Products are listed here and here in accordance with EU rules.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Avatar Terms : These terms apply to the use of our Avatars and our Avatar features, including purchases and acquisitions of Avatar clothing in the Avatar store.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meta AI Terms : These terms govern use of our Generative AI products and features.",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    }
+  ]
+}

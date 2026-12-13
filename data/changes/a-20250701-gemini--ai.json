@@ -1,0 +1,113 @@
+{
+  "id": "a-20250701-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2025-07-01T02:52:05Z",
+  "previous_check": "2025-06-03",
+  "wayback_url": "https://web.archive.org/web/20250701025205/https://support.google.com/gemini/answer/13594961",
+  "previous_wayback_url": "https://web.archive.org/web/20250603000832/https://support.google.com/gemini/answer/13594961",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "machine learning",
+    "model training"
+  ],
+  "summary": "2 paragraphs edited. Changed wording mentions “machine learning”, “model training”.",
+  "excerpt": "At this time, we don't use the actual images you upload to train our generative machine-learning technologies, unless they're included in feedback. This info is used to provide the service, process feedback, and protect Google, its users, and the public, including with help from human reviewers. If you submit…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "How images in prompts work"
+    },
+    {
+      "kind": "change",
+      "before": "When you add an image to your prompt, or a screenshot through a screen action, such as \"Ask about this screen,\" Gemini Apps also use Google Lens technology to understand what's in the image and to read the text. For example, Google Lens might interpret an image's pixels as a cat jumping. Gemini Apps add this information to your prompt to understand your request better. Google uses this information just like any other prompt, as explained in the Gemini Apps Privacy Notice .",
+      "after": "You can include an image with your prompt to ask Gemini questions about it, edit it, or use it to generate other content (such as a video). When you add an image to your prompt, or a screenshot through a screen action, such as \"Ask about this screen,\" Gemini Apps also use Google Lens technology to understand what's in the image and to read the text. Google uses this information just like any other prompt, as explained in the Gemini Apps Privacy Notice .",
+      "words": [
+        [
+          "+",
+          "You can include an image with your prompt to ask Gemini questions about it, edit it, or use it to generate other content (such as a video). "
+        ],
+        [
+          "=",
+          "When you add an image to your prompt, or a screenshot through a screen action, such as \"Ask about this screen,\" Gemini Apps also use Google Lens technology to understand what's in the image and to read the text. "
+        ],
+        [
+          "-",
+          "For example, Google Lens might interpret an image's pixels as a cat jumping. Gemini Apps add this information to your prompt to understand your request better. "
+        ],
+        [
+          "=",
+          "Google uses this information just like any other prompt, as explained in the Gemini Apps Privacy Notice ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How we limit use of your actual images"
+    },
+    {
+      "kind": "change",
+      "before": "At this time, we don't use the actual images you upload to improve our generative machine-learning technologies, unless they're included in feedback. If you submit feedback on a Gemini App response , the last image uploaded in the same conversation before that response is included as part of your feedback, unless you opt out. Google uses this data like all other feedback you provide. Learn more about how Google uses your feedback .",
+      "after": "At this time, we don't use the actual images you upload to train our generative machine-learning technologies, unless they're included in feedback. This info is used to provide the service, process feedback, and protect Google, its users, and the public, including with help from human reviewers. If you submit feedback on a Gemini App response , the last image uploaded in the same conversation (including an edited version) before that response is included as part of your feedback, unless you opt out. Google uses this data like all other feedback you provide. Learn more about how Google uses your feedback .",
+      "words": [
+        [
+          "=",
+          "At this time, we don't use the actual images you upload to "
+        ],
+        [
+          "-",
+          "improve"
+        ],
+        [
+          "+",
+          "train"
+        ],
+        [
+          "=",
+          " our generative machine-learning technologies, unless they're included in feedback"
+        ],
+        [
+          "+",
+          ". This info is used to provide the service, process feedback, and protect Google, its users, and the public, including with help from human reviewers"
+        ],
+        [
+          "=",
+          ". If you submit feedback on a Gemini App response , the last image uploaded in the same conversation"
+        ],
+        [
+          "+",
+          " (including an edited version)"
+        ],
+        [
+          "=",
+          " before that response is included as part of your feedback, unless you opt out. Google uses this data like all other feedback you provide. Learn more about how Google uses your feedback ."
+        ]
+      ],
+      "ai_terms": [
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "As we provide new features and improve our services, we will be transparent if we use your images differently."
+    }
+  ]
+}

@@ -1,0 +1,2743 @@
+{
+  "id": "a-20260601-reddit--privacy",
+  "app_id": "reddit",
+  "app_name": "Reddit",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.reddit.com/policies/privacy-policy",
+  "detected_at": "2026-06-01T06:33:51Z",
+  "previous_check": "2026-05-01",
+  "wayback_url": "https://web.archive.org/web/20260601063351/https://www.reddit.com/policies/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20260501000430/https://www.reddit.com/policies/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "large language model"
+  ],
+  "summary": "238 paragraphs added, 36 paragraphs edited, 7 paragraphs removed. Changed wording mentions “AI”, “large language model”.",
+  "excerpt": "When you submit content (for example, a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see and reshare that content, the username associated with that content, and the date and time you originally submitted that content. That content and…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 238,
+    "removed": 7,
+    "edited": 36
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Revisions"
+    },
+    {
+      "kind": "add",
+      "after": "July 1, 2026",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "January 6, 2026"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We collect minimal information about you."
+    },
+    {
+      "kind": "change",
+      "before": "We collect minimal information that can be used to identify you by default. If you want to just browse, you don't need an account. If you want to create an account to participate in a subreddit, we don't require you to give us your real name. We don't track your precise location. You can even browse anonymously . You can share as much or as little about yourself as you want when using Reddit.",
+      "after": "We collect minimal information that can be used to identify you by default. If you want to just browse, you don't need an account. If you want to create an account to participate in a subreddit, we don't require you to give us your real name. We don't track your precise location. You can even browse anonymously . You can share as much or as little about yourself as you want when using Reddit, though you may have different feature experiences if you choose to share less.",
+      "words": [
+        [
+          "=",
+          "We collect minimal information that can be used to identify you by default. If you want to just browse, you don't need an account. If you want to create an account to participate in a subreddit, we don't require you to give us your real name. We don't track your precise location. You can even browse anonymously . You can share as much or as little about yourself as you want when using Reddit"
+        ],
+        [
+          "+",
+          ", though you may have different feature experiences if you choose to share less"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We use data to make Reddit a better place.",
+      "after": "We use personal data to make Reddit a better place.",
+      "words": [
+        [
+          "=",
+          "We use"
+        ],
+        [
+          "+",
+          " personal"
+        ],
+        [
+          "=",
+          " data to make Reddit a better place."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Any data we collect is used primarily to provide our Services, which are focused on allowing people to come together and form communities. We don't sell your personal data to third parties, including data brokers."
+    },
+    {
+      "kind": "same",
+      "text": "All of our users get privacy rights - not just those in select countries."
+    },
+    {
+      "kind": "change",
+      "before": "Privacy rights are for everyone. At Reddit, anyone can request a copy of their data, account deletion, or information about our policies.",
+      "after": "Privacy rights are for everyone. At Reddit, anyone can request a copy of their personal data, account deletion, or information about our policies.",
+      "words": [
+        [
+          "=",
+          "Privacy rights are for everyone. At Reddit, anyone can request a copy of their "
+        ],
+        [
+          "+",
+          "personal "
+        ],
+        [
+          "=",
+          "data, account deletion, or information about our policies."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you have questions about how we use data, just ask.",
+      "after": "If you have questions about how we use personal data, just ask.",
+      "words": [
+        [
+          "=",
+          "If you have questions about how we use "
+        ],
+        [
+          "+",
+          "personal "
+        ],
+        [
+          "=",
+          "data, just ask."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We've tried our best to make this as easy to understand as possible but sometimes privacy policies are still confusing. If you need help understanding this policy or anything about Reddit, just ask ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Much of the information on the Services is public and accessible to everyone, even without an account."
+    },
+    {
+      "kind": "change",
+      "before": "When you submit content (for example, a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see that content, the username associated with that content, and the date and time you originally submitted that content. That content and information may also be available in search results on internet search engines like Google or in responses provided by an AI chatbot like OpenAI's ChatGPT. You should take the public nature of the Services into consideration before posting. By using the Services, you are directing us to share this information publicly and freely.",
+      "after": "When you submit content (for example, a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see and reshare that content, the username associated with that content, and the date and time you originally submitted that content. That content and information may also be available in search results on internet search engines like Google or in responses provided by an AI chatbot like OpenAI's ChatGPT as well as reshared by others without permission or where Reddit has no control. You should take the public nature of the Services into consideration before posting. By using the Services, you are directing us to share this information publicly and freely.",
+      "words": [
+        [
+          "=",
+          "When you submit content (for example, a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see"
+        ],
+        [
+          "+",
+          " and reshare"
+        ],
+        [
+          "=",
+          " that content, the username associated with that content, and the date and time you originally submitted that content. That content and information may also be available in search results on internet search engines like Google or in responses provided by an AI chatbot like OpenAI's ChatGPT"
+        ],
+        [
+          "+",
+          " as well as reshared by others without permission or where Reddit has no control"
+        ],
+        [
+          "=",
+          ". You should take the public nature of the Services into consideration before posting. By using the Services, you are directing us to share this information publicly and freely."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Your Reddit account has a profile page that is public. Your profile contains information about your activities on the Services, such as your username, prior posts and comments, karma, trophies and achievement badges, profile display name, about section, social links, avatar or profile image, moderator, contributor, and Reddit Premium status, communities you are active in, and how long you have been a member of the Services (your cake day)."
+    },
+    {
+      "kind": "change",
+      "before": "We offer social sharing features that let you share content or actions you take on our Services with other media. Your use of these features enables the sharing of certain information with your friends or the public, depending on the settings you establish with the third party that provides the social sharing feature. For more information about the purpose and scope of data collection and processing in connection with social sharing features, please visit the privacy policies of the third parties that provide these social sharing features (for example, Tumblr , Facebook , and X ).",
+      "after": "We offer social sharing features that let you share content or actions you take on our Services with other media. Your use of these features enables the sharing of certain information with your friends or the public, depending on the settings you establish with the third party that provides the social sharing feature. For more information about the purpose and scope of personal data collection and processing in connection with social sharing features, please visit the privacy policies of the third parties that provide these social sharing features (for example, Tumblr , Facebook , and X ).",
+      "words": [
+        [
+          "=",
+          "We offer social sharing features that let you share content or actions you take on our Services with other media. Your use of these features enables the sharing of certain information with your friends or the public, depending on the settings you establish with the third party that provides the social sharing feature. For more information about the purpose and scope of "
+        ],
+        [
+          "+",
+          "personal "
+        ],
+        [
+          "=",
+          "data collection and processing in connection with social sharing features, please visit the privacy policies of the third parties that provide these social sharing features (for example, Tumblr , Facebook , and X )."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Reddit allows moderators to access Reddit content and information using moderator bots and tools. Reddit also allows other third parties to access Reddit public content and information using Reddit's developer services, including Reddit Embeds, our APIs, Developer Platform, and similar technologies. We limit third-party access to this content and aggregate information (for example, voting ratios) before sharing. We also require third parties to pay licensing fees for access to larger quantities of content and information. Reddit's Developer Terms are our standard terms governing how these services are used by third parties. Please review our Public Content Policy for more information about how your public content is publicly available and accessible to anyone with access to the internet."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Non-public content you submit includes your saved drafts of posts or comments, your non-public messages with other users (such as private messages, private chats, and modmail), and your reports and other communications with moderators and with us. Non-public content you submit may also include text, links, images, gifs, audio, videos, software, and tools."
+    },
+    {
+      "kind": "change",
+      "before": "It also includes information you submit when you fill out a form or survey, participate in Reddit-sponsored activities, promotions, or programs, request customer support, or otherwise communicate with us.",
+      "after": "It also includes information you submit when you fill out a form or survey, provide feedback, participate in Reddit-sponsored activities, promotions, or programs, request customer support, or otherwise communicate with us.",
+      "words": [
+        [
+          "=",
+          "It also includes information you submit when you fill out a form or survey"
+        ],
+        [
+          "+",
+          ", provide feedback"
+        ],
+        [
+          "=",
+          ", participate in Reddit-sponsored activities, promotions, or programs, request customer support, or otherwise communicate with us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Actions You Take"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information Collected From Cookies and Similar Technologies"
+    },
+    {
+      "kind": "change",
+      "before": "We may receive information from cookies, which are pieces of data your browser stores and sends back to us when making requests, and similar technologies. We use this information to deliver and maintain our Services, improve your experience, understand user activity, personalize content and advertisements, measure the effectiveness of advertising on and off Reddit, and improve the quality of our Services. For example, we store and retrieve information about your preferred language and other settings. See our Cookie Notice for more information about how Reddit uses cookies. For more information on how you can disable cookies, please see \"Your Rights and Choices\" below.",
+      "after": "We may receive information from cookies, which are pieces of data your browser stores and sends back to us when making requests, and similar technologies. We use this information to deliver and maintain our Services, improve your experience, understand user activity, personalize content and advertisements, measure the effectiveness of advertising on and off Reddit, and improve the quality of our Services. For example, we store and retrieve information about your preferred language and other settings. See our Cookie Notice for more information about how Reddit uses cookies. For more information on how you can disable non-essential cookies, please see \" Your Rights and Choices \" below.",
+      "words": [
+        [
+          "=",
+          "We may receive information from cookies, which are pieces of data your browser stores and sends back to us when making requests, and similar technologies. We use this information to deliver and maintain our Services, improve your experience, understand user activity, personalize content and advertisements, measure the effectiveness of advertising on and off Reddit, and improve the quality of our Services. For example, we store and retrieve information about your preferred language and other settings. See our Cookie Notice for more information about how Reddit uses cookies. For more information on how you can disable "
+        ],
+        [
+          "+",
+          "non-essential "
+        ],
+        [
+          "=",
+          "cookies, please see \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Location Information"
+    },
+    {
+      "kind": "same",
+      "text": "We automatically collect information about your approximate location based on our Logs Data. We may also receive location information from you when you choose to share such information on our Services, including via the Location Customization setting or by associating your content with a location."
+    },
+    {
+      "kind": "change",
+      "before": "Public Content Related to You",
+      "after": "Public Information Related to You",
+      "words": [
+        [
+          "=",
+          "Public "
+        ],
+        [
+          "-",
+          "Content"
+        ],
+        [
+          "+",
+          "Information"
+        ],
+        [
+          "=",
+          " Related to You"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information that we collect about you based on your interactions on our Services will appear on your public profile. This includes your karma scores, trophies and achievement badges, moderator, contributor, and Reddit Premium status, communities you are active in, and how long you have been a member of the Services (your cake day), as well as related metadata. Our Public Content Policy applies to this content."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We infer attributes such as age range, gender, and/or preferred language(s) based on the information we have about you."
+    },
+    {
+      "kind": "change",
+      "before": "Information Collected from Other Sources We may receive information about you from other sources, including from other users and third parties, and combine that information with the other information we have about you. For example, we may receive demographic or interest information about you from third parties, including advertisers (such as the fact that an advertiser is interested in showing you an ad), and combine it with data you have provided to Reddit, using a common account identifier such as a hash of an email address or a mobile-device ID. You can control how we use this information to personalize advertisements for you by visiting the User Settings menu in your account, as described in the section titled \"Your Rights and Choices\" below.",
+      "after": "Information Collected from Other Sources We may receive information about you from other sources, including from other users and third parties, and combine that information with the other information we have about you. For example, we may receive demographic or interest information about you from third parties, including advertisers (such as the fact that an advertiser is interested in showing you an ad), and combine it with data you have provided to Reddit, using a common account identifier such as a hash of an email address or a mobile-device ID. You can control how we use this information to personalize advertisements for you by visiting the User Settings menu in your account, as described in the section titled \" Your Rights and Choices \" below.",
+      "words": [
+        [
+          "=",
+          "Information Collected from Other Sources We may receive information about you from other sources, including from other users and third parties, and combine that information with the other information we have about you. For example, we may receive demographic or interest information about you from third parties, including advertisers (such as the fact that an advertiser is interested in showing you an ad), and combine it with data you have provided to Reddit, using a common account identifier such as a hash of an email address or a mobile-device ID. You can control how we use this information to personalize advertisements for you by visiting the User Settings menu in your account, as described in the section titled \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Linked Services"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information Collected From Integrations"
+    },
+    {
+      "kind": "change",
+      "before": "We also may receive information about you, including log and usage data and cookie information, from third-party sites that integrate our Services, including our embeds and advertising technology. For example, when you visit a site that uses Reddit Embeds , we may receive information about the web page you visited. Similarly, if an advertiser incorporates Reddit's ad technology, Reddit may receive limited information about your activity on the advertiser's site or app, such as whether you bought something from the advertiser. You can control how we use this information to personalize the Services and ads on and off Reddit for you as described in \"Your Rights and Choices\" below.",
+      "after": "We also may receive information about you, including log and usage data and cookie information, from third-party sites that integrate our Services, including our embeds and advertising technology or app store APIs. For example, when you visit a site that uses Reddit Embeds , we may receive information about the web page you visited. Similarly, if an advertiser incorporates Reddit's ad technology, Reddit may receive limited information about your activity on the advertiser's site or app, such as whether you bought something from the advertiser. You can control how we use this information to personalize the Services and ads on and off Reddit for you as described in \" Your Rights and Choices \" below. If you use the iOS or Android Reddit app, we may also receive information about you from app store APIs, such as where you have elected to share your age range information associated with your Apple or Google accounts.",
+      "words": [
+        [
+          "=",
+          "We also may receive information about you, including log and usage data and cookie information, from third-party sites that integrate our Services, including our embeds and advertising technology"
+        ],
+        [
+          "+",
+          " or app store APIs"
+        ],
+        [
+          "=",
+          ". For example, when you visit a site that uses Reddit Embeds , we may receive information about the web page you visited. Similarly, if an advertiser incorporates Reddit's ad technology, Reddit may receive limited information about your activity on the advertiser's site or app, such as whether you bought something from the advertiser. You can control how we use this information to personalize the Services and ads on and off Reddit for you as described in \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" below."
+        ],
+        [
+          "+",
+          " If you use the iOS or Android Reddit app, we may also receive information about you from app store APIs, such as where you have elected to share your age range information associated with your Apple or Google accounts."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information Collected if You Use Certain Reddit Offerings",
+      "after": "Information Collected if you Use Certain Reddit Offerings",
+      "words": [
+        [
+          "=",
+          "Information Collected if "
+        ],
+        [
+          "-",
+          "You"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " Use Certain Reddit Offerings"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Reddit Ads Users"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Embedded Content"
+    },
+    {
+      "kind": "change",
+      "before": "Reddit displays some linked content in-line on the Services via embeds. For example, Reddit posts that link to YouTube or X may load the linked video or tweet within Reddit directly from those services to your device so you don't have to leave Reddit to see it. In general, Reddit does not control how third-party services collect data when they serve you their content directly via these embeds. As a result, embedded content is not covered by this privacy policy but by the policies of the service from which the content is embedded.",
+      "after": "Reddit displays some linked content in-line on the Services via embeds. For example, Reddit posts that link to YouTube or X may load the linked video or tweet within Reddit directly from those services to your device so you don't have to leave Reddit to see it. In general, Reddit does not control how third-party services collect personal data when they serve you their content directly via these embeds. As a result, embedded content is not covered by this privacy policy but by the policies of the service from which the content is embedded.",
+      "words": [
+        [
+          "=",
+          "Reddit displays some linked content in-line on the Services via embeds. For example, Reddit posts that link to YouTube or X may load the linked video or tweet within Reddit directly from those services to your device so you don't have to leave Reddit to see it. In general, Reddit does not control how third-party services collect "
+        ],
+        [
+          "+",
+          "personal "
+        ],
+        [
+          "=",
+          "data when they serve you their content directly via these embeds. As a result, embedded content is not covered by this privacy policy but by the policies of the service from which the content is embedded."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Audience Measurement"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Provide you personalized, age-appropriate services, content, and features;"
+    },
+    {
+      "kind": "change",
+      "before": "Provide you with relevant advertising, including personalized advertising on Reddit;",
+      "after": "Provide you with relevant advertising, including personalized advertising on and off Reddit;",
+      "words": [
+        [
+          "=",
+          "Provide you with relevant advertising, including personalized advertising on "
+        ],
+        [
+          "+",
+          "and off "
+        ],
+        [
+          "=",
+          "Reddit;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Optimize and measure the effectiveness of ads shown on our Services;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Provide customer service;"
+    },
+    {
+      "kind": "change",
+      "before": "Communicate with you about products, services, offers, promotions, events, and programs, and provide other news and information we think will be of interest to you (for information about how to opt out of these communications, see \"Your Rights and Choices\" below); and",
+      "after": "Communicate with you about products, services, offers, promotions, events, and programs, and provide other news and information we think will be of interest to you (for information about how to opt out of these communications, see \" Your Rights and Choices \" below); and",
+      "words": [
+        [
+          "=",
+          "Communicate with you about products, services, offers, promotions, events, and programs, and provide other news and information we think will be of interest to you (for information about how to opt out of these communications, see \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" below); and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Monitor and analyze trends, usage, and activities in connection with our Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "In addition to the ways that public content is shared as described above in \"Reddit Is a Public Platform,\" we may share information in the following ways:"
+    },
+    {
+      "kind": "change",
+      "before": "With your consent . We may share information about you with your consent or at your direction. For example, at your direction through social sharing features that allow you to share content with third party sites like Tumblr and X.",
+      "after": "With your consent. We may share information about you with your consent or at your direction. For example, at your direction through social sharing features that allow you to share content with third party sites like Tumblr and X.",
+      "words": [
+        [
+          "=",
+          "With your consent"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We may share information about you with your consent or at your direction. For example, at your direction through social sharing features that allow you to share content with third party sites like Tumblr and X."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "With linked services . If you link your Reddit account with a third-party service, Reddit will share the information you authorize with that third-party service. You can control this sharing as described in \"Your Rights and Choices\" below.",
+      "after": "With linked services. If you link your Reddit account with a third-party service, Reddit will share the information you authorize with that third-party service. You can control this sharing as described in \" Your Rights and Choices \" below.",
+      "words": [
+        [
+          "=",
+          "With linked services"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". If you link your Reddit account with a third-party service, Reddit will share the information you authorize with that third-party service. You can control this sharing as described in \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "With our service providers . We may share information with vendors, consultants, and other service providers who need access to such information to carry out work for us. Their use of personal data will be subject to appropriate confidentiality and security measures. A few examples: (i) payment processors who process transactions on our behalf, (ii) cloud providers who host our data and our services, (iii) third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit), (iv) age verification providers who help us confirm your age, and (v) compliance providers who help us determine your eligibility to participate in Reddit Programs.",
+      "after": "With our service providers. We may share information with vendors, consultants, and other service providers who need access to such information to carry out work for us. Their use of personal data will be subject to appropriate confidentiality and security measures. A few examples: (i) payment processors who process transactions on our behalf, (ii) cloud providers who host our data and our services, (iii) third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit), (iv) age verification providers who help us confirm your age, (v) compliance providers who help us determine your eligibility to participate in Reddit Programs, and (vi) LLM providers who help us compile and summarize public content for relevant search results on Reddit.",
+      "words": [
+        [
+          "=",
+          "With our service providers"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We may share information with vendors, consultants, and other service providers who need access to such information to carry out work for us. Their use of personal data will be subject to appropriate confidentiality and security measures. A few examples: (i) payment processors who process transactions on our behalf, (ii) cloud providers who host our data and our services, (iii) third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit), (iv) age verification providers who help us confirm your age, "
+        ],
+        [
+          "-",
+          "and "
+        ],
+        [
+          "=",
+          "(v) compliance providers who help us determine your eligibility to participate in Reddit Programs"
+        ],
+        [
+          "+",
+          ", and (vi) LLM providers who help us compile and summarize public content for relevant search results on Reddit"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "large language model"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "To comply with the law . We may share information if we believe disclosure is in accordance with, or required by, any applicable law, regulation, legal process, or governmental request, including, but not limited to, meeting national security or law enforcement requirements. To the extent the law allows it, we will attempt to provide you with prior notice before disclosing your information in response to such a request. Our Transparency Report has additional information about how we respond to government requests.",
+      "after": "To comply with the law. We may share information if we believe disclosure is in accordance with, or required by, any applicable law, regulation, legal process, or governmental request, including, but not limited to, meeting national security or law enforcement requirements. To the extent the law allows it, we will attempt to provide you with prior notice before disclosing your information in response to such a request. Our Transparency Report has additional information about how we respond to government requests.",
+      "words": [
+        [
+          "=",
+          "To comply with the law"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We may share information if we believe disclosure is in accordance with, or required by, any applicable law, regulation, legal process, or governmental request, including, but not limited to, meeting national security or law enforcement requirements. To the extent the law allows it, we will attempt to provide you with prior notice before disclosing your information in response to such a request. Our Transparency Report has additional information about how we respond to government requests."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "In an emergency . We may share information if we believe it's necessary to prevent imminent and serious bodily harm to a person.",
+      "after": "In an emergency. We may share information if we believe it's necessary to prevent imminent and serious bodily harm to a person.",
+      "words": [
+        [
+          "=",
+          "In an emergency"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We may share information if we believe it's necessary to prevent imminent and serious bodily harm to a person."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To enforce our rights and promote safety and security . We may share information if we believe your actions are inconsistent with our User Agreement, rules , or other Reddit terms and policies , or to protect the rights, property, and safety of the Services, ourselves, and others.",
+      "after": "To enforce our rights and promote safety and security. We may share information if we believe your actions are inconsistent with our User Agreement, rules , or other Reddit terms and policies , or to protect the rights, property, and safety of the Services, ourselves, and others.",
+      "words": [
+        [
+          "=",
+          "To enforce our rights and promote safety and security"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We may share information if we believe your actions are inconsistent with our User Agreement, rules , or other Reddit terms and policies , or to protect the rights, property, and safety of the Services, ourselves, and others."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "With our affiliates . We may share information between and among Reddit, and any of our parents, affiliates, subsidiaries, and other companies under common control and ownership.",
+      "after": "With our affiliates. We may share information between and among Reddit, and any of our parents, affiliates, subsidiaries, and other companies under common control and ownership to provide, maintain, and improve the Services.",
+      "words": [
+        [
+          "=",
+          "With our affiliates"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We may share information between and among Reddit, and any of our parents, affiliates, subsidiaries, and other companies under common control and ownership"
+        ],
+        [
+          "+",
+          " to provide, maintain, and improve the Services"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Aggregated or de-identified information . We may share information about you that has been aggregated or anonymized such that it cannot reasonably be used to identify you. For example, we may show the total number of times a post has been upvoted without identifying who the visitors were, or we may tell an advertiser how many people saw their ad.",
+      "after": "Aggregated or de-identified information. We may share information about you that has been aggregated or anonymized such that it cannot reasonably be used to identify you. For example, we may show the total number of times a post has been upvoted without identifying who the visitors were, or we may tell an advertiser how many people saw their ad.",
+      "words": [
+        [
+          "=",
+          "Aggregated or de-identified information"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We may share information about you that has been aggregated or anonymized such that it cannot reasonably be used to identify you. For example, we may show the total number of times a post has been upvoted without identifying who the visitors were, or we may tell an advertiser how many people saw their ad."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How We Protect Your Information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Your Rights and Choices"
+    },
+    {
+      "kind": "change",
+      "before": "You have choices about how to protect and limit the collection, use, and sharing of information about you when you use the Services. Depending on where you live, you may also have the right to correction/rectification of your personal information, to opt out of certain advertising practices, or to withdraw consent for processing where you have previously provided consent. Please see \"Additional Information for EEA, Swiss, and UK Users\" and \"Additional Information for California & Other U.S. State Users.\" Below we explain how to exercise each of these rights. Reddit does not discriminate against users for exercising their rights under data protection laws.",
+      "after": "You have choices about how to protect and limit the collection, use, and sharing of information about you when you use the Services. Depending on where you live, you may also have the right to correction/rectification of your personal information, to opt out of certain advertising practices, or to withdraw consent for processing where you have previously provided consent. Please see \" Additional Information for EEA, Swiss, and UK Users \" and \" Additional Information for California & Other U.S. State Users .\" Below we explain how to exercise each of these rights. Reddit does not discriminate against users for exercising their rights under data protection laws.",
+      "words": [
+        [
+          "=",
+          "You have choices about how to protect and limit the collection, use, and sharing of information about you when you use the Services. Depending on where you live, you may also have the right to correction/rectification of your personal information, to opt out of certain advertising practices, or to withdraw consent for processing where you have previously provided consent. Please see \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Additional Information for EEA, Swiss, and UK Users"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" and \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Additional Information for California & Other U.S. State Users"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ".\" Below we explain how to exercise each of these rights. Reddit does not discriminate against users for exercising their rights under data protection laws."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Accessing and Changing Your Information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Controlling the Use of Cookies"
+    },
+    {
+      "kind": "change",
+      "before": "Most web browsers are set to accept cookies by default. If you prefer, you can usually choose to set your browser to remove or reject first- and third-party cookies. Please note that if you choose to remove or reject cookies, this could affect the availability and functionality of our Services. For more information on controlling how cookies and similar technologies are used on Reddit, see our Cookie Notice .",
+      "after": "Most web browsers are set to accept cookies by default. If you prefer, you can usually choose to set your browser to remove or reject first- and third-party cookies. In some jurisdictions, you may update your cookie preferences at any time by visiting your Account Settings. Users without an account may update by visiting \"Cookie Preferences\" at the top right corner of reddit.com . Please note that if you choose to remove or reject cookies, this could affect the availability and functionality of our Services. For more information on controlling how cookies and similar technologies are used on Reddit, see our Cookie Notice .",
+      "words": [
+        [
+          "=",
+          "Most web browsers are set to accept cookies by default. If you prefer, you can usually choose to set your browser to remove or reject first- and third-party cookies"
+        ],
+        [
+          "+",
+          ". In some jurisdictions, you may update your cookie preferences at any time by visiting your Account Settings. Users without an account may update by visiting \"Cookie Preferences\" at the top right corner of reddit.com "
+        ],
+        [
+          "=",
+          ". Please note that if you choose to remove or reject cookies, this could affect the availability and functionality of our Services. For more information on controlling how cookies and similar technologies are used on Reddit, see our Cookie Notice ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Controlling Advertising and Analytics"
+    },
+    {
+      "kind": "change",
+      "before": "Some analytics providers we partner with may provide specific opt-out mechanisms and we may provide, as needed and as available, additional tools and third-party services that allow you to better understand tracking technologies and how you can opt out. For example, you may manage the use and collection of certain information by Google Analytics via the Google Analytics Opt-out Browser Add-on . You can opt out of the Audience Measurement services provided by Nielsen and Quantcast . If you have an account with us and you visit our site with an opt-out preference signal (such as Global Privacy Control) enabled, we will treat that as an opt-out request.",
+      "after": "Some analytics providers we partner with may provide specific opt-out mechanisms and we may provide, as needed and as available, additional tools and third-party services that allow you to better understand tracking technologies and how you can opt out. For example, you may manage the use and collection of certain information by Google Analytics via the Google Analytics Opt-out Browser Add-on . You can opt out of the Audience Measurement services provided by Nielsen and Quantcast . In some jurisdictions, if you have an account with us and you visit our site with an opt-out preference signal (such as Global Privacy Control) enabled, we will treat that as an opt-out request.",
+      "words": [
+        [
+          "=",
+          "Some analytics providers we partner with may provide specific opt-out mechanisms and we may provide, as needed and as available, additional tools and third-party services that allow you to better understand tracking technologies and how you can opt out. For example, you may manage the use and collection of certain information by Google Analytics via the Google Analytics Opt-out Browser Add-on . You can opt out of the Audience Measurement services provided by Nielsen and Quantcast . "
+        ],
+        [
+          "-",
+          "If"
+        ],
+        [
+          "+",
+          "In some jurisdictions, if"
+        ],
+        [
+          "=",
+          " you have an account with us and you visit our site with an opt-out preference signal (such as Global Privacy Control) enabled, we will treat that as an opt-out request."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You may also generally opt out of receiving personalized advertisements from certain third-party advertisers and ad networks. To learn more about these advertisements or to opt out, please visit the sites of the Digital Advertising Alliance and the Network Advertising Initiative , or if you are a user in the European Economic Area, Your Online Choices ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you have questions or are not able to submit a request to exercise your rights using the mechanisms above, you may also email us at redditdatarequests@reddit.com from the email address that you have verified with your Reddit account, or submit your requests here ."
+    },
+    {
+      "kind": "change",
+      "before": "Before we process a request from you about your personal information, we need to verify the request via your access to your Reddit account or to a verified email address associated with your Reddit account. If we deny your request, you may appeal our decision by contacting us at redditdatarequests@reddit.com .",
+      "after": "Before we process a request from you about your personal information, we need to verify the request via your access to your Reddit account or to a verified email address associated with your Reddit account. If we deny your request, you may appeal our decision by contacting us at redditdatarequests@reddit.com.",
+      "words": [
+        [
+          "=",
+          "Before we process a request from you about your personal information, we need to verify the request via your access to your Reddit account or to a verified email address associated with your Reddit account. If we deny your request, you may appeal our decision by contacting us at redditdatarequests@reddit.com"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "International Data Transfers"
+    },
+    {
+      "kind": "change",
+      "before": "Reddit, Inc., is based in the United States and we process and store information on servers located in the United States. We may store information on servers and equipment in other countries depending on a variety of factors, including the locations of our users and service providers. By accessing or using the Services or otherwise providing information to us, you consent to the processing, transfer, and storage of information in and to the United States and other countries, where you may not have the same rights as you do under local law.",
+      "after": "Reddit is a global platform with operations across the world. We process and store information on servers located in the United States, and we may transfer it to our affiliates, service providers, and other third parties located in various countries depending on factors such as the locations of our users and operational needs.",
+      "words": [
+        [
+          "=",
+          "Reddit"
+        ],
+        [
+          "-",
+          ", Inc.,"
+        ],
+        [
+          "=",
+          " is "
+        ],
+        [
+          "-",
+          "based"
+        ],
+        [
+          "+",
+          "a"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "global platform with operations across"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "United"
+        ],
+        [
+          "+",
+          "world."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "States and we"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " process and store information on servers located in the United States"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "and we"
+        ],
+        [
+          "=",
+          " may "
+        ],
+        [
+          "-",
+          "store"
+        ],
+        [
+          "+",
+          "transfer"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "it"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "servers"
+        ],
+        [
+          "+",
+          "our affiliates, service providers,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "equipment"
+        ],
+        [
+          "+",
+          "other third parties located"
+        ],
+        [
+          "=",
+          " in "
+        ],
+        [
+          "-",
+          "other"
+        ],
+        [
+          "+",
+          "various"
+        ],
+        [
+          "=",
+          " countries depending on "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "factors"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "variety"
+        ],
+        [
+          "+",
+          "such"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of factors, including"
+        ],
+        [
+          "+",
+          "as"
+        ],
+        [
+          "=",
+          " the locations of our users and "
+        ],
+        [
+          "-",
+          "service"
+        ],
+        [
+          "+",
+          "operational"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "providers"
+        ],
+        [
+          "+",
+          "needs"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " By accessing or using the Services or otherwise providing information to us, you consent to the processing, transfer, and storage of information in and to the United States and other countries, where you may not have the same rights as you do under local law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "When we transfer the personal data of users in the EEA, UK and/or Switzerland, we rely on the Standard Contractual Clauses approved by the European Commission for such transfers or other transfer mechanisms deemed 'adequate' under applicable laws.",
+      "after": "When we transfer the personal data of users in the EEA, UK and/or Switzerland to countries outside these regions, we ensure an adequate level of protection through mechanisms such as adequacy decisions and the Standard Contractual Clauses (with the UK Addendum or Swiss equivalent where applicable), along with the supplementary measures where required.",
+      "words": [
+        [
+          "=",
+          "When we transfer the personal data of users in the EEA, UK and/or Switzerland"
+        ],
+        [
+          "+",
+          " to countries outside these regions"
+        ],
+        [
+          "=",
+          ", we "
+        ],
+        [
+          "-",
+          "rely"
+        ],
+        [
+          "+",
+          "ensure"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "an adequate level of protection through mechanisms such as adequacy decisions and"
+        ],
+        [
+          "=",
+          " the Standard Contractual Clauses "
+        ],
+        [
+          "-",
+          "approved by"
+        ],
+        [
+          "+",
+          "(with"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "European"
+        ],
+        [
+          "+",
+          "UK"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Commission for such transfers"
+        ],
+        [
+          "+",
+          "Addendum"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "other"
+        ],
+        [
+          "+",
+          "Swiss"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "transfer"
+        ],
+        [
+          "+",
+          "equivalent"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "mechanisms deemed 'adequate' under"
+        ],
+        [
+          "+",
+          "where"
+        ],
+        [
+          "=",
+          " applicable"
+        ],
+        [
+          "+",
+          "),"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "laws"
+        ],
+        [
+          "+",
+          "along with the supplementary measures where required"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "EU-U.S., UK Extension, and Swiss-U.S. Data Privacy Frameworks Disclosure"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you live in the European Economic Area (\"EEA\") or Switzerland, Reddit Netherlands B.V. is the controller of information processed in connection with the Reddit platform and this policy. If you live in the United Kingdom (\"UK\"), Reddit, Inc., is the data controller and Reddit UK Limited is Reddit's UK GDPR Article 27 Representative."
+    },
+    {
+      "kind": "change",
+      "before": "Users in the EEA, Switzerland, and UK have the right to request access to, rectification of, or erasure of their personal data; to data portability in certain circumstances; to request restriction of processing; to object to processing; and to withdraw consent for processing where they have previously provided consent. These rights can be exercised as described in the \"Your Rights and Choices\" section above. EEA and Swiss users also have the right to lodge a complaint with their local supervisory authority.",
+      "after": "Users in the EEA, Switzerland, and UK have the right to request access to, rectification of, or erasure of their personal data; to data portability in certain circumstances; to request restriction of processing; to object to processing; and to withdraw consent for processing where they have previously provided consent. These rights can be exercised as described in the \" Your Rights and Choices\" section above. EEA and Swiss users also have the right to lodge a complaint with their local supervisory authority.",
+      "words": [
+        [
+          "=",
+          "Users in the EEA, Switzerland, and UK have the right to request access to, rectification of, or erasure of their personal data; to data portability in certain circumstances; to request restriction of processing; to object to processing; and to withdraw consent for processing where they have previously provided consent. These rights can be exercised as described in the \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices\" section above. EEA and Swiss users also have the right to lodge a complaint with their local supervisory authority."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "As required by applicable law, we collect and process information about individuals in the EEA, Switzerland, and UK only where we have a legal basis for doing so. Our legal bases depend on the Services you use and how you use them. We process your information where:",
+      "after": "As required by applicable law, we collect and process information about individuals in the EEA, Switzerland, and UK only where we have a legal basis for doing so. Our legal bases depend on the Services you use and how you use them.",
+      "words": [
+        [
+          "=",
+          "As required by applicable law, we collect and process information about individuals in the EEA, Switzerland, and UK only where we have a legal basis for doing so. Our legal bases depend on the Services you use and how you use them."
+        ],
+        [
+          "-",
+          " We process your information where:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Similarly, depending on the services, we may also process the same information for different purposes. We explain below these processing purposes, the categories of data processed and the legal basis for processing this data, in more detail:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Performance of Contract",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How We Use Your Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information Categories Used",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide, maintain, and improve the Services, when you access or use Reddit and its features, which includes searching or submitting content (for example, a post, comment, or chat message), we process data as necessary to fulfill our contractual obligations according to our User Agreement , Public Content and other policies .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information (e.g. user defined location)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Information Related to You",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linked Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from Integrations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Embedded Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audience Measurement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Help protect the safety of Reddit and our users, which includes blocking suspected spammers, addressing abuse, age restricting certain content and enforcing our rights, the Reddit User Agreement and our other terms and policies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Information Related to You",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Send you technical notices, updates, security alerts, invoices, and other support and administrative messages",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide customer service",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linked Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Monitor and analyze trends, usage, and activities in connection with our Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linked Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from Integrations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Embedded Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audience measurement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate Interest",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How We Use Your Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information Categories Used",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide, maintain, and improve the Services Legitimate Interest relied on: To provide Reddit services: to support, maintain and improve the Reddit services for users, to foster innovation that benefits our user community The users interest in accessing the Reddit services: to provide new features and/or products for users and customers, and advance research-driven product enhancements.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information (e.g. user defined location)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Information Related to You",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linked Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from Integrations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Embedded Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audience Measurement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide you personalized, age-appropriate, services, content, and features Legitimate Interest relied on: to provide age-appropriate services, this measure supports Reddit's legitimate interest in enforcing content policies, mitigating regulatory risk, and ensuring an appropriate user experience. to enhance user experience by tailoring services to individual preferences",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Information Related to You",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide you with relevant advertising, including non- personalized advertising on Reddit Legitimate Interest relied on: to deliver advertising that is more likely to be relevant to users such as based on your approximate location",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Log Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Optimize and measure the effectiveness of ads shown on our Services, and our ads on other sites and apps Legitimate Interest relied on: to evaluate the performance of advertising campaigns and improve the relevance and quality of ads shown to users. to promote our services and evaluate the success of our marketing campaigns",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from Integrations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Embedded Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audience Measurement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Help protect the safety of Reddit and our users, which includes blocking suspected spammers, addressing abuse, age restricting certain content and enforcing our rights, the Reddit User Agreement and our other terms and policies, as well as comply with applicable law Legitimate Interest relied on: to maintain a safe and trustworthy site for our users and to protect our services, rights and legal interests",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Information Related to You",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Research and develop new services Legitimate Interest relied on: to innovate and improve our service offerings by understanding user needs and behaviours",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from Integrations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Embedded Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audience Measurement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communicate with you about products, services, offers, promotions, events, and programs, and provide other news and information we think will be of interest to you Legitimate Interest relied on: e.g., for user communication, to keep users informed about relevant updates and offerings related to their use of our services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Monitor and analyze trends, usage, and activities in connection with our Services Legitimate Interest relied on: to understand how our services are used and improve functionality",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linked Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from Integrations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Embedded Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audience measurement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legal Obligation",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How We Use Your Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information Categories Used",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Help protect the safety of Reddit and our users, which includes blocking suspected spammers, addressing abuse, age restricting certain content and enforcing our rights, the Reddit User Agreement and our other terms and policies, as well as comply with applicable law",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Information Related to You",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How We Use Your Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information Categories Used",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide you personalized, age-appropriate, services, content, and features",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Information Related to You",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent to deliver advertising that is more likely to be relevant to users",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Research and develop new services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent for user surveys.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Non-Public Content You Submit",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions You Take",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from Integrations",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Embedded Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audience Measurement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communicate with you about products, services, offers, promotions, events, and programs, and provide other news and information we think will be of interest to you",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Logs Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information collected from cookies and similar technologies",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Information (IP based only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "It is necessary to fulfill our contract with you, including",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "to provide, operate, and improve the Services, provide customer support, personalize features and to protect the safety and security of the Services;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "It satisfies a legitimate interest (which is not overridden by your data protection interests), such as preventing fraud, ensuring network and information security, enforcing our rules and policies, protecting our legal rights and interests, research and development, personalizing the Services, and marketing and promoting the Services;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You have consented for us to do so for a specific purpose; or",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We need to process your information to comply with our legal obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Additional Information for California & Other US State Users"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can find more information about (a) what we collect and sources of that information in the \"What Information We Collect\" section of this notice, (b) the business and commercial purposes for collecting that information in the \"How We Use Your Information\" section, and (c) the categories of third parties with whom we share that information and the purpose for sharing that information in the \"How We Share Your Information\" section."
+    },
+    {
+      "kind": "change",
+      "before": "Depending on your jurisdiction, and subject to exceptions and limitations provided by local law, in addition to the rights listed in \"Your Rights and Choices\" above, you may have: the right to opt out of any sales or sharing of your personal information, to request access to and information about our data practices, and to request deletion or correction of your personal information, as well as the right not to be discriminated against for exercising your privacy rights. For users in states with applicable privacy laws, you may exercise your rights via your Privacy Settings . Reddit does not \"sell\" personal information as those terms are defined under applicable state privacy laws. Reddit does not have knowledge that it \"sells\" or \"shares\" the personal information of users under 16 years of age. We do not use or disclose sensitive personal information except to provide you the Services or as otherwise permitted by applicable regulations. We do not engage in profiling of consumers in furtherance of automated decisions that produce legal or similarly significant effects as those terms are defined in applicable regulations.",
+      "after": "Depending on your jurisdiction, and subject to exceptions and limitations provided by local law, in addition to the rights listed in \" Your Rights and Choices \" above, you may have: the right to opt out of any sales or sharing of your personal information, to request access to and information about our data practices, and to request deletion or correction of your personal information, as well as the right not to be discriminated against for exercising your privacy rights. For users in states with applicable privacy laws, you may exercise your rights via your Privacy Settings . You can opt out of the sharing of your personal information with third-party partners, used to measure the effectiveness of Reddit's advertisements on other platforms by toggling the \"Ads off Reddit\" setting to off in your privacy preferences. Reddit does not \"sell\" personal information as those terms are defined under applicable state privacy laws. Reddit does not have knowledge that it \"sells\" or \"shares\" the personal information of users under 16 years of age. We do not use or disclose sensitive personal information except to provide you the Services or as otherwise permitted by applicable regulations. We do not engage in profiling of consumers in furtherance of automated decisions that produce legal or similarly significant effects as those terms are defined in applicable regulations.",
+      "words": [
+        [
+          "=",
+          "Depending on your jurisdiction, and subject to exceptions and limitations provided by local law, in addition to the rights listed in \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" above, you may have: the right to opt out of any sales or sharing of your personal information, to request access to and information about our data practices, and to request deletion or correction of your personal information, as well as the right not to be discriminated against for exercising your privacy rights. For users in states with applicable privacy laws, you may exercise your rights via your Privacy Settings "
+        ],
+        [
+          "+",
+          ". You can opt out of the sharing of your personal information with third-party partners, used to measure the effectiveness of Reddit's advertisements on other platforms by toggling the \"Ads off Reddit\" setting to off in your privacy preferences"
+        ],
+        [
+          "=",
+          ". Reddit does not \"sell\" personal information as those terms are defined under applicable state privacy laws. Reddit does not have knowledge that it \"sells\" or \"shares\" the personal information of users under 16 years of age. We do not use or disclose sensitive personal information except to provide you the Services or as otherwise permitted by applicable regulations. We do not engage in profiling of consumers in furtherance of automated decisions that produce legal or similarly significant effects as those terms are defined in applicable regulations."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may exercise your rights to access, delete, or correct your personal information as described in the \"Your Rights and Choices\" section of this notice. When you make a request, we will verify your identity by asking you to sign into your account or if necessary by requesting additional information from you. You may also make a rights request using an authorized agent. If you submit a rights request from an authorized agent who does not provide a valid power of attorney, we may ask the authorized agent to provide proof that you gave the agent signed permission to submit the request to exercise rights on your behalf. In the absence of a valid power of attorney, we may also require you to verify your own identity directly with us or confirm to us that you otherwise provided the authorized agent permission to submit the request. If you have any questions or concerns, you may reach us using the methods described under \"Your Rights and Choices\" or by emailing us at redditdatarequests@reddit.com .",
+      "after": "You may exercise your rights to access, delete, or correct your personal information as described in the \" Your Rights and Choices \" section of this notice. When you make a request, we will verify your identity by asking you to sign into your account or if necessary by requesting additional information from you. You may also make a rights request using an authorized agent. If you submit a rights request from an authorized agent who does not provide a valid power of attorney, we may ask the authorized agent to provide proof that you gave the agent signed permission to submit the request to exercise rights on your behalf. In the absence of a valid power of attorney, we may also require you to verify your own identity directly with us or confirm to us that you otherwise provided the authorized agent permission to submit the request. If you have any questions or concerns, you may reach us using the methods described under \" Your Rights and Choices \" or by emailing us at redditdatarequests@reddit.com .",
+      "words": [
+        [
+          "=",
+          "You may exercise your rights to access, delete, or correct your personal information as described in the \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" section of this notice. When you make a request, we will verify your identity by asking you to sign into your account or if necessary by requesting additional information from you. You may also make a rights request using an authorized agent. If you submit a rights request from an authorized agent who does not provide a valid power of attorney, we may ask the authorized agent to provide proof that you gave the agent signed permission to submit the request to exercise rights on your behalf. In the absence of a valid power of attorney, we may also require you to verify your own identity directly with us or confirm to us that you otherwise provided the authorized agent permission to submit the request. If you have any questions or concerns, you may reach us using the methods described under \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Your Rights and Choices"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\" or by emailing us at redditdatarequests@reddit.com ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The CCPA requires us to disclose certain metrics about the various requests we receive, such as how many specific requests we received from California residents in the last calendar year. See our CCPA Metrics Disclosure .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Additional Information for Brazilian Users",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "All information regarding the processing of your personal data is detailed in the Privacy Policy, and any differences arising from the application of Law No. 13,709/18 (\"Brazilian General Data Protection Law\" or \"LGPD\") will be addressed in this section.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In case of conflict between the Privacy Policy and this section, this section shall prevail for users in Brazil.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identification of the Controller For all processing activities related to users in Brazil, the controller is Reddit, Inc., located at 548 Market St. #16093, San Francisco, California 94104, United States.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your Rights The LGPD grants certain rights regarding your personal data, which are not absolute and may be subject to restrictions. Your rights under the LGPD are the following:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Confirmation on whether your data is being processed.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Access to your data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Correction of incomplete, inaccurate, or outdated data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Anonymization, blocking, or erasure of data, when applicable.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Deletion of personal data processed on the basis of consent, when you choose to withdraw it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Portability of personal data to a third party.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information on the sharing of your personal data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about the possibility of refusing to provide consent and the respective consequences, when applicable.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Withdrawing your consent.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Request a review of decisions made solely based on automated processing of personal data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Please note that these rights are not absolute and may not apply in certain circumstances.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Fulfilling Your Rights Before responding to any request to exercise the rights mentioned above, we may ask you to provide certain information so that we can confirm your identity. We will comply with your request after your identity has been verified, in accordance with applicable law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "International Data Transfers In order to facilitate our operations and provide you with the requested Services, certain personal data will be transferred to, used, accessed, processed, and stored in other countries, including the United States. Privacy and data protection laws in these countries may not be equivalent to the laws of Brazil.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If your personal information is shared with corporate affiliates or third-party service providers outside of Brazil, we will implement the necessary safeguards to uphold an adequate level of data protection for the period necessary to fulfill the purposes described in our Privacy Policy. These international transfers are carried out using one of the valid mechanisms provided for in the LGPD and in regulations issued by the Brazilian Data Protection Agency (ANPD). All recipients are subject to appropriate technical, administrative, and contractual measures to ensure the security, confidentiality, and integrity of the information, in accordance with applicable legislation.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data Protection Officer (DPO) In accordance with Article 41 of the LGPD, our Data Protection Officer (DPO) for Brazil acts as the communication channel between Reddit, data subjects in Brazil, and the ANPD. You can contact the DPO directly for any questions, requests, or appeals related to your Personal Information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you have questions regarding your rights or wish to make a request related to your personal data, you can contact the Controller or the Data Protection Officer by emailing us at dpo@reddit.com .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Children",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Children under the age of 13 are not allowed to create an account or otherwise use the Services. Additionally, if you are located outside the United States, you must be over the age required by the laws of your country to create an account or otherwise use the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Changes to This Policy"
+    },
+    {
+      "kind": "change",
+      "before": "We may change this Privacy Policy from time to time. If we do, we will let you know by revising the date at the top of the policy. If the changes, in our sole discretion, are material, we may also notify you by sending an email to the address associated with your account (if you have chosen to provide an email address) or by otherwise providing notice through our Services. We encourage you to review the Privacy Policy regularly to stay informed about our information practices and the ways you can help protect your privacy. By continuing to use our Services after Privacy Policy changes go into effect, you agree to be bound by the revised policy.",
+      "after": "We may change this Privacy Policy from time to time. If we do, we will let you know by revising the date at the top of the policy. If the changes, in our sole discretion, are material, we may also notify you by sending an email to the address associated with your account (if you have chosen to provide a verified email address) or by otherwise providing notice through our Services. We encourage you to review the Privacy Policy regularly to stay informed about our information practices and the ways you can help protect your privacy. By continuing to use our Services after Privacy Policy changes go into effect, you agree to be bound by the revised policy.",
+      "words": [
+        [
+          "=",
+          "We may change this Privacy Policy from time to time. If we do, we will let you know by revising the date at the top of the policy. If the changes, in our sole discretion, are material, we may also notify you by sending an email to the address associated with your account (if you have chosen to provide "
+        ],
+        [
+          "-",
+          "an"
+        ],
+        [
+          "+",
+          "a verified"
+        ],
+        [
+          "=",
+          " email address) or by otherwise providing notice through our Services. We encourage you to review the Privacy Policy regularly to stay informed about our information practices and the ways you can help protect your privacy. By continuing to use our Services after Privacy Policy changes go into effect, you agree to be bound by the revised policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contact Us"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Users in the European Economic Area or Switzerland may contact us at:"
+    },
+    {
+      "kind": "change",
+      "before": "Reddit Netherlands B.V. Euro Business Center Keizersgracht 62, 1015CS Amsterdam Netherlands dpo@reddit.com",
+      "after": "Reddit Netherlands B.V. Euro Business Center Looiersgracht 43, 1016 VR Amsterdam Netherlands dpo@reddit.com",
+      "words": [
+        [
+          "=",
+          "Reddit Netherlands B.V. Euro Business Center "
+        ],
+        [
+          "-",
+          "Keizersgracht"
+        ],
+        [
+          "+",
+          "Looiersgracht"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "62"
+        ],
+        [
+          "+",
+          "43"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "1015CS"
+        ],
+        [
+          "+",
+          "1016 VR"
+        ],
+        [
+          "=",
+          " Amsterdam Netherlands dpo@reddit.com"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "United Kingdom users may contact us at:"
+    },
+    {
+      "kind": "change",
+      "before": "Reddit UK Limited, 5 New Street Square, London, United Kingdom, EC4A 3TW ukrepresentative@reddit.com",
+      "after": "Reddit UK Limited 5 New Street Square London, United Kingdom EC4A 3TW ukrepresentative@reddit.com",
+      "words": [
+        [
+          "=",
+          "Reddit UK Limited"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " 5 New Street Square"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " London, United Kingdom"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " EC4A 3TW ukrepresentative@reddit.com"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Users in Brazil may contact us at:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Reddit Rede de Comunidades do Brasil Ltda Rua Barão de Itapetininga, 37 Edifício Barão III - Sala 104 República 01042-916 São Paulo dpo@reddit.com",
+      "ai_terms": []
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "a-20250502-canva--privacy",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "detected_at": "2025-05-02T17:46:19Z",
+  "previous_check": "2025-04-01",
+  "wayback_url": "https://web.archive.org/web/20250502174619/https://www.canva.com/policies/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20250401020117/https://www.canva.com/policies/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "2 paragraphs added, 2 paragraphs removed. Changed wording mentions “AI”.",
+  "excerpt": "AI Product Terms",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 2,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "remove",
+      "before": "Terms of Use",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Affinity Additional Terms"
+    },
+    {
+      "kind": "same",
+      "text": "Acceptable Use Policy"
+    },
+    {
+      "kind": "remove",
+      "before": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Canva's Content License Agreement"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Canva Subscription Agreement"
+    },
+    {
+      "kind": "add",
+      "after": "Terms of Use",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Data Processing Addendum"
+    },
+    {
+      "kind": "add",
+      "after": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    }
+  ]
+}

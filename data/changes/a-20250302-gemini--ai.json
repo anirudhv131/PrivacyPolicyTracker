@@ -1,0 +1,442 @@
+{
+  "id": "a-20250302-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2025-03-02T14:12:49Z",
+  "previous_check": "2025-02-06",
+  "wayback_url": "https://web.archive.org/web/20250302141249/https://support.google.com/gemini/answer/13594961",
+  "previous_wayback_url": "https://web.archive.org/web/20250206221646/https://support.google.com/gemini/answer/13594961",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "2 paragraphs added, 3 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”.",
+  "excerpt": "If your Gemini Apps Activity is on, transcripts of your Live chats are used to improve Google AI. Learn more about your choices .",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 1,
+    "edited": 3
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Your feedback will help make Gemini Apps better."
+    },
+    {
+      "kind": "remove",
+      "before": "Google processes your voice and audio data if you speak to Gemini Apps, but by default, this info is not saved to Google servers.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "See the Gemini Apps FAQ and Gemini Apps Privacy Hub to learn more."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The Gemini app , including as your mobile assistant , on Android"
+    },
+    {
+      "kind": "change",
+      "before": "The Gemini app and the Gemini tab in the Google app on iOS",
+      "after": "The Gemini app on iOS",
+      "words": [
+        [
+          "=",
+          "The Gemini app "
+        ],
+        [
+          "-",
+          "and the Gemini tab in the Google app "
+        ],
+        [
+          "=",
+          "on iOS"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini in the Google Messages app in specific locations"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Live"
+    },
+    {
+      "kind": "add",
+      "after": "Recordings and transcripts of your interactions with Gemini Live, as well as other content you share with Gemini Live, are processed per the Gemini Apps Privacy Notice and stored in Gemini Apps Activity if it's on. You can manage and delete your Gemini Apps activity anytime.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If your Gemini Apps Activity is on, transcripts of your Live chats are saved in your Gemini Apps Activity . Your saved transcripts are processed as explained in the Gemini Apps Privacy Notice .",
+      "after": "If your Gemini Apps Activity is off, your Gemini Live chats are stored in your Google Account for up to 72 hours so Google can provide the service and process any feedback. Learn more .",
+      "words": [
+        [
+          "=",
+          "If your Gemini Apps Activity is "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "off"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "transcripts"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of your"
+        ],
+        [
+          "+",
+          "Gemini"
+        ],
+        [
+          "=",
+          " Live chats are "
+        ],
+        [
+          "-",
+          "saved"
+        ],
+        [
+          "+",
+          "stored"
+        ],
+        [
+          "=",
+          " in your "
+        ],
+        [
+          "-",
+          "Gemini"
+        ],
+        [
+          "+",
+          "Google"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Apps"
+        ],
+        [
+          "+",
+          "Account"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Activity"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          "up"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Your"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "saved"
+        ],
+        [
+          "+",
+          "72"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "transcripts"
+        ],
+        [
+          "+",
+          "hours"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "are"
+        ],
+        [
+          "+",
+          "so"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "processed"
+        ],
+        [
+          "+",
+          "Google"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "can"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "explained in"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "Gemini"
+        ],
+        [
+          "+",
+          "service"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Apps"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Privacy"
+        ],
+        [
+          "+",
+          "process"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Notice"
+        ],
+        [
+          "+",
+          "any feedback. Learn more"
+        ],
+        [
+          "=",
+          " ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If your Gemini Apps Activity is on, transcripts of your Live chats are used to improve Google AI. Learn more about your choices .",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Live voice and audio data is not saved to Google servers at this time. We'll be transparent about any changes.",
+      "after": "Live audio recordings are not used to improve Google AI at this time. We'll be transparent if that changes.",
+      "words": [
+        [
+          "=",
+          "Live"
+        ],
+        [
+          "-",
+          " voice and"
+        ],
+        [
+          "=",
+          " audio "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "recordings"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "is"
+        ],
+        [
+          "+",
+          "are"
+        ],
+        [
+          "=",
+          " not "
+        ],
+        [
+          "-",
+          "saved"
+        ],
+        [
+          "+",
+          "used"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "+",
+          "improve "
+        ],
+        [
+          "=",
+          "Google "
+        ],
+        [
+          "-",
+          "servers"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " at this time. We'll be transparent "
+        ],
+        [
+          "-",
+          "about"
+        ],
+        [
+          "+",
+          "if"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " changes."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Please respect others' privacy and ask permission before you record or include them in a Live chat."
+    }
+  ]
+}

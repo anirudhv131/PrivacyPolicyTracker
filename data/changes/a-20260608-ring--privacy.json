@@ -1,0 +1,65 @@
+{
+  "id": "a-20260608-ring--privacy",
+  "app_id": "ring",
+  "app_name": "Ring",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://ring.com/privacy-notice",
+  "detected_at": "2026-06-08T10:57:36Z",
+  "previous_check": "2026-05-07",
+  "wayback_url": "https://web.archive.org/web/20260608105736/https://ring.com/privacy-notice",
+  "previous_wayback_url": "https://web.archive.org/web/20260507040116/https://ring.com/privacy-notice",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "4 paragraphs added. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "Generative AI Development Disclosure",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 4,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "We recognize the importance of protecting children's online privacy. Ring's products and services are intended for a general audience and are not directed to children. We do not knowingly collect personal information online from children under the age of 13."
+    },
+    {
+      "kind": "add",
+      "after": "Related Practices and Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Ring Terms of Service You",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Learn more about Ring Privacy",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Generative AI Development Disclosure",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Updates To Our Privacy Notice"
+    }
+  ]
+}

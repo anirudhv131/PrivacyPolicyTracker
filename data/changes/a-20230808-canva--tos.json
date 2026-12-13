@@ -1,0 +1,508 @@
+{
+  "id": "a-20230808-canva--tos",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.canva.com/policies/terms-of-use/",
+  "detected_at": "2023-08-08T11:33:00Z",
+  "previous_check": "2023-07-01",
+  "wayback_url": "https://web.archive.org/web/20230808113300/https://www.canva.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20230701020536/https://www.canva.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "5 paragraphs edited. Changed wording mentions “AI”.",
+  "excerpt": "You may use AI-powered apps such as \"Text to Image,\" \"Magic Write,\" and other AI-powered functionality Canva may make available on the Service from time to time (collectively, \" AI Products\" ). The use of Magic Studio Apps is subject to additional obligations and restrictions set forth in the AI Product Terms .",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 5
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "There are legal restrictions on making certain services available to children. Our free Canva for Education plan for students is compliant with all the laws that apply to children using an online service. You can learn more about Canva for Education here ."
+    },
+    {
+      "kind": "change",
+      "before": "b. Access to the Service . Subject to your compliance with these Terms, you are granted a non-exclusive, limited, non-transferable, freely revocable license to access and use the Service for business or personal use. Canva reserves all rights not expressly granted under these Terms. Each person must have a unique account and you are responsible for any activity conducted on your account.",
+      "after": "b. Access to the Service . Subject to your compliance with these Terms, you are granted a non-exclusive, limited, non-transferable, freely revocable license to access and use the Service for business or personal use. Canva reserves all rights not expressly granted under these Terms. Each person must have a unique account and you are responsible for any activity conducted on your account. You may not allow any other party to access or use the Service with your unique username, password, or other security code.",
+      "words": [
+        [
+          "=",
+          "b. Access to the Service . Subject to your compliance with these Terms, you are granted a non-exclusive, limited, non-transferable, freely revocable license to access and use the Service for business or personal use. Canva reserves all rights not expressly granted under these Terms. Each person must have a unique account and you are responsible for any activity conducted on your account."
+        ],
+        [
+          "+",
+          " You may not allow any other party to access or use the Service with your unique username, password, or other security code."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "c. Acceptable Use Policy . Your use of the Service, your User Content, and your Designs, must comply with Canva's Acceptable Use Policy ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "6. Use of Magic Studio Apps"
+    },
+    {
+      "kind": "change",
+      "before": "You may use AI-powered apps such as \"Text to Image,\" \"Magic Write,\" and other AI-powered functionality Canva may make available on the Service from time to time (collectively, \" Magic Studio Apps\" ). The use of Magic Studio Apps is subject to additional obligations and restrictions set forth in the Magic Studio Terms .",
+      "after": "You may use AI-powered apps such as \"Text to Image,\" \"Magic Write,\" and other AI-powered functionality Canva may make available on the Service from time to time (collectively, \" AI Products\" ). The use of Magic Studio Apps is subject to additional obligations and restrictions set forth in the AI Product Terms .",
+      "words": [
+        [
+          "=",
+          "You may use AI-powered apps such as \"Text to Image,\" \"Magic Write,\" and other AI-powered functionality Canva may make available on the Service from time to time (collectively, \" "
+        ],
+        [
+          "-",
+          "Magic"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Studio Apps"
+        ],
+        [
+          "+",
+          "Products"
+        ],
+        [
+          "=",
+          "\" ). The use of Magic Studio Apps is subject to additional obligations and restrictions set forth in the "
+        ],
+        [
+          "-",
+          "Magic"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Studio"
+        ],
+        [
+          "+",
+          "Product"
+        ],
+        [
+          "=",
+          " Terms ."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "7. Teams Administration"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "a. Compliance with Applicable Law . You agree to abide by all applicable local, state, national and foreign laws, treaties and regulations, in connection with your use of the Service. Canva agrees to abide by all applicable local, state, national and foreign laws, treaties and regulations, in connection with its provision of the Service."
+    },
+    {
+      "kind": "change",
+      "before": "b. Governing Law and Jurisdiction . These Terms will be governed by and construed in accordance with the laws of the State of California, without regard to its conflict of laws provisions. Any legal action or proceeding arising under these Terms shall be brought exclusively in the federal or state courts located in Santa Clara County, California and the parties consent to exclusive jurisdiction of such courts. The United Nations Convention on Contracts for the International Sale of Goods is expressly excluded in its entirety from application to these Terms.",
+      "after": "b. Governing Law . These Terms will be governed by and construed in accordance with the laws of the State of California, without regard to its conflict of laws provisions.",
+      "words": [
+        [
+          "=",
+          "b. Governing Law"
+        ],
+        [
+          "-",
+          " and Jurisdiction"
+        ],
+        [
+          "=",
+          " . These Terms will be governed by and construed in accordance with the laws of the State of California, without regard to its conflict of laws provisions."
+        ],
+        [
+          "-",
+          " Any legal action or proceeding arising under these Terms shall be brought exclusively in the federal or state courts located in Santa Clara County, California and the parties consent to exclusive jurisdiction of such courts. The United Nations Convention on Contracts for the International Sale of Goods is expressly excluded in its entirety from application to these Terms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "c. Export Restrictions . The Service is subject to trade sanctions and laws and regulations that govern the import, export, and use of the Service. These laws or regulations may prohibit Canva from providing you the Service or require that we discontinue making it available to you without notice. By using the Service you agree to comply with all trade sanctions, export and import laws, and regulations and warrant that (i) you are not prohibited from accessing the Service, and (ii) you will not make available the Service to anyone who is prohibited from accessing it under the laws or regulations of any jurisdiction."
+    },
+    {
+      "kind": "change",
+      "before": "d. Dispute Resolution . If you have a dispute arising out of these Terms, contact us here and we'll attempt to work with you to resolve the dispute. If we're unable to resolve a dispute, you and Canva each agree to resolve any claim, dispute, or controversy (excluding any Canva claims for injunctive or other equitable relief) arising out of or in connection with these Terms (collectively, \"Claims\"), by binding arbitration by the American Arbitration Association (\"AAA\") under the Commercial Arbitration Rules and Supplementary Procedures for Consumer Related Disputes then in effect for the AAA, except as provided herein. The arbitration will be conducted in Santa Clara County, California, unless you and Canva agree otherwise. Each party will be responsible for paying any AAA filing, administrative and arbitrator fees in accordance with AAA rules. The award rendered by the arbitrator shall include costs of arbitration, reasonable attorneys' fees and reasonable costs for expert and other witnesses, and any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. Nothing in this Section shall prevent either party from seeking injunctive or other equitable relief from the courts as necessary to prevent the actual or threatened infringement, misappropriation, or violation of that party's data security, Intellectual Property Rights, or other proprietary rights. All claims must be brought in the parties' individual capacity, and not as a plaintiff or class member in any purported class or representative proceeding, and, unless we agree otherwise, the arbitrator may not consolidate more than one person's claims. You agree that, by entering into this agreement, you and Canva are each waiving the right to a trial by jury or to participate in a class action.",
+      "after": "d. Dispute Resolution .If you have a dispute arising out of these Terms, contact us here and we'll attempt to work with you to resolve the dispute. If we're unable to resolve a dispute, you and Canva each agree to resolve any claim, dispute, or controversy (excluding any Canva claims for injunctive or other equitable relief) arising out of or in connection with these Terms (collectively, \"Claims\"), by binding arbitration by the American Arbitration Association (\"AAA\") under the Consumer Arbitration Rules then in effect for the AAA, except as provided herein. The arbitration will be conducted through videoconferencing or at an agreed location reasonably convenient to both parties. Each party will be responsible for paying any AAA filing, administrative and arbitrator fees in accordance with AAA rules. The award rendered by the arbitrator may include costs of arbitration, reasonable attorneys' fees and reasonable costs for expert and other witnesses, and any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. Nothing in this Section shall prevent either party from seeking injunctive or other equitable relief from the courts as necessary to prevent the actual or threatened infringement, misappropriation, or violation of that party's data security, Intellectual Property Rights, or other proprietary rights. All Claims must be brought in the parties' individual capacity, and not as a plaintiff or class member in any purported class or representative proceeding. Unless we agree otherwise, the arbitrator or a court may not consolidate more than one person's claims. You agree that, by entering into this agreement, you and Canva are each waiving the right to a trial by jury or to participate in a class action. You and Canva each agree that any Claim filed with a court in the United States for any reason shall be filed in the United States District Court for the Northern District of California or the state courts of California in the County of Santa Clara.",
+      "words": [
+        [
+          "=",
+          "d. Dispute Resolution ."
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "If you have a dispute arising out of these Terms, contact us here and we'll attempt to work with you to resolve the dispute. If we're unable to resolve a dispute, you and Canva each agree to resolve any claim, dispute, or controversy (excluding any Canva claims for injunctive or other equitable relief) arising out of or in connection with these Terms (collectively, \"Claims\"), by binding arbitration by the American Arbitration Association (\"AAA\") under the "
+        ],
+        [
+          "-",
+          "Commercial"
+        ],
+        [
+          "+",
+          "Consumer"
+        ],
+        [
+          "=",
+          " Arbitration Rules"
+        ],
+        [
+          "-",
+          " and Supplementary Procedures for Consumer Related Disputes"
+        ],
+        [
+          "=",
+          " then in effect for the AAA, except as provided herein. The arbitration will be conducted "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "through"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Santa"
+        ],
+        [
+          "+",
+          "videoconferencing"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Clara"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "County,"
+        ],
+        [
+          "+",
+          "at"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "California,"
+        ],
+        [
+          "+",
+          "an"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "unless"
+        ],
+        [
+          "+",
+          "agreed"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "location"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "reasonably"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Canva"
+        ],
+        [
+          "+",
+          "convenient"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "agree"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "otherwise"
+        ],
+        [
+          "+",
+          "both parties"
+        ],
+        [
+          "=",
+          ". Each party will be responsible for paying any AAA filing, administrative and arbitrator fees in accordance with AAA rules. The award rendered by the arbitrator "
+        ],
+        [
+          "-",
+          "shall"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " include costs of arbitration, reasonable attorneys' fees and reasonable costs for expert and other witnesses, and any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. Nothing in this Section shall prevent either party from seeking injunctive or other equitable relief from the courts as necessary to prevent the actual or threatened infringement, misappropriation, or violation of that party's data security, Intellectual Property Rights, or other proprietary rights. All "
+        ],
+        [
+          "-",
+          "claims"
+        ],
+        [
+          "+",
+          "Claims"
+        ],
+        [
+          "=",
+          " must be brought in the parties' individual capacity, and not as a plaintiff or class member in any purported class or representative proceeding"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and, unless"
+        ],
+        [
+          "+",
+          "Unless"
+        ],
+        [
+          "=",
+          " we agree otherwise, the arbitrator"
+        ],
+        [
+          "+",
+          " or a court"
+        ],
+        [
+          "=",
+          " may not consolidate more than one person's claims. You agree that, by entering into this agreement, you and Canva are each waiving the right to a trial by jury or to participate in a class action."
+        ],
+        [
+          "+",
+          " You and Canva each agree that any Claim filed with a court in the United States for any reason shall be filed in the United States District Court for the Northern District of California or the state courts of California in the County of Santa Clara."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "e. Canva Contracting Entity . The Canva entity contracting with you under these Terms and the address to which you should send legal notices depend on where your billing address."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "k. DMCA . We respect the intellectual property rights of artists and content owners. We will respond to notices of alleged copyright infringement that comply with the Digital Millennium Copyright Act of 1998 (\"DMCA\"). For more information please read our Intellectual Property Policy ."
+    },
+    {
+      "kind": "change",
+      "before": "l. EU Monthly Active Users. In accordance with requirements under the EU Digital Services Act, the average number of EU monthly active users between August 2022 to January 2023 on Canva was 12,544,762.",
+      "after": "l. EU Monthly Active Users. In accordance with requirements under the EU Digital Services Act, the average number of EU monthly active users between January 2023 and June 2023 on Canva was 17,363,272.",
+      "words": [
+        [
+          "=",
+          "l. EU Monthly Active Users. In accordance with requirements under the EU Digital Services Act, the average number of EU monthly active users between "
+        ],
+        [
+          "-",
+          "August"
+        ],
+        [
+          "+",
+          "January"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "2022"
+        ],
+        [
+          "+",
+          "2023"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "January"
+        ],
+        [
+          "+",
+          "June"
+        ],
+        [
+          "=",
+          " 2023 on Canva was "
+        ],
+        [
+          "-",
+          "12"
+        ],
+        [
+          "+",
+          "17"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          "544"
+        ],
+        [
+          "+",
+          "363"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          "762"
+        ],
+        [
+          "+",
+          "272"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "m. Changes to these Terms . We may modify these Terms (and any policies or agreements referenced in these Terms) at any time. We will post the most current version of these Terms on Canva.com. We will provide you with reasonable advance notice of any change to the Terms that, in our sole determination, materially adversely affect your rights or your use of the Service. We may provide you this notice via the Service and/or by email to the email address associated with your account. By continuing to use the Service after any revised Terms become effective, you agree to be bound by the new Terms."
+    }
+  ]
+}

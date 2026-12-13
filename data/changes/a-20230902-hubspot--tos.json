@@ -1,0 +1,362 @@
+{
+  "id": "a-20230902-hubspot--tos",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://legal.hubspot.com/terms-of-service",
+  "detected_at": "2023-09-02T02:22:39Z",
+  "previous_check": "2023-08-01",
+  "wayback_url": "https://web.archive.org/web/20230902022239/https://legal.hubspot.com/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20230801122629/https://legal.hubspot.com/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "de-identified data",
+    "machine learning"
+  ],
+  "summary": "1 paragraph added, 5 paragraphs edited. Changed wording mentions “de-identified data”, “machine learning”. It appears to cover training on user content.",
+  "excerpt": "We may use Customer Data for machine learning to support and develop features and functionality within the Subscription Service and similar products and services. You instruct us to use Customer Data for such purposes. You may opt-out of having your Customer Data used for machine learning purposes by emailing…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 5
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "\"Personal Data\" means any information relating to an identified or identifiable individual where (i) such information is contained within Customer Data and (ii) is protected as personal data, personal information, or personally identifiable information under applicable Data Protection Laws (as defined in the DPA )."
+    },
+    {
+      "kind": "add",
+      "after": "\"Privacy Policy\" means the HubSpot Privacy Policy available athttps://legal.hubspot.com/privacy-policy , as updated by us from time to time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Product and Services Catalog\" means HubSpot's Product and Services Catalog available at http://legal.hubspot.com/hubspot-product-and-services-catalog , as updated by us from time-to-time."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "3. FEES"
+    },
+    {
+      "kind": "change",
+      "before": "3.1 Subscription Fees. The Subscription Fee will remain fixed during the initial term of your subscription unless (i) you exceed your Maximum Contacts or other applicable limits (see the 'Limits' section above), (ii) you upgrade products or base packages, (iii) you subscribe to additional features or products, including additional Contacts, or (iv) otherwise agreed to in your Order. We may also choose to decrease your fees upon written notice to you. You can find all the information about how your fees may be otherwise adjusted in Product Specific Terms .",
+      "after": "3.1 Subscription Fees. The Subscription Fee will remain fixed during the initial term of your subscription unless (i) you exceed your Maximum Contacts or other applicable limits (see the 'Limits' section above), (ii) you upgrade products or base packages, (iii) you subscribe to additional features or products, including additional Contacts, or (iv) otherwise agreed to in your Order. We may also choose to decrease your fees upon written notice to you. You can find all the information about how your fees may be otherwise adjusted in Product Specific Terms . Please review the Product Specific Terms for information on Commerce Hub Subscription Services that may have different fee structures.",
+      "words": [
+        [
+          "=",
+          "3.1 Subscription Fees. The Subscription Fee will remain fixed during the initial term of your subscription unless (i) you exceed your Maximum Contacts or other applicable limits (see the 'Limits' section above), (ii) you upgrade products or base packages, (iii) you subscribe to additional features or products, including additional Contacts, or (iv) otherwise agreed to in your Order. We may also choose to decrease your fees upon written notice to you. You can find all the information about how your fees may be otherwise adjusted in Product Specific Terms ."
+        ],
+        [
+          "+",
+          " Please review the Product Specific Terms for information on Commerce Hub Subscription Services that may have different fee structures."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next renewal term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your then-current term by giving the notice required in the 'Notice of Non-Renewal' section below.",
+      "after": "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your Subscription Fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next renewal term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your then-current term by giving the notice required in the 'Notice of Non-Renewal' section below. Please review the Product Specific Terms for information on Commerce Hub Subscription Services that have different fee adjustment notice requirements.",
+      "words": [
+        [
+          "=",
+          "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your "
+        ],
+        [
+          "-",
+          "fees"
+        ],
+        [
+          "+",
+          "Subscription Fees"
+        ],
+        [
+          "=",
+          " up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next renewal term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your then-current term by giving the notice required in the 'Notice of Non-Renewal' section below."
+        ],
+        [
+          "+",
+          " Please review the Product Specific Terms for information on Commerce Hub Subscription Services that have different fee adjustment notice requirements."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.3 Payment of Fees. If you are paying by credit card, you authorize us to charge your Authorized Payment Method for all fees payable during the Subscription Term. You further authorize us to use a third party to process payments, and consent to the disclosure of your payment information to such third party."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "(i) use of the Subscription Service in a way that violates applicable local, state, federal, or foreign laws or regulations or the terms of this Agreement,"
+    },
+    {
+      "kind": "change",
+      "before": "(ii) use of the HubSpot email send service that results in excessive hard bounces, SPAM complaints via feedback loops, direct spam complaints (to our abuse desk), or requests for removal from a mailing list by recipients, or",
+      "after": "(ii) use of the HubSpot email send service that results in excessive bounces, SPAM complaints via feedback loops, direct spam complaints (to our abuse desk), or requests for removal from a mailing list by recipients, or",
+      "words": [
+        [
+          "=",
+          "(ii) use of the HubSpot email send service that results in excessive"
+        ],
+        [
+          "-",
+          " hard"
+        ],
+        [
+          "=",
+          " bounces, SPAM complaints via feedback loops, direct spam complaints (to our abuse desk), or requests for removal from a mailing list by recipients, or"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(iii) repeated instances of posting or uploading material that infringes or is alleged to infringe on the copyright or trademark rights of any person or entity."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.3.2 Machine Learning."
+    },
+    {
+      "kind": "change",
+      "before": "We may, as permitted by this Agreement, use Customer Data in an anonymized manner for machine learning to support certain product features and functionality within the Subscription Service. You may opt-out of having your Customer Data used for machine learning purposes by emailing privacy@hubspot.com .",
+      "after": "We may use Customer Data for machine learning to support and develop features and functionality within the Subscription Service and similar products and services. You instruct us to use Customer Data for such purposes. You may opt-out of having your Customer Data used for machine learning purposes by emailing privacy@hubspot.com .",
+      "words": [
+        [
+          "=",
+          "We may"
+        ],
+        [
+          "-",
+          ", as permitted by this Agreement,"
+        ],
+        [
+          "=",
+          " use Customer Data"
+        ],
+        [
+          "-",
+          " in an anonymized manner"
+        ],
+        [
+          "=",
+          " for machine learning to support "
+        ],
+        [
+          "-",
+          "certain"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "product"
+        ],
+        [
+          "+",
+          "develop"
+        ],
+        [
+          "=",
+          " features and functionality within the Subscription Service"
+        ],
+        [
+          "+",
+          " and similar products and services. You instruct us to use Customer Data for such purposes"
+        ],
+        [
+          "=",
+          ". You may opt-out of having your Customer Data used for machine learning purposes by emailing privacy@hubspot.com ."
+        ]
+      ],
+      "ai_terms": [
+        "de-identified data",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "5.3.3 Privacy Policy."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.5 Regional Data Hosting. We will store your Customer Data in a specific location or geographical region (e.g. North America or Europe) as part of your subscription subject to the terms of this Agreement and our Regional Data Hosting Policy ."
+    },
+    {
+      "kind": "change",
+      "before": "5.6 Customer Data Transfers. We and our Affiliates may transfer Customer Data (including Personal Data) to the United States in connection with the Subscription Service. To the extent we process Personal Data from the European Economic Area, the United Kingdom and/or Switzerland or Personal Data that is subject to the protection of European Data Protection Laws (as defined in the DPA ) our Swiss-U.S. Privacy Shield and/or the Standard Contractual Clauses will apply, as set out in our DPA. For more information on the Swiss-U.S. Privacy Shield Framework, see our Privacy Policy . Although HubSpot Inc. no longer relies on the Privacy Shield as a legal basis for transfers of Personal Data, HubSpot Inc. will process European Data in compliance with the Privacy Shield Principles for as long as HubSpot, Inc. is Privacy Shield certified.",
+      "after": "5.6 Customer Data Transfers. We and our Affiliates may transfer Customer Data (including Personal Data) to the United States in connection with the Subscription Service. To the extent we process Personal Data that is subject to the protection of European Data Protection Laws (as defined in the DPA ) in the United States, we will process such Personal Data in accordance with the EU-U.S. Data Privacy Framework, the UK Extension to the EU-U.S. Data Privacy Framework, and the Swiss-U.S. Data Privacy Framework (collectively, the \"Data Privacy Framework\") as set out in our DPA. For more information about the Data Privacy Framework, please see our Privacy Policy .",
+      "words": [
+        [
+          "=",
+          "5.6 Customer Data Transfers. We and our Affiliates may transfer Customer Data (including Personal Data) to the United States in connection with the Subscription Service. To the extent we process Personal Data "
+        ],
+        [
+          "-",
+          "from the European Economic Area, the United Kingdom and/or Switzerland or Personal Data "
+        ],
+        [
+          "=",
+          "that is subject to the protection of European Data Protection Laws (as defined in the DPA ) "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "in the United States, we will process such Personal Data in accordance with the EU-U.S. Data Privacy Framework, the UK Extension to the EU-U.S. Data Privacy Framework, and the"
+        ],
+        [
+          "=",
+          " Swiss-U.S. "
+        ],
+        [
+          "+",
+          "Data "
+        ],
+        [
+          "=",
+          "Privacy "
+        ],
+        [
+          "-",
+          "Shield"
+        ],
+        [
+          "+",
+          "Framework"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and/or"
+        ],
+        [
+          "+",
+          "(collectively,"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "Standard"
+        ],
+        [
+          "+",
+          "\"Data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Contractual"
+        ],
+        [
+          "+",
+          "Privacy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Clauses will apply,"
+        ],
+        [
+          "+",
+          "Framework\")"
+        ],
+        [
+          "=",
+          " as set out in our DPA. For more information "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "about"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "Swiss-U.S."
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          " Privacy "
+        ],
+        [
+          "-",
+          "Shield "
+        ],
+        [
+          "=",
+          "Framework,"
+        ],
+        [
+          "+",
+          " please"
+        ],
+        [
+          "=",
+          " see our Privacy Policy ."
+        ],
+        [
+          "-",
+          " Although HubSpot Inc. no longer relies on the Privacy Shield as a legal basis for transfers of Personal Data, HubSpot Inc. will process European Data in compliance with the Privacy Shield Principles for as long as HubSpot, Inc. is Privacy Shield certified."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.7 Retention, Deletion and Retrieval of Customer Data. For information regarding the retention and deletion of Customer Data, please see the 'HubSpot Obligations' section of our DPA . You can learn more about your right to retrieve Customer Data from your HubSpot account in the 'Retrieval of Customer Data' sections as specified in our Product Specific Terms ."
+    }
+  ]
+}

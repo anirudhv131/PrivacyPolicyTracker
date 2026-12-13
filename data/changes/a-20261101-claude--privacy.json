@@ -1,0 +1,248 @@
+{
+  "id": "a-20261101-claude--privacy",
+  "app_id": "claude",
+  "app_name": "Claude",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.anthropic.com/legal/privacy",
+  "detected_at": "2026-11-01T03:09:50Z",
+  "previous_check": "2026-10-01",
+  "wayback_url": "https://web.archive.org/web/20261101030950/https://www.anthropic.com/legal/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20261001070213/https://www.anthropic.com/legal/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "improve our services",
+    "legitimate interest",
+    "model training",
+    "models"
+  ],
+  "summary": "11 paragraphs added, 1 paragraph edited, 3 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “improve our services”, “legitimate interest”, “model training”.",
+  "excerpt": "It is in our legitimate interests and in the interest of Anthropic users to evaluate the use of the Services and adoption of new features to inform the development of future features and improve direction and development of the Services. Our research also benefits the AI industry and society: it investigates the…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 11,
+    "removed": 3,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "10. Legal Bases for Processing"
+    },
+    {
+      "kind": "remove",
+      "before": "Purpose",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Type of Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Legal Basis",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To provide, maintain and facilitate any products and services offered to you with respect to your Anthropic account, which are governed by our Terms of Service"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "add",
+      "after": "It is in our and our users' legitimate interests to expand our product features and deliver additional services that enhance platform functionality and user experience.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To provide you with service updates, communications, and to provide tailored recommendations about our Services that may be of interest to you."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate Interests"
+    },
+    {
+      "kind": "add",
+      "after": "It is in our legitimate interests to promote our Services that may be of interest to you, including sending direct marketing.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To create and administer your Anthropic account"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Vital Interests"
+    },
+    {
+      "kind": "add",
+      "after": "It is in our legitimate interests to protect our business, employees and users from illegal activities, inappropriate behavior or violations of terms that would be detrimental. We also have a duty to cooperate with authorities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To investigate and resolve disputes"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legal obligation"
+    },
+    {
+      "kind": "add",
+      "after": "It is in our legitimate interests to fully understand and make reasonable efforts to resolve customer complaints in order to improve user satisfaction. We also have a legal obligation in some cases.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To investigate and resolve security issues"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "add",
+      "after": "It is in our legitimate interests to protect user data and our systems from intrusion or compromise through monitoring and swift response. We also have a legal obligation to provide adequate security safeguards.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To debug and to identify and repair errors that impair existing functionality"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "add",
+      "after": "It is in our legitimate interests to maintain continuous functioning of our services and rapid correction of problems to ensure a positive user experience that encourages engagement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To improve the Services and conduct research (excluding model training)"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "add",
+      "after": "It is in our legitimate interests and in the interest of Anthropic users to evaluate the use of the Services and adoption of new features to inform the development of future features and improve direction and development of the Services. Our research also benefits the AI industry and society: it investigates the safety, inner workings, and societal impact of AI models so that artificial intelligence has a positive impact on society as it becomes increasingly advanced and capable.",
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "legitimate interest",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "To improve the Services and conduct research (including model training). See our Non-User Privacy Policy for more details on the data used to train our models, and the different stages of development.",
+      "after": "To improve the Services and conduct research (including model training).",
+      "words": [
+        [
+          "=",
+          "To improve the Services and conduct research (including model training)."
+        ],
+        [
+          "-",
+          " See our Non-User Privacy Policy for more details on the data used to train our models, and the different stages of development."
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "See our Non-User Privacy Policy for more details on the data used to train our models, and the different stages of development.",
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Feedback"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "add",
+      "after": "It is in our legitimate interests and in the interest of Anthropic users to evaluate the use of the Services and adoption of new features to inform the development of future features and improve direction and development of the Services. Our research also benefits the AI industry and society: it investigates the safety, inner workings, and societal impact of AI models so that artificial intelligence has a positive impact on society as it becomes increasingly advanced and capable.",
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "legitimate interest",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "To enforce our Terms of Service and similar terms and agreements, including our Usage Policy ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "add",
+      "after": "In certain circumstances outside of the performance of our contract with you, we may rely on legitimate interests. It is in our legitimate interests to enforce the rules and policies governing use of our services, to maintain intended functionality and value for users. We aim to provide a safe, useful platform.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Use of personal data",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11. Regional Supplemental Disclosures"
+    }
+  ]
+}

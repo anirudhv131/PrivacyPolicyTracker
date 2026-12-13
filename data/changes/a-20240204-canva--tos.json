@@ -1,0 +1,725 @@
+{
+  "id": "a-20240204-canva--tos",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.canva.com/policies/terms-of-use/",
+  "detected_at": "2024-02-04T03:34:57Z",
+  "previous_check": "2024-01-01",
+  "wayback_url": "https://web.archive.org/web/20240204033457/https://www.canva.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20240101194920/https://www.canva.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "machine learning",
+    "model training"
+  ],
+  "summary": "1 paragraph added, 23 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”, “machine learning”, “model training”. It appears to cover training on user content.",
+  "excerpt": "You agree that if you opt-in to do so via privacy settings within your account settings (opens in a new tab or window) , Canva, its affiliates, and its third party service providers that enable functionality within the Service may use your User Content to develop, improve, and provide the AI products and services,…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 1,
+    "edited": 23
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Terms of Use"
+    },
+    {
+      "kind": "change",
+      "before": "These Terms of Use are effective as of October 4, 2023. See previous versions of the Terms of Use and other policies in our Policy Archives .",
+      "after": "These Terms of Use are effective as of October 4, 2023. See previous versions of the Terms of Use and other policies in our Policy Archives (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "These Terms of Use are effective as of October 4, 2023. See previous versions of the Terms of Use and other policies in our Policy Archives "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Welcome to Canva! These Terms of Use (\"Terms\") apply to your (\"you\" or \"your\") use of Canva's visual communication platform (the \"Service\"). By using the Service, you agree that these terms will become a legally binding agreement between you and the Canva Contracting Entity identified in these Terms (\"Canva\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "1. Overview"
+    },
+    {
+      "kind": "change",
+      "before": "Canva is a visual communications platform that empowers people to design virtually anything, from logos and greeting cards to t-shirts and websites (each a \"Design\"). When you use the Service, you'll have access to a variety of content provided by Canva and other content providers to use in your designs (\"Licensed Content\"). Your use of the Licensed Content is subject to the Content License Agreement . You also have the option to upload your own content (\"User Content\"), such as videos, images and files, which you have full control and responsibility over. You can use Licensed Content, your User Content, and tools available in Canva to create your Designs.",
+      "after": "Canva is a visual communications platform that empowers people to design virtually anything, from logos and greeting cards to t-shirts and websites (each a \"Design\"). When you use the Service, you'll have access to a variety of content provided by Canva and other content providers to use in your designs (\"Licensed Content\"). Your use of the Licensed Content is subject to the Content License Agreement (opens in a new tab or window) . You also have the option to upload your own content (\"User Content\"), such as videos, images and files, which you have full control and responsibility over. You can use Licensed Content, your User Content, and tools available in Canva to create your Designs.",
+      "words": [
+        [
+          "=",
+          "Canva is a visual communications platform that empowers people to design virtually anything, from logos and greeting cards to t-shirts and websites (each a \"Design\"). When you use the Service, you'll have access to a variety of content provided by Canva and other content providers to use in your designs (\"Licensed Content\"). Your use of the Licensed Content is subject to the Content License Agreement "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          ". You also have the option to upload your own content (\"User Content\"), such as videos, images and files, which you have full control and responsibility over. You can use Licensed Content, your User Content, and tools available in Canva to create your Designs."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The Service is made available on Canva.com, Canva mobile apps, Canva desktop applications, and in other forms provided or made available by Canva. Your use of the Service is subject to these Terms and Canva's Acceptable Use Policy . By using the Service you acknowledge and agree to Canva's Privacy Policy .",
+      "after": "The Service is made available on Canva.com, Canva mobile apps, Canva desktop applications, and in other forms provided or made available by Canva. Your use of the Service is subject to these Terms and Canva's Acceptable Use Policy (opens in a new tab or window) . By using the Service you acknowledge and agree to Canva's Privacy Policy (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "The Service is made available on Canva.com, Canva mobile apps, Canva desktop applications, and in other forms provided or made available by Canva. Your use of the Service is subject to these Terms and Canva's Acceptable Use Policy "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          ". By using the Service you acknowledge and agree to Canva's Privacy Policy "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you are using Canva for Education, please refer to the Canva for Education Additional Terms which are supplemental to these Terms.",
+      "after": "If you are using Canva for Education, please refer to the Canva for Education Additional Terms (opens in a new tab or window) which are supplemental to these Terms.",
+      "words": [
+        [
+          "=",
+          "If you are using Canva for Education, please refer to the Canva for Education Additional Terms "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "which are supplemental to these Terms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You may use the Service only if you can form a binding contract with Canva and are legally permitted to do so. By using the Service, you represent and warrant that you have the full right, power and authority to agree to and be bound by these Terms and to fully perform all of your obligations hereunder."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "a. Age Requirement . Children may not access or use the Service unless their use is directly authorized by their parent, guardian or another authorized adult (such as a teacher) who agrees to be bound by these Terms. For purposes of these Terms, a child is a person under the age of 13 (or the minimum legal age required to provide consent for processing of personal data in the country where the child is located). For children using Canva for Education please refer to the Canva for Education Additional Terms."
+    },
+    {
+      "kind": "change",
+      "before": "There are legal restrictions on making certain services available to children. Our free Canva for Education plan for students is compliant with all the laws that apply to children using an online service. You can learn more about Canva for Education here .",
+      "after": "There are legal restrictions on making certain services available to children. Our free Canva for Education plan for students is compliant with all the laws that apply to children using an online service. You can learn more about Canva for Education here (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "There are legal restrictions on making certain services available to children. Our free Canva for Education plan for students is compliant with all the laws that apply to children using an online service. You can learn more about Canva for Education here "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "b. Access to the Service . Subject to your compliance with these Terms, you are granted a non-exclusive, limited, non-transferable, freely revocable license to access and use the Service for business or personal use. Canva reserves all rights not expressly granted under these Terms. Each person must have a unique account and you are responsible for any activity conducted on your account. You may not allow any other party to access or use the Service with your unique username, password, or other security code."
+    },
+    {
+      "kind": "change",
+      "before": "c. Acceptable Use Policy . Your use of the Service, your User Content, and your Designs, must comply with Canva's Acceptable Use Policy .",
+      "after": "c. Acceptable Use Policy . Your use of the Service, your User Content, and your Designs, must comply with Canva's Acceptable Use Policy (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "c. Acceptable Use Policy . Your use of the Service, your User Content, and your Designs, must comply with Canva's Acceptable Use Policy "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "d. Anti-discrimination . Canva does not support and will not tolerate its Service being used to discriminate against others, especially when based on race, religion, sex, sexual orientation, age, disability, ancestry or national origin. You are not permitted to use the Service in a manner which would or would likely incite, promote or support such discrimination and you must not use the Service to incite or promote hostility or violence."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "3. Security and Data Privacy"
+    },
+    {
+      "kind": "change",
+      "before": "a. Information Security . Canva implements and maintains physical, technical and administrative security measures designed to protect your information from unauthorized access, destruction, use, modification or disclosure. You can learn more about how Canva protects the Service and your information at Canva's Trust Center .",
+      "after": "a. Information Security . Canva implements and maintains physical, technical and administrative security measures designed to protect your information from unauthorized access, destruction, use, modification or disclosure. You can learn more about how Canva protects the Service and your information at Canva's Trust Center (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "a. Information Security . Canva implements and maintains physical, technical and administrative security measures designed to protect your information from unauthorized access, destruction, use, modification or disclosure. You can learn more about how Canva protects the Service and your information at Canva's Trust Center "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "b. Data Privacy . Canva's Privacy Policy describes how Canva collects, uses, transfers, discloses and stores your personal data. By creating a Canva for Teams account, you confirm that you have read, understood and agree to our Data Processing Addendum in full, and that the Data Processing Addendum shall be incorporated into these Terms to the extent Personal Data subject to Applicable Data Laws (as defined in the Data Processing Addendum) is processed by Canva on your behalf in connection with your use of the Service. In the event of any conflict between these Terms and the Data Processing Addendum, the Data Processing Addendum shall prevail.",
+      "after": "b. Data Privacy . Canva's Privacy Policy describes how Canva collects, uses, transfers, discloses and stores your personal data. By creating a Canva for Teams account, you confirm that you have read, understood and agree to our Data Processing Addendum (opens in a new tab or window) in full, and that the Data Processing Addendum shall be incorporated into these Terms to the extent Personal Data subject to Applicable Data Laws (as defined in the Data Processing Addendum) is processed by Canva on your behalf in connection with your use of the Service. In the event of any conflict between these Terms and the Data Processing Addendum, the Data Processing Addendum shall prevail.",
+      "words": [
+        [
+          "=",
+          "b. Data Privacy . Canva's Privacy Policy describes how Canva collects, uses, transfers, discloses and stores your personal data. By creating a Canva for Teams account, you confirm that you have read, understood and agree to our Data Processing Addendum"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " in full, and that the Data Processing Addendum shall be incorporated into these Terms to the extent Personal Data subject to Applicable Data Laws (as defined in the Data Processing Addendum) is processed by Canva on your behalf in connection with your use of the Service. In the event of any conflict between these Terms and the Data Processing Addendum, the Data Processing Addendum shall prevail."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you have a Canva for Teams account, and to the extent it is applicable, we act as a \"Data Processor\" as per the terms of our Data Processing Addendum."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "a. User Content . You represent and warrant that you own all rights, title, and interest in and to your User Content or that you have otherwise secured all necessary rights in your User Content as may be necessary to permit the access, use and distribution thereof as contemplated by these Terms. As between you and Canva, you own all right, title and interest in and to your User Content. You grant Canva a royalty-free and sublicensable license to display, host, copy, store and use your User Content solely to the extent necessary to provide the Service to you. To the extent you include User Content in a Design that you've shared with others, you grant Canva a perpetual, royalty-free, sublicensable, license to display, host, copy, store and use your User Content to the extent necessary to continue to make that Design available."
+    },
+    {
+      "kind": "change",
+      "before": "You agree that if you opt-in to do so via privacy settings within your account settings , Canva, its affiliates, and its third party service providers that enable functionality within the Service may use your User Content to develop, improve, and provide the AI products and services, including through the use of machine learning technologies. We will not use User Content of Canva for Education for AI training. Learn more about how you can manage your settings here .",
+      "after": "You agree that if you opt-in to do so via privacy settings within your account settings (opens in a new tab or window) , Canva, its affiliates, and its third party service providers that enable functionality within the Service may use your User Content to develop, improve, and provide the AI products and services, including through the use of machine learning technologies. We will not use User Content of Canva for Education for AI training. Learn more about how you can manage your settings here (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "You agree that if you opt-in to do so via privacy settings within your account settings"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " , Canva, its affiliates, and its third party service providers that enable functionality within the Service may use your User Content to develop, improve, and provide the AI products and services, including through the use of machine learning technologies. We will not use User Content of Canva for Education for AI training. Learn more about how you can manage your settings here "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "When you upload content to Canva, you're guaranteeing that you have the rights to it. We never obtain any ownership over your content, but we do need you to give us certain rights to store it and have it ready for you to use in your designs."
+    },
+    {
+      "kind": "change",
+      "before": "b. Licensed Content . You may use Licensed Content in connection with the Service. The use of Licensed Content is subject to additional license rights and restrictions set forth in the Content License Agreement . The applicable license rights and restrictions vary depending on the type and source of the Licensed Content. You can determine which Content License Terms apply by hovering over the item of Licensed Content and clicking on the info icon.",
+      "after": "b. Licensed Content . You may use Licensed Content in connection with the Service. The use of Licensed Content is subject to additional license rights and restrictions set forth in the Content License Agreement (opens in a new tab or window) . The applicable license rights and restrictions vary depending on the type and source of the Licensed Content. You can determine which Content License Terms apply by hovering over the item of Licensed Content and clicking on the info icon.",
+      "words": [
+        [
+          "=",
+          "b. Licensed Content . You may use Licensed Content in connection with the Service. The use of Licensed Content is subject to additional license rights and restrictions set forth in the Content License Agreement"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " . The applicable license rights and restrictions vary depending on the type and source of the Licensed Content. You can determine which Content License Terms apply by hovering over the item of Licensed Content and clicking on the info icon."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We make a variety of content available for you to use in your designs. Certain restrictions apply to how you can use that content and what you can do with the designs you include that content in. The restrictions vary based on the type and source of the content. You can learn more here: Canva's Licensing Explained .",
+      "after": "We make a variety of content available for you to use in your designs. Certain restrictions apply to how you can use that content and what you can do with the designs you include that content in. The restrictions vary based on the type and source of the content. You can learn more here: Canva's Licensing Explained (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "We make a variety of content available for you to use in your designs. Certain restrictions apply to how you can use that content and what you can do with the designs you include that content in. The restrictions vary based on the type and source of the content. You can learn more here: Canva's Licensing Explained "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "c. Designs . Your Designs may include a combination of User Content and Licensed Content. While you retain ownership of your User Content, any use of Designs containing Licensed Content are subject to the applicable terms of the Content License Agreement .",
+      "after": "c. Designs . Your Designs may include a combination of User Content and Licensed Content. While you retain ownership of your User Content, any use of Designs containing Licensed Content are subject to the applicable terms of the Content License Agreement (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "c. Designs . Your Designs may include a combination of User Content and Licensed Content. While you retain ownership of your User Content, any use of Designs containing Licensed Content are subject to the applicable terms of the Content License Agreement "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We never own your designs, but there may be certain restrictions depending on the types of Canva-provided content you've included in your designs."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "There are a number of ways to share your designs with the world. You're responsible for who you share them with and how you do it."
+    },
+    {
+      "kind": "change",
+      "before": "e. Printing your Designs . You can use the Service to print your Designs (only available in certain locations). Print orders are subject to additional fees and taxes as specified when you place a print order. Print services are provided by third party print partners who are responsible for completing, delivering or otherwise making available print orders. You can choose to have your print order delivered to you or to pick it up at one of our partners' locations (subject to availability in your area). Print orders may be affected by circumstances outside of Canva's control. Delivery times are only estimates which Canva cannot guarantee. If you have an issue with a print order, reach out to Canva Support . Unfortunately, we're unable to provide refunds for errors made by you or if you just change your mind about a print order.",
+      "after": "e. Printing your Designs . You can use the Service to print your Designs (only available in certain locations). Print orders are subject to additional fees and taxes as specified when you place a print order. Print services are provided by third party print partners who are responsible for completing, delivering or otherwise making available print orders. You can choose to have your print order delivered to you or to pick it up at one of our partners' locations (subject to availability in your area). Print orders may be affected by circumstances outside of Canva's control. Delivery times are only estimates which Canva cannot guarantee. If you have an issue with a print order, reach out to Canva Support (opens in a new tab or window) . Unfortunately, we're unable to provide refunds for errors made by you or if you just change your mind about a print order.",
+      "words": [
+        [
+          "=",
+          "e. Printing your Designs . You can use the Service to print your Designs (only available in certain locations). Print orders are subject to additional fees and taxes as specified when you place a print order. Print services are provided by third party print partners who are responsible for completing, delivering or otherwise making available print orders. You can choose to have your print order delivered to you or to pick it up at one of our partners' locations (subject to availability in your area). Print orders may be affected by circumstances outside of Canva's control. Delivery times are only estimates which Canva cannot guarantee. If you have an issue with a print order, reach out to Canva Support "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          ". Unfortunately, we're unable to provide refunds for errors made by you or if you just change your mind about a print order."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can bring your designs to life on everything from greeting cards and t-shirts to coffee mugs and journals. Printing is done through our print partners and can be delivered to you, or picked up at a partner's location (where available). You can learn more here: Canva Print .",
+      "after": "You can bring your designs to life on everything from greeting cards and t-shirts to coffee mugs and journals. Printing is done through our print partners and can be delivered to you, or picked up at a partner's location (where available). You can learn more here: Canva Print (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "You can bring your designs to life on everything from greeting cards and t-shirts to coffee mugs and journals. Printing is done through our print partners and can be delivered to you, or picked up at a partner's location (where available). You can learn more here: Canva Print "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5. Using Canva to Publish a Website"
+    },
+    {
+      "kind": "same",
+      "text": "You can use the Service to design and publish a website (\"Canva Site\"). Users of Canva's free offering may publish up to five (5) Canva Sites using a free my.canva.site URL. If you are on a paid subscription, you can publish unlimited Canva Sites using a free my.canva.site URL. You can purchase an unlimited number of domains, and if you are on a paid subscription connect up to five (5) of your own existing domains. Canva for Education and Nonprofit subscribers can create unlimited Canva Sites connect up to one (1) existing domain. Each Team is allotted one free sub-domain on the my.canva.site URL."
+    },
+    {
+      "kind": "change",
+      "before": "a. Free URLs provided by Canva . If you use a free my.canva.site URL provided by Canva, your website will include a tool to report Canva Sites that do not comply with these Terms and a badge that states \"Designed with Canva\" (or similar wording) that links to canva.com. Canva may, at its reasonable discretion, reject or remove any domain names that it deems inappropriate (for example, if the domain does not comply with Canva's Acceptable Use Policy ).",
+      "after": "a. Free URLs provided by Canva . If you use a free my.canva.site URL provided by Canva, your website will include a tool to report Canva Sites that do not comply with these Terms and a badge that states \"Designed with Canva\" (or similar wording) that links to canva.com. Canva may, at its reasonable discretion, reject or remove any domain names that it deems inappropriate (for example, if the domain does not comply with Canva's Acceptable Use Policy (opens in a new tab or window) ).",
+      "words": [
+        [
+          "=",
+          "a. Free URLs provided by Canva . If you use a free my.canva.site URL provided by Canva, your website will include a tool to report Canva Sites that do not comply with these Terms and a badge that states \"Designed with Canva\" (or similar wording) that links to canva.com. Canva may, at its reasonable discretion, reject or remove any domain names that it deems inappropriate (for example, if the domain does not comply with Canva's Acceptable Use Policy "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          ")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can use a url provided by Canva to publish your website. We want others to know they can design websites on Canva, so we let them know that you designed your website on Canva. Since our name will be in the url and on the website, we put a few extra measures in place to make sure websites are appropriate."
+    },
+    {
+      "kind": "change",
+      "before": "b. Purchasing a Domain Name Through Canva . When you purchase, renew or transfer a domain name through Canva, Canva Pty Ltd acts as a reseller for domain name registration services through our third-party registrar, Tucows, Inc. (\"Tucows\"). If you purchase a domain name through Canva, you agree to and are subject to the Tucows Master Registration Agreement (the \"Tucows Terms\"). A breach of the Tucows Terms is a breach of these Terms.",
+      "after": "b. Purchasing a Domain Name Through Canva . When you purchase, renew or transfer a domain name through Canva, Canva Pty Ltd acts as a reseller for domain name registration services through our third-party registrar, Tucows, Inc. (\"Tucows\"). If you purchase a domain name through Canva, you agree to and are subject to the Tucows Master Registration Agreement (opens in a new tab or window) (the \"Tucows Terms\"). A breach of the Tucows Terms is a breach of these Terms.",
+      "words": [
+        [
+          "=",
+          "b. Purchasing a Domain Name Through Canva . When you purchase, renew or transfer a domain name through Canva, Canva Pty Ltd acts as a reseller for domain name registration services through our third-party registrar, Tucows, Inc. (\"Tucows\"). If you purchase a domain name through Canva, you agree to and are subject to the Tucows Master Registration Agreement ("
+        ],
+        [
+          "+",
+          "opens in a new tab or window) ("
+        ],
+        [
+          "=",
+          "the \"Tucows Terms\"). A breach of the Tucows Terms is a breach of these Terms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your use of our domain services is subject to the policies of Internet Corporation for Assigned Names and Numbers ( https://icann.org ) (\"ICANN\"). You agree to comply with ICANN's requirements, standards, policies, procedures and practices. Your rights and responsibilities as a domain name registrant under ICANN's 2009 Registrar Accreditation Agreement are summarized here . You can learn more about domain name registration in general here .",
+      "after": "Your use of our domain services is subject to the policies of Internet Corporation for Assigned Names and Numbers ( https://icann.org (opens in a new tab or window) ) (\"ICANN\"). You agree to comply with ICANN's requirements, standards, policies, procedures and practices. Your rights and responsibilities as a domain name registrant under ICANN's 2009 Registrar Accreditation Agreement are summarized here (opens in a new tab or window) . You can learn more about domain name registration in general here (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "Your use of our domain services is subject to the policies of Internet Corporation for Assigned Names and Numbers ( https://icann.org"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " ) (\"ICANN\"). You agree to comply with ICANN's requirements, standards, policies, procedures and practices. Your rights and responsibilities as a domain name registrant under ICANN's 2009 Registrar Accreditation Agreement are summarized here "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          ". You can learn more about domain name registration in general here "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You agree that by submitting an application or registering or renewing your domain name, you represent and warrant that: (i) all information provided to Canva or Tucows is true, complete and correct and is not misleading in any way and the application is made in good faith; and (ii) you have not previously submitted an application for the domain name and been rejected."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can purchase a domain from us via a third party or bring your own domain name. There are rules that apply to everyone's use of domain services and certain responsibilities you have in relation to your domain."
+    },
+    {
+      "kind": "change",
+      "before": "c. Processing Personal Data on Your Canva Site . If you are a Canva Pro user collecting or processing personal data in connection with your Canva Site, you confirm that you have read, understood and agree to our Data Processing Addendum in full, and that the Data Processing Addendum shall be incorporated into these Terms to the extent Personal Data subject to Applicable Privacy Laws (as defined in the Data Processing Addendum) is processed in your use of the Service on your behalf in connection with your Canva Site. In the event of any conflict between these Terms and the Data Processing Addendum, the Data Processing Addendum shall prevail.",
+      "after": "c. Processing Personal Data on Your Canva Site . If you are a Canva Pro user collecting or processing personal data in connection with your Canva Site, you confirm that you have read, understood and agree to our Data Processing Addendum (opens in a new tab or window) in full, and that the Data Processing Addendum shall be incorporated into these Terms to the extent Personal Data subject to Applicable Privacy Laws (as defined in the Data Processing Addendum) is processed in your use of the Service on your behalf in connection with your Canva Site. In the event of any conflict between these Terms and the Data Processing Addendum, the Data Processing Addendum shall prevail.",
+      "words": [
+        [
+          "=",
+          "c. Processing Personal Data on Your Canva Site . If you are a Canva Pro user collecting or processing personal data in connection with your Canva Site, you confirm that you have read, understood and agree to our Data Processing Addendum"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " in full, and that the Data Processing Addendum shall be incorporated into these Terms to the extent Personal Data subject to Applicable Privacy Laws (as defined in the Data Processing Addendum) is processed in your use of the Service on your behalf in connection with your Canva Site. In the event of any conflict between these Terms and the Data Processing Addendum, the Data Processing Addendum shall prevail."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you're a Canva Pro subscriber we'll be your \"Data Processor\" under laws like the GDPR only where you're using Canva to process personal data of others (such as creating a website that collects personal data). If you do that, you and Canva enter into Canva's Data Processing Addendum which ensures compliance with data privacy laws."
+    },
+    {
+      "kind": "same",
+      "text": "6. Use of AI Products"
+    },
+    {
+      "kind": "change",
+      "before": "You may use AI-powered apps such as (Magic StudioTM), including, but not limited to, Magic MediaTM , Magic WriteTM , Magic Edit , Magic Design TM, Magic SwitchTM, Magic GrabTM, Magic MorphTM, Magic ExpandTM, Magic Eraser, Magic AnimateTM, Background Remover and Translate and other AI-powered functionality Canva may make available on the Service from time to time (collectively, \" AI Products\" ). Your use of AI Products is subject to additional obligations and restrictions set forth in the AI Product Terms .",
+      "after": "You may use AI-powered apps such as (Magic StudioTM), including, but not limited to, Magic MediaTM (opens in a new tab or window) , Magic WriteTM (opens in a new tab or window) , Magic Edit (opens in a new tab or window) , Magic Design (opens in a new tab or window) TM, Magic SwitchTM, Magic GrabTM, Magic MorphTM, Magic ExpandTM, Magic Eraser, Magic AnimateTM, Background Remover and Translate and other AI-powered functionality Canva may make available on the Service from time to time (collectively, \" AI Products\" ). Your use of AI Products is subject to additional obligations and restrictions set forth in the AI Product Terms (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "You may use AI-powered apps such as (Magic StudioTM), including, but not limited to, Magic MediaTM "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          ", Magic WriteTM"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " , Magic Edit "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          ", Magic Design"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " TM, Magic SwitchTM, Magic GrabTM, Magic MorphTM, Magic ExpandTM, Magic Eraser, Magic AnimateTM, Background Remover and Translate and other AI-powered functionality Canva may make available on the Service from time to time (collectively, \" AI Products\" ). Your use of AI Products is subject to additional obligations and restrictions set forth in the AI Product Terms "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "7. Teams Administration"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "8. Billing"
+    },
+    {
+      "kind": "change",
+      "before": "Canva offers a free and paid Service. You can learn more about Canva's various subscription offerings here . Pricing may vary by location and will be based on the billing information you provide us at the time of purchase. If you are on a Canva for Teams plan, the Team Owner will be billed for and is responsible for payment of subscription fees.",
+      "after": "Canva offers a free and paid Service. You can learn more about Canva's various subscription offerings here (opens in a new tab or window) . Pricing may vary by location and will be based on the billing information you provide us at the time of purchase. If you are on a Canva for Teams plan, the Team Owner will be billed for and is responsible for payment of subscription fees.",
+      "words": [
+        [
+          "=",
+          "Canva offers a free and paid Service. You can learn more about Canva's various subscription offerings here"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " . Pricing may vary by location and will be based on the billing information you provide us at the time of purchase. If you are on a Canva for Teams plan, the Team Owner will be billed for and is responsible for payment of subscription fees."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "a. Subscriptions and Renewals . If you are subscribing to Canva Pro or Canva for Teams, you can sign up for either a monthly or annual subscription. Your subscription will automatically renew on a monthly or annual basis as applicable. You can cancel your subscription at any time. If you cancel your subscription, you will not receive a refund or credit for any amounts that have already been billed."
+    },
+    {
+      "kind": "change",
+      "before": "b. Pricing for Additional People on your Team . If you are on a Canva for Teams plan, you are billed according to Canva's \"Pay as You Grow\" model. When you add people to a Team, you will be billed for them on your next Billing Date (as defined below) unless they delete their account or are removed from your Team by you or an Administrator prior to the Billing Date. Three (3) days prior to the Billing Date, Canva will notify via email the billing contact associated with your Canva Team account of the number of additional people and the associated subscription fees. The applicable \"Billing Date\" is as follows: (i) if you are on a monthly subscription, the date of your next monthly renewal; (ii) if you are on an annual subscription, every 3 months after the start date of your subscription. Subscription fees for additional people on your Team will be in accordance with the Canva for Teams Pricing . You will not receive a refund or credit for removing people from your Team that have already been paid for.",
+      "after": "b. Pricing for Additional People on your Team . If you are on a Canva for Teams plan, you are billed according to Canva's \"Pay as You Grow\" model. When you add people to a Team, you will be billed for them on your next Billing Date (as defined below) unless they delete their account or are removed from your Team by you or an Administrator prior to the Billing Date. Three (3) days prior to the Billing Date, Canva will notify via email the billing contact associated with your Canva Team account of the number of additional people and the associated subscription fees. The applicable \"Billing Date\" is as follows: (i) if you are on a monthly subscription, the date of your next monthly renewal; (ii) if you are on an annual subscription, every 3 months after the start date of your subscription. Subscription fees for additional people on your Team will be in accordance with the Canva for Teams Pricing (opens in a new tab or window) . You will not receive a refund or credit for removing people from your Team that have already been paid for.",
+      "words": [
+        [
+          "=",
+          "b. Pricing for Additional People on your Team . If you are on a Canva for Teams plan, you are billed according to Canva's \"Pay as You Grow\" model. When you add people to a Team, you will be billed for them on your next Billing Date (as defined below) unless they delete their account or are removed from your Team by you or an Administrator prior to the Billing Date. Three (3) days prior to the Billing Date, Canva will notify via email the billing contact associated with your Canva Team account of the number of additional people and the associated subscription fees. The applicable \"Billing Date\" is as follows: (i) if you are on a monthly subscription, the date of your next monthly renewal; (ii) if you are on an annual subscription, every 3 months after the start date of your subscription. Subscription fees for additional people on your Team will be in accordance with the Canva for Teams Pricing "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          ". You will not receive a refund or credit for removing people from your Team that have already been paid for."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The Pay as You Grow model allows you to scale your Team as needed and reconcile costs for anyone who has joined your Team but will no longer need access to the Service before you are billed for them."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "c. Export Restrictions . The Service is subject to trade sanctions and laws and regulations that govern the import, export, and use of the Service. These laws or regulations may prohibit Canva from providing you the Service or require that we discontinue making it available to you without notice. By using the Service you agree to comply with all trade sanctions, export and import laws, and regulations and warrant that (i) you are not prohibited from accessing the Service, and (ii) you will not make available the Service to anyone who is prohibited from accessing it under the laws or regulations of any jurisdiction."
+    },
+    {
+      "kind": "change",
+      "before": "d. Dispute Resolution .If you have a dispute arising out of these Terms, contact us here and we'll attempt to work with you to resolve the dispute. If we're unable to resolve a dispute, you and Canva each agree to resolve any claim, dispute, or controversy (excluding any Canva claims for injunctive or other equitable relief) arising out of or in connection with these Terms (collectively, \"Claims\"), by binding arbitration by the American Arbitration Association (\"AAA\") under the Consumer Arbitration Rules then in effect for the AAA, except as provided herein. The arbitration will be conducted through videoconferencing or at an agreed location reasonably convenient to both parties. Each party will be responsible for paying any AAA filing, administrative and arbitrator fees in accordance with AAA rules. The award rendered by the arbitrator may include costs of arbitration, reasonable attorneys' fees and reasonable costs for expert and other witnesses, and any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. Nothing in this Section shall prevent either party from seeking injunctive or other equitable relief from the courts as necessary to prevent the actual or threatened infringement, misappropriation, or violation of that party's data security, Intellectual Property Rights, or other proprietary rights. All Claims must be brought in the parties' individual capacity, and not as a plaintiff or class member in any purported class or representative proceeding. Unless we agree otherwise, the arbitrator or a court may not consolidate more than one person's claims. You agree that, by entering into this agreement, you and Canva are each waiving the right to a trial by jury or to participate in a class action. You and Canva each agree that any Claim filed with a court in the United States for any reason shall be filed in the United States District Court for the Northern District of California or the state courts of California in the County of Santa Clara.",
+      "after": "d. Dispute Resolution .If you have a dispute arising out of these Terms, contact us here (opens in a new tab or window) and we'll attempt to work with you to resolve the dispute. If we're unable to resolve a dispute, you and Canva each agree to resolve any claim, dispute, or controversy (excluding any Canva claims for injunctive or other equitable relief) arising out of or in connection with these Terms (collectively, \"Claims\"), by binding arbitration by the American Arbitration Association (\"AAA\") under the Consumer Arbitration Rules then in effect for the AAA, except as provided herein. The arbitration will be conducted through videoconferencing or at an agreed location reasonably convenient to both parties. Each party will be responsible for paying any AAA filing, administrative and arbitrator fees in accordance with AAA rules. The award rendered by the arbitrator may include costs of arbitration, reasonable attorneys' fees and reasonable costs for expert and other witnesses, and any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. Nothing in this Section shall prevent either party from seeking injunctive or other equitable relief from the courts as necessary to prevent the actual or threatened infringement, misappropriation, or violation of that party's data security, Intellectual Property Rights, or other proprietary rights. All Claims must be brought in the parties' individual capacity, and not as a plaintiff or class member in any purported class or representative proceeding. Unless we agree otherwise, the arbitrator or a court may not consolidate more than one person's claims. You agree that, by entering into this agreement, you and Canva are each waiving the right to a trial by jury or to participate in a class action. You and Canva each agree that any Claim filed with a court in the United States for any reason shall be filed in the United States District Court for the Northern District of California or the state courts of California in the County of Santa Clara.",
+      "words": [
+        [
+          "=",
+          "d. Dispute Resolution .If you have a dispute arising out of these Terms, contact us here"
+        ],
+        [
+          "+",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "=",
+          " and we'll attempt to work with you to resolve the dispute. If we're unable to resolve a dispute, you and Canva each agree to resolve any claim, dispute, or controversy (excluding any Canva claims for injunctive or other equitable relief) arising out of or in connection with these Terms (collectively, \"Claims\"), by binding arbitration by the American Arbitration Association (\"AAA\") under the Consumer Arbitration Rules then in effect for the AAA, except as provided herein. The arbitration will be conducted through videoconferencing or at an agreed location reasonably convenient to both parties. Each party will be responsible for paying any AAA filing, administrative and arbitrator fees in accordance with AAA rules. The award rendered by the arbitrator may include costs of arbitration, reasonable attorneys' fees and reasonable costs for expert and other witnesses, and any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. Nothing in this Section shall prevent either party from seeking injunctive or other equitable relief from the courts as necessary to prevent the actual or threatened infringement, misappropriation, or violation of that party's data security, Intellectual Property Rights, or other proprietary rights. All Claims must be brought in the parties' individual capacity, and not as a plaintiff or class member in any purported class or representative proceeding. Unless we agree otherwise, the arbitrator or a court may not consolidate more than one person's claims. You agree that, by entering into this agreement, you and Canva are each waiving the right to a trial by jury or to participate in a class action. You and Canva each agree that any Claim filed with a court in the United States for any reason shall be filed in the United States District Court for the Northern District of California or the state courts of California in the County of Santa Clara."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "e. Canva Contracting Entity . The Canva entity contracting with you under these Terms and the address to which you should send legal notices depend on where your billing address."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "j. Notices . All required notices to you will be sent to the email address associated with your account or through other legally permissible means."
+    },
+    {
+      "kind": "change",
+      "before": "k. DMCA . We respect the intellectual property rights of artists and content owners. We will respond to notices of alleged copyright infringement that comply with the Digital Millennium Copyright Act of 1998 (\"DMCA\"). For more information please read our Intellectual Property Policy .",
+      "after": "k. DMCA . We respect the intellectual property rights of artists and content owners. We will respond to notices of alleged copyright infringement that comply with the Digital Millennium Copyright Act of 1998 (\"DMCA\"). For more information please read our Intellectual Property Policy (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "k. DMCA . We respect the intellectual property rights of artists and content owners. We will respond to notices of alleged copyright infringement that comply with the Digital Millennium Copyright Act of 1998 (\"DMCA\"). For more information please read our Intellectual Property Policy "
+        ],
+        [
+          "+",
+          "(opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "l. EU Monthly Active Users. In accordance with requirements under the EU Digital Services Act, the average number of EU monthly active users between January 2023 and June 2023 on Canva was 17,363,272."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "AI Product Terms"
+    },
+    {
+      "kind": "add",
+      "after": "Canva's Content License Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "remove",
+      "before": "Canva's Content License Agreement",
+      "ai_terms": []
+    }
+  ]
+}

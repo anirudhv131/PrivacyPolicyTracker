@@ -1,0 +1,754 @@
+{
+  "id": "a-20230801-snapchat--privacy",
+  "app_id": "snapchat",
+  "app_name": "Snapchat",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://values.snap.com/privacy/privacy-policy",
+  "detected_at": "2023-08-01T02:42:08Z",
+  "previous_check": "2023-07-01",
+  "wayback_url": "https://web.archive.org/web/20230801024208/https://values.snap.com/privacy/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20230701180742/https://values.snap.com/privacy/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "machine learning",
+    "models"
+  ],
+  "summary": "14 paragraphs added, 15 paragraphs edited, 12 paragraphs removed. Changed wording mentions “AI”, “algorithm”, “machine learning”, “models”.",
+  "excerpt": "how you interact with our services, such as which Filters or Lenses you view or apply to Snaps, which Stories you watch, whether you're using Spectacles, your interactions with My AI, or which search queries you submit.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 14,
+    "removed": 12,
+    "edited": 15
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Information we get from third parties."
+    },
+    {
+      "kind": "change",
+      "before": "how you interact with our services, such as which Filters or Lenses you view or apply to Snaps, which Stories you watch on Discover, whether you're using Spectacles, or which search queries you submit.",
+      "after": "how you interact with our services, such as which Filters or Lenses you view or apply to Snaps, which Stories you watch, whether you're using Spectacles, your interactions with My AI, or which search queries you submit.",
+      "words": [
+        [
+          "=",
+          "how you interact with our services, such as which Filters or Lenses you view or apply to Snaps, which Stories you watch"
+        ],
+        [
+          "-",
+          " on Discover"
+        ],
+        [
+          "=",
+          ", whether you're using Spectacles"
+        ],
+        [
+          "+",
+          ", your interactions with My AI"
+        ],
+        [
+          "=",
+          ", or which search queries you submit."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "how you communicate with other Snapchatters, such as their names, the time and date of your communications, the number of messages you exchange with your friends, which friends you exchange messages with the most, and your interactions with messages (such as when you open a message or capture a screenshot).",
+      "after": "how you communicate with other Snapchatters, such as their names, the time and date of your communications, the number of messages you exchange with your friends, which friends you exchange messages with the most, and your interactions with messages (such as when you open a message or we detect that you capture a screenshot).",
+      "words": [
+        [
+          "=",
+          "how you communicate with other Snapchatters, such as their names, the time and date of your communications, the number of messages you exchange with your friends, which friends you exchange messages with the most, and your interactions with messages (such as when you open a message or "
+        ],
+        [
+          "+",
+          "we detect that you "
+        ],
+        [
+          "=",
+          "capture a screenshot)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Content Information. When you use our services, you may engage with the camera or creative tools and create and share various types of content including Stories, Snaps, and more. We collect information about content you create or provide on our services, and your engagement with the camera and creative tools. For certain content, this may include information based on the content of the image, video, and audio. For example, if you post a Spotlight Snap of you playing basketball, we may show you other Spotlight Snaps about basketball. We may also collect other information about the content, including metadata - which is information about the content itself like the date and time it was posted and who viewed it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Content Information. We collect content you create on our services, such as custom stickers, and information about the content you create or provide, such as if the recipient has viewed the content and the metadata that is provided with the content.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Device Information. We collect information from and about the devices you use. For example, we collect:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "information about your hardware and software, such as the hardware model, operating system version, device memory, advertising identifiers, unique application identifiers, apps installed, unique device identifiers, device usage data, browser type, keyboards installed, language, battery level, and time zone;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "information about your wireless and mobile network connections, such as mobile phone number, service provider, IP address, and signal strength."
+    },
+    {
+      "kind": "change",
+      "before": "Device Phonebook. Because our services are all about communicating with friends, we may - with your permission - collect information from your device's phonebook.",
+      "after": "Device Phonebook. Because our services are all about communicating with friends, we may - with your permission - collect information from your device's phonebook, such as your contacts and related information.",
+      "words": [
+        [
+          "=",
+          "Device Phonebook. Because our services are all about communicating with friends, we may - with your permission - collect information from your device's phonebook"
+        ],
+        [
+          "+",
+          ", such as your contacts and related information"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Camera, Photos, and Audio. Many of our services require us to collect images and other information from your device's camera and photos. For example, you won't be able to send Snaps or upload photos from your camera roll unless we can access your camera or photos.",
+      "after": "Camera, Photos, and Audio. Many of our services require us to collect images and other information from your device's camera, photos, and microphone. For example, you won't be able to send Snaps or upload photos from your camera roll unless we can access your camera or photos.",
+      "words": [
+        [
+          "=",
+          "Camera, Photos, and Audio. Many of our services require us to collect images and other information from your device's camera"
+        ],
+        [
+          "+",
+          ", photos,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "photos"
+        ],
+        [
+          "+",
+          "microphone"
+        ],
+        [
+          "=",
+          ". For example, you won't be able to send Snaps or upload photos from your camera roll unless we can access your camera or photos."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Location Information. When you use our services we may collect information about your location. With your permission, we may also collect information about your precise location using methods that include GPS, wireless networks, cell towers, Wi-Fi access points, and other sensors, such as gyroscopes, accelerometers, and compasses.",
+      "after": "Location Information. When you use our services we may collect information about your location. With your permission, we may also collect information about your precise location that includes methods such as GPS signals.",
+      "words": [
+        [
+          "=",
+          "Location Information. When you use our services we may collect information about your location. With your permission, we may also collect information about your precise location "
+        ],
+        [
+          "-",
+          "using"
+        ],
+        [
+          "+",
+          "that includes"
+        ],
+        [
+          "=",
+          " methods"
+        ],
+        [
+          "-",
+          " that include GPS, wireless networks, cell towers, Wi-Fi access points, and other sensors,"
+        ],
+        [
+          "=",
+          " such as "
+        ],
+        [
+          "-",
+          "gyroscopes,"
+        ],
+        [
+          "+",
+          "GPS"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "accelerometers, and compasses"
+        ],
+        [
+          "+",
+          "signals"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information Collected by Cookies and Other Technologies. Like most online services and mobile applications, we may use cookies and other technologies, such as web beacons, web storage, and unique advertising identifiers, to collect information about your activity, browser, and device. We may also use these technologies to collect information when you interact with services we offer through one of our partners, such as advertising and commerce features. For example, we may use information collected on other websites to show you more relevant ads. Most web browsers are set to accept cookies by default. If you prefer, you can usually remove or reject browser cookies through the settings on your browser or device. Keep in mind, though, that removing or rejecting cookies could affect the availability and functionality of our services. To learn more about how we and our partners use cookies on our services and your choices, please check out our Cookie Policy ."
+    },
+    {
+      "kind": "remove",
+      "before": "Log Information. We also collect log information when you use our website, such as:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "details about how you've used our services;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "pages you visited before or after navigating to our website."
+    },
+    {
+      "kind": "add",
+      "after": "Other information, with your permission . There may be instances when you interact with our services that we will ask your permission to collect additional information. For example, if you want to participate in our Made For Me Panel or live in a jurisdiction where certain data is considered sensitive we will ask your permission and give you a heads up on what data, including sensitive data, if any, we're collecting.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you link your Snapchat account to another service (like Bitmoji or a third-party app), we may receive information from the other service, like how you use that service."
+    },
+    {
+      "kind": "change",
+      "before": "Advertisers, app developers, publishers, and other third parties may share information with us as well. We may use this information, among other ways, to help target or measure the performance of ads. You can learn more about our use of this kind of third-party data in our Support Center .",
+      "after": "We may obtain information from advertisers, app developers, publishers, and other third parties. We may use this information, among other ways, to help target or measure the performance of ads. You can learn more about our use of this kind of third-party data on our Support Site .",
+      "words": [
+        [
+          "-",
+          "Advertisers"
+        ],
+        [
+          "+",
+          "We may obtain information from advertisers"
+        ],
+        [
+          "=",
+          ", app developers, publishers, and other third parties"
+        ],
+        [
+          "-",
+          " may share information with us as well"
+        ],
+        [
+          "=",
+          ". We may use this information, among other ways, to help target or measure the performance of ads. You can learn more about our use of this kind of third-party data "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "on"
+        ],
+        [
+          "=",
+          " our Support "
+        ],
+        [
+          "-",
+          "Center"
+        ],
+        [
+          "+",
+          "Site"
+        ],
+        [
+          "=",
+          " ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If another user uploads their contact list, we may combine information from that user's contact list with other information we have collected about you.",
+      "after": "If another user uploads their contact list, we may combine information about you from that user's contact list with other information we have collected about you.",
+      "words": [
+        [
+          "=",
+          "If another user uploads their contact list, we may combine information"
+        ],
+        [
+          "+",
+          " about you"
+        ],
+        [
+          "=",
+          " from that user's contact list with other information we have collected about you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you provide us with your contact information, we may use that information and information obtained from third parties to determine if we can communicate with you on other messaging platforms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We may receive information from third parties, including website publishers, social network providers, law enforcement, and others, about potential violators of our Terms of Service and Community Guidelines.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "develop, operate, improve, deliver, maintain, and protect our products and services."
+    },
+    {
+      "kind": "remove",
+      "before": "send you communications, including by email or SMS where permitted. For example, we may use email or SMS to respond to support inquiries or to share information about our products, services, and promotional offers that we think may interest you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "monitor and analyze trends and usage.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "personalize our services by, among other things, suggesting friends, profile information, or Bitmoji stickers, helping Snapchatters find each other in Snapchat, affiliate and third-party apps and services, or customising the content we show you, including ads.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "add context to your Snapchat experience, for example by tagging your Memories with searchable labels based on your location (of course, if you've given us permission to collect your location) and the content of your photo or video (e.g., if there's a dog in your photo, it may be searchable in Memories by the term \"dog\").",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "provide and improve our advertising services, ad targeting, and ad measurement, including through the use of your precise location information (again, if you've given us permission to collect that information), both on and off our services. We may also store information about your use of third-party apps and websites on your device to do this. Learn more . See the Control Over Your Information section below for more information about Snap Inc. 's advertising practices and your choices.",
+      "after": "provide, personalize, and improve our advertising services, ad targeting, and ad measurement, including through the use of your content and precise location information (again, if you've given us permission to collect precise location information), both on and off our services. We may also store information about your use of third-party apps and websites on your device to do this. Learn more . See the Control Over Your Information section below for more information about our advertising practices and your choices.",
+      "words": [
+        [
+          "=",
+          "provide"
+        ],
+        [
+          "+",
+          ", personalize,"
+        ],
+        [
+          "=",
+          " and improve our advertising services, ad targeting, and ad measurement, including through the use of your "
+        ],
+        [
+          "+",
+          "content and "
+        ],
+        [
+          "=",
+          "precise location information (again, if you've given us permission to collect "
+        ],
+        [
+          "-",
+          "that"
+        ],
+        [
+          "+",
+          "precise location"
+        ],
+        [
+          "=",
+          " information), both on and off our services. We may also store information about your use of third-party apps and websites on your device to do this. Learn more . See the Control Over Your Information section below for more information about "
+        ],
+        [
+          "-",
+          "Snap Inc. 's"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " advertising practices and your choices."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "add context to your Snapchat experience, for example by tagging your Memories with searchable labels based on your location (of course, if you've given us permission to collect your precise location) and the content of your photo or video (for example, if there's a dog in your photo, it may be searchable in Memories by the term \"dog\").",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "personalize our services by, among other things, suggesting friends, place recommendations in Snap Map, profile information, or Cameos stickers, helping Snapchatters find each other in Snapchat, affiliate and third-party apps and services, inferring your interests based on your content or activity, or customizing the content we show you, including ads.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "develop and improve our algorithms and machine learning models, including for personalization, advertising, augmented reality, fairness and inclusivity, and to prevent abuse or other Terms of Service violations.",
+      "ai_terms": [
+        "algorithm",
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "conduct research to better understand Snapchatter and general consumer interests and trends, including the ways our services are used.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "use information you provide to communicate with you on other messaging platforms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "enhance the safety and security of our products and services."
+    },
+    {
+      "kind": "change",
+      "before": "verify your identity and prevent fraud or other unauthorised or illegal activity.",
+      "after": "verify your identity and prevent fraud or other unauthorized or illegal activity.",
+      "words": [
+        [
+          "=",
+          "verify your identity and prevent fraud or other "
+        ],
+        [
+          "-",
+          "unauthorised"
+        ],
+        [
+          "+",
+          "unauthorized"
+        ],
+        [
+          "=",
+          " or illegal activity."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "use information we've collected from cookies and other technology to enhance our services and your experience with them."
+    },
+    {
+      "kind": "same",
+      "text": "enforce, investigate, and report conduct violating our Terms of Service and other usage policies, respond to requests from law enforcement, and comply with legal requirements."
+    },
+    {
+      "kind": "add",
+      "after": "send you communications, including by email, SMS, or other messaging platforms, where permitted. For example, we may use email, SMS, or other messaging platforms to respond to support inquiries or to share information about our products, services, and promotional offers that we think may interest you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "monitor and analyze trends and usage.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you use an Apple device with Apple's TrueDepth camera, we may use information from Apple's TrueDepth camera to improve the quality of Lenses. This information is used in real time - we don't store this information on our servers or share it with third parties.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "With other Snapchatters. We may share the following information with other Snapchatters:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "information about you, such as your username, name, and Bitmoji."
+    },
+    {
+      "kind": "change",
+      "before": "information about how you have interacted with our services, such as your Snapchat \"score,\" the names of Snapchatters you are friends with, how close you are with your friends on Snapchat, your recent location history (if you choose to share your location on Snap Map), and other information that will help Snapchatters understand your connections with others using our services. For example, because it may not be clear whether a new friend request comes from someone you actually know, we may share whether you and the requestor have Snapchat friends in common.",
+      "after": "information about how you have interacted with our services and content you've engaged with, such as your Snapchat \"score,\" the names of Snapchatters you are friends with, how close you are with your friends on Snapchat, whether you've recently been active on Snapchat, your recent location history (if you choose to share your precise location on Snap Map), and other information that will help Snapchatters understand your connections with others using our services. For example, because it may not be clear whether a new friend request comes from someone you actually know, we may share whether you and the requestor have Snapchat friends in common or are in the same area.",
+      "words": [
+        [
+          "=",
+          "information about how you have interacted with our services"
+        ],
+        [
+          "+",
+          " and content you've engaged with"
+        ],
+        [
+          "=",
+          ", such as your Snapchat \"score,\" the names of Snapchatters you are friends with, how close you are with your friends on Snapchat, "
+        ],
+        [
+          "+",
+          "whether you've recently been active on Snapchat, "
+        ],
+        [
+          "=",
+          "your recent location history (if you choose to share your"
+        ],
+        [
+          "+",
+          " precise"
+        ],
+        [
+          "=",
+          " location on Snap Map), and other information that will help Snapchatters understand your connections with others using our services. For example, because it may not be clear whether a new friend request comes from someone you actually know, we may share whether you and the requestor have Snapchat friends in common"
+        ],
+        [
+          "+",
+          " or are in the same area"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "information about your device, such as the operating system and device type, to help you receive Chats, Snaps, and other content in the optimal viewing format."
+    },
+    {
+      "kind": "same",
+      "text": "any additional information you have directed us to share. For example, Snap will share your information when you connect your Snapchat account to a third-party app, and if you share information or content from Snapchat to the third-party app."
+    },
+    {
+      "kind": "add",
+      "after": "if enabled, we will share your real-time precise location with your selected friends on Snap Map (but only for the duration you have chosen to share it).",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "content you post or send. How widely your content is shared depends on your personal settings and the type of service you are using. For example, a Snap may be sent to just a single friend you select, but your My Story content may be seen by any Snapchatter whom you allow to see your My Story.",
+      "after": "content you post or send. How widely your content is shared depends on your personal settings and the type of service you are using. For example, a Snap may be sent to just a single friend you select, but your Story Snaps may be seen by any Snapchatter you allow to see your Story.",
+      "words": [
+        [
+          "=",
+          "content you post or send. How widely your content is shared depends on your personal settings and the type of service you are using. For example, a Snap may be sent to just a single friend you select, but your "
+        ],
+        [
+          "-",
+          "My "
+        ],
+        [
+          "=",
+          "Story "
+        ],
+        [
+          "-",
+          "content"
+        ],
+        [
+          "+",
+          "Snaps"
+        ],
+        [
+          "=",
+          " may be seen by any Snapchatter "
+        ],
+        [
+          "-",
+          "whom "
+        ],
+        [
+          "=",
+          "you allow to see your "
+        ],
+        [
+          "-",
+          "My "
+        ],
+        [
+          "=",
+          "Story."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "With all Snapchatters, our business partners, and the general public. We may share the following information with all Snapchatters as well as with our business partners and the general public:",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "public information like your name, username, profile pictures, Snapcode, and Public Profile.",
+      "after": "public information like your name, username, profile pictures, Bitmoji, Snapcode, and Public Profile.",
+      "words": [
+        [
+          "=",
+          "public information like your name, username, profile pictures, "
+        ],
+        [
+          "+",
+          "Bitmoji, "
+        ],
+        [
+          "=",
+          "Snapcode, and Public Profile."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Public Content like your Highlights, Custom Stickers, Lenses, Story submissions that are set to be viewable by Everyone, and any content that you submit to an inherently public service, like Spotlight, Snap Map, and other crowd-sourced services. This content may be viewed, used, and shared by the public at large both on and off our services, including through search results, on websites, in apps, and in online and offline broadcasts."
+    },
+    {
+      "kind": "same",
+      "text": "With our affiliates. We may share information with entities within the Snap Inc. family of companies ."
+    },
+    {
+      "kind": "remove",
+      "before": "With third parties. We may share information with third parties in the following ways:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may share information about you with service providers who perform services on our behalf, including to facilitate payments and measure and optimize the performance of ads and deliver more relevant ads, including on third-party websites and apps."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may share information about you, such as device and usage information, to help us and others prevent fraud."
+    },
+    {
+      "kind": "remove",
+      "before": "We may share information about you for legal, safety, and security reasons. We may share information about you if we reasonably believe that disclosing the information is needed to:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "comply with any valid legal process, governmental request, or applicable law, rule, or regulation."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Access, Correction, and Portability. You can access and edit most of your basic account information right in our apps. You can also use Download My Data to obtain a copy of information that isn't available in our apps in a portable format, so you can move it or store it wherever you want. Because your privacy is important to us, we will ask you to verify your identity or provide additional information before we let you access or update your personal information. We may also reject your request to access or update your personal information for a number of reasons, including, for example, if the request risks the privacy of other users or is unlawful."
+    },
+    {
+      "kind": "change",
+      "before": "Revoking permissions. In most cases, if you let us use your information, you can simply revoke your permission by changing the settings in the app or on your device if your device offers those options. Of course, if you do that, certain services may lose full functionality. For promotional emails and SMS, you may opt out by clicking on the unsubscribe link or similar mechanism as provided.",
+      "after": "Revoking permissions. In most cases, if you let us use your information, you can simply revoke your permission by changing the settings in the app or on your device if your device offers those options. Of course, if you do that, certain services may lose full functionality. For promotional emails and messages sent by SMS or other messaging platforms, you may opt out by clicking on the unsubscribe link or similar mechanism as provided.",
+      "words": [
+        [
+          "=",
+          "Revoking permissions. In most cases, if you let us use your information, you can simply revoke your permission by changing the settings in the app or on your device if your device offers those options. Of course, if you do that, certain services may lose full functionality. For promotional emails and "
+        ],
+        [
+          "+",
+          "messages sent by "
+        ],
+        [
+          "=",
+          "SMS"
+        ],
+        [
+          "+",
+          " or other messaging platforms"
+        ],
+        [
+          "=",
+          ", you may opt out by clicking on the unsubscribe link or similar mechanism as provided."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Deletion. While we hope you'll remain a lifelong Snapchatter, if for some reason you ever want to delete your account, just go here to learn how. You can also delete some information in the app, like photos you've saved to Memories, Spotlight submissions, and search history.",
+      "after": "Deletion. While we hope you'll remain a lifelong Snapchatter, if for some reason you ever want to delete your account, just go here to learn how. You can also delete some information in the app, like photos you've saved to Memories, your conversations with My AI, Spotlight submissions, and search history.",
+      "words": [
+        [
+          "=",
+          "Deletion. While we hope you'll remain a lifelong Snapchatter, if for some reason you ever want to delete your account, just go here to learn how. You can also delete some information in the app, like photos you've saved to Memories, "
+        ],
+        [
+          "+",
+          "your conversations with My AI, "
+        ],
+        [
+          "=",
+          "Spotlight submissions, and search history."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Advertising Preferences. We try to show you ads that we think will be relevant to your interests. If you would like to modify the information we and our advertising partners use to select these ads, you can do so in the app and through your device preferences. Go here to learn more."
+    },
+    {
+      "kind": "add",
+      "after": "Tracking. For users who run devices with iOS 14.5 or more recent, some specific requirements apply. We've specified those here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Tracking. If you opt out of tracking on devices running iOS 14.5 or more recent versions, we will not link identifiable information from third-party apps and websites with identifiable information from Snapchat for advertising purposes, except on your device. You can control use of this on-device data for advertising by opting out of Activity-Based Advertising in Snapchat Ad Preferences Settings. Go here to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Communicating with other Snapchatters. It's important to us that you stay in control over whom you communicate with. That's why we've built a number of tools in Settings that let you indicate, among other things, who you want to see your Stories, whether you'd like to receive Snaps from just your friends or all Snapchatters, and whether you'd like to block another Snapchatter from contacting you again. Go here to learn more.",
+      "after": "Communicating with other Snapchatters. It's important to us that you stay in control over whom you communicate with. That's why we've built a number of tools in Settings that let you indicate, among other things, who you want to see your Stories, whether you'd like to receive Snaps from just your friends, your friends and contacts, or all Snapchatters, and whether you'd like to block another Snapchatter from contacting you again. Go here to learn more.",
+      "words": [
+        [
+          "=",
+          "Communicating with other Snapchatters. It's important to us that you stay in control over whom you communicate with. That's why we've built a number of tools in Settings that let you indicate, among other things, who you want to see your Stories, whether you'd like to receive Snaps from just your friends"
+        ],
+        [
+          "+",
+          ", your friends and contacts,"
+        ],
+        [
+          "=",
+          " or all Snapchatters, and whether you'd like to block another Snapchatter from contacting you again. Go here to learn more."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

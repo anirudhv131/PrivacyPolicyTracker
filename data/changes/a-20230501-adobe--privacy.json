@@ -1,0 +1,1080 @@
+{
+  "id": "a-20230501-adobe--privacy",
+  "app_id": "adobe",
+  "app_name": "Adobe Creative Cloud",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.adobe.com/privacy/policy.html",
+  "detected_at": "2023-05-01T01:48:56Z",
+  "previous_check": "2023-04-01",
+  "wayback_url": "https://web.archive.org/web/20230501014856/https://www.adobe.com/privacy/policy.html",
+  "previous_wayback_url": "https://web.archive.org/web/20230401015540/https://www.adobe.com/privacy/policy.html",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "improve our services",
+    "machine learning"
+  ],
+  "summary": "6 paragraphs added, 25 paragraphs edited, 3 paragraphs removed. Changed wording mentions “improve our services”, “machine learning”. It appears to cover training on user content.",
+  "excerpt": "Analyzing your use and navigation of our Services and Software as well as your content and metadata about your content through techniques such as machine learning in order to detect and prevent fraudulent, deceptive, or, illegal activity, or misuse of our Services and Software, and improve our Services and Software…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 6,
+    "removed": 3,
+    "edited": 25
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Adobe Privacy Policy"
+    },
+    {
+      "kind": "change",
+      "before": "The Adobe Privacy Policy describes the privacy practices of Adobe's Services and Software (as defined in our General Terms of Use) and anywhere we display or reference this policy. If you are a resident of North America, your relationship is with Adobe Inc. (Adobe U.S.) and the laws of California and the United States apply.",
+      "after": "The Adobe Privacy Policy describes the privacy practices of Adobe's Services and Software (as defined in our General Terms of Use) and anywhere we display or reference this policy.",
+      "words": [
+        [
+          "=",
+          "The Adobe Privacy Policy describes the privacy practices of Adobe's Services and Software (as defined in our General Terms of Use) and anywhere we display or reference this policy."
+        ],
+        [
+          "-",
+          " If you are a resident of North America, your relationship is with Adobe Inc. (Adobe U.S.) and the laws of California and the United States apply."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you are a resident of North America, your relationship is with Adobe Inc. (Adobe U.S.) and the laws of California and the United States apply.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you reside outside of North America, your relationship is with Adobe Systems Software Ireland Limited (Adobe Ireland), which is the controller with regard to your personal information collected by Adobe, and the laws of Ireland apply."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How long does Adobe retain my information?"
+    },
+    {
+      "kind": "change",
+      "before": "Can children use Adobe Services and Software?",
+      "after": "Can children use Adobe websites and apps?",
+      "words": [
+        [
+          "=",
+          "Can children use Adobe "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "websites"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "Software"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          "?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Will this privacy policy change?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Postal or Physical Address;"
+    },
+    {
+      "kind": "change",
+      "before": "Country.",
+      "after": "Country;",
+      "words": [
+        [
+          "=",
+          "Country"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Password.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Commercial and transaction information, such as:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Eligibility information (e.g., student or teacher identification for student and teacher editions of apps);"
+    },
+    {
+      "kind": "change",
+      "before": "Content of and information provided through customer support communications;",
+      "after": "Content of and information provided through customer support communications (e.g., recorded customer and technical support calls and stored content of your correspondence with us via our website, chat features, phone calls, and other channels);",
+      "words": [
+        [
+          "=",
+          "Content of and information provided through customer support communications"
+        ],
+        [
+          "+",
+          " (e.g., recorded customer and technical support calls and stored content of your correspondence with us via our website, chat features, phone calls, and other channels)"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Types of Services and Software of interest."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe Services and Software"
+    },
+    {
+      "kind": "change",
+      "before": "We collect information you provide to use (e.g., when you access and use our Services and Software) or permit us to collect (e.g., as part of a third-party integration). We also collect or generate information about how you access and use our Services and Software, including when you use a desktop or mobile app feature that takes you online (such as a photo syncing feature). Depending on the Services and Software you access and use, this information may be associated with your device or browser or it may be associated with your Adobe account or content. It includes:",
+      "after": "We collect information you provide to us (e.g., when you access and use our Services and Software) or permit us to collect (e.g., as part of a third-party integration). We also collect or generate information about how you access and use our Services and Software, including when you use a desktop or mobile app feature that takes you online (such as a photo syncing feature). Depending on the Services and Software you access and use, this information may be associated with your device or browser or it may be associated with your Adobe account or content. It includes:",
+      "words": [
+        [
+          "=",
+          "We collect information you provide to "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "us"
+        ],
+        [
+          "=",
+          " (e.g., when you access and use our Services and Software) or permit us to collect (e.g., as part of a third-party integration). We also collect or generate information about how you access and use our Services and Software, including when you use a desktop or mobile app feature that takes you online (such as a photo syncing feature). Depending on the Services and Software you access and use, this information may be associated with your device or browser or it may be associated with your Adobe account or content. It includes:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Analytics or other electronic network activity, such as:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Search terms entered into a search engine which led you to an Adobe website;"
+    },
+    {
+      "kind": "change",
+      "before": "Use and navigation of Services and Software (collected through cookies and similar technologies, or by Adobe servers when you are logged in to the app or website);",
+      "after": "Use and navigation of Services and Software, including how you interact with Adobe websites (collected through cookies and similar technologies, or by Adobe servers when you are logged into the app or website);",
+      "words": [
+        [
+          "=",
+          "Use and navigation of Services and Software"
+        ],
+        [
+          "+",
+          ", including how you interact with Adobe websites"
+        ],
+        [
+          "=",
+          " (collected through cookies and similar technologies, or by Adobe servers when you are logged "
+        ],
+        [
+          "-",
+          "in to"
+        ],
+        [
+          "+",
+          "into"
+        ],
+        [
+          "=",
+          " the app or website);"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Analysis of your use and navigation of the Services and Softare as well as your content.",
+      "after": "Analysis of your use and navigation of the Services and Software as well as your content",
+      "words": [
+        [
+          "=",
+          "Analysis of your use and navigation of the Services and "
+        ],
+        [
+          "-",
+          "Softare"
+        ],
+        [
+          "+",
+          "Software"
+        ],
+        [
+          "=",
+          " as well as your content"
+        ],
+        [
+          "-",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Professional, Education or other demographic information, such as:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe Software activation and automatic updates"
+    },
+    {
+      "kind": "change",
+      "before": "When you activate your Adobe Software or when you install updates to the Software, we collect analytics or other electronic network activity information, such as:",
+      "after": "When you activate your Adobe Software or when you install updates to the Software, we collect analytics or other electronic network activity information, such as: your device (manufacturer, model, IP address);",
+      "words": [
+        [
+          "=",
+          "When you activate your Adobe Software or when you install updates to the Software, we collect analytics or other electronic network activity information, such as:"
+        ],
+        [
+          "+",
+          " your device (manufacturer, model, IP address);"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "your device (manufacturer, model, IP address);",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "the Adobe Software (version, date of activation, successful and unsuccessful updates);"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe online advertising"
+    },
+    {
+      "kind": "change",
+      "before": "Adobe advertises online in a variety of ways, including displaying Adobe ads to you on other companies' websites and apps and on social media platforms, such as Facebook and LinkedIn. Adobe websites use cookies and similar technologies provided by our own company ( Adobe Experience Cloud ) and other companies that allow us to gather additional information to measure and improve the effectiveness of our advertising. We collect Analytics or other electronic network activity information such as:",
+      "after": "Adobe advertises online in a variety of ways, including displaying Adobe ads to you on other companies' websites and apps and on social media platforms, such as Facebook and LinkedIn. Adobe websites use cookies, pixels, and similar technologies provided by our own company ( Adobe Experience Cloud ) and other companies that allow us to gather additional information to measure and improve the effectiveness of our advertising. We collect Analytics or other electronic network activity information such as:",
+      "words": [
+        [
+          "=",
+          "Adobe advertises online in a variety of ways, including displaying Adobe ads to you on other companies' websites and apps and on social media platforms, such as Facebook and LinkedIn. Adobe websites use cookies"
+        ],
+        [
+          "+",
+          ", pixels,"
+        ],
+        [
+          "=",
+          " and similar technologies provided by our own company ( Adobe Experience Cloud ) and other companies that allow us to gather additional information to measure and improve the effectiveness of our advertising. We collect Analytics or other electronic network activity information such as:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Which ads are displayed;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe social networking pages and social sign-on services"
+    },
+    {
+      "kind": "change",
+      "before": "You can sign in to some Adobe Services and Software using a social networking account, such as a Facebook account. Where you give appropriate permissions, we will receive contact and identifier information about you from your social networking account, such as name, country, and basic demographic information.",
+      "after": "You can sign into some Adobe Services and Software using a social networking account, such as a Facebook account. Where you give appropriate permissions, we will receive contact and identifier information about you from your social networking account, such as name, country, and basic demographic information.",
+      "words": [
+        [
+          "=",
+          "You can sign "
+        ],
+        [
+          "-",
+          "in to"
+        ],
+        [
+          "+",
+          "into"
+        ],
+        [
+          "=",
+          " some Adobe Services and Software using a social networking account, such as a Facebook account. Where you give appropriate permissions, we will receive contact and identifier information about you from your social networking account, such as name, country, and basic demographic information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Adobe has its own pages on many social networking sites (for example, the Adobe® Photoshop® team's Facebook page). We will collect information which you have made publicly available on your social networking account, such as name and interests in our products and services, when you interact with our social networking pages. The social networking sites may provide statistics and insights to Adobe which help us understand the types of actions that people take on our pages. Where applicable, Adobe and the social media site(s) have entered into an arrangement which determines our respective responsibilities."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe acting on your behalf"
+    },
+    {
+      "kind": "change",
+      "before": "In certain instances, Adobe is acting only on your behalf for personal information collected and processed by our services (for example, for the address book contacts shared by users when entering recipient information). In such cases, Adobe is acting only on your instructions in order to facilitate the Service requested by you, and you will be responsible for the information shared. In these instances, we will inform you through in-app notifications or other in-time communications. If you submit any information relating to other people to us or to our service providers in connection with your use of Adobe Services and Software, you represent that you have the authority to do so and to permit us to use the information in accordance with this policy.",
+      "after": "In certain instances, Adobe is acting only on your behalf for personal information collected and processed by our services (for example, for the address book contacts shared by users when entering recipient information). In such cases, Adobe is acting only on your instructions in order to facilitate the Service requested by you, and you will be responsible for the information shared. In these instances, we will inform you through in-app notifications or other in-time communications. If you submit any information relating to other people to us or to our service providers in connection with your use of Adobe apps or websites, you represent that you have the authority to do so and to permit us to use the information in accordance with this policy.",
+      "words": [
+        [
+          "=",
+          "In certain instances, Adobe is acting only on your behalf for personal information collected and processed by our services (for example, for the address book contacts shared by users when entering recipient information). In such cases, Adobe is acting only on your instructions in order to facilitate the Service requested by you, and you will be responsible for the information shared. In these instances, we will inform you through in-app notifications or other in-time communications. If you submit any information relating to other people to us or to our service providers in connection with your use of Adobe "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Software"
+        ],
+        [
+          "+",
+          "websites"
+        ],
+        [
+          "=",
+          ", you represent that you have the authority to do so and to permit us to use the information in accordance with this policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How we analyze your content to deliver features requested by you"
+    },
+    {
+      "kind": "change",
+      "before": "Adobe offers certain features that let you edit and organize your photographs, videos, and other types of content using characteristics like face and voice (e.g., you can group similar faces, places, and image characteristics within your collection), and such characteristics may be considered biometric identifiers or biometric information under certain US laws or other applicable privacy laws. When you choose to use these features, Adobe is acting only on your instructions in order to facilitate the Service requested by you. These features are off by default and, should you choose to enable them, you can always disable these features. Where we process biometric identifiers or biometric information to deliver a feature requested by you, we delete this information once you turn off the feature, unless otherwise specified in the Software or Services.",
+      "after": "Adobe offers certain features that let you edit and organize your photographs, videos, and other types of content using characteristics like face and voice (e.g., you can group similar faces, places, and image characteristics within your collection), and such characteristics may be considered biometric identifiers or biometric information under certain US laws or other applicable privacy laws. When you choose to use these features, Adobe is acting only on your instructions in order to facilitate the service requested by you. These features are off by default and, should you choose to enable them, you can always disable these features. Where we process biometric identifiers or biometric information to deliver a feature requested by you, we delete this information once you turn off the feature, unless otherwise specified in the Software or Services.",
+      "words": [
+        [
+          "=",
+          "Adobe offers certain features that let you edit and organize your photographs, videos, and other types of content using characteristics like face and voice (e.g., you can group similar faces, places, and image characteristics within your collection), and such characteristics may be considered biometric identifiers or biometric information under certain US laws or other applicable privacy laws. When you choose to use these features, Adobe is acting only on your instructions in order to facilitate the "
+        ],
+        [
+          "-",
+          "Service"
+        ],
+        [
+          "+",
+          "service"
+        ],
+        [
+          "=",
+          " requested by you. These features are off by default and, should you choose to enable them, you can always disable these features. Where we process biometric identifiers or biometric information to deliver a feature requested by you, we delete this information once you turn off the feature, unless otherwise specified in the Software or Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Visiting our Physical Offices",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you visit an Adobe office, we will collect Identifiers and Contact information such as your name, company name, and email address; and Audio, electronic, visual, or similar information including facial images and voice information such as from CCTV video or voice recordings and photos.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How does Adobe use the information it collects about you, and what are the legal bases for these uses?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Providing you with the Adobe Services and Software for which you have registered and any other products and services you have requested;"
+    },
+    {
+      "kind": "change",
+      "before": "Analyzing your use and measuring effectiveness of our Services and Software to better understand how they are being used so we can improve them and engage and retain users;",
+      "after": "Analyzing your use and measuring effectiveness of our Services and Software, including recordings, to better understand how they are being used so we can improve them and engage and retain users;",
+      "words": [
+        [
+          "=",
+          "Analyzing your use and measuring effectiveness of our Services and Software"
+        ],
+        [
+          "+",
+          ", including recordings,"
+        ],
+        [
+          "=",
+          " to better understand how they are being used so we can improve them and engage and retain users;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Sending you information about Adobe products and services, special offers and similar information, and sharing your information with third parties for their own marketing purposes (where your consent is not required);"
+    },
+    {
+      "kind": "same",
+      "text": "Analyzing your use and navigation of our Services and Software, your content, your profile information, and your interaction with our communications, to tailor and customize the Services and Software, and marketing communications ( learn more ) (where your consent is not required);"
+    },
+    {
+      "kind": "change",
+      "before": "Analyzing your use and navigation of our Services and Software as well as your content and metadata about your content through techniques such as machine learning in order to detect and prevent fraudulent, deceptive, or illegal activity, or misuse of our Services and Software, and improve our Services and Software and the user experience (where your consent is not required);",
+      "after": "Analyzing your use and navigation of our Services and Software as well as your content and metadata about your content through techniques such as machine learning in order to detect and prevent fraudulent, deceptive, or, illegal activity, or misuse of our Services and Software, and improve our Services and Software and the user experience (where your consent is not required);",
+      "words": [
+        [
+          "=",
+          "Analyzing your use and navigation of our Services and Software as well as your content and metadata about your content through techniques such as machine learning in order to detect and prevent fraudulent, deceptive, or"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " illegal activity, or misuse of our Services and Software, and improve our Services and Software and the user experience (where your consent is not required);"
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Diagnosing problems in our Services and Software;"
+    },
+    {
+      "kind": "change",
+      "before": "Detecting, preventing, or otherwise addressing fraudulent, deceptive, or illegal activity and misuse of Services and Software, security or technical issues, as well as protecting against harm to the rights, property or safety of Adobe, our users, or the public;",
+      "after": "Detecting, preventing, or otherwise addressing fraudulent, deceptive, or illegal activity, and misuse of Services and Software, security or technical issues, as well as protecting against harm to the rights, property or safety of Adobe, our users, or the public;",
+      "words": [
+        [
+          "=",
+          "Detecting, preventing, or otherwise addressing fraudulent, deceptive, or illegal activity"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and misuse of Services and Software, security or technical issues, as well as protecting against harm to the rights, property or safety of Adobe, our users, or the public;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Conducting surveys and market research about our customers, their interests, the effectiveness of our marketing campaigns, and customer satisfaction (unless we need consent to undertake such surveys, in which case we will only do this with your permission);"
+    },
+    {
+      "kind": "same",
+      "text": "Investigating and responding to any comments or complaints that you may send us;"
+    },
+    {
+      "kind": "change",
+      "before": "Checking the validity of the sort code, account number and card number you submit if you use a credit or debit card for payment, in order to prevent payment fraud or other illegal or deceptive payment practices (we use third parties for this - see \"Does Adobe disclose my personal information to others?\" below);",
+      "after": "Checking the validity of the sort code, account number, and card number you submit if you use a credit or debit card for payment, in order to prevent payment fraud or other illegal or deceptive payment practices (we use third parties for this - see \"Does Adobe disclose my personal information to others?\" below);",
+      "words": [
+        [
+          "=",
+          "Checking the validity of the sort code, account number"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and card number you submit if you use a credit or debit card for payment, in order to prevent payment fraud or other illegal or deceptive payment practices (we use third parties for this - see \"Does Adobe disclose my personal information to others?\" below);"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Sharing account information registered under a business email address with employers for account migration purposes;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We will disclose your personal information within the Adobe family of companies for the purposes identified above (see a list of Adobe entities and our acquired companies )."
+    },
+    {
+      "kind": "remove",
+      "before": "We will also disclose your personal information with other third-party data controllers with your consent (where necessary) or to provide any product or service you have requested (e.g., third-party integrations). The types of third parties your information may be disclosed to include: our resellers and other sales and advertising partners, retailers, advertisers, ad agencies, advertising networks and platforms, information service providers, fraud monitoring and prevention providers, and publishers. In some cases, in order to show you more relevant ads, we disclose with social media platforms and other advertising partners, information about actions you take on our websites and apps, such as which pages you visit and which ads you saw. These parties may be joint controllers for this processing. More information is available here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Third-party data controllers may also use Adobe products and services to collect and process your personal information. If you are using an email address that is associated with a business domain (e.g., yourname@businessname.com) to access Adobe's Services and Software, or if you were invited to use the Services and Software by a business, we may provide your personal information to that business.",
+      "after": "We will also disclose your personal information with other third-party data controllers with your consent (where required by applicable law) or to provide any product or service you have requested (e.g., third-party integrations). Third-party data controllers may also use Adobe products and services to collect and process your personal information. If you are using an email address that is associated with a business domain (e.g., yourname@businessname.com) to access Adobe's Services and Software, or if you were invited to use the Services and Software by a business, we may provide your personal information to that business.",
+      "words": [
+        [
+          "+",
+          "We will also disclose your personal information with other third-party data controllers with your consent (where required by applicable law) or to provide any product or service you have requested (e.g., third-party integrations). "
+        ],
+        [
+          "=",
+          "Third-party data controllers may also use Adobe products and services to collect and process your personal information. If you are using an email address that is associated with a business domain (e.g., yourname@businessname.com) to access Adobe's Services and Software, or if you were invited to use the Services and Software by a business, we may provide your personal information to that business."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Disclosing for Fraud Prevention, Safety and Security Purposes"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Disclosing to Data Processors"
+    },
+    {
+      "kind": "change",
+      "before": "We will also disclose your personal information to companies that help us run our business by processing personal information on behalf of Adobe for the purposes identified above. Such companies include providers of customer support services, payment processing services, fraud monitoring and prevention, detecting and preventing deceptive or illegal activity or misuse of our Services and Software, email, social media, and other marketing platforms and service providers, and hosting services. We require these companies to protect your personal information consistent with this Privacy Policy.",
+      "after": "We will also disclose your personal information to companies that help us run our business by processing personal information on behalf of Adobe for the purposes identified above. Such companies include providers of customer support services (including those that record or store communications), providers of analytics technologies that record and analyze your interaction with our websites to help us improve your experience including session replay partners, payment processing services, fraud monitoring and prevention, detecting and preventing deceptive or illegal activity or misuse of our Services and Software, email, social media, and other marketing platforms and service providers, and hosting services. We have entered into agreement with these companies as required by applicable law and require these companies to protect your personal information consistent with this Privacy Policy.",
+      "words": [
+        [
+          "=",
+          "We will also disclose your personal information to companies that help us run our business by processing personal information on behalf of Adobe for the purposes identified above. Such companies include providers of customer support services"
+        ],
+        [
+          "+",
+          " (including those that record or store communications), providers of analytics technologies that record and analyze your interaction with our websites to help us improve your experience including session replay partners"
+        ],
+        [
+          "=",
+          ", payment processing services, fraud monitoring and prevention, detecting and preventing deceptive or illegal activity or misuse of our Services and Software, email, social media, and other marketing platforms and service providers, and hosting services. We "
+        ],
+        [
+          "+",
+          "have entered into agreement with these companies as required by applicable law and "
+        ],
+        [
+          "=",
+          "require these companies to protect your personal information consistent with this Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Other Information Disclosure Adobe may also disclose your personal information:",
+      "after": "Other Information Disclosure",
+      "words": [
+        [
+          "=",
+          "Other Information Disclosure"
+        ],
+        [
+          "-",
+          " Adobe may also disclose your personal information:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Adobe may also disclose your personal information:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you agree to the disclosure;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "There are several places within Adobe's Services and Software that allow you to post comments, upload pictures, participate in message boards or chats, engage with blogs, share technical information, or submit other content for others to see. Sometimes you can limit who can see what you share, but there are some places where what you share can be seen by the general public or other users of the service. Such information can appear in search engine results or through other publicly available platforms and can be \"crawled\" or searched by third parties. For example, when users post content on message boards, online chats, blogs, and Community Forums, the information posted by the user will become public. Some online content may remain accessible publicly even after Adobe fulfils a request to delete the poster's personal information."
+    },
+    {
+      "kind": "change",
+      "before": "Please be careful when you share your personal information. Do not share anything you wouldn't want publicly known unless you are sure you are posting it within an app or website that allows you to control who sees what you post. Please note that when you post messages on certain user forums on our websites and app, your email address or name and/or profile photo may be included and displayed with your message. You can find more information about managing your public profile here .",
+      "after": "Please be careful when you share your personal information. Do not share anything you wouldn't want publicly known unless you are sure you are posting it within an app or website that allows you to control who sees what you post. Please note that when you post messages on certain user forums on our websites and app, your email address or name and/or profile photo may be included and displayed with your message. You can find more information about managing your public profile here . To remove content you have shared on our Services and Software, please use the same feature you used to share the content. If another user invites you to participate in shared viewing, editing, or commenting of content, you may be able to delete your contributions, but usually the user who invited you has full control. If you have questions or concerns about this, please contact us .",
+      "words": [
+        [
+          "=",
+          "Please be careful when you share your personal information. Do not share anything you wouldn't want publicly known unless you are sure you are posting it within an app or website that allows you to control who sees what you post. Please note that when you post messages on certain user forums on our websites and app, your email address or name and/or profile photo may be included and displayed with your message. You can find more information about managing your public profile here ."
+        ],
+        [
+          "+",
+          " To remove content you have shared on our Services and Software, please use the same feature you used to share the content. If another user invites you to participate in shared viewing, editing, or commenting of content, you may be able to delete your contributions, but usually the user who invited you has full control. If you have questions or concerns about this, please contact us ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To remove content you have shared on our Services and Software, please use the same feature you used to share the content. If another user invites you to participate in shared viewing, editing, or commenting of content, you may be able to delete your contributions, but usually the user who invited you has full control. If you have questions or concerns about this, please contact us .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Is my personal information secure?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Does Adobe transfer my personal information across national borders?"
+    },
+    {
+      "kind": "change",
+      "before": "The main locations where we process your personal information are the US and India, but we also transfer personal information to all other countries in the world where our Services and Software are available. We carry out these transfers in compliance with applicable laws - for example, by putting data transfer agreements in place to help protect your personal information.",
+      "after": "The main locations where we process your personal information are Ireland, the US and India, but we also transfer personal information to all other countries in the world where our Services and Software are available. We carry out these transfers in compliance with applicable laws - for example, by putting data transfer agreements in place to help protect your personal information.",
+      "words": [
+        [
+          "=",
+          "The main locations where we process your personal information are"
+        ],
+        [
+          "+",
+          " Ireland,"
+        ],
+        [
+          "=",
+          " the US and India, but we also transfer personal information to all other countries in the world where our Services and Software are available. We carry out these transfers in compliance with applicable laws - for example, by putting data transfer agreements in place to help protect your personal information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you reside outside of North America, your relationship is with Adobe Ireland. Where Adobe Ireland transfers your personal information to a country which is not within the EEA and is not subject to an adequacy decision by the EU Commission, we rely on one or more of the following legal mechanisms: European Commission approved Standard Contractual Clauses and/or your consent in certain circumstances. A copy of the relevant mechanism can be provided for your review upon request, using the contact details provided at the end of this Privacy Policy. For more information about how Adobe Ireland transfers European personal information, please see Cross-border data transfers ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "In addition, you can object to the processing of your personal information in some circumstances (such as where we are using the information for direct marketing)."
+    },
+    {
+      "kind": "change",
+      "before": "These rights may be limited, for example, if fulfilling your request would reveal personal information about another person, or if you ask us to delete information which we are required by law to keep or which we need to defend claims against us. In addition, most web browsers have a \"Do Not Track\" feature that lets you tell websites you do not want to have your online activities tracked. Currently, there is not an accepted standard on how companies should respond to web browsers' \"Do Not Track\" signals. Accordingly, our Services and Software do not currently recognize or respond to \"Do Not Track\" browser signals. However, you can learn more about Adobe's advertising practices and your privacy choices here .",
+      "after": "These rights may be limited, for example, if fulfilling your request would reveal personal information about another person, or if you ask us to delete information which we are required by law to keep or which we need to defend claims against us. In addition, Adobe websites recognize the Global Privacy Control available in some web browsers. If your browser is configured to send this signal, Adobe will opt you out of Adobe's use of advertising cookies on that browser. You can learn more about Adobe's advertising practices and your privacy choices here .",
+      "words": [
+        [
+          "=",
+          "These rights may be limited, for example, if fulfilling your request would reveal personal information about another person, or if you ask us to delete information which we are required by law to keep or which we need to defend claims against us. In addition, "
+        ],
+        [
+          "-",
+          "most"
+        ],
+        [
+          "+",
+          "Adobe websites recognize the Global Privacy Control available in some"
+        ],
+        [
+          "=",
+          " web browsers"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "have"
+        ],
+        [
+          "+",
+          "If"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "\"Do"
+        ],
+        [
+          "+",
+          "browser"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Not"
+        ],
+        [
+          "+",
+          "is"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Track\""
+        ],
+        [
+          "+",
+          "configured"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "feature"
+        ],
+        [
+          "+",
+          "to send this signal, Adobe will opt you out of Adobe's use of advertising cookies on"
+        ],
+        [
+          "=",
+          " that "
+        ],
+        [
+          "-",
+          "lets you tell websites you do not want to have your online activities tracked"
+        ],
+        [
+          "+",
+          "browser"
+        ],
+        [
+          "=",
+          ". "
+        ],
+        [
+          "-",
+          "Currently, there is not an accepted standard on how companies should respond to web browsers' \"Do Not Track\" signals. Accordingly, our Services and Software do not currently recognize or respond to \"Do Not Track\" browser signals. However, you"
+        ],
+        [
+          "+",
+          "You"
+        ],
+        [
+          "=",
+          " can learn more about Adobe's advertising practices and your privacy choices here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To exercise any of these rights (including deactivating your Adobe ID account), you can get in touch with us - or our data protection officer - using the details set out below. Additionally, many of our Services and Software allow you to edit your personal information by accessing the \" my account ,\" \"my profile,\" or a similar feature of the service you are using. Likewise, you can delete files or photos you have stored in our Services and Software by logging in and using the deletion functions that are available."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How long does Adobe retain my information?"
+    },
+    {
+      "kind": "change",
+      "before": "When you register for an account and create an Adobe ID, we process and keep most personal information we process on your behalf for as long as you are an active user of our Services and Software. We delete certain personal information we collect about you when we no longer have a business reason to retain it. Additionally, there is some personal information we need to retain even after you close your account to comply with business and legal requirements, such as personal information related to our contract and business transactions with you, which we retain for ten years after your last interaction with us.",
+      "after": "When you register for an account and create an Adobe ID, we process and keep most personal information we process on your behalf have about you for as long as you are an active user of our Services and Software. We delete certain personal information we collect about you when we no longer have a business reason to retain it. When you close your account, we begin deleting certain personal information that we no longer have a business reason to retain, such as your hashed password and your tokenized payment account data. Additionally, there is some we typically retain personal information we need to retain even after you close your account to comply with legal requirements, such as personal information related to our contract and business transactions with you, which we need to retain for ten years after your last interaction with us.",
+      "words": [
+        [
+          "=",
+          "When you register for an account and create an Adobe ID, we process and keep most personal information we process on your behalf"
+        ],
+        [
+          "+",
+          " have about you"
+        ],
+        [
+          "=",
+          " for as long as you are an active user of our Services and Software. We delete certain personal information we collect about you when we no longer have a business reason to retain it. "
+        ],
+        [
+          "+",
+          "When you close your account, we begin deleting certain personal information that we no longer have a business reason to retain, such as your hashed password and your tokenized payment account data. "
+        ],
+        [
+          "=",
+          "Additionally, there is some"
+        ],
+        [
+          "+",
+          " we typically retain"
+        ],
+        [
+          "=",
+          " personal information we need to retain even after you close your account to comply with"
+        ],
+        [
+          "-",
+          " business and"
+        ],
+        [
+          "=",
+          " legal requirements, such as personal information related to our contract and business transactions with you, which we "
+        ],
+        [
+          "+",
+          "need to "
+        ],
+        [
+          "=",
+          "retain for ten years after your last interaction with us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Where we process personal information for marketing purposes or with your consent, we process the information until you ask us to stop and for a short period after this (to allow us to implement your requests). We also keep a permanent record of the fact that you have asked us not to send you direct marketing or to process your information so that we can respect your request in the future."
+    },
+    {
+      "kind": "change",
+      "before": "Can children use Adobe Services and Software?",
+      "after": "Can children use Adobe websites and apps?",
+      "words": [
+        [
+          "=",
+          "Can children use Adobe "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "websites"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "Software"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          "?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Adobe Services and Software are not intended for minors under the age of 13, except in limited situations where certain Creative and Document Cloud applications may be available to children for educational purposes under the direct supervision of a teacher or parent."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you are outside North America, you can also get in touch with Adobe Ireland's data protection officer at DPO@Adobe.com or by postal mail at 4-6 Riverwalk, Citywest Business Park, Dublin 24, Ireland."
+    },
+    {
+      "kind": "add",
+      "after": "Adobe Data Protection Office Email: DPO@adobe.com",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For Marketo specific privacy questions, concerns, or requests please contact us by email at privacyofficer@marketo.com ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For Allegorithmic specific privacy questions, concerns or requests please contact us by email at privacy@allegorithmic.com ."
+    },
+    {
+      "kind": "change",
+      "before": "For practices that are covered by our GDPR Validation or PR P Certification , please note that if you have an unresolved privacy or data use concern that we have not addressed satisfactorily within 30 days, you may also reach out to our U.S.-based third party dispute resolution (free of charge) at http s://feedback-form.truste.com/watchdog/request .",
+      "after": "For practices that are covered by our PR P Certification , if you have an unresolved privacy or data use concern that we have not addressed satisfactorily, please contact our U.S.-based third party dispute resolution provider (free of charge) at http s://feedback-form.truste.com/watchdog/request .",
+      "words": [
+        [
+          "=",
+          "For practices that are covered by our "
+        ],
+        [
+          "-",
+          "GDPR Validation or "
+        ],
+        [
+          "=",
+          "PR P Certification ,"
+        ],
+        [
+          "-",
+          " please note that"
+        ],
+        [
+          "=",
+          " if you have an unresolved privacy or data use concern that we have not addressed satisfactorily"
+        ],
+        [
+          "-",
+          " within 30 days"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "please"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "may also reach out to"
+        ],
+        [
+          "+",
+          "contact"
+        ],
+        [
+          "=",
+          " our U.S.-based third party dispute resolution"
+        ],
+        [
+          "+",
+          " provider"
+        ],
+        [
+          "=",
+          " (free of charge) at http s://feedback-form.truste.com/watchdog/request ."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

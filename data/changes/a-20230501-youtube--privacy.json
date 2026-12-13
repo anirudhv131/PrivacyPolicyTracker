@@ -1,0 +1,517 @@
+{
+  "id": "a-20230501-youtube--privacy",
+  "app_id": "youtube",
+  "app_name": "YouTube",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://policies.google.com/privacy",
+  "detected_at": "2023-05-01T00:00:21Z",
+  "previous_check": "2023-04-01",
+  "wayback_url": "https://web.archive.org/web/20230501000021/https://policies.google.com/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20230401000131/https://policies.google.com/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "improve our services",
+    "model training",
+    "models"
+  ],
+  "summary": "38 paragraphs added, 1 paragraph edited, 41 paragraphs removed. Changed wording mentions “improve our services”, “model training”, “models”.",
+  "excerpt": "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's language models and build features like Google Translate.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 38,
+    "removed": 41,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Compliance & cooperation with regulators"
+    },
+    {
+      "kind": "remove",
+      "before": "European requirements",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "About this policy"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Policy is meant to help you understand what information we collect, why we collect it, and how you can update, manage, export, and delete your information."
+    },
+    {
+      "kind": "remove",
+      "before": "If European Union or United Kingdom data protection law applies to the processing of your information, you can review the European requirements section below to learn more about your rights and Google's compliance with these laws.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Checkup"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When we receive formal written complaints, we respond by contacting the person who made the complaint. We work with the appropriate regulatory authorities, including local data protection authorities, to resolve any complaints regarding the transfer of your data that we cannot resolve with you directly."
+    },
+    {
+      "kind": "change",
+      "before": "European requirements",
+      "after": "U.S. state law requirements",
+      "words": [
+        [
+          "-",
+          "European"
+        ],
+        [
+          "+",
+          "U.S. state law"
+        ],
+        [
+          "=",
+          " requirements"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Some U.S. state privacy laws like the California Consumer Privacy Act (CCPA) and Virginia Consumer Data Protection Act (VCDPA) require specific disclosures for state residents.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "This Privacy Policy is designed to help you understand how Google handles your information:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We explain the categories of information Google collects and the sources of that information in Information Google collects .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We explain how Google uses information in Why Google collects data .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We explain when Google may disclose information in Sharing your information . Google does not sell your personal information. Google also does not \"share\" your personal information as that term is defined in the CCPA.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We explain how Google retains information in Retaining your information . You can also learn more about how Google anonymizes data . As described there, when Google anonymizes data to protect your privacy, we maintain policies and technical measures to avoid re-identifying that information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "State laws like the CCPA and VCDPA also provide the right to request information about how Google collects, uses, and discloses your information. And they give you the right to access and correct your information, and to request that Google delete that information. The VCDPA also provides the right to opt out of certain forms of profiling and targeted advertising. Finally, the CCPA and VCDPA provide the right to not be discriminated against for exercising these privacy rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We describe the choices you have to manage your privacy and data across Google's services in Your privacy controls . These tools allow you to access, review, update and delete your information, as well as export and download a copy of it. You can also control what information we use to show you ads, or turn off personalized ads, by visiting My Ad Center .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you use these tools, we'll validate your request by verifying that you're signed in to your Google Account. If you have questions or requests related to your rights under the CCPA or VCDPA, you (or your authorized agent) can also contact Google . And if you disagree with the decision on your request, you can ask Google to reconsider it by responding to the team's email.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can find more information on Google's handling of CCPA requests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The CCPA also requires a description of data practices using specific categories. This table uses these categories to organize the information in this Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Categories of information we collect",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and similar information such as your name and password, phone number, and address, as well as unique identifiers tied to the browser, application, or device you're using. Some Google services like YouTube Studio provide the option to submit a valid ID (such as a passport or driver's license) to verify your identity to use additional features.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Demographic information , such as your age , gender and language . If you choose to use optional features like YouTube Creator Demographics , you can also provide additional information, like your gender identity or race and ethnicity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Commercial information such as your payment information and a history of purchases you make on Google's services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Biometric information if you choose to provide it, such as fingerprints in Google's product development studies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you've synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Geolocation data , such as may be determined by GPS, IP address, and other data from sensors on or around your device, depending in part on your device and account settings. Depending on these settings, this may include precise location data , for example GPS data for Android features like navigation or finding your phone. Learn more about Google's use of location information .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audio, electronic, visual, and similar information , such as voice and audio information .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communications data , such as emails, if you use our services to send and receive messages .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Health information if you choose to provide it, such as your medical history, vital signs and health metrics (like blood glucose levels), and other similar information related to your physical or mental health, in the course of using Google services that offer health-related features, such as the Google Health Studies app .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Professional, employment, and education information , such as information you provide or that is maintained through an organization using Google services at which you study or work.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other information you create or provide , such as the content you create, upload, or receive (like photos and videos or emails, docs and spreadsheets). Google Dashboard allows you to manage information associated with specific products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Inferences drawn from the above, like your ads interest categories .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Business purposes for which information may be used or disclosed",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Protecting against security threats, abuse, and illegal activity : Google uses and may disclose information to detect, prevent and respond to security incidents, and for protecting against other malicious, deceptive, fraudulent, or illegal activity. For example, to protect our services, Google may receive or disclose information about IP addresses that malicious actors have compromised.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Auditing and measurement : Google uses information for analytics and measurement to understand how our services are used, as well as to fulfill obligations to our partners like publishers, advertisers, developers, or rights holders. We may disclose non-personally identifiable information publicly and with these partners, including for auditing purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Maintaining our services : Google uses information to ensure our services are working as intended, such as tracking outages or troubleshooting bugs and other issues that you report to us.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Research and development : Google uses information to improve our services and to develop new products, features and technologies that benefit our users and the public. For example, we use publicly available information to help train Google's language models and build features like Google Translate.",
+      "ai_terms": [
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Use of service providers : Google shares information with service providers to perform services on our behalf, in compliance with our Privacy Policy and other appropriate confidentiality and security measures. For example, we may rely on service providers to help provide customer support.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Advertising : Google processes information to provide advertising, including online identifiers, browsing and search activity, and information about your location and interactions with advertisements. This keeps Google's services and many of the websites and services you use free of charge. You can control what information we use to show you ads by visiting your ad settings in My Ad Center .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legal reasons : Google also uses information to satisfy applicable laws or regulations, and discloses information in response to legal process or enforceable government requests, including to law enforcement. We provide information about the number and type of requests we receive from governments in our Transparency Report .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Parties with whom information may be disclosed",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other people with whom you choose to share your information , like docs or photos, and videos or comments on YouTube.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Third parties with your consent , such as services that integrate with Google's services. You can review and manage third party apps and sites with access to data in your Google Account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Service providers , trusted businesses or persons that process information on Google's behalf, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Domain administrators , if you work or study at an organization that uses Google services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Law enforcement or other third parties , for the legal reasons described in Sharing your information .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How to exercise your rights and contact Google",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If European Union (EU) or United Kingdom (UK) data protection law applies to the processing of your information, we provide the controls described in this policy so you can exercise your rights to request access to, update, remove , and restrict the processing of your information. You also have the right to object to the processing of your information or export your information to another service.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you have additional questions or requests related to your rights, you can contact Google and our data protection office . And you can contact your local data protection authority if you have concerns regarding your rights under local law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Data controller",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Unless otherwise stated in a service-specific privacy notice, the data controller responsible for processing your information depends on where you are based:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Google Ireland Limited for users of Google services based in the European Economic Area or Switzerland, located at Gordon House, Barrow Street, Dublin 4, Ireland.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Google LLC for users of Google services based in the United Kingdom, located at 1600 Amphitheatre Parkway, Mountain View, California 94043, USA.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Google LLC is the data controller responsible for processing information indexed and displayed in services like Google Search and Google Maps regardless of your location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Legal bases of processing",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We process your information for the purposes described in this policy, based on the following legal grounds:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "With your consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We ask for your agreement to process your information for specific purposes and you have the right to withdraw your consent at any time. For example, we ask for your consent to provide you with personalized services, such as ads based on your interests. We also ask for your consent to collect your voice and audio activity for speech recognition. You can manage these settings in your Google Account . As described in the Sharing your information section, we'll share personal information outside of Google when we have your consent, and provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When we're pursuing legitimate interests",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We process your information for our legitimate interests and those of third parties while applying appropriate safeguards that protect your privacy. This means that we process your information for things like:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Providing, maintaining, and improving our services to meet the needs of our users",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Developing new products and features that are useful for our users",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Understanding how people use our services to ensure and improve the performance of our services",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Customizing our services to provide you with a better user experience (and, if relevant, tailoring the experience to be age-appropriate)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Marketing to inform users about our services",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Providing advertising, which allows us to offer many of our services without a fee (and when ads are personalized, we ask for your consent)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Detecting, preventing, or otherwise addressing fraud, abuse, security, or technical issues with our services",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Protecting against harm to the rights, property or safety of Google, our users, or the public as required or permitted by law, including disclosing information to government authorities",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Performing research that improves our services for our users and benefits the public",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Fulfilling obligations to our partners like developers and rights holders",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Enforcing legal claims, including investigation of potential violations of applicable Terms of Service",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When we're providing a service",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We process some data in order to provide a service you've asked for under a contract. For example, we need to process your payment information when you buy extra storage for Google Drive.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When we're complying with legal obligations",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We'll process your data when we have a legal obligation to do so, for example, if we're responding to legal process or an enforceable governmental request . As another example, legal obligations sometimes require us to retain certain information for purposes like financial record-keeping, such as information about a payment you've made to Google for tax or accounting purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "About this policy"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Android devices with Google apps include devices sold by Google or one of our partners and include phones, cameras, vehicles, wearables, and televisions. These devices use Google Play Services and other pre-installed apps that include services like Gmail, Maps, your phone's camera and phone dialer, text-to-speech conversion, keyboard input, and security features. Learn more about Google Play Services ."
+    },
+    {
+      "kind": "remove",
+      "before": "appropriate safeguards",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For example, we may anonymize data, or encrypt data to ensure it can't be linked to other information about you. Learn more",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "benefits the public",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For example, we process information about requests to remove content from our services to educate the public, facilitate research, and provide transparency about these requests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "combine the information we collect"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For example, when you're signed in to your Google Account and have the Web & App Activity control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services. You can learn more here . You may also get customized search results even when you're signed out. If you don't want this level of search customization, you can search and browse privately or turn off signed-out search personalization ."
+    },
+    {
+      "kind": "remove",
+      "before": "Customizing our services",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For example, we may display a Google Doodle on the Search homepage to celebrate an event specific to your country.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "data controller responsible for processing your information",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "This means the Google affiliate that is responsible for processing your information and for complying with applicable privacy laws.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "deliver our services"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For example, we use a cookie called 'lbcs' that makes it possible for you to open many Google Docs in one browser. Blocking this cookie would prevent Google Docs from working as expected. Learn more"
+    },
+    {
+      "kind": "remove",
+      "before": "remove",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For example, as described above, you can request to remove content , including content that may contain your information, from specific Google services, based on applicable law (including data protection law) and our policies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "safety and reliability"
+    }
+  ]
+}

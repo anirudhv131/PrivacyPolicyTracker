@@ -1,0 +1,1132 @@
+{
+  "id": "a-20250905-hubspot--tos",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://legal.hubspot.com/terms-of-service",
+  "detected_at": "2025-09-05T16:17:02Z",
+  "previous_check": "2025-08-01",
+  "wayback_url": "https://web.archive.org/web/20250905161702/https://legal.hubspot.com/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20250801080323/https://legal.hubspot.com/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "artificial intelligence",
+    "machine learning",
+    "model training"
+  ],
+  "summary": "5 paragraphs added, 20 paragraphs edited, 4 paragraphs removed. Changed wording mentions “AI”, “algorithm”, “artificial intelligence”, “machine learning”, “model training”. It appears to cover training on user content.",
+  "excerpt": "5.3 Data Practices.",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 5,
+    "removed": 4,
+    "edited": 20
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "\"Confidential Information\" means all confidential information disclosed by a party and its Affiliates (\"Disclosing Party\") to the other party (\"Receiving Party\"), whether orally or in writing, that is designated as confidential or a reasonable person would consider confidential. Confidential Information includes all information concerning: the Disclosing Party's customers and potential customers, past, present or proposed products, marketing plans, engineering and other designs, technical data, business plans, business opportunities, finances, research, development, and the terms and conditions of this Agreement. Confidential Information does not include any information that (i) is or becomes generally known to the public without breach of any obligation owed to the Disclosing Party, (ii) was known to the Receiving Party prior to its disclosure by the Disclosing Party without breach of any obligation owed to the Disclosing Party, (iii) is received from a third party without breach of any obligation owed to the Disclosing Party, or (iv) was independently developed by the Receiving Party. Subject to the foregoing exclusions, Customer Data will be considered Confidential Information under this Agreement regardless of whether or not it is designated as confidential."
+    },
+    {
+      "kind": "change",
+      "before": "\"Contact\" means a single individual (other than a User) whose Contact Information is stored by you in the Subscription Service.",
+      "after": "\"Contact\" means a single individual (other than a User) whose information is stored by you in the Subscription Service.",
+      "words": [
+        [
+          "=",
+          "\"Contact\" means a single individual (other than a User) whose "
+        ],
+        [
+          "-",
+          "Contact Information"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " is stored by you in the Subscription Service."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "\"Contact Information\" means the name, email address, phone number, online user name(s), and similar information submitted by visitors to your landing pages on the Subscription Service or uploaded by you to the Subscription Service.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Consulting Services\" means the professional services provided to you by us, which may include training services, installation, integration or other consulting services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "\"Order\" or \"Order Form\" means the HubSpot-approved form or online subscription process by which you agree to subscribe to the Subscription Service and purchase Consulting Services."
+    },
+    {
+      "kind": "add",
+      "after": "\"Overages\" are additional fees incurred when you both (i) exceed your HubSpot Credits limit, and (ii) configure your account to incur Overages instead of automatically upgrading.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Personal Data\" means any information relating to an identified or identifiable individual where such information is protected similarly as personal data, personal information, or personally identifiable information under Data Protection Laws, as defined in the DPA ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "\"Subscription Service\" means all of our web-based applications, tools and platforms that you have subscribed to under an Order Form or that we otherwise make available to you, and are developed, operated, and maintained by us, accessible via http://hubspot.com or another designated URL, and any ancillary products and services, including website hosting, that we provide to you. HubSpot Payments are excluded from Subscription Services and are governed separately under the HubSpot Payments Terms of Use ."
+    },
+    {
+      "kind": "change",
+      "before": "\"Subscription Term\" means, collectively, the initial term of your subscription to the applicable Subscription Service, as specified on your Order Form(s) (the \"Initial Term\"); and each subsequent renewal period (if any) (each a \"Renewal Term\"). Your \"Current Term\" is your then-current committed period of Subscription Services, as either an Initial Term or Renewal Term. For Free Services, the Subscription Term will be the period during which you have an account to access the Free Services.",
+      "after": "\"Subscription Term\" means, collectively, the initial term of your subscription to the applicable Subscription Service, as specified on your Order Form(s) (the \"Initial Term\"); and each subsequent renewal period, if any (each a \"Renewal Term\"). Your \"Current Term\" is your then-current committed period of Subscription Services, as either an Initial Term or Renewal Term. For Free Services, the Subscription Term will be the period during which you have an account to access the Free Services.",
+      "words": [
+        [
+          "=",
+          "\"Subscription Term\" means, collectively, the initial term of your subscription to the applicable Subscription Service, as specified on your Order Form(s) (the \"Initial Term\"); and each subsequent renewal period"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "("
+        ],
+        [
+          "=",
+          "if any"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          " (each a \"Renewal Term\"). Your \"Current Term\" is your then-current committed period of Subscription Services, as either an Initial Term or Renewal Term. For Free Services, the Subscription Term will be the period during which you have an account to access the Free Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Third-Party Products\" means non-embedded products and professional services that are provided by third parties which interoperate with or are used in connection with the Subscription Service. These products and services include non-HubSpot apps available from, for example, our marketplaces, directories, and links made available through the Subscription Service and non-HubSpot services listed on services.hubspot.com."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "2.1 Access. During the Subscription Term, we will provide your Users access to use the Subscription Service as described in this Agreement and the applicable Order. We may provide your Users access to use our Free Services at any time by activating them in your HubSpot account. We might provide some or all elements of the Subscription Service through third party service providers."
+    },
+    {
+      "kind": "change",
+      "before": "You must ensure that all access, use and receipt by your Users is subject to and in compliance with this Agreement. You may provide access and use of the Subscription Service to your Affiliate's Users or allow them to receive the Consulting Services purchased under an Order; provided that, all such access, use and receipt by your Affiliate's Users is subject to and in compliance with the Agreement and you will at all times remain liable for your Affiliates' compliance with the Agreement. You must be 18 years of age or older to use the Subscription Service.",
+      "after": "2.1.1 User Access. You must ensure that all access, use and receipt by your Users is subject to and in compliance with this Agreement. You may provide access and use of the Subscription Service to your Affiliate's Users or allow them to receive the Consulting Services purchased under an Order; provided that, all such access, use and receipt by your Affiliate's Users is subject to and in compliance with the Agreement and you will at all times remain liable for your Affiliates' compliance with the Agreement. You must be 18 years of age or older to use the Subscription Service.",
+      "words": [
+        [
+          "+",
+          "2.1.1 User Access. "
+        ],
+        [
+          "=",
+          "You must ensure that all access, use and receipt by your Users is subject to and in compliance with this Agreement. You may provide access and use of the Subscription Service to your Affiliate's Users or allow them to receive the Consulting Services purchased under an Order; provided that, all such access, use and receipt by your Affiliate's Users is subject to and in compliance with the Agreement and you will at all times remain liable for your Affiliates' compliance with the Agreement. You must be 18 years of age or older to use the Subscription Service."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You will notify us promptly of any unauthorized use of your Users' identifications and passwords or your account by following the instructions at http://help.hubspot.com .",
+      "after": "2.1.2 Unauthorized Access. You will notify us promptly of any unauthorized use of your Users' identifications and passwords or your account by following the instructions at http://help.hubspot.com .",
+      "words": [
+        [
+          "+",
+          "2.1.2 Unauthorized Access. "
+        ],
+        [
+          "=",
+          "You will notify us promptly of any unauthorized use of your Users' identifications and passwords or your account by following the instructions at http://help.hubspot.com ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2.2 Additional Features. You may subscribe to additional features of the Subscription Service by placing an additional Order or activating the additional features from within your HubSpot account (if this option is made available by us). This Agreement will apply to all additional Order(s) and all additional features that you activate from within your HubSpot account."
+    },
+    {
+      "kind": "same",
+      "text": "2.3 Availability and Uptime. For details of HubSpot's Service Uptime Commitment, please see the Product Specific Terms ."
+    },
+    {
+      "kind": "change",
+      "before": "2.4 Limits. The limits that apply to you will be specified in your Order Form, this Agreement or in our Product and Services Catalog , and for our Free Subscriptions; these limits may also be designated only from within the product itself.",
+      "after": "2.4 Limits. The limits that apply to you will be specified in your Order Form, this Agreement or in our Product and Services Catalog , and for our Free Subscriptions; these limits may also be designated only from within the product itself (collectively \"Limits\").",
+      "words": [
+        [
+          "=",
+          "2.4 Limits. The limits that apply to you will be specified in your Order Form, this Agreement or in our Product and Services Catalog , and for our Free Subscriptions; these limits may also be designated only from within the product itself"
+        ],
+        [
+          "+",
+          " (collectively \"Limits\")"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2.5 Downgrades. You are not permitted to downgrade your Subscription Service during your Current Term. You may downgrade your Subscription Services at your next renewal date upon completion of a new Order Form."
+    },
+    {
+      "kind": "change",
+      "before": "2.6 Modifications. We may modify the Subscription Service during the Subscription Term, including by adding or removing features, functions, limits, or Add-Ons that apply to your subscription. Any modifications we make will not materially degrade the overall functionality of the Subscription Service during the Current Term to which you subscribe except as follows:",
+      "after": "2.6 Modifications. We may modify the Subscription Service during the Subscription Term, including by adding or removing features, functions, Limits, or Add-Ons that apply to your subscription. Any modifications we make will not materially degrade the overall functionality of the Subscription Service during the Current Term to which you subscribe except as follows:",
+      "words": [
+        [
+          "=",
+          "2.6 Modifications. We may modify the Subscription Service during the Subscription Term, including by adding or removing features, functions, "
+        ],
+        [
+          "-",
+          "limits"
+        ],
+        [
+          "+",
+          "Limits"
+        ],
+        [
+          "=",
+          ", or Add-Ons that apply to your subscription. Any modifications we make will not materially degrade the overall functionality of the Subscription Service during the Current Term to which you subscribe except as follows:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(i) modifications to Free Services;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "2.9 Prohibited and Unauthorized Use. You will not use the Subscription Service in any way that violates the terms of the AUP or for any purpose or in any manner that is unlawful or prohibited by this Agreement. You will not (i) directly or indirectly reverse engineer, decompile, disassemble or otherwise attempt to uncover or discover the source code, object code or underlying structure, ideas, know-how or algorithms relevant to the Subscription Services or any software, documentation or data related to the Subscription Services; (ii) modify, translate, or create derivative works based on the Subscription Services (except to the extent expressly permitted by us); (iii) or remove any proprietary notices or labels."
+    },
+    {
+      "kind": "change",
+      "before": "You may not use the Subscription Service if you are legally prohibited from receiving or using the Subscription Service under the laws of the country in which you are resident or from which you access or use the Subscription Service.",
+      "after": "2.9.1 Use Restrictions. You may not use the Subscription Service if you are legally prohibited from receiving or using the Subscription Service under the laws of the country in which you are resident or from which you access or use the Subscription Service.",
+      "words": [
+        [
+          "+",
+          "2.9.1 Use Restrictions. "
+        ],
+        [
+          "=",
+          "You may not use the Subscription Service if you are legally prohibited from receiving or using the Subscription Service under the laws of the country in which you are resident or from which you access or use the Subscription Service."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may not use the Subscription Service in a way that would violate local or industry-specific regulations (for example, the Children's Online Privacy Protection Rule consistent with the requirements of the Children's Online Privacy Protection Act (\"COPPA\"), the Health Insurance Portability and Accountability Act (HIPAA), the Gramm-Leach-Bliley Act (GLBA), the Federal Information Security Management Act (FISMA), etc.).",
+      "after": "2.9.2 Additional Restrictions. You may not use the Subscription Service in a way that would violate local or industry-specific regulations (for example, the Children's Online Privacy Protection Rule consistent with the requirements of the Children's Online Privacy Protection Act (COPPA), the Health Insurance Portability and Accountability Act (HIPAA), the Gramm-Leach-Bliley Act (GLBA), the Federal Information Security Management Act (FISMA), etc.).",
+      "words": [
+        [
+          "+",
+          "2.9.2 Additional Restrictions. "
+        ],
+        [
+          "=",
+          "You may not use the Subscription Service in a way that would violate local or industry-specific regulations (for example, the Children's Online Privacy Protection Rule consistent with the requirements of the Children's Online Privacy Protection Act ("
+        ],
+        [
+          "-",
+          "\""
+        ],
+        [
+          "=",
+          "COPPA"
+        ],
+        [
+          "-",
+          "\""
+        ],
+        [
+          "=",
+          "), the Health Insurance Portability and Accountability Act (HIPAA), the Gramm-Leach-Bliley Act (GLBA), the Federal Information Security Management Act (FISMA), etc.)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2.10 Sensitive Data. The HubSpot Sensitive Data Terms available at https://legal.hubspot.com/sensitive-data-terms are incorporated into this Agreement if you enable the Sensitive Data functionality in your HubSpot Account. To the extent specifically permitted under the HubSpot Sensitive Data Terms and subject to those additional terms, you may use the Subscription Services to collect, store, manage, or otherwise process information considered sensitive information under various regulations."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "2.12 Free Trial. If you register for a free trial, we will make the applicable Subscription Service available to you on a trial basis free of charge until the earlier of (a) the end of the free trial period (if not terminated earlier) or (b) the start date of your paid subscription. Unless you purchase a subscription to the applicable Subscription Service before the end of the free trial, all of your data in the Subscription Service may be permanently deleted at the end of the trial, and we will not recover it. If we include additional terms and conditions on the trial registration web page, those will apply as well."
+    },
+    {
+      "kind": "change",
+      "before": "2.13 Legacy Products. If you have a legacy Subscription Service, some of the features and limits that apply to that product may be different than those that appear in these General Terms, Product Specific Terms and/or the Product and Services Catalog . If you have legacy Subscription Services, we may choose to move you to our then-current products at any time. If you determine that you are using a legacy product and would like to upgrade to a current-version, you must execute a new Order.",
+      "after": "2.13 Legacy Products. If you have a legacy Subscription Service, some of the features and Limits that apply to that product may be different than those that appear in these General Terms, Product Specific Terms and/or the Product and Services Catalog . If you have legacy Subscription Services, we may choose to move you to our then-current products at any time. If you determine that you are using a legacy product and would like to upgrade to a current-version, you must execute a new Order.",
+      "words": [
+        [
+          "=",
+          "2.13 Legacy Products. If you have a legacy Subscription Service, some of the features and "
+        ],
+        [
+          "-",
+          "limits"
+        ],
+        [
+          "+",
+          "Limits"
+        ],
+        [
+          "=",
+          " that apply to that product may be different than those that appear in these General Terms, Product Specific Terms and/or the Product and Services Catalog . If you have legacy Subscription Services, we may choose to move you to our then-current products at any time. If you determine that you are using a legacy product and would like to upgrade to a current-version, you must execute a new Order."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. FEES"
+    },
+    {
+      "kind": "change",
+      "before": "3.1 Subscription Fees. The Subscription Fee will not increase during the Current Term of your subscription unless (i) you exceed your Maximum Contacts, HubSpot Credits, or other applicable limits (see the 'Limits' section above), (ii) you upgrade products or base packages, including upgrades as a result of exceeding limits, (iii) you subscribe to additional features or products, including additional Marketing Contacts or HubSpot Credits, or (iv) otherwise agreed to in your Order. We may also choose to decrease your fees upon written notice to you. You can find all the information about how your fees may be otherwise adjusted in Product Specific Terms . Please review the Product Specific Terms for information on Commerce Hub Subscription Services that may have different fee structures.",
+      "after": "3.1 Subscription Fees. The Subscription Fee will not increase during the Current Term of your subscription unless (i) you exceed your applicable Limits and incur Overages invoiced at the then-current rates detailed in our Product and Services Catalog ; (ii) you upgrade products or base packages, including upgrades as a result of exceeding Limits; (iii) you complete a purchase to subscribe to Add-Ons or additional products, including Marketing Contacts or HubSpot Credits capacity packs; and/or (v) otherwise agreed to in your Order Form. We may also choose to decrease your fees upon written notice to you. Please review the Product Specific Terms for information on Commerce Hub Subscription Services that may have different fee structures.",
+      "words": [
+        [
+          "=",
+          "3.1 Subscription Fees. The Subscription Fee will not increase during the Current Term of your subscription unless (i) you exceed your "
+        ],
+        [
+          "-",
+          "Maximum Contacts, HubSpot Credits, or other "
+        ],
+        [
+          "=",
+          "applicable "
+        ],
+        [
+          "-",
+          "limits"
+        ],
+        [
+          "+",
+          "Limits"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(see"
+        ],
+        [
+          "+",
+          "and incur Overages invoiced at"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "'Limits'"
+        ],
+        [
+          "+",
+          "then-current"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "section"
+        ],
+        [
+          "+",
+          "rates"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "above),"
+        ],
+        [
+          "+",
+          "detailed in our Product and Services Catalog ;"
+        ],
+        [
+          "=",
+          " (ii) you upgrade products or base packages, including upgrades as a result of exceeding "
+        ],
+        [
+          "-",
+          "limits,"
+        ],
+        [
+          "+",
+          "Limits;"
+        ],
+        [
+          "=",
+          " (iii) you "
+        ],
+        [
+          "+",
+          "complete a purchase to "
+        ],
+        [
+          "=",
+          "subscribe to "
+        ],
+        [
+          "-",
+          "additional features"
+        ],
+        [
+          "+",
+          "Add-Ons"
+        ],
+        [
+          "=",
+          " or"
+        ],
+        [
+          "+",
+          " additional"
+        ],
+        [
+          "=",
+          " products, including"
+        ],
+        [
+          "-",
+          " additional"
+        ],
+        [
+          "=",
+          " Marketing Contacts or HubSpot Credits"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "+",
+          "capacity packs; and/"
+        ],
+        [
+          "=",
+          "or ("
+        ],
+        [
+          "-",
+          "iv"
+        ],
+        [
+          "+",
+          "v"
+        ],
+        [
+          "=",
+          ") otherwise agreed to in your Order"
+        ],
+        [
+          "+",
+          " Form"
+        ],
+        [
+          "=",
+          ". We may also choose to decrease your fees upon written notice to you"
+        ],
+        [
+          "-",
+          ". You can find all the information about how your fees may be otherwise adjusted in Product Specific Terms "
+        ],
+        [
+          "=",
+          ". Please review the Product Specific Terms for information on Commerce Hub Subscription Services that may have different fee structures."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "HubSpot Terms Tip: You can learn more about how to configure your account to manage HubSpot Credits and feature Limits in the \" Understand HubSpot Credits and billing \" knowledge base article.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your Subscription Fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next Renewal Term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your Current Term by giving the notice required in the 'Notice of Non-Renewal' section below. Please review the Product Specific Terms for information on Commerce Hub Subscription Services that have different fee adjustment notice requirements."
+    },
+    {
+      "kind": "change",
+      "before": "3.3 Payment of Fees. If you are paying by credit card, you authorize us to charge your Authorized Payment Method for all fees payable during the Subscription Term. You further authorize us to use a third party to process payments, and consent to the disclosure of your payment information to such third party. We may refuse your existing Authorized Payment Method (for example, if we have information indicative of fraud associated with the payment method) and require you to add a new payment method as your Authorized Payment Method.",
+      "after": "3.3 Payment of Fees. If you are paying by credit card, you authorize us to charge your Authorized Payment Method for all fees payable during the Subscription Term. You further authorize us to use a third party to process payments, and consent to the disclosure of your payment information to such third party.",
+      "words": [
+        [
+          "=",
+          "3.3 Payment of Fees. If you are paying by credit card, you authorize us to charge your Authorized Payment Method for all fees payable during the Subscription Term. You further authorize us to use a third party to process payments, and consent to the disclosure of your payment information to such third party."
+        ],
+        [
+          "-",
+          " We may refuse your existing Authorized Payment Method (for example, if we have information indicative of fraud associated with the payment method) and require you to add a new payment method as your Authorized Payment Method."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "3.3.1 Authorized Payment Method. We may refuse your existing Authorized Payment Method (for example, if we have information indicative of fraud associated with the payment method) and require you to add a new payment method as your Authorized Payment Method.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "In the event of a failed attempt to charge your Authorized Payment Method (for example, if your Authorized Payment Method has expired or is no longer valid), we reserve the right, and you authorize us, to retry billing your Authorized Payment Method. If you update your Authorized Payment Method to remedy a change in validity or expiration date, we will automatically resume billing; we may also receive updates on your Authorized Payment Method through our payment service providers and automatically resume billing. We may suspend your access in accordance with the 'Suspension' section or terminate your account in accordance with the 'Termination for Cause' section if we remain unable to successfully charge a valid Authorized Payment Method.",
+      "after": "3.3.2 Billing. In the event of a failed attempt to charge your Authorized Payment Method (for example, if your Authorized Payment Method has expired or is no longer valid), we reserve the right, and you authorize us, to retry billing your Authorized Payment Method. If you update your Authorized Payment Method to remedy a change in validity or expiration date, we will automatically resume billing; we may also receive updates on your Authorized Payment Method through our payment service providers and automatically resume billing. We may suspend your access in accordance with the 'Suspension' section or terminate your account in accordance with the 'Termination for Cause' section if we remain unable to successfully charge a valid Authorized Payment Method.",
+      "words": [
+        [
+          "+",
+          "3.3.2 Billing. "
+        ],
+        [
+          "=",
+          "In the event of a failed attempt to charge your Authorized Payment Method (for example, if your Authorized Payment Method has expired or is no longer valid), we reserve the right, and you authorize us, to retry billing your Authorized Payment Method. If you update your Authorized Payment Method to remedy a change in validity or expiration date, we will automatically resume billing; we may also receive updates on your Authorized Payment Method through our payment service providers and automatically resume billing. We may suspend your access in accordance with the 'Suspension' section or terminate your account in accordance with the 'Termination for Cause' section if we remain unable to successfully charge a valid Authorized Payment Method."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.4 Payment Against Invoice. All amounts invoiced are due and payable within thirty (30) days from the date of the invoice, unless otherwise specified in the Order Form. If you are paying by invoice, we will invoice you no more than forty-five (45) days before the fees are payable during the Subscription Term, for example, in advance of the beginning of the next Renewal Term and each subsequent Billing Period."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "4.1 Term and Renewal. Your Initial Term will be specified in your Order, and, unless otherwise specified in your Order, your subscription will automatically renew for the shorter of the same duration as your prior term or one year. Except as specifically provided for in this Agreement, you may not cancel your subscription prior to the end of your Current Term, and we will not provide any refunds of prepaid fees or unused Subscription Fees through the end of your Current Term."
+    },
+    {
+      "kind": "change",
+      "before": "4.2 Notice of Non-Renewal. You may choose to cancel your subscription at the end of the Current Term by providing notice as specified in this section. Unless otherwise specified in this Agreement or your Order, you or we must give written notice of non-renewal, and this written notice must be received before the next Renewal Term begins.",
+      "after": "4.2 Notice of Non-Renewal. You may choose to cancel your subscription at the end of the Current Term by providing notice as specified in this section. Unless otherwise specified in this Agreement or your Order, if you decide that you do not want your subscription to automatically renew, you must turn off the auto-renewal setting in the Account & Billing section of your HubSpot account prior to the end of your Current Term. If you do not turn off the auto-renewal setting in the Account & Billing section of your HubSpot account, your Subscription will renew automatically.",
+      "words": [
+        [
+          "=",
+          "4.2 Notice of Non-Renewal. You may choose to cancel your subscription at the end of the Current Term by providing notice as specified in this section. Unless otherwise specified in this Agreement or your Order, "
+        ],
+        [
+          "+",
+          "if "
+        ],
+        [
+          "=",
+          "you "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "decide"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "we"
+        ],
+        [
+          "+",
+          "that you do not want your subscription to automatically renew, you"
+        ],
+        [
+          "=",
+          " must "
+        ],
+        [
+          "-",
+          "give"
+        ],
+        [
+          "+",
+          "turn"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "written"
+        ],
+        [
+          "+",
+          "off"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "notice"
+        ],
+        [
+          "+",
+          "the auto-renewal setting in the Account & Billing section"
+        ],
+        [
+          "=",
+          " of "
+        ],
+        [
+          "-",
+          "non-renewal,"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "HubSpot"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "this"
+        ],
+        [
+          "+",
+          "account"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "written"
+        ],
+        [
+          "+",
+          "prior"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "notice must be received before"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "next"
+        ],
+        [
+          "+",
+          "end"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Renewal"
+        ],
+        [
+          "+",
+          "of your Current"
+        ],
+        [
+          "=",
+          " Term"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "begins"
+        ],
+        [
+          "+",
+          "If you do not turn off the auto-renewal setting in the Account & Billing section of your HubSpot account, your Subscription will renew automatically"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you decide not to renew, you may send this non-renewal notice to us by indicating that you do not want to renew by turning auto-renew off by accessing the billing details information in your HubSpot account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: You can learn more about turning off auto-renew and canceling your subscription by following the steps in this knowledge base article, \" Cancel your subscription and delete your HubSpot account \", as applicable."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.2 Limits on HubSpot. We will use Customer Data in order to provide the Subscription Service and Consulting Services to you, as permitted by this Agreement, and as permitted by applicable law."
+    },
+    {
+      "kind": "change",
+      "before": "5.3 Data Practices and Machine Learning.",
+      "after": "5.3 Data Practices.",
+      "words": [
+        [
+          "=",
+          "5.3 Data Practices"
+        ],
+        [
+          "-",
+          " and Machine Learning"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "5.3.1 Usage Data. We may collect information about you and your Users when you interact with the Subscription Service as permitted by the Agreement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "5.3.2 Machine Learning. We may use Customer Data to support and develop AI features and functionality within the Subscription Service and similar products and services that rely on machine learning. You instruct us to use Customer Data for such purposes. You may opt out of having your Customer Data used to train HubSpot models by emailing privacy@hubspot.com .",
+      "after": "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our machine learning and artificial intelligence algorithms and models within the Subscription Service and similar products and services that rely on machine learning. You instruct us to use Customer Data for such purposes. You may opt out of having your Customer Data used for this purpose by emailing privacy@hubspot.com .",
+      "words": [
+        [
+          "=",
+          "5.3."
+        ],
+        [
+          "-",
+          "2"
+        ],
+        [
+          "+",
+          "1"
+        ],
+        [
+          "=",
+          " Machine Learning"
+        ],
+        [
+          "+",
+          " and AI"
+        ],
+        [
+          "=",
+          ". We may use Customer Data to "
+        ],
+        [
+          "+",
+          "develop, "
+        ],
+        [
+          "=",
+          "support"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "develop"
+        ],
+        [
+          "+",
+          "improve HubSpot"
+        ],
+        [
+          "=",
+          " AI features and functionality"
+        ],
+        [
+          "+",
+          ". We may use Customer Data to train our machine learning and artificial intelligence algorithms and models"
+        ],
+        [
+          "=",
+          " within the Subscription Service and similar products and services that rely on machine learning. You instruct us to use Customer Data for such purposes. You may opt out of having your Customer Data used "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "train"
+        ],
+        [
+          "+",
+          "this"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "HubSpot models"
+        ],
+        [
+          "+",
+          "purpose"
+        ],
+        [
+          "=",
+          " by emailing privacy@hubspot.com ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "HubSpot Terms Tip: Visit the \" Opt out of HubSpot's machine learning data use \" knowledge base article for more information.",
+      "ai_terms": [
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "5.3.3 HubSpot Tracking Code and Customer Websites. You may choose to include the HubSpot tracking code designed to monitor digital interactions (the \"HubSpot Tracking Code\") in Customer content you use in HubSpot, including your websites or digital properties (\"Customer Websites\"). The HubSpot Tracking Code is available to use with or without HubSpot enrichment products; please refer to the Product Specific Terms and Products and Services catalog for options. We may use data collected through the HubSpot Tracking Code, which may include Personal Data such as IP addresses and other online identifiers (\"Website Data\") to provide, maintain, append, improve, enhance, and develop our commercial dataset and Subscription Services.",
+      "after": "5.3.2 HubSpot Tracking Code and Customer Websites. You may choose to include the HubSpot tracking code designed to monitor digital interactions (the \"HubSpot Tracking Code\") in Customer content you use in HubSpot, including your websites or digital properties (\"Customer Websites\"). The HubSpot Tracking Code is available to use with or without HubSpot enrichment products; please refer to the Product Specific Terms for additional details. We may use data collected through the HubSpot Tracking Code, which may include Personal Data such as IP addresses and other online identifiers (\"Website Data\") to provide, maintain, append, improve, enhance, and develop our commercial dataset and Subscription Services.",
+      "words": [
+        [
+          "=",
+          "5.3."
+        ],
+        [
+          "-",
+          "3"
+        ],
+        [
+          "+",
+          "2"
+        ],
+        [
+          "=",
+          " HubSpot Tracking Code and Customer Websites. You may choose to include the HubSpot tracking code designed to monitor digital interactions (the \"HubSpot Tracking Code\") in Customer content you use in HubSpot, including your websites or digital properties (\"Customer Websites\"). The HubSpot Tracking Code is available to use with or without HubSpot enrichment products; please refer to the Product Specific Terms "
+        ],
+        [
+          "-",
+          "and Products and Services catalog "
+        ],
+        [
+          "=",
+          "for "
+        ],
+        [
+          "-",
+          "options"
+        ],
+        [
+          "+",
+          "additional details"
+        ],
+        [
+          "=",
+          ". We may use data collected through the HubSpot Tracking Code, which may include Personal Data such as IP addresses and other online identifiers (\"Website Data\") to provide, maintain, append, improve, enhance, and develop our commercial dataset and Subscription Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The Controller-to-Controller terms of the DPA will not apply if you both (i) disable Intent data sharing collected from the HubSpot Tracking Code in your HubSpot account, and (ii) are not using enrichment products."
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: For more information about how we process Website Data, see our knowledge base article \" Install the HubSpot tracking code \"."
+    },
+    {
+      "kind": "change",
+      "before": "5.3.4 Privacy Policy. For more information on these practices, please see our Privacy Policy .",
+      "after": "5.3.3 Privacy Policy. For more information on these practices, please see our Privacy Policy .",
+      "words": [
+        [
+          "=",
+          "5.3."
+        ],
+        [
+          "-",
+          "4"
+        ],
+        [
+          "+",
+          "3"
+        ],
+        [
+          "=",
+          " Privacy Policy. For more information on these practices, please see our Privacy Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.4 Protection of Customer Data. The terms of the DPA are hereby incorporated by reference and will apply to the extent any Customer Data includes Personal Data. The DPA sets out how we will process Personal Data on your behalf in connection with the Subscription Services provided to you under this Agreement. We will maintain commercially appropriate administrative, physical, and technical safeguards to protect Personal Data as described in the DPA, including our Security Measures in Annex 2 of our DPA."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: To confirm where your HubSpot account data is hosted, please see the HubSpot knowledge base article \" HubSpot Cloud Infrastructure and Data Hosting | Frequently Asked Questions \"."
+    },
+    {
+      "kind": "change",
+      "before": "5.5.1 Exclusions to Hosting Location. The Hosting Location does not apply to or cover other services or types of data including (i) Add-Ons, Third-Party Products, or Beta Services (ii) Consulting Services; (iii) HubSpot Content; (iv) analytics or usage data generated in connection with the Subscription Service; (v) as indicated on the HubSpot Sub-Processors Page; or (vi) if Users or your end users access the Subscription Service outside of the Hosting Location. WE MAKE NO WARRANTY THAT A SPECIFIC HOSTING LOCATION WILL MEET YOUR DATA RESIDENCY REQUIREMENTS.",
+      "after": "5.5.1 Exclusions to Hosting Location. The Hosting Location does not apply to or cover other services or types of data including (i) Add-Ons, Third-Party Products, or Beta Services (ii) Consulting Services; (iii) HubSpot Content; (iv) analytics generated in connection with the Subscription Service; (v) as indicated on the HubSpot Sub-Processors Page; or (vi) if Users or your end users access the Subscription Service outside of the Hosting Location. WE MAKE NO WARRANTY THAT A SPECIFIC HOSTING LOCATION WILL MEET YOUR DATA RESIDENCY REQUIREMENTS.",
+      "words": [
+        [
+          "=",
+          "5.5.1 Exclusions to Hosting Location. The Hosting Location does not apply to or cover other services or types of data including (i) Add-Ons, Third-Party Products, or Beta Services (ii) Consulting Services; (iii) HubSpot Content; (iv) analytics"
+        ],
+        [
+          "-",
+          " or usage data"
+        ],
+        [
+          "=",
+          " generated in connection with the Subscription Service; (v) as indicated on the HubSpot Sub-Processors Page; or (vi) if Users or your end users access the Subscription Service outside of the Hosting Location. WE MAKE NO WARRANTY THAT A SPECIFIC HOSTING LOCATION WILL MEET YOUR DATA RESIDENCY REQUIREMENTS."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.6 Data Transfers. We and our Affiliates may transfer Personal Data to the United States in connection with the Subscription Service in accordance with our DPA and our Privacy Policy ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "10.1 Performance Warranty. We warrant that: (i) the Subscription Service and Consulting Services will be provided in a manner consistent with generally accepted industry standards, and (ii) we will not knowingly introduce any viruses or other forms of malicious code into the Subscription Service; provided however, this warranty will not apply to you if you only use the Free Services."
+    },
+    {
+      "kind": "change",
+      "before": "In the event of non-conformance with this warranty, we will use commercially reasonable efforts to correct such non-conformance. If we cannot correct such non-conformance within sixty (60) days from the date when you notified us of the non-conformity (the \"Remedy Period\"), then either party may terminate this Agreement by providing the other party written notice within thirty (30) days after the end of the Remedy Period. If you terminate the Agreement for this reason, we will promptly refund any prepaid but unused fees covering use of the Subscription Service after termination in accordance with the 'Effect of Termination or Expiration' provision of this Agreement.",
+      "after": "In the event of non-conformance with this warranty, we will use commercially reasonable efforts to correct such non-conformance. If we cannot correct such non-conformance within sixty (60) days from the date when you notified us of the non-conformity (the \"Remedy Period\"), then either party may terminate this Agreement by providing the other party written notice within thirty (30) days after the end of the Remedy Period. If either party terminates the Agreement for this reason, we will promptly refund any prepaid but unused fees covering use of the Subscription Service after termination in accordance with the 'Effect of Termination or Expiration' provision of this Agreement.",
+      "words": [
+        [
+          "=",
+          "In the event of non-conformance with this warranty, we will use commercially reasonable efforts to correct such non-conformance. If we cannot correct such non-conformance within sixty (60) days from the date when you notified us of the non-conformity (the \"Remedy Period\"), then either party may terminate this Agreement by providing the other party written notice within thirty (30) days after the end of the Remedy Period. If "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "either"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "terminate"
+        ],
+        [
+          "+",
+          "party terminates"
+        ],
+        [
+          "=",
+          " the Agreement for this reason, we will promptly refund any prepaid but unused fees covering use of the Subscription Service after termination in accordance with the 'Effect of Termination or Expiration' provision of this Agreement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We will not have any obligation or liability under this section if the non-conformance is caused by or based on: (i) any combination of the Subscription Service with any hardware, software, equipment, or data not provided by us, (ii) modification of the Subscription Service by anyone other than us, or modification of the Subscription Service by us in accordance with specifications or instructions that you provided, or (iii) use of the Subscription Service in violation of or outside the scope of this Agreement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11. GOVERNING LAW AND JURISDICTION"
+    },
+    {
+      "kind": "change",
+      "before": "11.1 Customer Location. Your physical address (entered into your HubSpot Account as the \"Company Address\") will determine (i) the HubSpot entity entering into this Agreement, (ii) the address to which you should direct notices under this Agreement, (iii) the law that will apply in any dispute or lawsuit arising out of or in connection with this Agreement, and (iv) the courts that have jurisdiction over any such dispute or lawsuit, as set out in the Jurisdiction Specific Terms table available as an Appendix to this Agreement. As used in this Agreement, 'Customer Location' means your shipping or physical address.",
+      "after": "11.1 Customer Location. Your physical address (entered into your HubSpot Account as the \"Company Address\") will determine (i) the HubSpot entity entering into this Agreement, (ii) the address to which you should direct notices under this Agreement, (iii) the law that will apply in any dispute or lawsuit arising out of or in connection with this Agreement, and (iv) the courts that have jurisdiction over any such dispute or lawsuit, as set out in the Jurisdiction Specific Terms Appendix . As used in this Agreement, 'Customer Location' means your shipping or physical address.",
+      "words": [
+        [
+          "=",
+          "11.1 Customer Location. Your physical address (entered into your HubSpot Account as the \"Company Address\") will determine (i) the HubSpot entity entering into this Agreement, (ii) the address to which you should direct notices under this Agreement, (iii) the law that will apply in any dispute or lawsuit arising out of or in connection with this Agreement, and (iv) the courts that have jurisdiction over any such dispute or lawsuit, as set out in the Jurisdiction Specific Terms "
+        ],
+        [
+          "-",
+          "table available as an "
+        ],
+        [
+          "=",
+          "Appendix "
+        ],
+        [
+          "-",
+          "to this Agreement"
+        ],
+        [
+          "=",
+          ". As used in this Agreement, 'Customer Location' means your shipping or physical address."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11.2 Contracting Entity; Applicable Law; Additional Terms. If your (i) Customer Location is in North America or South America, (ii) you are located in a geographic region that does not otherwise fall into one of the designations described in the Jurisdiction Specific Terms Appendix , or (iii) if you use only the Free Services, then you are contracting with HubSpot, Inc., and this Agreement is governed by the laws of the Commonwealth of Massachusetts, U.S.A., without reference to conflicts of law principles. For contracts with HubSpot, Inc., both parties consent to the exclusive jurisdiction and venue in the courts of Boston, Massachusetts, U.S.A. for all disputes arising out of or relating to this Agreement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11.3 Jurisdiction Specific Terms Appendix. Additional jurisdiction specific requirements are available at the Jurisdiction Specific Terms Appendix to these General Terms and will apply to your Agreement."
+    },
+    {
+      "kind": "add",
+      "after": "11.3.1 Contracting Entity Precedent. The HubSpot entity identified on your Order Form is your contracting entity, even if it's different from the entity specified in the Jurisdiction Specific Terms Appendix .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "12. MISCELLANEOUS"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "https://legal.hubspot.com/jst-india"
+    },
+    {
+      "kind": "remove",
+      "before": "(governed by the Laws of India)",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Asia-Pacific"
+    }
+  ]
+}

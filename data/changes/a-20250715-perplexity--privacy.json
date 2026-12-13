@@ -1,0 +1,1140 @@
+{
+  "id": "a-20250715-perplexity--privacy",
+  "app_id": "perplexity",
+  "app_name": "Perplexity",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.perplexity.ai/hub/legal/privacy-policy",
+  "detected_at": "2025-07-15T04:54:19Z",
+  "previous_check": "2025-05-01",
+  "wayback_url": "https://web.archive.org/web/20250715045419/https://www.perplexity.ai/hub/legal/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20250501191829/https://www.perplexity.ai/hub/legal/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "models"
+  ],
+  "summary": "96 paragraphs added, 24 paragraphs edited, 4 paragraphs removed. Changed wording mentions “AI”, “models”. It appears to cover training on user content.",
+  "excerpt": "You may exercise any of these rights by contacting us using the information provided below. We will not discriminate against you for exercising any of these rights. We may need to collect information from you to verify your identity, such as your email address and government issued ID, before providing a…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 96,
+    "removed": 4,
+    "edited": 24
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Try Perplexity"
+    },
+    {
+      "kind": "add",
+      "after": "Legal overview",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Platform User Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Enterprise & Developer Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Policies & Guidelines",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Privacy & Data Protection",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Perplexity's Privacy Policy"
+    },
+    {
+      "kind": "remove",
+      "before": "Last updated: February 02, 2025.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Policy describes how Perplexity AI, Inc. (â we â, â us ,â â our â) collects, uses and discloses information about individuals who use our websites ( www.perplexity.ai and https://labs.perplexity.ai ) to access the free version of our product or Perplexity Pro, other applications, services, tools and features, or who purchase our products or otherwise interact with us (collectively, the â Services â). For the purposes of this Privacy Policy, we are the data controller, and â you â and â your â means you as the user of the Services, whether you are a customer, website visitor, job applicant, representative of a company with whom we do business, or another individual whose information we have collected pursuant to this Privacy Policy. This Privacy Policy does not cover the use of the Perplexity API or Enterprise Pro, where we act solely as a processor, and which are governed by the applicable Terms and Conditions, including the Data Processing Addendum incorporated therein, that you agree to when signing up for a subscription to the Business Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you use or access the Services, we collect certain categories of information about you from a variety of sources."
+    },
+    {
+      "kind": "change",
+      "before": "Information You Provide to Us",
+      "after": "Information You Provide to Us:",
+      "words": [
+        [
+          "=",
+          "Information You Provide to Us"
+        ],
+        [
+          "+",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Some features of the Services may require you to directly provide us with certain information about yourself. You may elect not to provide this information, but doing so may prevent you from using or accessing these features. Information that you directly submit through our Services includes:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Any other information you choose to include in communications with us when necessary to perform our contract with you, for example, when sending a message through the Services or providing your size when purchasing certain products (â Other Information You Provide â)."
+    },
+    {
+      "kind": "change",
+      "before": "Information Collected Automatically",
+      "after": "Information Collected Automatically:",
+      "words": [
+        [
+          "=",
+          "Information Collected Automatically"
+        ],
+        [
+          "+",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We and certain third parties also automatically collect certain information about your interaction with the Services (â Usage Data â) through the use of cookies, pixels, tags and other tracking technologies (â Tracking Technologies â). Usage Data includes:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We use Usage Data in our legitimate interests to tailor features and content to you, run analytics and measure and better understand user interaction with the Services, and we may permit third parties to use Usage Data for such purposes. For more information on how we use Tracking Technologies and your choices, see the section below, Cookies and Other Tracking Technologies."
+    },
+    {
+      "kind": "change",
+      "before": "Information Collected From Other Sources",
+      "after": "Information Collected From Other Sources:",
+      "words": [
+        [
+          "=",
+          "Information Collected From Other Sources"
+        ],
+        [
+          "+",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may obtain information about you from outside sources, including information that we collect directly from third parties and information from third parties that you choose to share with us. Such information includes:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Any information we receive from outside sources will be treated in accordance with this Privacy Policy. We are not responsible for the accuracy of the information provided to us by third parties and are not responsible for any third partyâs policies or practices. For more information, see the section below, Third Party Websites and Links. To the extent the laws in your jurisdiction do not recognize the legal basis of legitimate interest or another legal basis specified above for a particular purpose, you consent to the processing of your personal data for that purpose through using the Services."
+    },
+    {
+      "kind": "change",
+      "before": "3. COOKIES AND OTHER TRACKING TECHNOLOGIES",
+      "after": "COOKIES AND OTHER TRACKING TECHNOLOGIES",
+      "words": [
+        [
+          "-",
+          "3. "
+        ],
+        [
+          "=",
+          "COOKIES AND OTHER TRACKING TECHNOLOGIES"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Most browsers accept cookies automatically, but you may be able to control the way in which your devices permit the use of Tracking Technologies. If you so choose, you may block or delete our cookies from your browser or limit cross-site tracking; however, blocking or deleting cookies may cause some of the Services, including certain features and general functionality, to work incorrectly. If you have questions regarding the specific information about you that we process or retain, as well as your choices regarding our collection and use practices, please contact us using the information listed below."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Your browser settings may allow you to transmit a âdo not trackâ signal. Like many websites, our website is not designed to respond to such signals. To learn more about âdo not trackâ signals, you can visit http://www.allaboutdnt.com/ ."
+    },
+    {
+      "kind": "change",
+      "before": "4. DISCLOSURE OF YOUR INFORMATION",
+      "after": "DISCLOSURE OF YOUR INFORMATION",
+      "words": [
+        [
+          "-",
+          "4. "
+        ],
+        [
+          "=",
+          "DISCLOSURE OF YOUR INFORMATION"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may disclose your information to third parties subject to this Privacy Policy, including the following categories of third parties:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may also disclose your information as needed to comply with applicable law or any obligations thereunder or to cooperate with law enforcement, judicial orders, and regulatory inquiries, to enforce any applicable terms of service, and to ensure the safety and security of our business, employees, and users. We do this in our legitimate interest to protect our Service and business and to comply with applicable law."
+    },
+    {
+      "kind": "change",
+      "before": "5. SOCIAL FEATURES",
+      "after": "SOCIAL FEATURES",
+      "words": [
+        [
+          "-",
+          "5. "
+        ],
+        [
+          "=",
+          "SOCIAL FEATURES"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Certain features of the Services may allow you to initiate interactions between the Services and third-party services or platforms, such as Discord, X (formerly Twitter) and other social networks (â Social Features â). Social Features include features that allow you to access our pages on third-party platforms, and from there âlikeâ or âshareâ our content. Use of Social Features may allow a third party to collect and/or use your information. If you use Social Features, information you post or make accessible may be publicly displayed by the third-party service. Both we and the third party may have access to information about you and your use of both the Services and the third-party service. For more information, see the section below, Third Party Websites and Links."
+    },
+    {
+      "kind": "change",
+      "before": "6. THIRD PARTY WEBSITES AND LINKS",
+      "after": "THIRD PARTY WEBSITES AND LINKS",
+      "words": [
+        [
+          "-",
+          "6. "
+        ],
+        [
+          "=",
+          "THIRD PARTY WEBSITES AND LINKS"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may provide links to third-party websites or platforms, such as Discord and X (formerly Twitter). If you follow links to sites or platforms that we do not control and are not affiliated with us, you should review the applicable privacy notice, policies and other terms. We are not responsible for the privacy or security of, or information found on, these sites or platforms. Information you provide on public or semi-public venues, such as third-party social networking platforms, may also be viewable by other users of the Services and/or users of those third-party platforms without limitation as to its use. Our inclusion of such links does not, by itself, imply any endorsement of the content on such platforms or of their owners or operators."
+    },
+    {
+      "kind": "change",
+      "before": "7. CHILDRENâS PRIVACY",
+      "after": "CHILDRENâS PRIVACY",
+      "words": [
+        [
+          "-",
+          "7. "
+        ],
+        [
+          "=",
+          "CHILDRENâS PRIVACY"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Children under the age of 13 are not permitted to use the Services, and we do not seek or knowingly collect any personal information about children, particularly those under 13 years of age or in the case of a region where the minimum age for processing personal information differs, such different age. For users above the age of 13 but below the age where you are able to consent to the processing of your personal information, please obtain your parent or guardianâs consent prior to using the Services."
+    },
+    {
+      "kind": "same",
+      "text": "If we become aware that we have unknowingly collected information about a child under 13 years of age or the relevant minimum age in your jurisdiction, we will make commercially reasonable efforts to delete such information. If you are the parent or guardian of a child under the relevant minimum age who has provided us with their personal information, you may contact us using the below information to request that it be deleted."
+    },
+    {
+      "kind": "change",
+      "before": "8. DATA SECURITY AND RETENTION",
+      "after": "DATA SECURITY AND RETENTION",
+      "words": [
+        [
+          "-",
+          "8. "
+        ],
+        [
+          "=",
+          "DATA SECURITY AND RETENTION"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Despite our reasonable efforts to protect your information, no security measures are impenetrable, and we cannot guarantee âperfect security.â Any information you send to us electronically, while using the Services or otherwise interacting with us, may not be secure while in transit. We recommend that you do not use unsecure channels to send us sensitive or confidential information."
+    },
+    {
+      "kind": "same",
+      "text": "We retain your information for as long as is reasonably necessary for the purposes specified in this Privacy Policy. When determining the length of time to retain your information, we consider various criteria, including whether we need the information to continue to provide you the Services, resolve a dispute, enforce our contractual agreements, prevent harm, promote safety, security and integrity, or protect ourselves, including our rights, property or products."
+    },
+    {
+      "kind": "change",
+      "before": "9. U.S. RESIDENTS",
+      "after": "U.S. RESIDENTS",
+      "words": [
+        [
+          "-",
+          "9. "
+        ],
+        [
+          "=",
+          "U.S. RESIDENTS"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This section supplements the other sections of this Privacy Policy and applies to you only if you are a resident of California or another U.S. state that has passed a privacy law similar to the California Consumer Privacy Act (â CCPA â) that applies to us, and the law requires specific privacy notice disclosures. For purposes of this section, references to â personal information â shall include â sensitive personal information ,â as these terms are defined under the CCPA."
+    },
+    {
+      "kind": "change",
+      "before": "Processing of Personal Information",
+      "after": "Processing of Personal Information:",
+      "words": [
+        [
+          "=",
+          "Processing of Personal Information"
+        ],
+        [
+          "+",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "In the preceding 12 months, we collected and disclosed for a business purpose the following categories of personal information and sensitive personal information (denoted by *) about residents:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The specific business or commercial purposes for which we have collected and disclosed your personal information and the categories of sources from which we collect your personal information are described in the section above, Collection and Use Your Information. The third parties that we have disclosed your information to are described in Section 4 (Disclosure of Your Information) above. We only use and disclose sensitive personal information for the purposes specified in the CCPA or otherwise in line with your consent. The criteria we use to determine how long to retain your personal information is described in the section above, Data Security and Retention."
+    },
+    {
+      "kind": "change",
+      "before": "Selling and/or Sharing of Personal Information",
+      "after": "Selling and/or Sharing of Personal Information:",
+      "words": [
+        [
+          "=",
+          "Selling and/or Sharing of Personal Information"
+        ],
+        [
+          "+",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We do not âsellâ or âshareâ (as those terms are defined under the CCPA) personal information, nor have we done so in the preceding 12 months. Further, we do not have actual knowledge that we âsellâ or âshareâ personal information of residents under 16 years of age."
+    },
+    {
+      "kind": "change",
+      "before": "California Account Holders Under 18",
+      "after": "California Account Holders Under 18:",
+      "words": [
+        [
+          "=",
+          "California Account Holders Under 18"
+        ],
+        [
+          "+",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Any California residents under the age of eighteen (18) who have registered to use the Services and who have posted content or information available to others on the Services can request that such information be removed from the Services by contacting us at the e-mail address set forth in the section below, How to Contact Us. Such request must state that they personally posted such content or information and detail where the content or information is posted. We will make reasonable good faith efforts to remove the post from prospective public view or anonymize it so the resident cannot be individually identified. This removal process cannot ensure complete or comprehensive removal. For instance, third parties may have republished the post, and archived copies of it may be stored by search engines and other parties that we do not control."
+    },
+    {
+      "kind": "change",
+      "before": "10. DATA TRANSFERS",
+      "after": "DATA TRANSFERS",
+      "words": [
+        [
+          "-",
+          "10. "
+        ],
+        [
+          "=",
+          "DATA TRANSFERS"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The personal information that we collect will be transferred to, stored at/processed in, or accessed from countries outside the jurisdiction in which you are based in, for the purposes described in this Privacy Policy, including countries in which our service providers or other third parties described in Section 4 are located. Specifically, we have servers for the Service in the US. We also have support, engineering and other teams who may support the Service, including from the United States."
+    },
+    {
+      "kind": "remove",
+      "before": "We process the personal information that you provide to us by creating an account and using our Services in countries outside the relevant jurisdiction you are resident in in order to perform our contract with you (to provide you with our Services). By using the Services and acknowledging the Privacy Policy, you consent to the transfer of your personal information to third parties (if any), which may include the cross-border transfer of your information to any country or region where we have databases or affiliates and, in particular, to the jurisdictions specified herein.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "For such transfers of data outside the relevant jurisdiction will use applicable safeguards, for example, for UK and EEA users, the European Commissionâs model contracts for the transfer of personal information to third countries (i.e., the standard contractual clauses) (the â Model Clauses â), or any equivalent contracts issued by the relevant competent authority of the UK, as relevant, unless the data transfer is to a country that has been determined by the European Commission or the relevant UK authorities, as applicable, to provide an adequate level of protection for individualsâ rights and freedoms for their personal information. Please contact us at support@perplexity.ai should you wish to inquire further as to such data transfer mechanisms, including to examine a copy of the Model Clauses.",
+      "after": "We process the personal information that you provide to us by creating an account and using our Services in countries outside the relevant jurisdiction you are resident in in order to perform our contract with you (to provide you with our Services). By using the Services and acknowledging the Privacy Policy, you consent to the transfer of your personal information to third parties (if any), which may include the cross-border transfer of your information to any country or region where we have databases or affiliates and, in particular, to the jurisdictions specified herein. For such transfers of data outside the relevant jurisdiction will use applicable safeguards, for example, for UK and EEA users, the European Commissionâs model contracts for the transfer of personal information to third countries (i.e., the standard contractual clauses) (the â Model Clauses â), or any equivalent contracts issued by the relevant competent authority of the UK, as relevant, unless the data transfer is to a country that has been determined by the European Commission or the relevant UK authorities, as applicable, to provide an adequate level of protection for individualsâ rights and freedoms for their personal information. Please contact us at support@perplexity.ai should you wish to inquire further as to such data transfer mechanisms, including to examine a copy of the Model Clauses.",
+      "words": [
+        [
+          "+",
+          "We process the personal information that you provide to us by creating an account and using our Services in countries outside the relevant jurisdiction you are resident in in order to perform our contract with you (to provide you with our Services). By using the Services and acknowledging the Privacy Policy, you consent to the transfer of your personal information to third parties (if any), which may include the cross-border transfer of your information to any country or region where we have databases or affiliates and, in particular, to the jurisdictions specified herein. "
+        ],
+        [
+          "=",
+          "For such transfers of data outside the relevant jurisdiction will use applicable safeguards, for example, for UK and EEA users, the European Commissionâs model contracts for the transfer of personal information to third countries (i.e., the standard contractual clauses) (the â Model Clauses â), or any equivalent contracts issued by the relevant competent authority of the UK, as relevant, unless the data transfer is to a country that has been determined by the European Commission or the relevant UK authorities, as applicable, to provide an adequate level of protection for individualsâ rights and freedoms for their personal information. Please contact us at support@perplexity.ai should you wish to inquire further as to such data transfer mechanisms, including to examine a copy of the Model Clauses."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For EU and UK users:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If there is any conflict between the terms in this privacy policy and the DPF Principles, the Principles shall govern to the extent applicable to the information at issue. The Federal Trade Commission has jurisdiction over our compliance with the DPF and, in accordance with the DPF, we are responsible for onward transfers to third parties that process personal information subject to the DPF in a way that does not follow the DPF Principles. To learn more about the Data Privacy Framework program, and to view our certification, please visit the Data Privacy Framework website."
+    },
+    {
+      "kind": "change",
+      "before": "We commit to resolve DPF Principles-related complaints about our collection and use of personal information. Individuals in the EU and UK with inquiries or complaints regarding our compliance with the DPF should first contact us, at support@perplexity.ai. If you have an unresolved complaint concerning our handling of personal information received in reliance on the DPF that we have not addressed satisfactorily, please contact our U.S.-based third-party dispute resolution provider (free of charge) at https://www.dataprivacyframework.gov/. Under certain conditions (more fully described here) you may be entitled to invoke binding arbitration to resolve your complaint.",
+      "after": "We commit to resolve DPF Principles-related complaints about our collection and use of personal information. Individuals in the EU and UK with inquiries or complaints regarding our compliance with the DPF should first contact us, at support@perplexity.ai. If you have an unresolved complaint concerning our handling of personal information received in reliance on the DPF that we have not addressed satisfactorily, please contact our U.S.-based third-party dispute resolution provider (free of charge) at https://www.dataprivacyframework.gov/. Under certain conditions (more fully described here) you may be entitled to invoke binding arbitration to resolve your complaint. In compliance with the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF, we commit to cooperate and comply respectively with the advice of the panel established by the EU data protection authorities (DPAs) and the UK Information Commissionerâs Office (ICO) with regard to unresolved complaints concerning our handling of personal data received in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF.",
+      "words": [
+        [
+          "=",
+          "We commit to resolve DPF Principles-related complaints about our collection and use of personal information. Individuals in the EU and UK with inquiries or complaints regarding our compliance with the DPF should first contact us, at support@perplexity.ai. If you have an unresolved complaint concerning our handling of personal information received in reliance on the DPF that we have not addressed satisfactorily, please contact our U.S.-based third-party dispute resolution provider (free of charge) at https://www.dataprivacyframework.gov/. Under certain conditions (more fully described here) you may be entitled to invoke binding arbitration to resolve your complaint."
+        ],
+        [
+          "+",
+          " In compliance with the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF, we commit to cooperate and comply respectively with the advice of the panel established by the EU data protection authorities (DPAs) and the UK Information Commissionerâs Office (ICO) with regard to unresolved complaints concerning our handling of personal data received in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In compliance with the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF, we commit to cooperate and comply respectively with the advice of the panel established by the EU data protection authorities (DPAs) and the UK Information Commissionerâs Office (ICO) with regard to unresolved complaints concerning our handling of personal data received in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11. YOUR RIGHTS AND CHOICES",
+      "after": "YOUR RIGHTS AND CHOICES",
+      "words": [
+        [
+          "-",
+          "11. "
+        ],
+        [
+          "=",
+          "YOUR RIGHTS AND CHOICES"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Depending on where you live, you may have some or all of the rights listed below in relation to personal information that we have collected about you. However, these rights are not absolute, and in certain cases, we may decline your request as permitted by law."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Objection . You may have the right to object to our processing of personal information."
+    },
+    {
+      "kind": "change",
+      "before": "Withdrawal of Consent . Where we rely on consent to process your personal information, you may have the right to withdraw this consent at any time by contacting us at support@perplexity.ai. Please note that the withdrawal of consent does not affect the lawfulness of processing based on consent before its withdrawal, and that where you withdraw your consent, we may not be able to deliver the expected service to you.",
+      "after": "Withdrawal of Consent . Where we rely on consent to process your personal information, you may have the right to withdraw this consent at any time by contacting us at support@perplexity.ai . Please note that the withdrawal of consent does not affect the lawfulness of processing based on consent before its withdrawal, and that where you withdraw your consent, we may not be able to deliver the expected service to you.",
+      "words": [
+        [
+          "=",
+          "Withdrawal of Consent . Where we rely on consent to process your personal information, you may have the right to withdraw this consent at any time by contacting us at support@perplexity.ai"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". Please note that the withdrawal of consent does not affect the lawfulness of processing based on consent before its withdrawal, and that where you withdraw your consent, we may not be able to deliver the expected service to you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You may choose to stop receiving personalized advertising or marketing promotions from us when using the Services by contacting us at our email address provided below."
+    },
+    {
+      "kind": "change",
+      "before": "You may exercise any of these rights by contacting us using the information provided below. We will not discriminate against you for exercising any of these rights. We may need to collect information from you to verify your identity, such as your email address and government issued ID, before providing a substantive response to the request. You may designate, in writing or through a power of attorney document, an authorized agent to make requests on your behalf to exercise your rights. Before accepting such a request from an agent, we will require that the agent provide proof you have authorized them to act on your behalf, and we may need you to verify your identity directly with us. If we deny your request, you may appeal our decision by contacting us using the information provided below. You may opt out of information collection for AI (which would prohibit us from using your search information to improve our AI models) in your settings page if you are logged into the Services. You may also request to delete your account through the settings page or by contacting us at support@perplexity.ai. If you delete your account, we aim to delete your personal information from our servers within 30 days. Please contact us at support@perplexity.ai to request deletion.",
+      "after": "You may exercise any of these rights by contacting us using the information provided below. We will not discriminate against you for exercising any of these rights. We may need to collect information from you to verify your identity, such as your email address and government issued ID, before providing a substantive response to the request. You may designate, in writing or through a power of attorney document, an authorized agent to make requests on your behalf to exercise your rights. Before accepting such a request from an agent, we will require that the agent provide proof you have authorized them to act on your behalf, and we may need you to verify your identity directly with us. If we deny your request, you may appeal our decision by contacting us using the information provided below. You may opt out of information collection for AI (which would prohibit us from using your search information to improve our AI models) in your settings page if you are logged into the Services. You may also request to delete your account through the settings page or by contacting us at support@perplexity.ai . If you delete your account, we aim to delete your personal information from our servers within 30 days. Please contact us at support@perplexity.ai to request deletion.",
+      "words": [
+        [
+          "=",
+          "You may exercise any of these rights by contacting us using the information provided below. We will not discriminate against you for exercising any of these rights. We may need to collect information from you to verify your identity, such as your email address and government issued ID, before providing a substantive response to the request. You may designate, in writing or through a power of attorney document, an authorized agent to make requests on your behalf to exercise your rights. Before accepting such a request from an agent, we will require that the agent provide proof you have authorized them to act on your behalf, and we may need you to verify your identity directly with us. If we deny your request, you may appeal our decision by contacting us using the information provided below. You may opt out of information collection for AI (which would prohibit us from using your search information to improve our AI models) in your settings page if you are logged into the Services. You may also request to delete your account through the settings page or by contacting us at support@perplexity.ai"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". If you delete your account, we aim to delete your personal information from our servers within 30 days. Please contact us at support@perplexity.ai to request deletion."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "12. COMPLAINTS",
+      "after": "COMPLAINTS",
+      "words": [
+        [
+          "-",
+          "12. "
+        ],
+        [
+          "=",
+          "COMPLAINTS"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you have complaints about how we process your personal information, please contact us at support@perplexity.ai and/or your local representativeâs contact details as set out above, and we will respond to your request as soon as possible."
+    },
+    {
+      "kind": "same",
+      "text": "If you think we have infringed data protection laws, you can file a claim with the data protection supervisory authority in the country in which you live or work or where you think we have infringed data protection laws, or with the UK Information Commissionerâs Office, or other relevant data protection authority as applicable to you."
+    },
+    {
+      "kind": "change",
+      "before": "13. HOW TO CONTACT US",
+      "after": "HOW TO CONTACT US",
+      "words": [
+        [
+          "-",
+          "13. "
+        ],
+        [
+          "=",
+          "HOW TO CONTACT US"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Should you have any questions about our privacy practices or this Privacy Policy, please email us at support@perplexity.ai and/or your local representativeâs contact details as set out above."
+    },
+    {
+      "kind": "change",
+      "before": "14. LANGUAGE",
+      "after": "LANGUAGE",
+      "words": [
+        [
+          "-",
+          "14. "
+        ],
+        [
+          "=",
+          "LANGUAGE"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Except as otherwise prescribed by applicable law, in the event of any inconsistency between the English language version and local language version of this Privacy Policy, the English language version will prevail."
+    },
+    {
+      "kind": "add",
+      "after": "COMPANY",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Careers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Press Inquires",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Brand Guidelines",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Supply Store",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Terms of Service",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "add",
+      "after": "Security",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Terms of Service",
+      "after": "Terms & Conditions",
+      "words": [
+        [
+          "=",
+          "Terms "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "&"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Service"
+        ],
+        [
+          "+",
+          "Conditions"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "PRODUCT",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Desktop App",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "iPhone App",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Android App",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Search Companion",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Default Search",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "RESOURCES",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Getting Started",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Help Center",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Changelog",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Give Feedback",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "SONAR",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Sonar Overview",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Sonar Models",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Playground",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API Documentation",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API FAQs",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API Terms of Service",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "FOLLOW US",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "X (Twitter)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Podcast",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Discord",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Threads",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linkedin",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "YouTube",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Â© Copyright 2025 Perplexity â Where Knowledge Begins",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "COMPANY",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Careers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Press Inquires",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Brand Guidelines",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Supply Store",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "add",
+      "after": "Security",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Terms of Service",
+      "after": "Terms & Conditions",
+      "words": [
+        [
+          "=",
+          "Terms "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "&"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Service"
+        ],
+        [
+          "+",
+          "Conditions"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "PRODUCT",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Desktop App",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "iPhone App",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Android App",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Search Companion",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Default Search",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "RESOURCES",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Getting Started",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Help Center",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Changelog",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Give Feedback",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "SONAR",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Sonar Overview",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Sonar Models",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Playground",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API Documentation",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API FAQs",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API Terms of Service",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "FOLLOW US",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "X (Twitter)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Podcast",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Discord",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Threads",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linkedin",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "YouTube",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Â© Copyright 2025 Perplexity â Where Knowledge Begins",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "COMPANY",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Careers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Press Inquires",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Brand Guidelines",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Supply Store",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "add",
+      "after": "Security",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Terms & Conditions",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "RESOURCES",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Getting Started",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Help Center",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Changelog",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Give Feedback",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "SONAR",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Sonar Overview",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Sonar Models",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Playground",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API Documentation",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API FAQs",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "API Terms of Service",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "FOLLOW US",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "X (Twitter)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Podcast",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Discord",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Threads",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linkedin",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "YouTube",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Â© Copyright 2025 Perplexity â Where Knowledge Begins",
+      "ai_terms": []
+    }
+  ]
+}

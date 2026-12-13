@@ -1,0 +1,104 @@
+{
+  "id": "a-20260203-telegram--tos",
+  "app_id": "telegram",
+  "app_name": "Telegram",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://telegram.org/tos",
+  "detected_at": "2026-02-03T02:20:48Z",
+  "previous_check": "2026-01-01",
+  "wayback_url": "https://web.archive.org/web/20260203022048/https://telegram.org/tos",
+  "previous_wayback_url": "https://web.archive.org/web/20260101074230/https://telegram.org/tos",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "1 paragraph added, 1 paragraph edited. Changed wording mentions “AI”.",
+  "excerpt": "Telegram additionally prohibits data scraping as part of its Content Licensing and AI Scraping Terms , which apply to all users, businesses, and third-party services accessing the platform.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "We reserve the right to update these Terms of Service later."
+    },
+    {
+      "kind": "change",
+      "before": "Citizens of EU countries and the United Kingdom must be at least 18 years old to sign up.",
+      "after": "Users in EU countries, the United Kingdom and Australia must be at least 18 years old to sign up.",
+      "words": [
+        [
+          "-",
+          "Citizens"
+        ],
+        [
+          "+",
+          "Users"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " EU countries"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " the United Kingdom"
+        ],
+        [
+          "+",
+          " and Australia"
+        ],
+        [
+          "=",
+          " must be at least 18 years old to sign up."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you access certain optional features and services on the Telegram platform, you will be additionally bound by their specific terms - such as the Terms of Service for Telegram Stars , Telegram Premium , Telegram Business , Bot Users , Mini App Users , Content Creators , Telegram Gateway API , Telegram API Developers , and Bot Developers ."
+    },
+    {
+      "kind": "add",
+      "after": "Telegram additionally prohibits data scraping as part of its Content Licensing and AI Scraping Terms , which apply to all users, businesses, and third-party services accessing the platform.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Terms of Service for Telegram Stars"
+    }
+  ]
+}

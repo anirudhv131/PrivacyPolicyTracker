@@ -1,0 +1,735 @@
+{
+  "id": "a-20250901-claude--privacy",
+  "app_id": "claude",
+  "app_name": "Claude",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.anthropic.com/legal/privacy",
+  "detected_at": "2025-09-01T06:57:37Z",
+  "previous_check": "2025-08-01",
+  "wayback_url": "https://web.archive.org/web/20250901065737/https://www.anthropic.com/legal/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20250801052026/https://www.anthropic.com/legal/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "removes a promise about AI training",
+  "ai_terms": [
+    "AI",
+    "improve our services",
+    "large language model",
+    "model training",
+    "models"
+  ],
+  "summary": "10 paragraphs added, 10 paragraphs edited, 2 paragraphs removed. Changed wording mentions “AI”, “improve our services”, “large language model”, “model training”, “models”. A sentence that limited AI training appears to have been removed or weakened.",
+  "excerpt": "Please see our Non-User Privacy Policy for information on how our large language models are 'trained' and how personal data obtained from third party sources, including where others may submit personal data when using our services, may be used when developing or delivering our products and services.",
+  "mentions_opt_out": true,
+  "removed_promise": true,
+  "stats": {
+    "added": 10,
+    "removed": 2,
+    "edited": 10
+  },
+  "blocks": [
+    {
+      "kind": "add",
+      "after": "Note: This policy is effective on September 28, 2025 or the date you acknowledge this updated Privacy Policy within our Services (if earlier).",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Anthropic is an AI safety and research company working to build reliable, interpretable, and steerable AI systems."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Policy does not apply where Anthropic acts as a data processor and processes personal data on behalf of commercial customers using Anthropic's Commercial Services - for example, your employer has provisioned you a Claude for Work account, or you're using an app that is powered on the back-end with Claude. In those cases, the commercial customer is the controller, and you can review their policies for more information about how they handle your personal data."
+    },
+    {
+      "kind": "add",
+      "after": "Please see our Non-User Privacy Policy for information on how our large language models are 'trained' and how personal data obtained from third party sources, including where others may submit personal data when using our services, may be used when developing or delivering our products and services.",
+      "ai_terms": [
+        "large language model",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "For information about how we collect and use personal data to develop our language models that power our Services, when we may receive and process personal data of non-users, and your choices with respect to that information, please see our Notice on Model Training .",
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Policy also describes your privacy rights. More information about your rights, and how to exercise them, is set out in Section 4 (\"Rights and Choices\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Payment Information: We shall collect your payment information if you choose to purchase access to Anthropic's products and services."
+    },
+    {
+      "kind": "change",
+      "before": "Inputs and Outputs: Our AI services allow you to interact with the Services in a variety of formats ( \"Prompts\" or \"Inputs\" ), which generate responses ( \"Outputs\" ) based on your Inputs. This includes where you choose to integrate third-party applications with our services. If you include personal data or reference external content in your Inputs, we will collect that information and this information may be reproduced in your Outputs.",
+      "after": "Inputs and Outputs: You are able to interact with our Services in a variety of formats, including but not limited to chat, coding, and agentic sessions ( \"Prompts\" or \"Inputs\" ), which generate responses and actions ( \"Outputs\" ) based on your Inputs. This includes third-party applications you choose to integrate with our Services. If you include personal data or reference external content in your Inputs, we will collect that information and this information may be reproduced in your Outputs.",
+      "words": [
+        [
+          "=",
+          "Inputs and Outputs: "
+        ],
+        [
+          "-",
+          "Our"
+        ],
+        [
+          "+",
+          "You"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "AI"
+        ],
+        [
+          "+",
+          "are"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "services allow you"
+        ],
+        [
+          "+",
+          "able"
+        ],
+        [
+          "=",
+          " to interact with "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " Services in a variety of formats"
+        ],
+        [
+          "+",
+          ", including but not limited to chat, coding, and agentic sessions"
+        ],
+        [
+          "=",
+          " ( \"Prompts\" or \"Inputs\" ), which generate responses "
+        ],
+        [
+          "+",
+          "and actions "
+        ],
+        [
+          "=",
+          "( \"Outputs\" ) based on your Inputs. This includes "
+        ],
+        [
+          "-",
+          "where"
+        ],
+        [
+          "+",
+          "third-party applications"
+        ],
+        [
+          "=",
+          " you choose to integrate "
+        ],
+        [
+          "-",
+          "third-party applications "
+        ],
+        [
+          "=",
+          "with our "
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          ". If you include personal data or reference external content in your Inputs, we will collect that information and this information may be reproduced in your Outputs."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Feedback on your use of our Services: We appreciate feedback, including ideas and suggestions for improvement or rating an Output in response to an Input (\" Feedback \"). If you rate an Output in response to an Input-for example, by using the thumbs up/thumbs down icon-we will store the entire related conversation as part of your Feedback. You can learn more about how we use Feedback here ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you use the Services, we also receive certain technical data automatically (described below, collectively \" Technical Information \"). This includes:"
+    },
+    {
+      "kind": "change",
+      "before": "Device and Connection Information. Consistent with your device or browser permissions, your device or browser automatically sends us information about when and how you install, access, or use our Services. This includes information such as your device type, operating system information, browser information and web page referers, mobile network, connection information, mobile operator or internet service provider (ISP), time zone setting, IP address (including information about the location of the device derived from your IP address), identifiers (including device or advertising identifiers, probabilistic identifiers, and other unique personal or online identifiers).",
+      "after": "Device and Connection Information. Consistent with your device or browser permissions, your device or browser automatically sends us information about when and how you install, access, or use our Services. This includes information such as your device type, operating system information, browser information and web page referers, mobile network, connection information, mobile operator or internet service provider (ISP), time zone setting, IP address (including information about the location of the device derived from your IP address), identifiers (including device or advertising identifiers, probabilistic identifiers, and other unique personal or online identifiers), and device location.",
+      "words": [
+        [
+          "=",
+          "Device and Connection Information. Consistent with your device or browser permissions, your device or browser automatically sends us information about when and how you install, access, or use our Services. This includes information such as your device type, operating system information, browser information and web page referers, mobile network, connection information, mobile operator or internet service provider (ISP), time zone setting, IP address (including information about the location of the device derived from your IP address), identifiers (including device or advertising identifiers, probabilistic identifiers, and other unique personal or online identifiers)"
+        ],
+        [
+          "+",
+          ", and device location"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Usage Information. We collect information about your use of the Services, such as the dates and times of access, browsing history, search, information about the links you click, pages you view, and other information about how you use the Services, and technology on the devices you use to access the Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Datasets that we obtain through commercial agreements with third party businesses"
+    },
+    {
+      "kind": "change",
+      "before": "Data that our users or crowd workers provide",
+      "after": "Data that our users or crowd workers provide, including Inputs and Outputs from our Services (unless users opt out)",
+      "words": [
+        [
+          "=",
+          "Data that our users or crowd workers provide"
+        ],
+        [
+          "+",
+          ", including Inputs and Outputs from our Services (unless users opt out)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Feedback that users explicitly provide about our Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Materials flagged for safety, security, or policy review",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Data that we generate internally"
+    },
+    {
+      "kind": "change",
+      "before": "For more information about how we collect and use personal data to develop our language models that power our Services, the steps we take to minimize the privacy impact on individuals through the training process, and your choices with respect to that information, please see our separate Notice on Model Training .",
+      "after": "For more information about how we collect and use personal data to develop our language models that power our Services, the steps we take to minimize the privacy impact on individuals through the training process, and your choices with respect to that information, please see our separate Non-User Privacy Policy .",
+      "words": [
+        [
+          "=",
+          "For more information about how we collect and use personal data to develop our language models that power our Services, the steps we take to minimize the privacy impact on individuals through the training process, and your choices with respect to that information, please see our separate "
+        ],
+        [
+          "-",
+          "Notice"
+        ],
+        [
+          "+",
+          "Non-User"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "Privacy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Model Training"
+        ],
+        [
+          "+",
+          "Policy"
+        ],
+        [
+          "=",
+          " ."
+        ]
+      ],
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "2. Uses of Personal Data Permitted Under Applicable Data Protection Laws"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To debug and to identify and repair errors that impair existing functionality"
+    },
+    {
+      "kind": "change",
+      "before": "To improve the Services and conduct research; and",
+      "after": "To improve the Services and conduct research, including training our models; and",
+      "words": [
+        [
+          "=",
+          "To improve the Services and conduct research"
+        ],
+        [
+          "+",
+          ", including training our models"
+        ],
+        [
+          "=",
+          "; and"
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "To enforce our Terms of Service and similar terms and agreements, including our Usage Policy ."
+    },
+    {
+      "kind": "change",
+      "before": "We will not use your Inputs or Outputs to train our models, unless: (1) your conversations are flagged for Trust & Safety review (in which case we may use or analyze them to improve our ability to detect and enforce our Usage Policy , including training models for use by our Trust and Safety team, consistent with Anthropic's safety mission), or (2) you've explicitly reported the materials to us (for example via our feedback mechanisms), or (3) you've otherwise explicitly opted in to the use of your Inputs and Outputs for training purposes.",
+      "after": "We may use your Inputs and Outputs to train our models and improve our Services, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (1) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (2) you've explicitly reported the materials to us (for example via our feedback mechanisms).",
+      "words": [
+        [
+          "=",
+          "We "
+        ],
+        [
+          "-",
+          "will not"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " use your Inputs "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " Outputs to train our models"
+        ],
+        [
+          "+",
+          " and improve our Services"
+        ],
+        [
+          "=",
+          ", unless"
+        ],
+        [
+          "+",
+          " you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when"
+        ],
+        [
+          "=",
+          ": (1) your conversations are flagged for "
+        ],
+        [
+          "-",
+          "Trust & Safety"
+        ],
+        [
+          "+",
+          "safety"
+        ],
+        [
+          "=",
+          " review"
+        ],
+        [
+          "-",
+          " (in which case we may use or analyze them"
+        ],
+        [
+          "=",
+          " to improve our ability to detect "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "harmful content,"
+        ],
+        [
+          "=",
+          " enforce our "
+        ],
+        [
+          "-",
+          "Usage Policy "
+        ],
+        [
+          "+",
+          "policies"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "training"
+        ],
+        [
+          "+",
+          "advance"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "models for use by our Trust and Safety team, consistent with Anthropic's"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " safety "
+        ],
+        [
+          "-",
+          "mission)"
+        ],
+        [
+          "+",
+          "research"
+        ],
+        [
+          "=",
+          ", or (2) you've explicitly reported the materials to us (for example via our feedback mechanisms)"
+        ],
+        [
+          "-",
+          ", or (3) you've otherwise explicitly opted in to the use of your Inputs and Outputs for training purposes"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Please see Section 10 below for details of our legal bases for processing your personal data."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Sale & targeted Anthropic marketing of its products and services . Anthropic does not \"sell\" your personal data as that term is defined by applicable laws and regulations. You can opt-out of sharing your personal data for targeted advertising to promote our products and services, and we will honor global privacy controls. To learn more, click here ."
+    },
+    {
+      "kind": "add",
+      "after": "Anthropic gives you access to a variety of tools to help you manage your data. You can access these in your Privacy Settings .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5. Data Transfers"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "7. Children"
+    },
+    {
+      "kind": "change",
+      "before": "Our Services are not directed towards, and we do not knowingly collect, use, disclose, sell, or share any information about, children under the age of 18. If you become aware that a child under the age of 18 has provided any personal data to us while using our Services, please email us at privacy@anthropic.com and we will investigate the matter and, if appropriate, delete the personal data.",
+      "after": "Our Services are not directed towards, and we do not knowingly collect, use, disclose, sell, or share any information from children under the age of 18. If you become aware that a child under the age of 18 has provided any personal data to us while using our Services, please email us at privacy@anthropic.com and we will investigate the matter and, if appropriate, delete the personal data.",
+      "words": [
+        [
+          "=",
+          "Our Services are not directed towards, and we do not knowingly collect, use, disclose, sell, or share any information "
+        ],
+        [
+          "-",
+          "about,"
+        ],
+        [
+          "+",
+          "from"
+        ],
+        [
+          "=",
+          " children under the age of 18. If you become aware that a child under the age of 18 has provided any personal data to us while using our Services, please email us at privacy@anthropic.com and we will investigate the matter and, if appropriate, delete the personal data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "8. Changes to Our Privacy Policy"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Inputs and Outputs"
+    },
+    {
+      "kind": "add",
+      "after": "Technical Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contract"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Inputs and Outputs"
+    },
+    {
+      "kind": "add",
+      "after": "Technical Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (for precise device location)",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Your consent when we ask for it to process your personal data for a specific purpose that we communicate to you, such as processing your contact information to send you certain forms of marketing communications."
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate Interests",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To create and administer your Anthropic account"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legitimate interests"
+    },
+    {
+      "kind": "change",
+      "before": "To improve the Services and conduct research (including model training). See our Notice on Model Training for more details on the data used to train our models.",
+      "after": "To improve the Services and conduct research (including model training). See our Non-User Privacy Policy for more details on the data used to train our models.",
+      "words": [
+        [
+          "=",
+          "To improve the Services and conduct research (including model training). See our "
+        ],
+        [
+          "-",
+          "Notice"
+        ],
+        [
+          "+",
+          "Non-User"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "Privacy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Model Training"
+        ],
+        [
+          "+",
+          "Policy"
+        ],
+        [
+          "=",
+          " for more details on the data used to train our models."
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Feedback",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Feedback (which may include Inputs and Outputs)",
+      "after": "Inputs and Outputs",
+      "words": [
+        [
+          "-",
+          "Feedback (which may include "
+        ],
+        [
+          "=",
+          "Inputs and Outputs"
+        ],
+        [
+          "-",
+          ")"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Inputs and Outputs flagged for Trust & Safety review",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Data provided through the Development Partner Program"
+    },
+    {
+      "kind": "same",
+      "text": "Consent (when users submit Feedback)"
+    },
+    {
+      "kind": "change",
+      "before": "Legitimate interests (for trust and safety purposes)",
+      "after": "Legitimate interests",
+      "words": [
+        [
+          "=",
+          "Legitimate interests"
+        ],
+        [
+          "-",
+          " (for trust and safety purposes)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To enforce our Terms of Service and similar terms and agreements, including our Usage Policy ."
+    }
+  ]
+}

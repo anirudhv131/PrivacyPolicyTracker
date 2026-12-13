@@ -1,0 +1,55 @@
+{
+  "id": "a-20260114-amazon--tos",
+  "app_id": "amazon",
+  "app_name": "Amazon",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+  "detected_at": "2026-01-14T21:46:48Z",
+  "previous_check": "2025-10-22",
+  "wayback_url": "https://web.archive.org/web/20260114214648/https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+  "previous_wayback_url": "https://web.archive.org/web/20251022183820/https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "2 paragraphs added. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "Generative AI Development Disclosure",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Amazon.com Gift Card and Electronic Message Customization Service Terms"
+    },
+    {
+      "kind": "add",
+      "after": "Generative AI Development Disclosure",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Amazon Settlement",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Quick solutions"
+    }
+  ]
+}

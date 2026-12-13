@@ -1,0 +1,445 @@
+{
+  "id": "a-20261001-hubspot--privacy",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://legal.hubspot.com/privacy-policy",
+  "detected_at": "2026-10-01T12:37:15Z",
+  "previous_check": "2026-09-01",
+  "wayback_url": "https://web.archive.org/web/20261001123715/https://legal.hubspot.com/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20260901055757/https://legal.hubspot.com/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "ML",
+    "model training",
+    "models"
+  ],
+  "summary": "2 paragraphs added, 13 paragraphs edited. Changed wording mentions “AI”, “ML”, “model training”, “models”.",
+  "excerpt": "10.9.2 Google Workspace API Limits. Google Workspace APIs are not used to develop, improve, or train generalized AI and/or ML models.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 13
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "(ii) Commercial information, such as subscription records. We collect this information directly from you."
+    },
+    {
+      "kind": "change",
+      "before": "(iii) Internet or network information, such as browsing and search history. We collect this information directly from your device.",
+      "after": "(iii) Internet or network information, such as browsing and search history. We collect this information directly from your device or from emails sent through our platform.",
+      "words": [
+        [
+          "=",
+          "(iii) Internet or network information, such as browsing and search history. We collect this information directly from your device"
+        ],
+        [
+          "+",
+          " or from emails sent through our platform"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(iv) Geolocation data, such as IP address. We collect this information from your device."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can learn more about data collected by Google and what this data is used for in Google's Privacy Policy . Additional information on Google services and products is available in Google's Terms of Service ."
+    },
+    {
+      "kind": "change",
+      "before": "10.1 Google reCAPTCHA. We have implemented Google reCAPTCHA Enterprise on certain products and services to prevent malicious software from engaging in abusive activities on our websites.",
+      "after": "10.1 Google reCAPTCHA. We have implemented Google reCAPTCHA Enterprise on our websites and products for security, fraud, and abuse prevention.",
+      "words": [
+        [
+          "=",
+          "10.1 Google reCAPTCHA. We have implemented Google reCAPTCHA Enterprise on "
+        ],
+        [
+          "-",
+          "certain"
+        ],
+        [
+          "+",
+          "our websites and"
+        ],
+        [
+          "=",
+          " products "
+        ],
+        [
+          "+",
+          "for security, fraud, "
+        ],
+        [
+          "=",
+          "and "
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "abuse"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to prevent malicious software from engaging in abusive activities on our websites"
+        ],
+        [
+          "+",
+          "prevention"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10.2 Google Speech to Text. We use Google Speech to Text to transcribe Customer Data that is in audio format (for example, a call audio recording) into text. We use the resulting text to provide our Subscription Services to you."
+    },
+    {
+      "kind": "add",
+      "after": "10.3 Google Maps Integration. We use the Google Maps API to provide address autocompletion and validation to provide our products and services to you. When you use features powered by Google Maps, information you enter such as address inputs may be transmitted to Google to provide these features. Google processes this data as an independent data controller under its own privacy policy and the Google Maps/Google Earth Additional Terms of Service.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.3 Gmail Integration. If you use the Gmail integration or choose to integrate any other Google Workspace application with HubSpot, you will be asked to give us access to information from your Gmail or Google account.",
+      "after": "10.4 Gmail Integration. If you use the Gmail integration or choose to integrate any other Google Workspace application with HubSpot, you will be asked to give us access to information from your Gmail or Google account.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "3"
+        ],
+        [
+          "+",
+          "4"
+        ],
+        [
+          "=",
+          " Gmail Integration. If you use the Gmail integration or choose to integrate any other Google Workspace application with HubSpot, you will be asked to give us access to information from your Gmail or Google account."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "By using the Gmail integration with the Subscription Service you will grant the Subscription Service access to information associated with your account, including contacts, emails, calendar, distribution lists, subject lines, and URLs of tracked links from your email, if you use the email tracking functionality. In addition, the Subscription Service will be able to read, modify, create, and send emails from your connected Gmail account. The Subscription Service will scan the content of your emails to identify which emails you have elected to track in order to provide you with the notifications feature and updates to your Services. The Subscription Service will store replies, outgoing mail, email headers, subject line, distribution lists, aliases, time sent, and email bodies. Your email may contain sensitive, private, or highly confidential information, such as names of your contacts, your private communications, or financial or medical information. You understand that the correspondences you track will be visible to other users on your Subscription team."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: You can learn more about how we access this data in the \" Connect your personal email \" knowledge base article."
+    },
+    {
+      "kind": "change",
+      "before": "10.4 Google Calendar Integration. The Subscription Service will have access to both your Google Calendar and any other calendar you access via Google in order to power our Meetings tool, and allow you to associate events with contacts in your HubSpot account. The Subscription Service will have the ability to: create or change your calendars, and update individual calendar events.",
+      "after": "10.5 Google Calendar Integration. The Subscription Service will have access to both your Google Calendar and any other calendar you access via Google in order to power our Meetings tool, and allow you to associate events with contacts in your HubSpot account. The Subscription Service will have the ability to: create or change your calendars, and update individual calendar events.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "4"
+        ],
+        [
+          "+",
+          "5"
+        ],
+        [
+          "=",
+          " Google Calendar Integration. The Subscription Service will have access to both your Google Calendar and any other calendar you access via Google in order to power our Meetings tool, and allow you to associate events with contacts in your HubSpot account. The Subscription Service will have the ability to: create or change your calendars, and update individual calendar events."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.5 Google Drive Integration. As part of connecting your Google Drive, the Subscription Service will be able to: see your documents, sheets, and slides, upload and download your documents, sheets, and slides, and store contents and titles of your documents, sheets, and slides.",
+      "after": "10.6 Google Drive Integration. As part of connecting your Google Drive, the Subscription Service will be able to: see your documents, sheets, and slides, upload and download your documents, sheets, and slides, and store contents and titles of your documents, sheets, and slides.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "5"
+        ],
+        [
+          "+",
+          "6"
+        ],
+        [
+          "=",
+          " Google Drive Integration. As part of connecting your Google Drive, the Subscription Service will be able to: see your documents, sheets, and slides, upload and download your documents, sheets, and slides, and store contents and titles of your documents, sheets, and slides."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.6 Google Search Console. As part of this integration, the Subscription Service will be able to view, manage and store properties which include the list of sites and domains you control in HubSpot and the Search Console data for your connected properties.",
+      "after": "10.7 Google Search Console. As part of this integration, the Subscription Service will be able to view, manage and store properties which include the list of sites and domains you control in HubSpot and the Search Console data for your connected properties.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "6"
+        ],
+        [
+          "+",
+          "7"
+        ],
+        [
+          "=",
+          " Google Search Console. As part of this integration, the Subscription Service will be able to view, manage and store properties which include the list of sites and domains you control in HubSpot and the Search Console data for your connected properties."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.7 Chrome Extensions.",
+      "after": "10.8 Chrome Extensions.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "7"
+        ],
+        [
+          "+",
+          "8"
+        ],
+        [
+          "=",
+          " Chrome Extensions."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.7.1 Sales Extension. You can install the HubSpot Sales Chrome Extension to track Gmail and Google Workspace emails through your Chrome browser. Once installed, the Extension can read and change all your data on the websites you visit and display notifications. It logs all emails from Gmail and can be used in conjunction with the Inbox Integration.",
+      "after": "10.8.1 Sales Extension. You can install the HubSpot Sales Chrome Extension to track Gmail and Google Workspace emails through your Chrome browser. Once installed, the Extension can read and change all your data on the websites you visit and display notifications. It logs all emails from Gmail and can be used in conjunction with the Inbox Integration.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "7"
+        ],
+        [
+          "+",
+          "8"
+        ],
+        [
+          "=",
+          ".1 Sales Extension. You can install the HubSpot Sales Chrome Extension to track Gmail and Google Workspace emails through your Chrome browser. Once installed, the Extension can read and change all your data on the websites you visit and display notifications. It logs all emails from Gmail and can be used in conjunction with the Inbox Integration."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.7.2 Social Extension. The HubSpot Social Chrome Extension allows sharing of pages, text, and images from around the web with the HubSpot Social Composer tool. You are able to draft or schedule posts, assign campaigns, and then see posts on the Social Calendar tool or in Social Reports once published.",
+      "after": "10.8.2 Social Extension. The HubSpot Social Chrome Extension allows sharing of pages, text, and images from around the web with the HubSpot Social Composer tool. You are able to draft or schedule posts, assign campaigns, and then see posts on the Social Calendar tool or in Social Reports once published.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "7"
+        ],
+        [
+          "+",
+          "8"
+        ],
+        [
+          "=",
+          ".2 Social Extension. The HubSpot Social Chrome Extension allows sharing of pages, text, and images from around the web with the HubSpot Social Composer tool. You are able to draft or schedule posts, assign campaigns, and then see posts on the Social Calendar tool or in Social Reports once published."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.8 Additional Limits on Use of Your Google User Data.",
+      "after": "10.9 Additional Limits on Use of Your Google User Data.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "9"
+        ],
+        [
+          "=",
+          " Additional Limits on Use of Your Google User Data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.8.1 HubSpot's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy , including the Limited Use requirements.",
+      "after": "10.9.1 Google API Limits. HubSpot's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy , including the Limited Use requirements.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "9"
+        ],
+        [
+          "=",
+          ".1"
+        ],
+        [
+          "+",
+          " Google API Limits."
+        ],
+        [
+          "=",
+          " HubSpot's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy , including the Limited Use requirements."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.8.2 Google Workspace APIs are not used to develop, improve, or train generalized AI and/or ML models.",
+      "after": "10.9.2 Google Workspace API Limits. Google Workspace APIs are not used to develop, improve, or train generalized AI and/or ML models.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "9"
+        ],
+        [
+          "=",
+          ".2"
+        ],
+        [
+          "+",
+          " Google Workspace API Limits."
+        ],
+        [
+          "=",
+          " Google Workspace APIs are not used to develop, improve, or train generalized AI and/or ML models."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "ML",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "10.9.3 YouTube API Limits. HubSpot complies with the YouTube API Services Developer Policies available at https://developers.google.com/youtube/terms/developer-policies . Any stored public YouTube API data is refreshed or completely deleted within 30 calendar days, or deleted immediately upon user request.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: The Social Extension only accesses information about the current page, after its toolbar button is clicked, utilizing the permissions granted at this '' Install and use the HubSpot Social Chrome extension \" knowledge base article."
+    },
+    {
+      "kind": "change",
+      "before": "10.9 YouTube Integration. If you are a HubSpot Customer and choose to use the YouTube integration with your HubSpot Subscription Services, you will be asked to give us access to information from your YouTube account and have the option to link your accounts.",
+      "after": "10.10 YouTube Integration. If you are a HubSpot Customer and choose to use the YouTube integration with your HubSpot Subscription Services, you will be asked to give us access to information from your YouTube account and have the option to link your accounts.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "9"
+        ],
+        [
+          "+",
+          "10"
+        ],
+        [
+          "=",
+          " YouTube Integration. If you are a HubSpot Customer and choose to use the YouTube integration with your HubSpot Subscription Services, you will be asked to give us access to information from your YouTube account and have the option to link your accounts."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "By using the YouTube integration with the Subscription Service you grant the HubSpot Subscription Service access to information associated with your YouTube account. The Subscription Service will scan the content of your YouTube account to identify content you have elected to track in order to provide you with features in the Subscription Services. The Subscription Service will store information from your YouTube account. You understand that the information from your YouTube Account you track in the Subscription Services may be visible to other Users within your HubSpot Account."
+    }
+  ]
+}

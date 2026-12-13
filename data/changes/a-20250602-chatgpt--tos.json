@@ -1,0 +1,73 @@
+{
+  "id": "a-20250602-chatgpt--tos",
+  "app_id": "chatgpt",
+  "app_name": "ChatGPT",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://openai.com/policies/terms-of-use/",
+  "detected_at": "2025-06-02T15:26:53Z",
+  "previous_check": "2025-05-09",
+  "wayback_url": "https://web.archive.org/web/20250602152653/https://openai.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20250509044313/https://openai.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph edited. Changed wording mentions “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this article . Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Our use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. If you're using ChatGPT through Apple's integrations, see this Help Center article ⁠ (opens in a new window) for how we handle your Content."
+    },
+    {
+      "kind": "change",
+      "before": "Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this Help Center article ⁠ (opens in a new window) . Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+      "after": "Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this article . Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+      "words": [
+        [
+          "=",
+          "Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this "
+        ],
+        [
+          "-",
+          "Help Center "
+        ],
+        [
+          "=",
+          "article"
+        ],
+        [
+          "-",
+          " ⁠ (opens in a new window)"
+        ],
+        [
+          "=",
+          " . Please note that in some cases this may limit the ability of our Services to better address your specific use case."
+        ]
+      ],
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Accuracy. Artificial intelligence and machine learning are rapidly evolving fields of study. We are constantly working to improve our Services to make them more accurate, reliable, safe, and beneficial. Given the probabilistic nature of machine learning, use of our Services may, in some situations, result in Output that does not accurately reflect real people, places, or facts."
+    }
+  ]
+}

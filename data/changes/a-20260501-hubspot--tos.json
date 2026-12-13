@@ -1,0 +1,450 @@
+{
+  "id": "a-20260501-hubspot--tos",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://legal.hubspot.com/terms-of-service",
+  "detected_at": "2026-05-01T06:01:03Z",
+  "previous_check": "2026-04-02",
+  "wayback_url": "https://web.archive.org/web/20260501060103/https://legal.hubspot.com/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20260402190239/https://legal.hubspot.com/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "2 paragraphs added, 7 paragraphs edited, 5 paragraphs removed. Changed wording mentions “AI”, “machine learning”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may also use Customer Data to train our AI models in compliance with our obligations under the Agreement. You may opt out of having your Customer Data used for this purpose by updating…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 5,
+    "edited": 7
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "We've aimed to keep these documents as readable as possible, but in some cases for legal reasons, some of the language is necessarily \"legalese\". By using the Subscription Service or receiving the Consulting Services, you are agreeing to these terms."
+    },
+    {
+      "kind": "change",
+      "before": "We update these terms from time to time. If you have an active HubSpot subscription, we will let you know when we update the terms via in-app notification or by email (if you subscribe to receive email updates). You can find archived versions of the General Terms , Product Specific Terms , and DPA in our archives at https://legal.hubspot.com/archive .",
+      "after": "We update these terms from time to time. If you have an active HubSpot subscription, we will let you know when we update the terms via in-app notification or by email (if you subscribe to receive email updates). You can find archived versions of the General Terms, Product Specific Terms , and DPA in our archives at https://legal.hubspot.com/archive .",
+      "words": [
+        [
+          "=",
+          "We update these terms from time to time. If you have an active HubSpot subscription, we will let you know when we update the terms via in-app notification or by email (if you subscribe to receive email updates). You can find archived versions of the General Terms"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ", Product Specific Terms , and DPA in our archives at https://legal.hubspot.com/archive ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "General Terms"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: You can learn more about how to configure your account to manage HubSpot Credits and feature Limits in the \" Understand HubSpot Credits and billing \" knowledge base article."
+    },
+    {
+      "kind": "change",
+      "before": "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your Subscription Fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next Renewal Term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your Current Term by giving the notice required in the 'Notice of Non-Renewal' section below. Please review the Product Specific Terms for information on features available in Commerce Hub and other Subscription Services that have different fee adjustment notice requirements.",
+      "after": "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your Subscription Fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next Renewal Term. If you do not agree to this increase, you can choose to terminate your subscription at the end of your Current Term by giving the notice required in the 'Notice of Non-Renewal' section below. Please review the Product Specific Terms for information on features available in Commerce Hub and other Subscription Services that have different fee adjustment notice requirements.",
+      "words": [
+        [
+          "=",
+          "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your Subscription Fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next Renewal Term. If you do not agree to this increase, "
+        ],
+        [
+          "-",
+          "either party"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " can choose to terminate your subscription at the end of your Current Term by giving the notice required in the 'Notice of Non-Renewal' section below. Please review the Product Specific Terms for information on features available in Commerce Hub and other Subscription Services that have different fee adjustment notice requirements."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.3 Payment of Fees. If you are paying by credit card, you authorize us to charge your Authorized Payment Method for all fees payable during the Subscription Term. You further authorize us to use a third party to process payments, and consent to the disclosure of your payment information to such third party."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "4.4.2 Suspension for Non-Payment. We will provide you with notice of non-payment of any amount due. Unless the full amount has been paid, we may suspend your access to any or all of the Subscription Services ten (10) days after such notice. We will not suspend the Subscription Service while you are disputing the applicable charges reasonably and in good faith and are cooperating diligently to resolve the dispute. If a Subscription Service is suspended for non-payment, we may charge a re-activation fee to reinstate the Subscription Service."
+    },
+    {
+      "kind": "change",
+      "before": "4.4.3 Suspension for Present Harm. If your website, or use of, the Subscription Service:",
+      "after": "4.4.3 Suspension for Present Harm. HubSpot may, with electronic or telephonic notice to you, suspend all or any access to the Subscription Service if your website, or use of, the Subscription Service:",
+      "words": [
+        [
+          "=",
+          "4.4.3 Suspension for Present Harm. "
+        ],
+        [
+          "-",
+          "If"
+        ],
+        [
+          "+",
+          "HubSpot may, with electronic or telephonic notice to you, suspend all or any access to the Subscription Service if"
+        ],
+        [
+          "=",
+          " your website, or use of, the Subscription Service:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(i) is being subjected to denial of service attacks or other disruptive activity,"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "(iii) is creating a security vulnerability for the Subscription Service or others,"
+    },
+    {
+      "kind": "change",
+      "before": "(iv) is exhibiting anomalous usage patterns, consuming excessive bandwidth or storage, or shows other signs of potentially fraudulent or compromised access, or",
+      "after": "(iv) is exhibiting anomalous usage patterns, consuming excessive bandwidth or storage, or shows other signs of potentially fraudulent or compromised access, or;",
+      "words": [
+        [
+          "=",
+          "(iv) is exhibiting anomalous usage patterns, consuming excessive bandwidth or storage, or shows other signs of potentially fraudulent or compromised access, or"
+        ],
+        [
+          "+",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "(v) is causing harm to us or others.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "(v) is causing harm to us or others, then we may, with electronic or telephonic notice to you, suspend all or any access to the Subscription Service.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We will make commercially reasonable efforts to limit the suspension to the affected portion of the Subscription Service, and each party will make reasonable efforts to promptly resolve the issues causing the suspension of the Subscription Service. Nothing in this clause limits our right to terminate for cause as outlined above, if we determine that you are acting, or have acted, in a way that has or may negatively reflect on or affect us, our prospects, or our customers."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.3 Data Practices."
+    },
+    {
+      "kind": "change",
+      "before": "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may use Customer Data to train our AI models and similar products and services that rely on machine learning. You instruct us to use Customer Data to train HubSpot AI models. You may opt out of having your Customer Data used for this purpose by emailing privacy@hubspot.com .",
+      "after": "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may also use Customer Data to train our AI models in compliance with our obligations under the Agreement. You may opt out of having your Customer Data used for this purpose by updating your settings in your HubSpot account. If you opt out, we will no longer collect Customer Data to train our AI models, unless you later update your settings and opt in.",
+      "words": [
+        [
+          "=",
+          "5.3.1 Machine Learning and AI. We may use Customer Data to develop, support, and improve HubSpot AI features and functionality. We may "
+        ],
+        [
+          "+",
+          "also "
+        ],
+        [
+          "=",
+          "use Customer Data to train our AI models "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "similar"
+        ],
+        [
+          "+",
+          "compliance"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "products"
+        ],
+        [
+          "+",
+          "with"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "obligations"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "that"
+        ],
+        [
+          "+",
+          "under"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "rely"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on machine learning. You instruct us to use Customer Data to train HubSpot AI models"
+        ],
+        [
+          "+",
+          "Agreement"
+        ],
+        [
+          "=",
+          ". You may opt out of having your Customer Data used for this purpose by "
+        ],
+        [
+          "-",
+          "emailing"
+        ],
+        [
+          "+",
+          "updating"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "privacy@hubspot"
+        ],
+        [
+          "+",
+          "your settings in your HubSpot account"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          "com"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "+",
+          "If you opt out, we will no longer collect Customer Data to train our AI models, unless you later update your settings and opt in"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "HubSpot Terms Tip: Visit the \" Opt out of HubSpot's machine learning data use \" knowledge base article for more information.",
+      "after": "HubSpot Terms Tip: Visit the \" Opt out of HubSpot's machine learning data use \" knowledge base article for more information. For the avoidance of doubt, opting-out of HubSpot AI model training does not prevent you from using HubSpot AI features.",
+      "words": [
+        [
+          "=",
+          "HubSpot Terms Tip: Visit the \" Opt out of HubSpot's machine learning data use \" knowledge base article for more information."
+        ],
+        [
+          "+",
+          " For the avoidance of doubt, opting-out of HubSpot AI model training does not prevent you from using HubSpot AI features."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "5.3.2 HubSpot Tracking Code and Customer Websites. You may choose to include the HubSpot tracking code designed to monitor digital interactions (the \"HubSpot Tracking Code\") in Customer content you use in HubSpot, including your websites or digital properties (\"Customer Websites\"). The HubSpot Tracking Code is available to use with or without HubSpot enrichment products; please refer to the Product Specific Terms for additional details. We may use data collected through the HubSpot Tracking Code, which may include Personal Data such as IP addresses and other online identifiers (\"Website Data\") to provide, maintain, append, improve, enhance, and develop our commercial dataset and Subscription Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "12.1 Amendment; No Waiver. We may modify any part or all of the Agreement by posting a revised version at http://legal.hubspot.com . The revised version will become effective and binding the next business day after it is posted. We will provide you notice of this revision by email or in-app notification. If you would like to receive an email notification when we update the Agreement, complete the form found at https://legal.hubspot.com/subscribe-tos-updates ."
+    },
+    {
+      "kind": "change",
+      "before": "If you do not agree with a modification to the Agreement, you must notify us in writing within thirty (30) days after we send notice of the revision. If you give us this notice, then your subscription will continue to be governed by the terms and conditions of the Agreement prior to modification until your next renewal date, after which the terms posted at http://legal.hubspot.com will apply . However, if we can no longer reasonably provide the subscription to you under the terms prior to modification (for example, if the modifications are required by law or result from general product changes), then the Agreement and/or affected Subscription Services will terminate upon our notice to you and we will promptly refund any prepaid but unused fees covering use of the Subscription Service after termination in accordance with the 'Effect of Termination or Expiration' provision of this Agreement.",
+      "after": "If you do not agree with a modification to the Agreement, you must notify us in writing within thirty (30) days after we send notice of the revision. If you give us this notice, then your subscription will continue to be governed by the terms and conditions of the Agreement prior to modification until your next renewal date, after which the terms posted at http://legal.hubspot.com will apply. However, if we can no longer reasonably provide the subscription to you under the terms prior to modification (for example, if the modifications are required by law or result from general product changes), then the Agreement and/or affected Subscription Services will terminate upon our notice to you and we will promptly refund any prepaid but unused fees covering use of the Subscription Service after termination in accordance with the 'Effect of Termination or Expiration' provision of this Agreement.",
+      "words": [
+        [
+          "=",
+          "If you do not agree with a modification to the Agreement, you must notify us in writing within thirty (30) days after we send notice of the revision. If you give us this notice, then your subscription will continue to be governed by the terms and conditions of the Agreement prior to modification until your next renewal date, after which the terms posted at http://legal.hubspot.com will apply"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". However, if we can no longer reasonably provide the subscription to you under the terms prior to modification (for example, if the modifications are required by law or result from general product changes), then the Agreement and/or affected Subscription Services will terminate upon our notice to you and we will promptly refund any prepaid but unused fees covering use of the Subscription Service after termination in accordance with the 'Effect of Termination or Expiration' provision of this Agreement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "No delay in exercising any right or remedy or failure to object will be a waiver of such right or remedy or any other right or remedy. A waiver on one occasion will not be a waiver of any right or remedy on any future occasion."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "12.15 Precedence. In the event of a conflict between the terms of the Agreement and an Order, the terms of the Order will control, but only as to that Order."
+    },
+    {
+      "kind": "remove",
+      "before": "APPENDIX",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "JURISDICTION SPECIFIC TERMS",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Customer Location"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "https://legal.hubspot.com/jst-asia-pacific"
+    },
+    {
+      "kind": "remove",
+      "before": "APPENDIX",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "U.S. GOVERNMENT CUSTOMER ADDITIONAL TERMS",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you are a U.S. local, state or federal government entity, including public institutions of higher education, that uses the HubSpot Subscription Services (a \"Government Customer\"), then these HubSpot Government Customer Additional Terms apply. We may update or change these terms in the same way as we can our Agreement as we describe in the 'Amendment; No Waiver' section of our General Terms ."
+    },
+    {
+      "kind": "same",
+      "text": "These terms apply to the extent required by applicable law."
+    },
+    {
+      "kind": "add",
+      "after": "1. GOVERNMENT CUSTOMER PURPOSE",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Government Customer may only use the Subscription Service and Consulting Services for a governmental-related purpose. These terms will not apply in the event the Subscription Service and/or Consulting Services are used for any private, personal, or non-governmental-related purpose."
+    }
+  ]
+}

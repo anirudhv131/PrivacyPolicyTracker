@@ -1,0 +1,3925 @@
+{
+  "id": "a-20260201-tiktok--privacy",
+  "app_id": "tiktok",
+  "app_name": "TikTok",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
+  "detected_at": "2026-02-01T00:15:30Z",
+  "previous_check": "2026-01-01",
+  "wayback_url": "https://web.archive.org/web/20260201001530/https://www.tiktok.com/legal/page/us/privacy-policy/en",
+  "previous_wayback_url": "https://web.archive.org/web/20260101011856/https://www.tiktok.com/legal/page/us/privacy-policy/en",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "improve our services",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "37 paragraphs added, 44 paragraphs edited, 44 paragraphs removed. Changed wording mentions “AI”, “algorithm”, “machine learning”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "AI interactions, including prompts, questions, files, and other types of information that you submit to our AI-powered interfaces, as well as the responses they generate.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 37,
+    "removed": 44,
+    "edited": 44
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "U.S."
+    },
+    {
+      "kind": "add",
+      "after": "This Privacy Policy applies to TikTok services (the âServicesâ), which include TikTok apps, websites, software, and related services, accessed via any platform or device, that link to this Privacy Policy, as well as TikTok Ad Network. The Services are operated by TikTok USDS Joint Venture LLC (âTikTok USDS Joint Ventureâ, âweâ or âusâ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "This Privacy Policy applies to TikTok services (the âPlatformâ), which include TikTok apps, websites, software and related services accessed via any platform or device that link to this Privacy Policy. The Platform is provided and controlled by TikTok Inc. (âTikTokâ, âweâ or âusâ). We are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, share, and otherwise process the personal information of users and other individuals age 13 and over in connection with our Platform. For information about how we collect, use, share, and otherwise process the personal information of users under age 13 (âChildrenâ), please refer to our Childrenâs Privacy Policy . For information about how we collect, use, share, and otherwise process consumer health data as defined under Washingtonâs My Health My Data Act and other similar state laws, please refer to the Consumer Health Data Privacy Policy .",
+      "after": "We are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, share, and otherwise process the personal information of users and other individuals in connection with the Services. For information about how we collect, use, share, and otherwise process consumer health data as defined under Washingtonâs My Health My Data Act and other similar state laws, please refer to the Consumer Health Data Privacy Policy .",
+      "words": [
+        [
+          "-",
+          "This Privacy Policy applies to TikTok services (the âPlatformâ), which include TikTok apps, websites, software and related services accessed via any platform or device that link to this Privacy Policy. The Platform is provided and controlled by TikTok Inc. (âTikTokâ, âweâ or âusâ). "
+        ],
+        [
+          "=",
+          "We are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, share, and otherwise process the personal information of users and other individuals "
+        ],
+        [
+          "-",
+          "age 13 and over "
+        ],
+        [
+          "=",
+          "in connection with "
+        ],
+        [
+          "-",
+          "our Platform. For information about how we collect, use, share, and otherwise process "
+        ],
+        [
+          "=",
+          "the "
+        ],
+        [
+          "-",
+          "personal information of users under age 13 (âChildrenâ), please refer to our Childrenâs Privacy Policy "
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          ". For information about how we collect, use, share, and otherwise process consumer health data as defined under Washingtonâs My Health My Data Act and other similar state laws, please refer to the Consumer Health Data Privacy Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Capitalized terms that are not defined in this Privacy Policy have the meaning given to them in theÂ Terms of Service .",
+      "after": "Capitalized terms that are not defined in this Privacy Policy have the meaning given to them in the Terms of Service .",
+      "words": [
+        [
+          "=",
+          "Capitalized terms that are not defined in this Privacy Policy have the meaning given to them in "
+        ],
+        [
+          "-",
+          "theÂ"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " Terms of Service ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "What Information We Collect",
+      "after": "Information We Collect",
+      "words": [
+        [
+          "-",
+          "What "
+        ],
+        [
+          "=",
+          "Information We Collect"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may collect information from and about you, including information that you provide, information from other sources, and automatically collected information.",
+      "after": "We collect your information in three ways: information that you provide, automatically collected information, and information from other sources. More detail is provided below.",
+      "words": [
+        [
+          "=",
+          "We"
+        ],
+        [
+          "-",
+          " may"
+        ],
+        [
+          "=",
+          " collect "
+        ],
+        [
+          "+",
+          "your "
+        ],
+        [
+          "=",
+          "information "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "three"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "about you, including"
+        ],
+        [
+          "+",
+          "ways:"
+        ],
+        [
+          "=",
+          " information that you provide, "
+        ],
+        [
+          "+",
+          "automatically collected information, and "
+        ],
+        [
+          "=",
+          "information from other sources"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "More"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "automatically"
+        ],
+        [
+          "+",
+          "detail"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "collected"
+        ],
+        [
+          "+",
+          "is"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "provided below"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information You Provide"
+    },
+    {
+      "kind": "change",
+      "before": "When you create an account, upload content, contact us directly, or otherwise use the Platform, you may provide some or all of the following information:",
+      "after": "When you create an account, upload content, contact us directly, or otherwise use the Services, you may provide some or all of the following information:",
+      "words": [
+        [
+          "=",
+          "When you create an account, upload content, contact us directly, or otherwise use the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          ", you may provide some or all of the following information:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Account and profile information, such as name, age, username, password, language, email, phone number, social media account information, and profile image.",
+      "after": "Account information, such as date of birth, username, password, email, phone number, and profile image.",
+      "words": [
+        [
+          "=",
+          "Account"
+        ],
+        [
+          "-",
+          " and profile"
+        ],
+        [
+          "=",
+          " information, such as "
+        ],
+        [
+          "-",
+          "name,"
+        ],
+        [
+          "+",
+          "date"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "age"
+        ],
+        [
+          "+",
+          "of birth"
+        ],
+        [
+          "=",
+          ", username, password"
+        ],
+        [
+          "-",
+          ", language"
+        ],
+        [
+          "=",
+          ", email, phone number, "
+        ],
+        [
+          "-",
+          "social media account information, "
+        ],
+        [
+          "=",
+          "and profile image."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "User-generated content, including comments, photographs, livestreams, audio recordings, videos, text, hashtags, and virtual item videos that you choose to create with or upload to the Platform (âUser Contentâ) and the associated metadata, such as when, where, and by whom the content was created. Even if you are not a user, information about you may appear in User Content created or published by users on the Platform. When you create User Content, we may upload or import it to the Platform before you save or post the User Content (also known as pre-uploading), for example, in order to recommend audio options, generate captions, and provide other personalized recommendations. If you apply an effect to your User Content, we may collect a version of your User Content that does not include the effect.",
+      "after": "User content, including comments, photographs, livestreams, audio recordings, videos, and text that you choose to create, import, upload, or publish through our apps and websites. Even if you are not a user, information about you may appear in user content created or published by users on our apps and websites. We may collect user content through pre-uploading at the time of creation, import, or upload, regardless of whether you choose to save or publish that user content, for example, to recommend audio options, provide an effect, generate captions, and provide other personalized recommendations.",
+      "words": [
+        [
+          "-",
+          "User-generated"
+        ],
+        [
+          "+",
+          "User"
+        ],
+        [
+          "=",
+          " content, including comments, photographs, livestreams, audio recordings, videos, "
+        ],
+        [
+          "-",
+          "text, hashtags, "
+        ],
+        [
+          "=",
+          "and "
+        ],
+        [
+          "-",
+          "virtual item videos"
+        ],
+        [
+          "+",
+          "text"
+        ],
+        [
+          "=",
+          " that you choose to create"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "import, upload,"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "upload"
+        ],
+        [
+          "+",
+          "publish"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "through"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Platform (âUser Contentâ)"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "the associated metadata, such as when, where, and by whom the content was created"
+        ],
+        [
+          "+",
+          "websites"
+        ],
+        [
+          "=",
+          ". Even if you are not a user, information about you may appear in "
+        ],
+        [
+          "-",
+          "User"
+        ],
+        [
+          "+",
+          "user"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Content"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " created or published by users on "
+        ],
+        [
+          "+",
+          "our apps and websites. We may collect user content through pre-uploading at "
+        ],
+        [
+          "=",
+          "the "
+        ],
+        [
+          "-",
+          "Platform."
+        ],
+        [
+          "+",
+          "time"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "When"
+        ],
+        [
+          "+",
+          "of creation, import, or upload, regardless of whether"
+        ],
+        [
+          "=",
+          " you "
+        ],
+        [
+          "-",
+          "create User Content, we may upload or import it"
+        ],
+        [
+          "+",
+          "choose"
+        ],
+        [
+          "=",
+          " to"
+        ],
+        [
+          "-",
+          " the Platform before you"
+        ],
+        [
+          "=",
+          " save or "
+        ],
+        [
+          "-",
+          "post"
+        ],
+        [
+          "+",
+          "publish"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "User"
+        ],
+        [
+          "+",
+          "user"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Content (also known as pre-uploading)"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          ", for example,"
+        ],
+        [
+          "-",
+          " in order"
+        ],
+        [
+          "=",
+          " to recommend audio options"
+        ],
+        [
+          "+",
+          ", provide an effect"
+        ],
+        [
+          "=",
+          ", generate captions, and provide other personalized recommendations."
+        ],
+        [
+          "-",
+          " If you apply an effect to your User Content, we may collect a version of your User Content that does not include the effect."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Messages, including content you compose, send, or receive through our messaging functionalities, including messages you send through our chat functionality when using our shopping features to communicate with sellers.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "AI interactions, including prompts, questions, files, and other types of information that you submit to our AI-powered interfaces, as well as the responses they generate.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Messages, which include information you provide when you compose, send, or receive messages through the Platformâs messaging functionalities. They include messages you send through our chat functionality when communicating with sellers who sell goods to you, and your use of virtual assistants when purchasing items through the Platform. That information includes the content of the message and information about the message, such as when it was sent, received, or read, and message participants. Please be aware that messages you choose to send to other users of the Platform will be accessible by those users and that we are not responsible for the manner in which those users use or share the messages.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information, including text, images, and videos, found in your deviceâs clipboard, with your permission. For example, if you choose to initiate information sharing with a third-party platform, or choose to paste content from the clipboard onto the Platform, we access this information stored in your clipboard in order to fulfill your request.",
+      "after": "Clipboard content, such as text and images, accessed through your device's clipboard when you choose to use certain functions such as initiating information sharing with third-party services, or copying and pasting clipboard content onto our apps and websites.",
+      "words": [
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "Clipboard content"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          " text"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " and"
+        ],
+        [
+          "=",
+          " images, "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "accessed"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "videos, found in"
+        ],
+        [
+          "+",
+          "through"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "deviceâs"
+        ],
+        [
+          "+",
+          "device's"
+        ],
+        [
+          "=",
+          " clipboard"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with your permission. For example, if"
+        ],
+        [
+          "+",
+          "when"
+        ],
+        [
+          "=",
+          " you choose to "
+        ],
+        [
+          "-",
+          "initiate"
+        ],
+        [
+          "+",
+          "use certain functions such as initiating"
+        ],
+        [
+          "=",
+          " information sharing with "
+        ],
+        [
+          "-",
+          "a "
+        ],
+        [
+          "=",
+          "third-party "
+        ],
+        [
+          "-",
+          "platform"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          ", or "
+        ],
+        [
+          "-",
+          "choose"
+        ],
+        [
+          "+",
+          "copying"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "paste"
+        ],
+        [
+          "+",
+          "pasting clipboard"
+        ],
+        [
+          "=",
+          " content "
+        ],
+        [
+          "-",
+          "from the clipboard "
+        ],
+        [
+          "=",
+          "onto "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Platform,"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "we"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "access this information stored in your clipboard in order to fulfill your request"
+        ],
+        [
+          "+",
+          "websites"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Purchase information, including payment card information, billing, delivery, and contact information, and purchase history when you make a purchase, payment, or other transaction on or through the Services, including when you buy TikTok Coins or purchase products or services through our shopping features.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Purchase information, including payment card numbers or other third-party payment information (such as PayPal) where required for the purpose of payment, and billing and shipping address. We also collect information that is required for extended warranty purposes and your transaction and purchase history on or through the Platform.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your phone and social network contacts, with your permission. If you choose to find other users through your phone contacts, we will access and collect information such as names, phone numbers, and email addresses, and match that information against existing users of the Platform. If you choose to find other users through your social network contacts, we will collect your public profile information as well as names and profiles of your social network contacts.",
+      "after": "Your phone and social network contacts, with your permission. If you choose to sync your contacts, we will collect information, such as names, phone numbers, and email addresses from your deviceâs phone book, and friends list from your social network, and match that information to users who have TikTok accounts. We also collect information about the accounts you follow and that follow you.",
+      "words": [
+        [
+          "=",
+          "Your phone and social network contacts, with your permission. If you choose to "
+        ],
+        [
+          "-",
+          "find other users through"
+        ],
+        [
+          "+",
+          "sync"
+        ],
+        [
+          "=",
+          " your"
+        ],
+        [
+          "-",
+          " phone"
+        ],
+        [
+          "=",
+          " contacts, we will "
+        ],
+        [
+          "-",
+          "access and "
+        ],
+        [
+          "=",
+          "collect information"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " such as names, phone numbers, and email addresses"
+        ],
+        [
+          "+",
+          " from your deviceâs phone book, and friends list from your social network"
+        ],
+        [
+          "=",
+          ", and match that information "
+        ],
+        [
+          "-",
+          "against existing"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " users "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "who have TikTok accounts. We also collect information about"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "Platform. If"
+        ],
+        [
+          "+",
+          "accounts"
+        ],
+        [
+          "=",
+          " you "
+        ],
+        [
+          "-",
+          "choose to find other users through your social network contacts, we will collect your public profile information as well as names"
+        ],
+        [
+          "+",
+          "follow"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "profiles"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "follow"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your social network contacts"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your choices and communication preferences.",
+      "after": "Your account settings and communication preferences.",
+      "words": [
+        [
+          "=",
+          "Your "
+        ],
+        [
+          "-",
+          "choices"
+        ],
+        [
+          "+",
+          "account settings"
+        ],
+        [
+          "=",
+          " and communication preferences."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information to verify an account such as proof of identity or age.Â",
+      "after": "Information to verify an account such as proof of identity or age.",
+      "words": [
+        [
+          "=",
+          "Information to verify an account such as proof of identity or age."
+        ],
+        [
+          "-",
+          "Â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information in correspondence you send to us, including when you contact us for support."
+    },
+    {
+      "kind": "change",
+      "before": "Information you share through surveys or your participation in challenges, research, promotions, marketing campaigns, events, or contests such as your gender, age, likeness, and preferences.",
+      "after": "Information you share if you fill in advertisersâ forms on our app, or through your participation in surveys, research, promotions, marketing campaigns, events, or contests.",
+      "words": [
+        [
+          "=",
+          "Information you share "
+        ],
+        [
+          "-",
+          "through"
+        ],
+        [
+          "+",
+          "if"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "surveys"
+        ],
+        [
+          "+",
+          "you fill in advertisersâ forms on our app,"
+        ],
+        [
+          "=",
+          " or"
+        ],
+        [
+          "+",
+          " through"
+        ],
+        [
+          "=",
+          " your participation in "
+        ],
+        [
+          "-",
+          "challenges"
+        ],
+        [
+          "+",
+          "surveys"
+        ],
+        [
+          "=",
+          ", research, promotions, marketing campaigns, events, or contests"
+        ],
+        [
+          "-",
+          " such as your gender, age, likeness, and preferences"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information You Provide may include sensitive personal information, as defined under applicable state privacy laws, such as information from users under the relevant age threshold, information you disclose in survey responses or in your user content about your racial or ethnic origin, national origin, religious beliefs, mental or physical health diagnosis, sexual life or sexual orientation, status as transgender or nonbinary, citizenship or immigration status, or financial information. For example, we may process your financial information in order to provide you the goods or services you request from us or your driverâs license number in order to verify your identity. We may also collect precise location data, depending on your settings and as explained below. We process such sensitive personal information in accordance with applicable law, such as for permitted purposes under the California Consumer Privacy Act.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Automatically Collected Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We automatically collect certain information from you when you use the Services, including:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage information, including information regarding your use of the Services, such as information about how you interact with content and ads, the duration and frequency of your use of the Services, and your engagement with other users. We also collect certain information about your interactions with websites when you use our in-app browser.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Technical information from your device, network, and application, including your IP address, user agent, mobile carrier, time zone settings, identifiers for advertising purposes, model of your device, the device system, network type, your screen resolution and operating system, app and file names and types, keystroke patterns or rhythms, battery state, audio settings and connected audio devices. We automatically assign device IDs and user IDs, and may use this and other information to identify your activity across devices.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location information about your approximate location based on your device and network information, such as SIM card region, IP address, and device system settings. We also collect information, such as tourist attractions, shops, or other points of interest, if you choose to add the location to your user content. Also, if you choose to enable location services for the TikTok app within your device settings, we collect approximate or precise location information from your device. You can turn off location services from your device settings at any time. Click here to learn more about how we collect location information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Content characteristics and features, including about the videos, images and audio recordings that are part of your user content, for example, by identifying objects and scenery; the existence and location of a face and other body parts; and the text of words spoken in your user content. We may collect this information to enable special video effects, for content moderation, for demographic classification, for content and ad recommendations, and for other non-personally-identifying operations. We may collect biometric identifiers and biometric information as defined under US laws, such as faceprints and voiceprints, from your user content. Where required by law, we will seek any required permissions from you prior to any such collection. Click here to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Metadata that is automatically uploaded in connection with your user content, messages, or AI interactions, such as how, when, where, and by whom the user content was created, or message or prompt was sent. Metadata may also include information, such as your username, that enables your user content to be traced back to your account by other users.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Information From Other Sources"
+    },
+    {
+      "kind": "same",
+      "text": "We may receive the information described in this Privacy Policy from other sources, such as:"
+    },
+    {
+      "kind": "change",
+      "before": "If you choose to sign-up or log-in to the Platform using a third-party service such as Facebook, Twitter, Instagram, or Google, or link your TikTok account to a third-party service, we may collect information from the serviceâfor example, your public profile information (such as nickname), email, and contact list.",
+      "after": "If you choose to sign up or log in to the Services using, or link your TikTok account to, a third-party service, we may collect information from the third-party service, such as your public profile information and email.",
+      "words": [
+        [
+          "=",
+          "If you choose to "
+        ],
+        [
+          "-",
+          "sign-up"
+        ],
+        [
+          "+",
+          "sign up"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "log-in"
+        ],
+        [
+          "+",
+          "log in"
+        ],
+        [
+          "=",
+          " to the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " using"
+        ],
+        [
+          "-",
+          " a third-party service such as Facebook, Twitter, Instagram, or Google"
+        ],
+        [
+          "=",
+          ", or link your TikTok account to"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " a third-party service, we may collect information from the "
+        ],
+        [
+          "-",
+          "serviceâfor"
+        ],
+        [
+          "+",
+          "third-party"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "example"
+        ],
+        [
+          "+",
+          "service"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          " such as"
+        ],
+        [
+          "=",
+          " your public profile information "
+        ],
+        [
+          "-",
+          "(such as nickname),"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " email"
+        ],
+        [
+          "-",
+          ", and contact list"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Advertisers, measurement and other partners share information with us about you and the actions you have taken outside of the Platform, such as your activities on other websites and apps or in stores, including the products or services you purchased, online or in person. These partners also share information with us, such as mobile identifiers for advertising, hashed email addresses and phone numbers, and cookie identifiers, which we use to help match you and your actions outside of the Platform with your TikTok account. Some of our advertisers and other partners enable us to collect similar information directly from their websites or apps by integrating our TikTok Advertiser Tools (such as TikTok Pixel).",
+      "after": "Advertisers, publishers, and measurement and other partners provide us with information about you and the actions you have taken outside of our websites and apps, including the pages you visit, products or services you purchase, and apps you download. These partners also provide information such as mobile identifiers for advertising, hashed email addresses and phone numbers, and cookie identifiers, which we use to help measure the effectiveness of ads we serve and to better deliver ads to you on our websites and apps, or through TikTok Ad Network elsewhere online, depending on your ads settings. Some of our advertisers and other partners enable us to collect similar information directly from their websites or apps by integrating our TikTok Advertiser Tools (such as TikTok Pixel).",
+      "words": [
+        [
+          "=",
+          "Advertisers,"
+        ],
+        [
+          "+",
+          " publishers, and"
+        ],
+        [
+          "=",
+          " measurement and other partners "
+        ],
+        [
+          "-",
+          "share"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "us"
+        ],
+        [
+          "=",
+          " with "
+        ],
+        [
+          "-",
+          "us"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " about you and the actions you have taken outside of "
+        ],
+        [
+          "-",
+          "the Platform, such as your activities on other"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " websites and apps"
+        ],
+        [
+          "-",
+          " or in stores"
+        ],
+        [
+          "=",
+          ", including the"
+        ],
+        [
+          "+",
+          " pages you visit,"
+        ],
+        [
+          "=",
+          " products or services you "
+        ],
+        [
+          "-",
+          "purchased"
+        ],
+        [
+          "+",
+          "purchase"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "online"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "person"
+        ],
+        [
+          "+",
+          "download"
+        ],
+        [
+          "=",
+          ". These partners also "
+        ],
+        [
+          "-",
+          "share"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " information"
+        ],
+        [
+          "-",
+          " with us,"
+        ],
+        [
+          "=",
+          " such as mobile identifiers for advertising, hashed email addresses and phone numbers, and cookie identifiers, which we use to help "
+        ],
+        [
+          "-",
+          "match"
+        ],
+        [
+          "+",
+          "measure the effectiveness of ads we serve and to better deliver ads to"
+        ],
+        [
+          "=",
+          " you "
+        ],
+        [
+          "+",
+          "on our websites "
+        ],
+        [
+          "=",
+          "and"
+        ],
+        [
+          "+",
+          " apps, or through TikTok Ad Network elsewhere online, depending on"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "actions"
+        ],
+        [
+          "+",
+          "ads"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "outside of the Platform with your TikTok account"
+        ],
+        [
+          "+",
+          "settings"
+        ],
+        [
+          "=",
+          ". Some of our advertisers and other partners enable us to collect similar information directly from their websites or apps by integrating our TikTok Advertiser Tools (such as TikTok Pixel)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We receive information about you from sellers as well as payment and transaction fulfillment providers, such as payment confirmation details, and information about the delivery of products you have purchased through our shopping features.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may obtain information about you from certain affiliated entities within our corporate group, including about your activities on their platform.",
+      "after": "We may obtain information about you from affiliates controlled by, or under common control with, us.",
+      "words": [
+        [
+          "=",
+          "We may obtain information about you from "
+        ],
+        [
+          "-",
+          "certain"
+        ],
+        [
+          "+",
+          "affiliates"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "affiliated"
+        ],
+        [
+          "+",
+          "controlled"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "entities within our corporate group"
+        ],
+        [
+          "+",
+          "by"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "about"
+        ],
+        [
+          "+",
+          "under"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "common"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "activities"
+        ],
+        [
+          "+",
+          "control"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "with,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "their platform"
+        ],
+        [
+          "+",
+          "us"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may receive information about you from others, including where you are included or mentioned in User Content, direct messages, in a complaint, appeal, request or feedback submitted to us, or if your contact information is provided to us.",
+      "after": "We may receive information about you from others, such as where you are included or mentioned in user content, messages, in a complaint, appeal, request or feedback submitted to us, or if your contact information is provided to us.",
+      "words": [
+        [
+          "=",
+          "We may receive information about you from others, "
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          " where you are included or mentioned in "
+        ],
+        [
+          "-",
+          "User"
+        ],
+        [
+          "+",
+          "user"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Content"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          " direct"
+        ],
+        [
+          "=",
+          " messages, in a complaint, appeal, request or feedback submitted to us, or if your contact information is provided to us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may also collect or receive information about you from organizations, businesses, people, and others, including, for example, publicly available sources, government authorities, professional organizations, and charity groups.",
+      "after": "We may also collect or receive information about you from professional organizations, businesses, government authorities, and others, including publicly-available sources.",
+      "words": [
+        [
+          "=",
+          "We may also collect or receive information about you from "
+        ],
+        [
+          "+",
+          "professional "
+        ],
+        [
+          "=",
+          "organizations, businesses, "
+        ],
+        [
+          "-",
+          "people"
+        ],
+        [
+          "+",
+          "government authorities"
+        ],
+        [
+          "=",
+          ", and others, including"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "for example, publicly available"
+        ],
+        [
+          "+",
+          "publicly-available"
+        ],
+        [
+          "=",
+          " sources"
+        ],
+        [
+          "-",
+          ", government authorities, professional organizations, and charity groups"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Automatically Collected Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We automatically collect certain information from you when you use the Platform, including internet or other network activity information such as your IP address, geolocation-related data, unique device identifiers, browsing and search history (including content you have viewed in the Platform), and Cookies .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Usage Information. We collect information regarding your use of the Platform and any other User Content that you generate through or upload to our Platform.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Device Information. We collect certain information about the device you use to access the Platform, such as your IP address, user agent, mobile carrier, time zone settings, identifiers for advertising purposes, model of your device, the device system, network type, device IDs, your screen resolution and operating system, app and file names and types, keystroke patterns or rhythms,Â battery state, audio settings and connected audio devices. We automatically assign you a device ID and user ID. Where you log-in from multiple devices, we will be able to use information such as your device ID and user ID to identify your activity across devices. We may also associate you with information collected from devices other than those you use to log-in to the Platform.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Location Data. We collect information about your approximate location, including location information based on your SIM card and/or IP address. In addition, we collect location information (such as tourist attractions, shops, or other points of interest) if you choose to add the location information to your User Content. Current versions of the app do not collect precise or approximate GPS information from U.S. users. If you are still using an older version that allowed for collection of precise or approximate GPS information (last release in August 2020) and you granted us permission to do so, we may collect such information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Image and Audio Information. We may collect information about the videos, images and audio that are a part of your User Content, such as identifying the objects and scenery that appear, the existence and location within an image of face and body features and attributes, the nature of the audio, and the text of the words spoken in your User Content. We may collect this information to enable special video effects, for content moderation, for demographic classification, for content and ad recommendations, and for other non-personally-identifying operations. We may collect biometric identifiers and biometric information as defined under U.S. laws, such as faceprints and voiceprints, from your User Content. Where required by law, we will seek any required permissions from you prior to any such collection. Click here to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Metadata. When you upload or create User Content, you automatically upload certain metadata that is connected to the User Content. Metadata describes other data and provides information about your User Content that will not always be evident to the viewer. For example, in connection with your User Content the metadata can describe how, when, where, and by whom the piece of User Content was created, collected, or modified and how that content is formatted. It also includes information, such as your account name, that enables other users to trace back the User Content to your user account. Additionally, metadata includes data that you choose to provide with your User Content, e.g., any hashtags used to mark keywords to the video and captions.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We may link your contact or account information with your activity on and off our Platform across all your devices, using your email or other log-in or device information. We may use this information to display advertisements on our Platform tailored to your interests, preferences, and characteristics.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We are not responsible for the privacy practices of our service providers and business partners, and the information practices of these service providers and business partners are not covered by this Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We may aggregate or de-identify the information described above. Aggregated or de-identified data is not subject to this Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How We Use Your Information"
+    },
+    {
+      "kind": "remove",
+      "before": "As explained below, we use your information to improve, support and administer the Platform, to allow you to use its functionalities, and to fulfill and enforce our Terms of Service. We may also use your information to, among other things, show you suggestions, promote the Platform, and customize your ad experience.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We generally use the Information We Collect :",
+      "after": "We use the Information We Collect for the following purposes:",
+      "words": [
+        [
+          "=",
+          "We"
+        ],
+        [
+          "-",
+          " generally"
+        ],
+        [
+          "=",
+          " use the Information We Collect "
+        ],
+        [
+          "+",
+          "for the following purposes"
+        ],
+        [
+          "=",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To operate and administer the Services, such as enabling you to create, share, and consume content and to interact with other users and their content, and providing user support.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To review, support, improve, and develop the Services, and train, test, and improve technology, such as machine learning models and algorithms, including by analyzing how people are using the Services; conducting research; soliciting feedback; monitoring your activity and usage across the devices you use to access the Services; and scanning, analyzing, and reviewing user content, messages, AI interactions, and associated metadata.",
+      "ai_terms": [
+        "AI",
+        "algorithm",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "To personalize and customize certain features and content, such as providing your âFor Youâ feed and content creation tools.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To provide our shopping features and facilitate the purchase and delivery of products, goods, and services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To promote our and third-party products and services through marketing campaigns, including communications, contests, and events. We may also use user content as part of our marketing campaigns, with your permission.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To provide and improve our advertising services and measure the effectiveness of the ads we serve.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To support the social functions of the Services, including to permit you and others to connect with each other (for example, through our Find Friends function), to suggest accounts to you and suggest your account to others, and for you and others to share, download, and otherwise interact with user content.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To fulfill requests for products, services, Platform functionality, support and information for internal operations, including troubleshooting, data analysis, testing, research, statistical, and survey purposes and to solicit your feedback.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To customize the content you see when you use the Platform. For example, we may provide you with services based on the country settings you have chosen or show you content that is similar to content that you have liked or interacted with.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To send promotional materials from us or on behalf of our affiliates and trusted third parties.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To improve and develop our Platform and conduct product development.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To measure and understand the effectiveness of the advertisements we serve to you and others and to deliver advertising, including targeted advertising, to you on the Platform.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To make suggestions and provide a customized ad experience.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To support the social functions of the Platform, including to permit you and others to connect with each other (for example, through our Find Friends function), to suggest accounts to you and others, and for you and others to share, download, and otherwise interact with User Content posted through the Platform.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To use User Content as part of our advertising and marketing campaigns to promote the Platform.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To understand how you use the Platform, including across your devices.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To infer additional information about you, such as your age, gender, and interests."
+    },
+    {
+      "kind": "add",
+      "after": "To maintain and enhance the safety, security, and stability of the Services by identifying and addressing technical or security issues or problems (such as technical bugs and spam accounts), and detecting abuse, fraud, and illegal activity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To help us detect abuse, fraud, and illegal activity on the Platform.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To promote the safety and security of the Platform, including by scanning, analyzing, and reviewing User Content, messages and associated metadata for violations of our Terms of Service, Community Guidelines, or other conditions and policies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To verify your identity in order to use certain features, such as livestream or verified accounts, or when you apply for a Business Account, to ensure that you are old enough to use the Platform (as required by law), or in other instances where verification may be required.",
+      "after": "To verify your identity or age in order to use certain features, such as livestream or verified accounts or in other instances where verification may be required.",
+      "words": [
+        [
+          "=",
+          "To verify your identity"
+        ],
+        [
+          "+",
+          " or age"
+        ],
+        [
+          "=",
+          " in order to use certain features, such as livestream or verified accounts"
+        ],
+        [
+          "-",
+          ", or when you apply for a Business Account, to ensure that you are old enough to use the Platform (as required by law),"
+        ],
+        [
+          "=",
+          " or in other instances where verification may be required."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To communicate with you, including to notify you about changes in our services."
+    },
+    {
+      "kind": "remove",
+      "before": "To announce you as a winner of our contests or promotions if permitted by the promotion rule, and to send you any applicable prizes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To enforce our Terms of Service, Community Guidelines, and other conditions and policies.",
+      "after": "To enforce our Terms of Service , Community Guidelines , and other conditions and policies that apply to you and to protect the safety of our community and integrity of the Services, including by scanning, analyzing, and reviewing user content, messages, AI interactions, and associated metadata.",
+      "words": [
+        [
+          "=",
+          "To enforce our Terms of Service"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", Community Guidelines"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", and other conditions and policies"
+        ],
+        [
+          "+",
+          " that apply to you and to protect the safety of our community and integrity of the Services, including by scanning, analyzing, and reviewing user content, messages, AI interactions, and associated metadata"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "To comply with our legal obligations and defend our legal rights and commercial interests, and those of our affiliates, users, and the public.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consistent with your permissions, to provide you with location-based services, such as advertising and other personalized content.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To train and improve our technology, such as our machine learning models and algorithms.",
+      "ai_terms": [
+        "algorithm",
+        "improve our services",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "To combine all the Information We Collect or receive about you for any of the foregoing purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To facilitate sales, promotion, and purchases of goods and services and to provide user support.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For any other purposes disclosed to you at the time we collect your information or pursuant to your consent."
+    },
+    {
+      "kind": "add",
+      "after": "To combine Information We Collect for any of the foregoing purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To aggregate or de-identify Information We Collect .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Profiling: We do not engage in profiling which results in legal or similarly significant effects, as defined under applicable law."
+    },
+    {
+      "kind": "same",
+      "text": "How We Share Your Information"
+    },
+    {
+      "kind": "change",
+      "before": "We are committed to maintaining your trust, and while TikTok does not sell your personal information or share your personal information with third parties for purposes of cross-context behavioral advertising where restricted by applicable law, we want you to understand when and with whom we may share the Information We Collect for business purposes.",
+      "after": "We are committed to maintaining your trust, and while we do not sell your personal information or share your personal information with third parties for purposes of cross-context behavioral advertising where restricted by applicable law, we want you to understand when and with whom we may share the Information We Collect for the purposes described below. Please note that information disclosed to certain third parties may be processed in accordance with their privacy policies.",
+      "words": [
+        [
+          "=",
+          "We are committed to maintaining your trust, and while "
+        ],
+        [
+          "-",
+          "TikTok"
+        ],
+        [
+          "+",
+          "we"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "does"
+        ],
+        [
+          "+",
+          "do"
+        ],
+        [
+          "=",
+          " not sell your personal information or share your personal information with third parties for purposes of cross-context behavioral advertising where restricted by applicable law, we want you to understand when and with whom we may share the Information We Collect for "
+        ],
+        [
+          "-",
+          "business"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " purposes"
+        ],
+        [
+          "+",
+          " described below"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          " Please note that information disclosed to certain third parties may be processed in accordance with their privacy policies."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Service Providers and Business Partners"
+    },
+    {
+      "kind": "change",
+      "before": "We share the categories of personal information listed above with service providers and business partners to help us perform business operations and for business purposes, including research, payment processing and transaction fulfillment, database maintenance, administering contests and special offers, technology services, deliveries, sending communications, advertising and marketing services, analytics, measurement, data storage and hosting, disaster recovery, search engine optimization, and data processing. These service providers and business partners may include:",
+      "after": "We share Information We Collect with service providers and business partners as necessary to help us perform business operations and for business purposes, including research, payment processing and transaction fulfillment, administering contests and special offers, technology services, deliveries, sending communications, advertising and marketing services, analytics, measurement, data storage and hosting, disaster recovery, and search engine optimization. Examples of such service providers and business partners include:",
+      "words": [
+        [
+          "=",
+          "We share "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "Information"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "categories"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of personal information listed above"
+        ],
+        [
+          "+",
+          "Collect"
+        ],
+        [
+          "=",
+          " with service providers and business partners"
+        ],
+        [
+          "+",
+          " as necessary"
+        ],
+        [
+          "=",
+          " to help us perform business operations and for business purposes, including research, payment processing and transaction fulfillment"
+        ],
+        [
+          "-",
+          ", database maintenance"
+        ],
+        [
+          "=",
+          ", administering contests and special offers, technology services, deliveries, sending communications, advertising and marketing services, analytics, measurement, data storage and hosting, disaster recovery, "
+        ],
+        [
+          "+",
+          "and "
+        ],
+        [
+          "=",
+          "search engine optimization"
+        ],
+        [
+          "-",
+          ", and data processing"
+        ],
+        [
+          "=",
+          ". "
+        ],
+        [
+          "-",
+          "These"
+        ],
+        [
+          "+",
+          "Examples of such"
+        ],
+        [
+          "=",
+          " service providers and business partners "
+        ],
+        [
+          "-",
+          "may "
+        ],
+        [
+          "=",
+          "include:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "TT Commerce & Global Services LLC and its affiliates (âTT Commerce & Global Servicesâ), to facilitate a global and interoperable experience, and for other permitted business purposes. We only share specific categories of information consistent with applicable law, including Executive Order 14352 and any compliance obligations thereunder.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Payment processors and transaction fulfillment providers, who may receive the Information You Provide , Information From Other Sources , and Automatically Collected Information but who do not receive your message data, including, in particular, the following third-party payment providers/processors: PayPal ( https://www.paypal.com/us/webapps/mpp/ua/privacy-full ) and Stripe ( https://stripe.com/en-ie/privacy ).",
+      "after": "Payment processors and transaction fulfillment providers, who may receive certain Information You Provide , Automatically Collected Information , and Information From Other Sources, including, in particular, the following third-party payment providers/processors: PayPal ( https://www.paypal.com/us/webapps/mpp/ua/privacy-full ) and Stripe ( https://stripe.com/en-ie/privacy ).",
+      "words": [
+        [
+          "=",
+          "Payment processors and transaction fulfillment providers, who may receive "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "certain"
+        ],
+        [
+          "=",
+          " Information You Provide , "
+        ],
+        [
+          "+",
+          "Automatically Collected Information , and "
+        ],
+        [
+          "=",
+          "Information From Other Sources"
+        ],
+        [
+          "-",
+          " , and Automatically Collected Information but who do not receive your message data"
+        ],
+        [
+          "=",
+          ", including, in particular, the following third-party payment providers/processors: PayPal ( https://www.paypal.com/us/webapps/mpp/ua/privacy-full ) and Stripe ( https://stripe.com/en-ie/privacy )."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Customer and technical support providers, who may receive the Information You Provide , Information From Other Sources , and Automatically Collected Information .",
+      "after": "Customer and technical support providers, who may receive certain Information You Provide , Automatically Collected Information , and Information From Other Sources .",
+      "words": [
+        [
+          "=",
+          "Customer and technical support providers, who may receive "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "certain"
+        ],
+        [
+          "=",
+          " Information You Provide , "
+        ],
+        [
+          "+",
+          "Automatically Collected Information , and "
+        ],
+        [
+          "=",
+          "Information From Other Sources "
+        ],
+        [
+          "-",
+          ", and Automatically Collected Information "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Researchers who may receive the Information You Provide , Information From Other Sources , and Automatically Collected Information but would not receive your payment information or message data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Advertising, marketing, and analytics vendors, who may receive the Information You Provide , Information From Other Sources , and Automatically Collected Information but would not receive your payment information or message data.",
+      "after": "Advertising, marketing, and analytics partners, who may receive certain Information You Provide , Automatically Collected Information , and Information From Other Sources for the purpose of providing their services.",
+      "words": [
+        [
+          "=",
+          "Advertising, marketing, and analytics "
+        ],
+        [
+          "-",
+          "vendors"
+        ],
+        [
+          "+",
+          "partners"
+        ],
+        [
+          "=",
+          ", who may receive "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "certain"
+        ],
+        [
+          "=",
+          " Information You Provide , "
+        ],
+        [
+          "+",
+          "Automatically Collected Information , and "
+        ],
+        [
+          "=",
+          "Information From Other Sources "
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Automatically"
+        ],
+        [
+          "+",
+          "purpose"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Collected"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "providing"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "but"
+        ],
+        [
+          "+",
+          "their"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "would not receive your payment information or message data"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Users of our analytics services, who may receive aggregated statistics and insights to understand user engagement. For example, creators, advertisers and sellers can receive information about the number of views, likes, comments and shares of their content, as well as information to understand their followers, buyers and the audience of their content. We may create this aggregate information using Information You Provide and Automatically Collected Information .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Sellers and their service providers, who may receive certain Information You Provide , Automatically Collected Information , and Information From Other Sources when you make a purchase through our shopping features. We share the information related to your transaction with such entities, as well as certain technical information for security purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Third-party platforms and partners, who may receive certain Information You Provide , Automatically Collected Information , and Information From Other Sources depending on the features you use and the permissions you grant. We share your information with these entities to offer you a seamless sign-up, log-in, and content-sharing experience as well as to enable third-party features which allow you to connect your TikTok account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Within Our Corporate Group"
+    },
+    {
+      "kind": "add",
+      "after": "We may share Information We Collect with affiliates controlled by, or under common control with, TikTok USDS Joint Venture as necessary for the purposes set forth within this Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "As a global company, the Platform is supported by certain entities within our corporate group, which are given limited remote access to Information We Collect as necessary to enable them to provide certain important functions. To learn more about how we share information with certain corporate group entities, see here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "In Connection with a Sale, Merger, or Other Business Transfer"
+    },
+    {
+      "kind": "change",
+      "before": "We may share all of the Information We Collect in connection with a substantial corporate transaction, such as the sale of a website, a merger, consolidation, asset sales, or in the unlikely event of bankruptcy.",
+      "after": "We may share Information We Collect in connection with or during negotiations of a corporate transaction, such as a merger, acquisition in full or in part, reorganization, asset sale, or in the unlikely event of bankruptcy.",
+      "words": [
+        [
+          "=",
+          "We may share"
+        ],
+        [
+          "-",
+          " all of the"
+        ],
+        [
+          "=",
+          " Information We Collect in connection with "
+        ],
+        [
+          "+",
+          "or during negotiations of "
+        ],
+        [
+          "=",
+          "a"
+        ],
+        [
+          "-",
+          " substantial"
+        ],
+        [
+          "=",
+          " corporate transaction, such as "
+        ],
+        [
+          "-",
+          "the sale of a website, "
+        ],
+        [
+          "=",
+          "a merger, "
+        ],
+        [
+          "-",
+          "consolidation"
+        ],
+        [
+          "+",
+          "acquisition in full or in part, reorganization"
+        ],
+        [
+          "=",
+          ", asset "
+        ],
+        [
+          "-",
+          "sales"
+        ],
+        [
+          "+",
+          "sale"
+        ],
+        [
+          "=",
+          ", or in the unlikely event of bankruptcy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For Legal Reasons"
+    },
+    {
+      "kind": "change",
+      "before": "We may disclose any of the Information We Collect to respond to subpoenas, court orders, legal process, law enforcement requests, legal claims, or government inquiries, and to protect and defend the rights, interests, safety, and security of the Platform, our affiliates, users, or the public. We may also share any of the Information We Collect to enforce any terms applicable to the Platform, to exercise or defend any legal claims, and comply with any applicable law. Â",
+      "after": "We may share Information We Collect to comply with the law, including to respond to subpoenas, court orders, legal process, law enforcement requests, legal claims, or government inquiries. We may also disclose Information We Collect to enforce any terms applicable to the Services, and to protect and defend our rights, interests, safety, and security, and those of our affiliates, users, or the public.",
+      "words": [
+        [
+          "=",
+          "We may "
+        ],
+        [
+          "-",
+          "disclose any of the"
+        ],
+        [
+          "+",
+          "share"
+        ],
+        [
+          "=",
+          " Information We Collect"
+        ],
+        [
+          "+",
+          " to comply with the law, including"
+        ],
+        [
+          "=",
+          " to respond to subpoenas, court orders, legal process, law enforcement requests, legal claims, or government inquiries"
+        ],
+        [
+          "-",
+          ", and to protect and defend the rights, interests, safety, and security of the Platform, our affiliates, users, or the public"
+        ],
+        [
+          "=",
+          ". We may also "
+        ],
+        [
+          "-",
+          "share any of the"
+        ],
+        [
+          "+",
+          "disclose"
+        ],
+        [
+          "=",
+          " Information We Collect to enforce any terms applicable to the "
+        ],
+        [
+          "-",
+          "Platform, to exercise or defend any legal claims"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          ", and "
+        ],
+        [
+          "-",
+          "comply"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "protect"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "applicable"
+        ],
+        [
+          "+",
+          "defend"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "law"
+        ],
+        [
+          "+",
+          "our rights, interests, safety, and security, and those of our affiliates, users, or the public"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " Â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Users and the Public",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Based on your privacy settings, your information, including certain of your account information, user content, and usage information, may be visible to other users and the public. For example, if you have a public account and have not restricted the visibility of your posts individually, your account information and user content can be viewed or shared by anyone, whether or not they have a TikTok account, and may also appear on search engines, content aggregators, and news sites. You can learn about privacy settings, including how to limit the audience for your videos, here . Please use caution in disclosing personal information while using the Services. We are not responsible for the information you choose to publicly disclose.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Independent Researchers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We may share certain of your information with qualifying researchers to facilitate independent research.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "With Your Consent"
+    },
+    {
+      "kind": "change",
+      "before": "We may share your information for other purposes pursuant to your consent or at your direction.",
+      "after": "We may share your information for other purposes pursuant to your consent or at your direction. For example, we may facilitate the sending of marketing communications to you by sellers, such as by sharing your email address.",
+      "words": [
+        [
+          "=",
+          "We may share your information for other purposes pursuant to your consent or at your direction."
+        ],
+        [
+          "+",
+          " For example, we may facilitate the sending of marketing communications to you by sellers, such as by sharing your email address."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We partner with third-party services (such as Facebook, Instagram, Twitter, and Google) to offer you a seamless sign-up, log-in, and content-sharing experience. We may share information about you with these third-party services if you choose to use these features. For example, the services may receive information about your activity on the Platform and may notify your connections on the third-party services about your use of the Platform, in accordance with their privacy policies. If you choose to allow a third-party service to access your account, we will share certain information about you with the third party. Depending on the permissions you grant, the third party may be able to obtain your account information and other information you choose to provide.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you choose to engage in public activities on the Platform, you should be aware that any information you share may be read, collected, or used by other users. You should use caution in disclosing personal information while using the Platform. We are not responsible for the information you choose to submit.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you make a purchase from a third party on the Platform, including from a seller selling products through our shopping features, we share the information related to the transaction with that third party and their service providers and transaction fulfillment providers. By making the purchase, you are directing us to share your information in this way. These entities may use the information shared in accordance with their privacy policies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your Rights",
+      "after": "Your Rights and Choices",
+      "words": [
+        [
+          "=",
+          "Your Rights"
+        ],
+        [
+          "+",
+          " and Choices"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may submit a request to know, access, correct or delete the information we have collected from or about you at https://www.tiktok.com/legal/report/privacy . You may appeal any decision we have made about your request by following the instructions in the communication you receive from us notifying you of our decision. You may also exercise your rights to know, access, correct, delete, or appeal by sending your request to the physical address provided in the â Contact Us â section below. You can also update your account information directly through your in-app settings, as well as request a copy of your TikTok data or request to deactivate by following the instructions here or delete your account by following the instructions here .",
+      "after": "You may submit a request to know, access, correct or delete the information we have collected from or about you here or by sending your request to the physical address provided in the â Contact Us â section below. You may appeal any decision we have made about your request through these same methods. Through your in-app settings, you can directly update your account information, request a copy of your data, or deactivate or delete your account by following the instructions for deactivation here or deletion here . We will not retaliate against you for exercising your rights and choices, although some aspects of the Services may no longer be available to you.",
+      "words": [
+        [
+          "=",
+          "You may submit a request to know, access, correct or delete the information we have collected from or about you "
+        ],
+        [
+          "-",
+          "at https://www.tiktok.com/legal/report/privacy . You may appeal any decision we have made about your request by following the instructions in the communication you receive from us notifying you of our decision. You may also exercise your rights to know, access, correct, delete,"
+        ],
+        [
+          "+",
+          "here"
+        ],
+        [
+          "=",
+          " or"
+        ],
+        [
+          "-",
+          " appeal"
+        ],
+        [
+          "=",
+          " by sending your request to the physical address provided in the â Contact Us â section below. You "
+        ],
+        [
+          "+",
+          "may appeal any decision we have made about your request through these same methods. Through your in-app settings, you "
+        ],
+        [
+          "=",
+          "can "
+        ],
+        [
+          "-",
+          "also"
+        ],
+        [
+          "+",
+          "directly"
+        ],
+        [
+          "=",
+          " update your account information"
+        ],
+        [
+          "-",
+          " directly through your in-app settings"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          " as well as"
+        ],
+        [
+          "=",
+          " request a copy of your "
+        ],
+        [
+          "-",
+          "TikTok "
+        ],
+        [
+          "=",
+          "data"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "request to "
+        ],
+        [
+          "=",
+          "deactivate"
+        ],
+        [
+          "-",
+          " by following the instructions here"
+        ],
+        [
+          "=",
+          " or delete your account by following the instructions "
+        ],
+        [
+          "+",
+          "for deactivation here or deletion "
+        ],
+        [
+          "=",
+          "here ."
+        ],
+        [
+          "+",
+          " We will not retaliate against you for exercising your rights and choices, although some aspects of the Services may no longer be available to you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You may be entitled, in accordance with applicable law, to submit a request through an authorized agent. To designate an authorized agent to exercise choices on your behalf, please provide evidence that you have given such agent power of attorney or that the agent otherwise has valid written authority to submit requests to exercise rights on your behalf. We will respond to your request consistent with applicable law and subject to proper verification. We will verify your request by asking you to send it from the email address associated with your account or to provide information necessary to verify your account."
+    },
+    {
+      "kind": "change",
+      "before": "More information about requests that we received can be found here .Â",
+      "after": "More information about requests that we have received can be found here .",
+      "words": [
+        [
+          "=",
+          "More information about requests that we "
+        ],
+        [
+          "+",
+          "have "
+        ],
+        [
+          "=",
+          "received can be found here ."
+        ],
+        [
+          "-",
+          "Â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can also control the information we collect and opt out of certain activities in the following ways:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "While some of the information that we collect, use, and disclose may constitute sensitive personal information under applicable state privacy laws, such as information from users under the relevant age threshold, information you disclose in survey responses or in your User Content about your racial or ethnic origin, national origin, religious beliefs, mental or physical health diagnosis, sexual life or sexual orientation, status as transgender or nonbinary, citizenship or immigration status, or financial information, we only process such information in order to provide the Platform and within other exemptions under applicable law. For example, we may process your financial information in order to provide you the goods or services you request from us or your driverâs license number in order to verify your identity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Choices",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You may be able to control some of the Information We Collect through your device browser settings to refuse or disable Cookies . Because each browser is different, please consult the instructions provided by your browser. Please note that you may need to take additional steps to refuse or disable certain types of Cookies. In addition, your choice to disable Cookies is specific to the particular browser or device that you are using when you disable Cookies, so you may need to separately disable Cookies for each type of browser or device. If you choose to refuse, disable, or delete Cookies, some of the functionality of the Platform may no longer be available to you. Without this information, we are not able to provide you with all of the requested services.",
+      "after": "You may be able to control some of the Information We Collect by refusing or disabling cookies through your device browser settings. Because each browser is different, please consult the instructions provided by your browser. Please note that you may need to take additional steps to refuse or disable certain types of cookies. In addition, your choice to disable cookies is specific to the particular browser that you are using when you disable cookies, so you may need to separately disable cookies for each type of browser. Some browsers transmit âdo-not-trackâ signals to websites. Because of differences in how browsers incorporate and activate this feature, we currently do not take action in response to these signals. Please be aware that if you choose to refuse, disable, or delete cookies, some of the functionality of the Services may no longer be available to you. Without this information, we are not able to provide you with all of the requested services.",
+      "words": [
+        [
+          "=",
+          "You may be able to control some of the Information We Collect "
+        ],
+        [
+          "+",
+          "by refusing or disabling cookies "
+        ],
+        [
+          "=",
+          "through your device browser settings"
+        ],
+        [
+          "-",
+          " to refuse or disable Cookies "
+        ],
+        [
+          "=",
+          ". Because each browser is different, please consult the instructions provided by your browser. Please note that you may need to take additional steps to refuse or disable certain types of "
+        ],
+        [
+          "-",
+          "Cookies"
+        ],
+        [
+          "+",
+          "cookies"
+        ],
+        [
+          "=",
+          ". In addition, your choice to disable "
+        ],
+        [
+          "-",
+          "Cookies"
+        ],
+        [
+          "+",
+          "cookies"
+        ],
+        [
+          "=",
+          " is specific to the particular browser"
+        ],
+        [
+          "-",
+          " or device"
+        ],
+        [
+          "=",
+          " that you are using when you disable "
+        ],
+        [
+          "-",
+          "Cookies"
+        ],
+        [
+          "+",
+          "cookies"
+        ],
+        [
+          "=",
+          ", so you may need to separately disable "
+        ],
+        [
+          "-",
+          "Cookies"
+        ],
+        [
+          "+",
+          "cookies"
+        ],
+        [
+          "=",
+          " for each type of browser"
+        ],
+        [
+          "-",
+          " or device"
+        ],
+        [
+          "=",
+          ". "
+        ],
+        [
+          "-",
+          "If"
+        ],
+        [
+          "+",
+          "Some browsers transmit âdo-not-trackâ signals to websites. Because of differences in how browsers incorporate and activate this feature, we currently do not take action in response to these signals. Please be aware that if"
+        ],
+        [
+          "=",
+          " you choose to refuse, disable, or delete "
+        ],
+        [
+          "-",
+          "Cookies"
+        ],
+        [
+          "+",
+          "cookies"
+        ],
+        [
+          "=",
+          ", some of the functionality of the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " may no longer be available to you. Without this information, we are not able to provide you with all of the requested services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you have a TikTok account, you can navigate to âAdsâ in your in-app settings to manage how your activity elsewhere online is used to serve you ads on our websites and apps. Using your in-app settings, you can also manage the ads that TikTok Ad Network serves you elsewhere online. If you do not have a TikTok account, you can manage the ads that TikTok Ad Network serves elsewhere online using the webform here , or through the ad notice that appears along with ads that are delivered by the TikTok Ad Network. Your device may have controls that determine what Information We Collect . For example, you can control whether we access your phone contacts in your device settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can navigate to \"Ads\" in your in-app settings to opt-out of targeted advertising based on personal information about your activity on nonaffiliated apps and websites.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You may be able to manage third-party advertising preferences for some of the third parties we work with to serve advertising across the Internet by using the choices available atÂ https://www.networkadvertising.org/managing/opt_out.asp Â andÂ https://www.aboutads.info/choices .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your device may have controls that determine what Information We Collect . For example, you can control whether we can collect your mobile advertising identifier for advertising through settings on your Apple and Android devices.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can opt out of marketing or advertising emails by using the âunsubscribeâ link or mechanism noted in marketing or advertising emails.",
+      "after": "You can opt out of receiving marketing emails by using the âunsubscribeâ link or mechanism noted in those emails.",
+      "words": [
+        [
+          "=",
+          "You can opt out of "
+        ],
+        [
+          "+",
+          "receiving "
+        ],
+        [
+          "=",
+          "marketing"
+        ],
+        [
+          "-",
+          " or advertising"
+        ],
+        [
+          "=",
+          " emails by using the âunsubscribeâ link or mechanism noted in "
+        ],
+        [
+          "-",
+          "marketing or advertising"
+        ],
+        [
+          "+",
+          "those"
+        ],
+        [
+          "=",
+          " emails."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Current versions of the app do not collect precise or approximate GPS information from U.S. users. If you are still using an older version that allowed for collection of precise or approximate GPS information (last release in August 2020) and you granted us permission to do so, you can prevent your device from sharing such information with the Platform at any time through your deviceâs operating system settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you have registered for an account, you may access, review, and update certain personal information that you have provided to us by logging into your account and using available features and functionalities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Some browsers transmit âdo-not-trackâ signals to websites. Because of differences in how browsers incorporate and activate this feature, we currently do not take action in response to these signals.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Data Security and Retention"
+    },
+    {
+      "kind": "same",
+      "text": "We use reasonable measures to help protect information from loss, theft, misuse, unauthorized access, disclosure, alteration, or destruction. You should understand that no data storage system or transmission of data over the Internet or any other public network can be guaranteed to be 100 percent secure. Please note that information collected by third parties may not have the same security protections as information you submit to us, and we are not responsible for protecting the security of such information."
+    },
+    {
+      "kind": "change",
+      "before": "We retain information for as long as necessary to provide the Platform and for the other purposes set out in this Privacy Policy. We also retain information when necessary to comply with contractual and legal obligations, when we have a legitimate business interest to do so (such as improving and developing the Platform, and enhancing its safety, security and stability), and for the exercise or defense of legal claims.",
+      "after": "We retain information for as long as necessary to provide the Services and for the other purposes set out in this Privacy Policy. We also retain information when necessary to comply with contractual and legal obligations, when we have a legitimate business interest to do so (such as improving and developing the Services, and enhancing its safety, security and stability), and for the exercise or defense of legal claims.",
+      "words": [
+        [
+          "=",
+          "We retain information for as long as necessary to provide the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " and for the other purposes set out in this Privacy Policy. We also retain information when necessary to comply with contractual and legal obligations, when we have a legitimate business interest to do so (such as improving and developing the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          ", and enhancing its safety, security and stability), and for the exercise or defense of legal claims."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The retention periods are different depending on different criteria, such as the type of information and the purposes for which we use the information. For example, when we process your information such as your profile information to provide you with the Platform, we keep this information for as long as you have an account. If you violate our Terms of Service, Community Guidelines, or other conditions or policies, we may remove your profile immediately, but may keep other information about you to process the violation.",
+      "after": "The retention periods are different depending on different criteria, such as the type of information and the purposes for which we use the information. For example, when we process your information such as your account registration information to provide you with the Services, we keep this information for as long as you have an account, subject to your updates of such information. If you violate our Terms of Service , Community Guidelines , or other conditions or policies, we may remove you from the Services immediately, but may keep information about you to process the violation.",
+      "words": [
+        [
+          "=",
+          "The retention periods are different depending on different criteria, such as the type of information and the purposes for which we use the information. For example, when we process your information such as your "
+        ],
+        [
+          "-",
+          "profile"
+        ],
+        [
+          "+",
+          "account registration"
+        ],
+        [
+          "=",
+          " information to provide you with the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          ", we keep this information for as long as you have an account"
+        ],
+        [
+          "+",
+          ", subject to your updates of such information"
+        ],
+        [
+          "=",
+          ". If you violate our Terms of Service"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", Community Guidelines"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", or other conditions or policies, we may remove "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "profile"
+        ],
+        [
+          "+",
+          "from the Services"
+        ],
+        [
+          "=",
+          " immediately, but may keep"
+        ],
+        [
+          "-",
+          " other"
+        ],
+        [
+          "=",
+          " information about you to process the violation."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Subject to applicable laws, including Executive Order 14352 and any compliance obligations thereunder, we may transmit your information outside of the United States, for purposes of sharing with recipients as described in this Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "TikTok may transmit your data to its servers or data centers outside of the United States for storage and/or processing. Other entities with whom TikTok may share your data as described herein may be located outside of the United States.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Children and Teens"
+    },
+    {
+      "kind": "change",
+      "before": "The privacy of Children is important to us. We provide a separate experience for Children in the United States, in which we collect and process only limited information. For information about how we collect, use, share, and otherwise process the personal information of Children, please refer to our Childrenâs Privacy Policy .",
+      "after": "The privacy of children is important to us. We provide a separate experience for users under age 13 (âChildâ or âChildrenâ) in the United States, in which we collect and process only limited information. Please see our Childrenâs Privacy Policy to learn more.",
+      "words": [
+        [
+          "=",
+          "The privacy of "
+        ],
+        [
+          "-",
+          "Children"
+        ],
+        [
+          "+",
+          "children"
+        ],
+        [
+          "=",
+          " is important to us. We provide a separate experience for "
+        ],
+        [
+          "-",
+          "Children"
+        ],
+        [
+          "+",
+          "users under age 13 (âChildâ or âChildrenâ)"
+        ],
+        [
+          "=",
+          " in the United States, in which we collect and process only limited information. "
+        ],
+        [
+          "-",
+          "For"
+        ],
+        [
+          "+",
+          "Please"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information about how we collect, use, share, and otherwise process the personal information of Children, please refer to"
+        ],
+        [
+          "+",
+          "see"
+        ],
+        [
+          "=",
+          " our Childrenâs Privacy Policy "
+        ],
+        [
+          "+",
+          "to learn more"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The Platform otherwise is not directed at Children. If we become aware that personal information has been collected on the Platform from a Child, we will delete this information and terminate the Childâs account. If you believe there is a user who is below the age of 13, please contact us at: https://www.tiktok.com/legal/report/feedback .",
+      "after": "If we become aware that a Childâs personal information has been collected outside of this separate experience for Children, we will delete this information in accordance with applicable law and terminate the Childâs account. If you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback .",
+      "words": [
+        [
+          "-",
+          "The Platform otherwise is not directed at Children. "
+        ],
+        [
+          "=",
+          "If we become aware that"
+        ],
+        [
+          "+",
+          " a Childâs"
+        ],
+        [
+          "=",
+          " personal information has been collected "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "outside"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "this"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "separate"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "experience"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Child"
+        ],
+        [
+          "+",
+          "for Children"
+        ],
+        [
+          "=",
+          ", we will delete this information"
+        ],
+        [
+          "+",
+          " in accordance with applicable law"
+        ],
+        [
+          "=",
+          " and terminate the Childâs account. If you believe there is a user "
+        ],
+        [
+          "+",
+          "of the Services "
+        ],
+        [
+          "=",
+          "who is below the age of 13"
+        ],
+        [
+          "+",
+          " (excluding any users of this separate experience for Children)"
+        ],
+        [
+          "=",
+          ", please contact us at"
+        ],
+        [
+          "-",
+          ":"
+        ],
+        [
+          "=",
+          " https://www.tiktok.com/legal/report/feedback ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you are a parent or guardian, our Guardian's Guide contains information and resources to help you understand the Platform and the tools and controls you can use. As a parent or guardian, you can also request the deletion of the account of your underage child or download the account data of your underage child by contacting us at https://www.tiktok.com/legal/report/privacy .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you are a parent or guardian, depending on your state of residence, you may have the ability to exercise certain rights over your child's or teen's account. For example, you may request the deletion of their accounts, download account data, or exercise other rights in connection with your child or teen by contacting us at https://www.tiktok.com/legal/report/privacy . We will address these requests in accordance with applicable law.",
+      "after": "As a parent or guardian, you can also request to delete the account of your Child or to download their data, by contacting us at https://www.tiktok.com/legal/report/privacy. Depending on your state of residence, you may also have the ability to exercise these rights over your teenâs account, or to exercise other rights in connection with your Child or teen by contacting us at https://www.tiktok.com/legal/report/privacy. We will address these requests in accordance with applicable law.",
+      "words": [
+        [
+          "-",
+          "If you are"
+        ],
+        [
+          "+",
+          "As"
+        ],
+        [
+          "=",
+          " a parent or guardian, "
+        ],
+        [
+          "-",
+          "depending"
+        ],
+        [
+          "+",
+          "you can also request to delete the account of your Child or to download their data, by contacting us at https://www.tiktok.com/legal/report/privacy. Depending"
+        ],
+        [
+          "=",
+          " on your state of residence, you may "
+        ],
+        [
+          "+",
+          "also "
+        ],
+        [
+          "=",
+          "have the ability to exercise "
+        ],
+        [
+          "-",
+          "certain"
+        ],
+        [
+          "+",
+          "these"
+        ],
+        [
+          "=",
+          " rights over your "
+        ],
+        [
+          "-",
+          "child's"
+        ],
+        [
+          "+",
+          "teenâs account,"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "teen's account. For example, you may request the deletion of their accounts, download account data, or"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " exercise other rights in connection with your "
+        ],
+        [
+          "-",
+          "child"
+        ],
+        [
+          "+",
+          "Child"
+        ],
+        [
+          "=",
+          " or teen by contacting us at https://www.tiktok.com/legal/report/privacy"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We will address these requests in accordance with applicable law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you are a parent or guardian of a teen, our Guardian's Guide contains information and resources to help you understand the Services and the tools and controls you can use.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Other Rights"
+    },
+    {
+      "kind": "same",
+      "text": "Sharing for Direct Marketing Purposes (Shine the Light)"
+    },
+    {
+      "kind": "change",
+      "before": "If you are a California resident, once a calendar year, you may be entitled to obtain information about personal information that we shared, if any, with other businesses for their own direct marketing uses. To submit a request, contact us at:Â https://www.tiktok.com/legal/report/privacy .",
+      "after": "If you are a California resident, once a calendar year, you may be entitled to obtain information about personal information that we shared, if any, with other businesses for their own direct marketing uses. To submit a request, contact us at: https://www.tiktok.com/legal/report/privacy .",
+      "words": [
+        [
+          "=",
+          "If you are a California resident, once a calendar year, you may be entitled to obtain information about personal information that we shared, if any, with other businesses for their own direct marketing uses. To submit a request, contact us at:"
+        ],
+        [
+          "-",
+          "Â"
+        ],
+        [
+          "=",
+          " https://www.tiktok.com/legal/report/privacy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Content Removal for Users Under 18"
+    },
+    {
+      "kind": "change",
+      "before": "Users of the Platform who are California residents and are under 18 years of age may request and obtain removal of User Content they posted by contacting us at: https://www.tiktok.com/legal/report/privacy . All requests must provide a description of the User Content you want removed and information reasonably sufficient to permit us to locate that User Content. We do not accept California Removal Requests via postal mail, telephone, or facsimile. We may not be able to respond if you do not provide adequate information. Please note that your request does not ensure complete or comprehensive removal of the material. For example, User Content that you have posted may be republished or reposted by another user.",
+      "after": "Users of the Services who are California residents and are under 18 years of age may request and obtain removal of user content they posted by contacting us at: https://www.tiktok.com/legal/report/privacy . All requests must provide a description of the user content they want removed and information reasonably sufficient to permit us to locate that user content. We do not accept California removal requests via postal mail, telephone, or facsimile. We may not be able to respond if you do not provide adequate information. Please note that your request may not ensure complete or comprehensive removal of the material. For example, user content that you have posted may be republished or reposted by another user.",
+      "words": [
+        [
+          "=",
+          "Users of the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " who are California residents and are under 18 years of age may request and obtain removal of "
+        ],
+        [
+          "-",
+          "User"
+        ],
+        [
+          "+",
+          "user"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Content"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " they posted by contacting us at: https://www.tiktok.com/legal/report/privacy . All requests must provide a description of the "
+        ],
+        [
+          "-",
+          "User"
+        ],
+        [
+          "+",
+          "user"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Content"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "they"
+        ],
+        [
+          "=",
+          " want removed and information reasonably sufficient to permit us to locate that "
+        ],
+        [
+          "-",
+          "User"
+        ],
+        [
+          "+",
+          "user"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Content"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          ". We do not accept California "
+        ],
+        [
+          "-",
+          "Removal"
+        ],
+        [
+          "+",
+          "removal"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Requests"
+        ],
+        [
+          "+",
+          "requests"
+        ],
+        [
+          "=",
+          " via postal mail, telephone, or facsimile. We may not be able to respond if you do not provide adequate information. Please note that your request "
+        ],
+        [
+          "-",
+          "does"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " not ensure complete or comprehensive removal of the material. For example, "
+        ],
+        [
+          "-",
+          "User"
+        ],
+        [
+          "+",
+          "user"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Content"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " that you have posted may be republished or reposted by another user."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Users of the Platform who are Connecticut residents and are under 18 years of age, and parents and guardians of users of the Platform who are Connecticut residents under 16 years of age, may request that we unpublish or delete their own account (for users aged 13 through 17) or their childâs account (for parents and guardians with teen users under 16) by following the instructions here .",
+      "after": "Users of the Services who are Connecticut residents and are under 18 years of age, and parents and guardians of users of the Services who are Connecticut residents under 16 years of age, may request that we unpublish or delete their own account (for users aged 13 through 17) or their Childâs account (for parents and guardians with teen users under 16) by following the instructions here .",
+      "words": [
+        [
+          "=",
+          "Users of the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " who are Connecticut residents and are under 18 years of age, and parents and guardians of users of the "
+        ],
+        [
+          "-",
+          "Platform"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " who are Connecticut residents under 16 years of age, may request that we unpublish or delete their own account (for users aged 13 through 17) or their "
+        ],
+        [
+          "-",
+          "childâ"
+        ],
+        [
+          "+",
+          "Childâ"
+        ],
+        [
+          "=",
+          "s account (for parents and guardians with teen users under 16) by following the instructions here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Policy Updates"
+    },
+    {
+      "kind": "change",
+      "before": "We may update this Privacy Policy from time to time. When we update the Privacy Policy, we will notify you by updating the âLast Updatedâ date at the top of the new Privacy Policy, posting the new Privacy Policy, or providing any other notice required by applicable law. We recommend that you review the Privacy Policy each time you visit the Platform to stay informed of our privacy practices.",
+      "after": "We may update this Privacy Policy from time to time. When we update this Privacy Policy, we will notify you by updating the âLast Updatedâ date at the top of the new Privacy Policy, posting the new Privacy Policy, or providing any other notice required by applicable law. We recommend that you review this Privacy Policy regularly to stay informed of our privacy practices.",
+      "words": [
+        [
+          "=",
+          "We may update this Privacy Policy from time to time. When we update "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "this"
+        ],
+        [
+          "=",
+          " Privacy Policy, we will notify you by updating the âLast Updatedâ date at the top of the new Privacy Policy, posting the new Privacy Policy, or providing any other notice required by applicable law. We recommend that you review "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "this"
+        ],
+        [
+          "=",
+          " Privacy Policy "
+        ],
+        [
+          "-",
+          "each time you visit the Platform"
+        ],
+        [
+          "+",
+          "regularly"
+        ],
+        [
+          "=",
+          " to stay informed of our privacy practices."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contact Us"
+    },
+    {
+      "kind": "same",
+      "text": "Questions, comments and requests regarding this Privacy Policy should be addressed to:"
+    },
+    {
+      "kind": "change",
+      "before": "Contact us:Â https://www.tiktok.com/legal/report/privacy",
+      "after": "Webform: https://www.tiktok.com/legal/report/privacy",
+      "words": [
+        [
+          "-",
+          "Contact us"
+        ],
+        [
+          "+",
+          "Webform"
+        ],
+        [
+          "=",
+          ":"
+        ],
+        [
+          "-",
+          "Â"
+        ],
+        [
+          "=",
+          " https://www.tiktok.com/legal/report/privacy"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Mailing Address: TikTok Inc., Attn: Privacy Policy Inquiry, 5800 Bristol Parkway, Suite 100, Culver City, CA 90230",
+      "after": "Mailing Address: TikTok USDS Joint Venture LLC, Attn: Privacy Policy Inquiry, 5800 Bristol Parkway, Suite 300, Culver City, CA 90230",
+      "words": [
+        [
+          "=",
+          "Mailing Address: TikTok "
+        ],
+        [
+          "-",
+          "Inc."
+        ],
+        [
+          "+",
+          "USDS Joint Venture LLC"
+        ],
+        [
+          "=",
+          ", Attn: Privacy Policy Inquiry, 5800 Bristol Parkway, Suite "
+        ],
+        [
+          "-",
+          "100"
+        ],
+        [
+          "+",
+          "300"
+        ],
+        [
+          "=",
+          ", Culver City, CA 90230"
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

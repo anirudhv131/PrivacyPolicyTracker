@@ -1,0 +1,51 @@
+{
+  "id": "a-20240820-slack--ai",
+  "app_id": "slack",
+  "app_name": "Slack",
+  "category": "workplace",
+  "doc_type": "ai",
+  "doc_label": "Privacy Principles (AI/ML)",
+  "url": "https://slack.com/trust/data-management/privacy-principles",
+  "detected_at": "2024-08-20T11:01:29Z",
+  "previous_check": "2024-06-05",
+  "wayback_url": "https://web.archive.org/web/20240820110129/https://slack.com/trust/data-management/privacy-principles",
+  "previous_wayback_url": "https://web.archive.org/web/20240605201123/https://slack.com/trust/data-management/privacy-principles",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "2 paragraphs added. Changed wording mentions “AI”.",
+  "excerpt": "Slack AI Generative Search Answers",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Slack AI uses off-the-shelf LLMs where the models are not updated by and don't in other ways retain Customer Data after a request to them. Additionally, because Slack AI hosts these models on its own AWS infrastructure, Customer Data never leaves Slack's trust boundary, and the providers of the LLM never have any access to the Customer Data."
+    },
+    {
+      "kind": "add",
+      "after": "Slack AI Generative Search Answers",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Slack AI's Search functionality pulls from the following sources: Slack features (canvases, huddles canvas notes, clip transcripts and text snippets); files uploaded to Slack (PDFs, emails, docx, pptx, and Keynote); linked documents from Google Drive (Docs, Slides); Sharepoint/OnDrive (Word, Powerpoint) and file storage partner apps like Box (when installed). The user must be authenticated via the integration with Slack to access these files. Admin settings are available to disable all file results or disable sourcing from externally hosted files. Learn more in the Help Center or admin guide deck .",
+      "ai_terms": [
+        "AI"
+      ]
+    }
+  ]
+}

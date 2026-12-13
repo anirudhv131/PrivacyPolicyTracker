@@ -1,0 +1,2532 @@
+{
+  "id": "a-20251101-grammarly--privacy",
+  "app_id": "grammarly",
+  "app_name": "Grammarly",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.grammarly.com/privacy-policy",
+  "detected_at": "2025-11-01T11:36:02Z",
+  "previous_check": "2025-10-01",
+  "wayback_url": "https://web.archive.org/web/20251101113602/https://www.grammarly.com/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20251001105759/https://www.grammarly.com/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI",
+    "improve our services",
+    "legitimate interest",
+    "model training",
+    "models"
+  ],
+  "summary": "76 paragraphs added, 15 paragraphs edited, 38 paragraphs removed. Changed wording mentions “AI”, “improve our services”, “legitimate interest”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "Develop and improve AI. We also use information we collect to train our AI models. You can decide whether Superhuman can use your user content to train our AI models by adjusting the available training control(s) in your account settings.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 76,
+    "removed": 38,
+    "edited": 15
+  },
+  "blocks": [
+    {
+      "kind": "change",
+      "before": "Privacy Policy",
+      "after": "Superhuman Privacy Policy",
+      "words": [
+        [
+          "+",
+          "Superhuman "
+        ],
+        [
+          "=",
+          "Privacy Policy"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "This Privacy Policy applies when you interact with us as an individual, such as when you create an account, receive our products directly from us, or browse our websites.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Unless we tell you a different policy applies, this Privacy Policy covers our products, including those offered as \"Grammarly\", \"Coda\", \"Superhuman Go\", and \"Superhuman Mail\". It also covers your interactions with and on our online marketplace (if you build, access, use, purchase, or integrate third-party products in our marketplace, additional terms will apply).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you use our products under the management of a company, organization, or other legal entity (such as if your employer gives you access to our inbox assistant tools for work), this Privacy Policy won't apply to the information you upload to or output from our products (Customer Personal Data, as defined in our Data Privacy Addendum ). In these cases, we process Customer Personal Data on behalf of your company or organization. Please see more info below .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "This policy explains our global privacy practices. If you live in certain places, additional disclosures may apply to you. For instance, if you reside in California, you can read our California Notice at Collection, and if you reside in the European Economic Area (EEA), United Kingdom (UK), or Switzerland, you can read our Supplemental EEA+ Privacy Statement .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We make money when users purchase our paid products, and not by selling or monetizing your content. We offer a free product and hope you'll purchase one of our paid products ( read more ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you sign up for and use our products, we process your account information, and-if applicable-we work with payment processors to handle your payment information ( read more ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To provide you with writing suggestions in certain Grammarly products (such as Grammarly Free, Premium, and Pro), we process your text. To provide you with an optimized product, we also process some additional information, such as the type of device you're using. For such products, we offer you tools in account settings to control how we use your text and personalize your experience ( read more ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We have stringent security mechanisms in place to protect your data and maintain your privacy ( read more ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We use trusted service providers to help provide our products and describe other scenarios in which we may disclose information below ( read more ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We offer and allow you to exercise privacy rights and choices, including as may be required under applicable laws ( read more ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Table of contents"
+    },
+    {
+      "kind": "add",
+      "after": "Information We Collect",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How Does Grammarly Make Money?",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "What Types of Personal Data Does Grammarly Collect?",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Account information when you or your organization sign up for an account, which includes your email address, password, name, and email preferences, and, as applicable, job titles and phone numbers. If you sign up through a third-party service, like Google or Apple, we'll collect the information from them that you authorize.",
+      "after": "Account information: When you create an individual or organizational account, we collect information such as your email address, password, name, email preferences, job titles, and phone numbers. If you use a single sign-on partner, like Google or Apple, we'll collect the information from them that you authorize.",
+      "words": [
+        [
+          "=",
+          "Account information"
+        ],
+        [
+          "+",
+          ":"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "when"
+        ],
+        [
+          "+",
+          "When"
+        ],
+        [
+          "=",
+          " you "
+        ],
+        [
+          "+",
+          "create an individual "
+        ],
+        [
+          "=",
+          "or "
+        ],
+        [
+          "-",
+          "your organization sign up for an"
+        ],
+        [
+          "+",
+          "organizational"
+        ],
+        [
+          "=",
+          " account, "
+        ],
+        [
+          "-",
+          "which"
+        ],
+        [
+          "+",
+          "we"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "includes"
+        ],
+        [
+          "+",
+          "collect information such as"
+        ],
+        [
+          "=",
+          " your email address, password, name, "
+        ],
+        [
+          "-",
+          "and "
+        ],
+        [
+          "=",
+          "email preferences, "
+        ],
+        [
+          "-",
+          "and, as applicable, "
+        ],
+        [
+          "=",
+          "job titles"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and phone numbers. If you "
+        ],
+        [
+          "-",
+          "sign up through"
+        ],
+        [
+          "+",
+          "use"
+        ],
+        [
+          "=",
+          " a "
+        ],
+        [
+          "-",
+          "third-party"
+        ],
+        [
+          "+",
+          "single"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "service"
+        ],
+        [
+          "+",
+          "sign-on partner"
+        ],
+        [
+          "=",
+          ", like Google or Apple, we'll collect the information from them that you authorize."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Payment information if you make a purchase or payment on our website(s), which includes payment transaction history and limited payment card information, including billing address. If you use PayPal, the Google Play Store, the Apple App Store, or another payment processor to finalize and pay for your order, you will provide your payment information directly to those providers, not us.",
+      "after": "Payment information: If you make a purchase or payment with us, we collect information about the transaction, and our third-party payment processor will handle your payment information.",
+      "words": [
+        [
+          "=",
+          "Payment information"
+        ],
+        [
+          "+",
+          ":"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "if"
+        ],
+        [
+          "+",
+          "If"
+        ],
+        [
+          "=",
+          " you make a purchase or payment "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "with us, we collect information about the transaction, and"
+        ],
+        [
+          "=",
+          " our "
+        ],
+        [
+          "-",
+          "website(s), which includes payment transaction history and limited payment card information, including billing address. If you use PayPal, the Google Play Store, the Apple App Store, or another"
+        ],
+        [
+          "+",
+          "third-party"
+        ],
+        [
+          "=",
+          " payment processor "
+        ],
+        [
+          "-",
+          "to finalize and pay for your order, you "
+        ],
+        [
+          "=",
+          "will "
+        ],
+        [
+          "-",
+          "provide"
+        ],
+        [
+          "+",
+          "handle"
+        ],
+        [
+          "=",
+          " your payment information"
+        ],
+        [
+          "-",
+          " directly to those providers, not us"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "User content: We receive the content you upload or enable our products to access, such as emails and drafts, text, documents, files, calendars, images, data, and any other content you allow our products to access.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Log data, application, network and device information , which includes, for example, internet protocol (IP) address, device type, browser type and version, time zone setting and location, browser plug-in types and versions, and operating system and platform.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "User content , which consists of all the text and documents that you upload, enter, or otherwise transmit to us when you use our products. For information on how we use, process, protect, and store user content, please see For What Purposes Does Grammarly Use Personal Data and How Does Grammarly Secure and Store Personal Data? You can also review our Technical Specifications , as applicable.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Usage data includes information about how you use and interact with our products. For example, we collect usage data to provide you with weekly activity reports, personalized insights on how to optimize your use of our products, and performance optimization in the sites and applications you use our products in. For more information on the types of usage data we collect and how we process it, please see our Technical Specifications .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Cookie information and other identifiers to enable our systems to recognize your browser or device and provide, protect, improve, and promote our products and services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Names of user contacts in the Grammarly Keyboard (on-device storage only) to make appropriate spelling suggestions. The Grammarly Keyboard may request or obtain access to your contacts' names on your device. For instance, Grammarly will not try to autocorrect names in your list of contacts. These names will be stored solely on your device within the Grammarly Keyboard app and are never sent to Grammarly servers.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Other information you provide directly to us , such as in situations where you may have the option to submit additional information as you use our products or when you interact with our customer support or sales teams. For example, you may choose to participate in surveys where you can provide feedback on our products.",
+      "after": "Communications with us and feedback: You may have the option to submit additional information to us as you use our products or when you interact with our customer support or sales teams. For example, you may choose to participate in surveys where you can provide feedback about our products.",
+      "words": [
+        [
+          "-",
+          "Other"
+        ],
+        [
+          "+",
+          "Communications"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information you provide directly to"
+        ],
+        [
+          "+",
+          "with"
+        ],
+        [
+          "=",
+          " us "
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "feedback:"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as in situations where you"
+        ],
+        [
+          "+",
+          "You"
+        ],
+        [
+          "=",
+          " may have the option to submit additional information"
+        ],
+        [
+          "+",
+          " to us"
+        ],
+        [
+          "=",
+          " as you use our products or when you interact with our customer support or sales teams. For example, you may choose to participate in surveys where you can provide feedback "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "about"
+        ],
+        [
+          "=",
+          " our products."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Technical information: We collect technical information about your device and how you access our products. This includes your IP address, device type, browser type and version, apps installed on your device, time zone setting and location, browser plugin types and versions, operating system, and platform. Depending on how you use our products, we may also collect technical information about third-party apps and tools where you use our products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage data: We collect usage data about how you interact with us and our products, including your activity on our websites and apps and your interactions with our marketing communications. We collect usage data about actions you take using our products, such as logs of which features you use and data from these features, like read receipts, security logs, as well as quality and performance information about the operation of our products. We also collect data about how you interact with our online marketplace, such as if you access, use, develop, or purchase an offering on the marketplace or integrate third-party marketplace products into your Superhuman account(s).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookie information: We use cookies and similar technologies, such as pixels and local storage technology, (collectively, \" Cookies \") to collect some of the technical information and usage data described above, including to recognize your browser or device. Below, we describe how we use Cookies for advertising and the choices you have , and we also provide more information about Cookies in the Additional European Information section and in the Privacy and Data Rights, Choices and Cookies page .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How We Use Information We Collect",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Inferences . We may also derive information or draw inferences about you based on the information we collect. For example, we may make inferences about your approximate location based on your IP address, infer that you are looking to purchase certain Grammarly products based on your browsing behavior and past purchases, and, depending upon your account settings, we may infer the industry you work in based on your writing and other metadata, or infer writing style preferences based on your prior use of our products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Does Grammarly Obtain Any Data From Third-Party Sources?",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For What Purposes Does Grammarly Use Personal Data?",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Providing and tailoring our products to you. We use your personal data to operate our products and provide a rich, interactive, and personalized experience. For example, we process your user content and usage data to show you appropriate suggestions, personalize our suggestions based on the content and context of your usage, and offer tips on optimizing your use of our products. As another example, if you set up a personal dictionary, we will customize your suggestions to account for your personal dictionary. For more details about how we process your personal data when you use applicable Grammarly products and the controls available to you, please see our Technical Specifications .",
+      "after": "Provide and tailor our products to you. We use the information we collect to provide our products to you and to power rich, interactive, and personalized experiences while using them. For example, we process your user content and usage data to show you context-appropriate and personalized suggestions for writing, communications, and scheduling, to prioritize your workflows, and to offer tips on optimizing your use of our products.",
+      "words": [
+        [
+          "-",
+          "Providing"
+        ],
+        [
+          "+",
+          "Provide"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "tailoring"
+        ],
+        [
+          "+",
+          "tailor"
+        ],
+        [
+          "=",
+          " our products to you. We use "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "personal"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "we collect"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "operate"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " our products "
+        ],
+        [
+          "+",
+          "to you "
+        ],
+        [
+          "=",
+          "and "
+        ],
+        [
+          "-",
+          "provide"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "power"
+        ],
+        [
+          "=",
+          " rich, interactive, and personalized "
+        ],
+        [
+          "-",
+          "experience"
+        ],
+        [
+          "+",
+          "experiences while using them"
+        ],
+        [
+          "=",
+          ". For example, we process your user content and usage data to show you "
+        ],
+        [
+          "-",
+          "appropriate"
+        ],
+        [
+          "+",
+          "context-appropriate"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "suggestions,"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "personalize our"
+        ],
+        [
+          "+",
+          "personalized"
+        ],
+        [
+          "=",
+          " suggestions "
+        ],
+        [
+          "-",
+          "based"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "writing,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the content"
+        ],
+        [
+          "+",
+          "communications,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "context"
+        ],
+        [
+          "+",
+          "scheduling,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "to prioritize"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "usage"
+        ],
+        [
+          "+",
+          "workflows"
+        ],
+        [
+          "=",
+          ", and"
+        ],
+        [
+          "+",
+          " to"
+        ],
+        [
+          "=",
+          " offer tips on optimizing your use of our products."
+        ],
+        [
+          "-",
+          " As another example, if you set up a personal dictionary, we will customize your suggestions to account for your personal dictionary. For more details about how we process your personal data when you use applicable Grammarly products and the controls available to you, please see our Technical Specifications ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Improve our products and build new ones. We're continually developing new ways of making our products smarter, faster, more secure, and more helpful, and imagining new products we could build. For example, we analyze usage data to help us decide what new features to build or improve.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Develop and improve AI. We also use information we collect to train our AI models. You can decide whether Superhuman can use your user content to train our AI models by adjusting the available training control(s) in your account settings.",
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Communicate with you. We use your personal data to communicate with you and to resolve any issues that you may encounter with our products. For example, if you contact our support team, we may need access to account information in order to respond to your request. Or, for example, we may use your personal data to communicate with you about product-related notifications such as product updates or account-related matters such as invoices.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Troubleshooting and debugging our products. We use personal data to resolve technical issues that arise with our products. For example, we use log data to track outages.",
+      "after": "Secure our products and troubleshoot problems. We use the information we collect to resolve technical issues that arise with our products. For example, technical data and usage data help us to track outages and monitor security within our products.",
+      "words": [
+        [
+          "-",
+          "Troubleshooting and debugging"
+        ],
+        [
+          "+",
+          "Secure"
+        ],
+        [
+          "=",
+          " our products"
+        ],
+        [
+          "+",
+          " and troubleshoot problems"
+        ],
+        [
+          "=",
+          ". We use "
+        ],
+        [
+          "-",
+          "personal"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "information we collect"
+        ],
+        [
+          "=",
+          " to resolve technical issues that arise with our products. For example, "
+        ],
+        [
+          "-",
+          "we use log"
+        ],
+        [
+          "+",
+          "technical"
+        ],
+        [
+          "=",
+          " data"
+        ],
+        [
+          "+",
+          " and usage data help us"
+        ],
+        [
+          "=",
+          " to track outages"
+        ],
+        [
+          "+",
+          " and monitor security within our products"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Building and improving our products. We're continually developing new methods to make our products smarter, faster, more secure, and more helpful. Our privacy-preserving uses of personal data are core to continually improving Grammarly's product offerings and maintaining a high-quality product experience. For example, we refer to usage data to help us decide what new features to build. As set forth in our Technical Specifications , for applicable Grammarly products, you are in control of whether your user content is used for training and improvement of our models. For applicable Grammarly products, you can learn more about these controls, how we build and improve our products, and the steps we take to preserve your privacy before doing so in our Technical Specifications .",
+      "ai_terms": [
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Processing payments. If you are a paying customer, we work with payment processors to process your payment information to enable your transaction.",
+      "after": "Process payments. If you are a paying customer, we work with payment processors to process your payment information to enable your transaction. If you purchase our products through a third-party app store or payment processor, you may provide your payment information directly to those providers-not to us.",
+      "words": [
+        [
+          "-",
+          "Processing"
+        ],
+        [
+          "+",
+          "Process"
+        ],
+        [
+          "=",
+          " payments. If you are a paying customer, we work with payment processors to process your payment information to enable your transaction."
+        ],
+        [
+          "+",
+          " If you purchase our products through a third-party app store or payment processor, you may provide your payment information directly to those providers-not to us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communicate with you and provide customer service. We use information we collect to communicate with you, such as to resolve issues you encounter with our products or to provide account or product notices. For example, if you contact our support team, we may need access to account information to respond to your request.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Market and advertise our products to you. We do not use your user content for marketing or advertising purposes . Depending on your settings, we do use some of the other information we collect (such as your email address, the types of products you have purchased, your usage data, and inferences we may have made about you) to send marketing communications, advertise our products to you on third-party sites and services, and otherwise promote our products and conduct market research. See more info on our advertising practices below .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Promoting our products. We use personal data to send promotional communications and to conduct marketing research. For example, depending on your location, communications preferences, and consent settings (as applicable), we may use account information to send you personalized marketing emails about new products or offers, from which you can unsubscribe.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Managing Events . We use personal data to manage event registrations, seminars, panels, discussions, and other event attendance. We may process your personal information to plan and host events or webinars for which you have registered, inquired about, or that you attend, including sending related communications to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Complying with legal obligations and protecting against harm. We use personal data to: (a) comply with applicable laws, regulations, legal processes, and governmental requests, (b) protect our or others' legal rights, and (c) protect ourselves or our users from fraud, abuse, or other illegal or potentially harmful activities.",
+      "after": "Handle compliance issues and protect against harm. We use the information we collect to comply with law, to protect our users, Superhuman, or others, and to resolve disputes. This includes, for example, responding to legal process and governmental requests, defending our or others' legal rights, and protecting our users, Superhuman, and others, against fraud, abuse, or other illegal, malicious, or other potentially harmful activities.",
+      "words": [
+        [
+          "-",
+          "Complying"
+        ],
+        [
+          "+",
+          "Handle"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "compliance"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "legal obligations"
+        ],
+        [
+          "+",
+          "issues"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "protecting"
+        ],
+        [
+          "+",
+          "protect"
+        ],
+        [
+          "=",
+          " against harm. We use "
+        ],
+        [
+          "-",
+          "personal"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "information we collect"
+        ],
+        [
+          "=",
+          " to"
+        ],
+        [
+          "-",
+          ": (a)"
+        ],
+        [
+          "=",
+          " comply with "
+        ],
+        [
+          "-",
+          "applicable laws"
+        ],
+        [
+          "+",
+          "law"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "regulations"
+        ],
+        [
+          "+",
+          "to protect our users"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          " Superhuman, or others, and to resolve disputes. This includes, for example, responding to"
+        ],
+        [
+          "=",
+          " legal "
+        ],
+        [
+          "-",
+          "processes,"
+        ],
+        [
+          "+",
+          "process"
+        ],
+        [
+          "=",
+          " and governmental requests, "
+        ],
+        [
+          "-",
+          "(b) protect"
+        ],
+        [
+          "+",
+          "defending"
+        ],
+        [
+          "=",
+          " our or others' legal rights, and "
+        ],
+        [
+          "-",
+          "(c) protect ourselves or"
+        ],
+        [
+          "+",
+          "protecting"
+        ],
+        [
+          "=",
+          " our users"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "Superhuman, and others, against"
+        ],
+        [
+          "=",
+          " fraud, abuse, or other illegal"
+        ],
+        [
+          "+",
+          ", malicious,"
+        ],
+        [
+          "=",
+          " or"
+        ],
+        [
+          "+",
+          " other"
+        ],
+        [
+          "=",
+          " potentially harmful activities."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When We Disclose Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Superhuman family of companies. Companies within the Superhuman corporate family may access information about you, including for business operations, product integration, development, and improvement, and to support promotion of our products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How Does Grammarly Secure and Store Personal Data?",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To Whom Does Grammarly Disclose Personal Data?",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Trusted service providers. We use service providers like Amazon Web Services to provide services that allow us to serve our users. These trusted service providers are bound by agreements that require them to follow data privacy and security requirements and only use your data in the way we tell them to.",
+      "after": "Trusted service providers. We use trusted service providers to help power our products and operate our business. They help with things like payment processing, AI technology, and cloud storage. These trusted service providers are bound by agreements that require them to follow data privacy and security requirements and to follow our instructions. For example, we restrict our AI service providers from training their models on user content of Superhuman customers.",
+      "words": [
+        [
+          "=",
+          "Trusted service providers. We use "
+        ],
+        [
+          "+",
+          "trusted "
+        ],
+        [
+          "=",
+          "service providers "
+        ],
+        [
+          "-",
+          "like Amazon Web Services "
+        ],
+        [
+          "=",
+          "to "
+        ],
+        [
+          "-",
+          "provide"
+        ],
+        [
+          "+",
+          "help"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "services that allow us to serve"
+        ],
+        [
+          "+",
+          "power"
+        ],
+        [
+          "=",
+          " our "
+        ],
+        [
+          "-",
+          "users"
+        ],
+        [
+          "+",
+          "products and operate our business. They help with things like payment processing, AI technology, and cloud storage"
+        ],
+        [
+          "=",
+          ". These trusted service providers are bound by agreements that require them to follow data privacy and security requirements and "
+        ],
+        [
+          "-",
+          "only"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "follow"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "instructions."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "For"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the way"
+        ],
+        [
+          "+",
+          "example,"
+        ],
+        [
+          "=",
+          " we "
+        ],
+        [
+          "-",
+          "tell"
+        ],
+        [
+          "+",
+          "restrict"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "them"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "AI service providers from training their models on user content of Superhuman customers"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Marketplace Participants. Using our online marketplace, you can choose to build, access, use, purchase, or integrate (collectively, \"use\") agents, apps, packs, applications, code, plugins, content, services, extensions, or other third-party offerings with your Superhuman account(s). If you choose to use a third-party offering, Superhuman may disclose information to that third party and/or an associated API provider in accordance with your settings. Superhuman does not own or control the third-party offerings available through our marketplace, so please review the policies and choices offered by any third party (including an associated API provider) you choose to engage or integrate.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Government agencies, regulators, and similar authorities. We may disclose your information to governmental agencies, regulators, and other authorities or authorized parties if we determine that such disclosure is reasonably necessary to (a) comply with any applicable law, regulation, legal process, or appropriate governmental request or (b) protect ourselves, our users, or others from fraud, abuse, or other illegal or potentially harmful activities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Organization IT administrators and representatives. When you join Grammarly through a company, organization, or other legal entity (e.g., through Grammarly Business, Grammarly for Education, or certain Grammarly Pro offerings), the administrator of that team may access and control your Grammarly account (for Grammarly products, see below ). If you created an account using an email address belonging to your employer or organization, we may share your email address with the administrators or representatives of that employer or organization to, for example, allow them to invite you to a Grammarly Business account or reach out to them about purchasing Grammarly Business.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Other users. If you join a Coda, Grammarly Business or Grammarly for Education account or create an account with an email address belonging to your employer or organization, we may suggest you as a potential collaborator to other users of that account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Advertising partners . We engage other companies to provide analytics services, serve advertisements promoting Grammarly across the web and in other companies' mobile apps, and perform related services. We do not make user content available to these advertising partners. These companies may use cookies, web beacons, pixels, and other technologies to collect limited information about your interactions with our marketing websites, such as a cookie ID or device identifier and a link you click or page you visit on Grammarly's websites. In addition, we may work with advertising partners to translate other identifiers, such as your email address, into a unique identifier (called a hashed value) that such partners can then use to show ads promoting Grammarly on other websites and online services. These disclosures of hashed identifiers and information disclosed through advertising cookies and similar technologies may constitute \"targeted advertising,\" \"sharing,\" or \"selling\" under certain privacy laws, and you may opt out at any time. See the \" Your Opt-Out Rights and Communication Choices \" section for information about how to opt out of these disclosures.",
+      "after": "Advertising partners. We engage other companies to serve advertisements promoting our products and our company and to perform related services. We do not make user content available to these companies . These companies may use Cookies to collect limited information about your interactions with our websites, such as a cookie ID or device identifier and a link you click or page you visit on our websites. In addition, we may work with advertising partners to translate your email address or phone number into a unique identifier that such partners can then use to show ads promoting our products on other websites and online services. These activities-disclosing unique IDs and disclosing data through Cookies-may constitute \"targeted advertising\", \"sharing\", or \"selling\" under certain privacy laws, and depending on where you live, we may require your consent or you may be able to opt out of such activities. See \" Your Rights and Choices \" below for more.",
+      "words": [
+        [
+          "=",
+          "Advertising partners"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We engage other companies to "
+        ],
+        [
+          "-",
+          "provide analytics services, "
+        ],
+        [
+          "=",
+          "serve advertisements promoting "
+        ],
+        [
+          "-",
+          "Grammarly"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "across the web"
+        ],
+        [
+          "+",
+          "products"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "other companies' mobile apps,"
+        ],
+        [
+          "+",
+          "company"
+        ],
+        [
+          "=",
+          " and"
+        ],
+        [
+          "+",
+          " to"
+        ],
+        [
+          "=",
+          " perform related services. We do not make user content available to these "
+        ],
+        [
+          "-",
+          "advertising"
+        ],
+        [
+          "+",
+          "companies"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "partners"
+        ],
+        [
+          "=",
+          ". These companies may use "
+        ],
+        [
+          "-",
+          "cookies, web beacons, pixels, and other technologies"
+        ],
+        [
+          "+",
+          "Cookies"
+        ],
+        [
+          "=",
+          " to collect limited information about your interactions with our"
+        ],
+        [
+          "-",
+          " marketing"
+        ],
+        [
+          "=",
+          " websites, such as a cookie ID or device identifier and a link you click or page you visit on "
+        ],
+        [
+          "-",
+          "Grammarly's"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " websites. In addition, we may work with advertising partners to translate "
+        ],
+        [
+          "-",
+          "other identifiers, such as "
+        ],
+        [
+          "=",
+          "your email address"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " or phone number"
+        ],
+        [
+          "=",
+          " into a unique identifier"
+        ],
+        [
+          "-",
+          " (called a hashed value)"
+        ],
+        [
+          "=",
+          " that such partners can then use to show ads promoting "
+        ],
+        [
+          "-",
+          "Grammarly"
+        ],
+        [
+          "+",
+          "our products"
+        ],
+        [
+          "=",
+          " on other websites and online services. These "
+        ],
+        [
+          "-",
+          "disclosures"
+        ],
+        [
+          "+",
+          "activities-disclosing"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "unique"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "hashed identifiers"
+        ],
+        [
+          "+",
+          "IDs"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "disclosing"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "disclosed"
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " through "
+        ],
+        [
+          "-",
+          "advertising cookies and similar technologies may"
+        ],
+        [
+          "+",
+          "Cookies-may"
+        ],
+        [
+          "=",
+          " constitute \"targeted advertising"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          "\""
+        ],
+        [
+          "=",
+          " \"sharing"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          "\""
+        ],
+        [
+          "=",
+          " or \"selling\" under certain privacy laws, and "
+        ],
+        [
+          "+",
+          "depending on where you live, we may require your consent or "
+        ],
+        [
+          "=",
+          "you may "
+        ],
+        [
+          "-",
+          "opt"
+        ],
+        [
+          "+",
+          "be"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "out at any time. See the \" Your Opt-Out Rights and Communication Choices \" section for information about how"
+        ],
+        [
+          "+",
+          "able"
+        ],
+        [
+          "=",
+          " to opt out of "
+        ],
+        [
+          "-",
+          "these"
+        ],
+        [
+          "+",
+          "such"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "disclosures"
+        ],
+        [
+          "+",
+          "activities"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          " See \" Your Rights and Choices \" below for more."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Government, legal, and similar authorities. We may disclose information about you to governmental agencies, regulators, and other authorities or authorized parties to comply with any applicable law, regulation, legal process, or appropriate governmental request. We may also disclose your personal information to protect ourselves, our users, or others from fraud, abuse, or other illegal or potentially harmful activities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Disclosure in the event of merger, sale, or other asset transfer. If we are involved in a merger, acquisition, financing due diligence, reorganization, bankruptcy, receivership, purchase or sale of some or all assets, or transition of service to another provider, then your information may be sold or transferred as part of such a transaction, as permitted by law and/or contract.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "An acquirer of Grammarly's business or assets. We may disclose personal data to manage or give effect to a reorganization, restructuring, merger, acquisition, or whole or partial sale or transfer of our business or assets (\" Business Transaction \") that our business decides to enter into. We'll notify you (for example, via a message to the email address associated with your account) of any Business Transaction involving your personal data and outline your choices in that event.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "With your consent or otherwise at your direction. If you consent to us disclosing your personal data to a particular recipient or otherwise direct us to do so, we may do so.",
+      "after": "With your consent or otherwise at your direction. If you consent to us disclosing your information to another user or other recipient or otherwise direct us to share your information, we may do so.",
+      "words": [
+        [
+          "=",
+          "With your consent or otherwise at your direction. If you consent to us disclosing your "
+        ],
+        [
+          "-",
+          "personal data"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "another"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "particular"
+        ],
+        [
+          "+",
+          "user or other"
+        ],
+        [
+          "=",
+          " recipient or otherwise direct us to "
+        ],
+        [
+          "-",
+          "do"
+        ],
+        [
+          "+",
+          "share"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "so"
+        ],
+        [
+          "+",
+          "your information"
+        ],
+        [
+          "=",
+          ", we may do so."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Security and Retention",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your Privacy Rights & Choices",
+      "after": "Your Rights and Choices",
+      "words": [
+        [
+          "=",
+          "Your"
+        ],
+        [
+          "-",
+          " Privacy"
+        ],
+        [
+          "=",
+          " Rights "
+        ],
+        [
+          "-",
+          "&"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " Choices"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "AI training control. As described above , you can decide whether Superhuman can use your user content to train our AI models by adjusting the available training control(s) in your account settings.",
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Opt out of targeted advertising. As described above , we work with select advertising partners to promote Grammarly on other websites and online services. Depending on your location, you can opt out of these disclosures following the instructions presented when you click the link titled \"Your Privacy Choices\" on the footer of our websites.",
+      "after": "Opt out of targeted advertising. We work with advertising partners to promote our products on other websites and online services. Depending on your location, you can opt out of these disclosures following the instructions presented when you click the link titled \"Your Privacy Choices\" on the footer of each Superhuman product website.",
+      "words": [
+        [
+          "=",
+          "Opt out of targeted advertising. "
+        ],
+        [
+          "-",
+          "As described above , we"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " work with"
+        ],
+        [
+          "-",
+          " select"
+        ],
+        [
+          "=",
+          " advertising partners to promote "
+        ],
+        [
+          "-",
+          "Grammarly"
+        ],
+        [
+          "+",
+          "our products"
+        ],
+        [
+          "=",
+          " on other websites and online services. Depending on your location, you can opt out of these disclosures following the instructions presented when you click the link titled \"Your Privacy Choices\" on the footer of "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "each"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "websites"
+        ],
+        [
+          "+",
+          "Superhuman product website"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Other choices regarding cookies and similar technologies . Depending on your location, Grammarly and Coda offer controls on our websites to turn off use of cookies, pixels, and similar technologies for such purposes. Please follow the prompts behind the \"Your Privacy Choices \" links offered in the footer of Grammarly websites and Coda websites to opt out of such activities for each service. For Coda, you can find additional information here and here . All users can adjust browser settings to remove or reject browser cookies.",
+      "after": "Control cookies and similar technologies. You can use controls in your internet browser to limit how the websites you visit use cookies or withdraw your consent by clearing or blocking cookies. Depending on your location, we offer additional controls on our websites to turn off use of cookies, pixels, and similar technologies for non-essential purposes. Please see our Privacy and Data Rights, Choices and Cookies page for more information.",
+      "words": [
+        [
+          "-",
+          "Other choices regarding"
+        ],
+        [
+          "+",
+          "Control"
+        ],
+        [
+          "=",
+          " cookies and similar technologies"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "+",
+          "You can use controls in your internet browser to limit how the websites you visit use cookies or withdraw your consent by clearing or blocking cookies"
+        ],
+        [
+          "=",
+          ". Depending on your location, "
+        ],
+        [
+          "-",
+          "Grammarly and Coda"
+        ],
+        [
+          "+",
+          "we"
+        ],
+        [
+          "=",
+          " offer"
+        ],
+        [
+          "+",
+          " additional"
+        ],
+        [
+          "=",
+          " controls on our websites to turn off use of cookies, pixels, and similar technologies for "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "non-essential"
+        ],
+        [
+          "=",
+          " purposes. Please "
+        ],
+        [
+          "-",
+          "follow"
+        ],
+        [
+          "+",
+          "see"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the prompts behind the \"Your"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " Privacy "
+        ],
+        [
+          "+",
+          "and Data Rights, "
+        ],
+        [
+          "=",
+          "Choices"
+        ],
+        [
+          "-",
+          " \" links offered in the footer of Grammarly websites"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "Coda"
+        ],
+        [
+          "+",
+          "Cookies"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "websites to opt out of such activities"
+        ],
+        [
+          "+",
+          "page"
+        ],
+        [
+          "=",
+          " for "
+        ],
+        [
+          "-",
+          "each service. For Coda, you can find additional"
+        ],
+        [
+          "+",
+          "more"
+        ],
+        [
+          "=",
+          " information"
+        ],
+        [
+          "-",
+          " here and here "
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " All users can adjust browser settings to remove or reject browser cookies."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Stop us from using your personal data for marketing communications. You can ask us to stop using your personal data to send you marketing emails by following the instructions in those emails. Alternatively, to stop receiving marketing emails promoting Grammarly, you can contact us using the contact information below or, to stop receiving emails promoting Coda, by contacting us at support@coda.io.",
+      "after": "Unsubscribe from marketing communications. You can unsubscribe from our marketing emails by following the instructions in those emails, adjusting the marketing communications preferences in your settings, or emailing us at privacy@superhuman.com .",
+      "words": [
+        [
+          "-",
+          "Stop us"
+        ],
+        [
+          "+",
+          "Unsubscribe"
+        ],
+        [
+          "=",
+          " from"
+        ],
+        [
+          "-",
+          " using your personal data for"
+        ],
+        [
+          "=",
+          " marketing communications. You can "
+        ],
+        [
+          "-",
+          "ask"
+        ],
+        [
+          "+",
+          "unsubscribe"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "us"
+        ],
+        [
+          "+",
+          "from"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to stop using your personal data to send you"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " marketing emails by following the instructions in those emails"
+        ],
+        [
+          "-",
+          ". Alternatively"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "adjusting"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "stop receiving"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " marketing "
+        ],
+        [
+          "-",
+          "emails"
+        ],
+        [
+          "+",
+          "communications"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "promoting"
+        ],
+        [
+          "+",
+          "preferences"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Grammarly"
+        ],
+        [
+          "+",
+          "in your settings"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "can contact us using the contact information below or, to stop receiving emails promoting Coda, by contacting"
+        ],
+        [
+          "+",
+          "emailing"
+        ],
+        [
+          "=",
+          " us at "
+        ],
+        [
+          "-",
+          "support"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          "@"
+        ],
+        [
+          "-",
+          "coda"
+        ],
+        [
+          "+",
+          "superhuman"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          "io"
+        ],
+        [
+          "+",
+          "com "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Mobile push notifications. With your permission, we may send push notifications to your mobile device. You can deactivate these notifications at any time by changing the settings on your mobile device.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data rights. Depending on where you live, you may have rights under privacy laws to access, correct, or delete your personal data, as well as other rights, all as described below. Please review our Privacy and Data Rights, Choices and Cookies page for information on how to make these requests for the different Superhuman products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data Transfers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Related Privacy Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "This Privacy Policy does not apply to user content you upload or create using such accounts. Instead, we process your user content in accordance with the contract and data protection terms with that Organization.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your Organization can access and control your account. If you created an account using an email address belonging to your Organization, we may share your email address or other usage information with the administrators or representatives of that Organization.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you join an Organization account or create an account with an email address belonging to your Organization, we may suggest you as a potential collaborator to other users of that account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You should contact your Organization to exercise any of your rights related to your information. If you contact us with a request, we will refer your request to the Organization that provides you with access to the product, or ask that you do the same, and we will assist that Organization in responding to your request.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Additional US State Law Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To turn off our use of cookies and similar technologies for such purposes, follow the instructions presented when you click the link titled \"Your Privacy Choices\" on the footer of each Superhuman product website. Your opt-out choice will be linked to your browser only; therefore, you will need to renew your opt-out choice if you visit from a new device or browser, or if you clear your browser's cookies. Alternatively, you may visit Superhuman websites with a Global Privacy Control or other legally recognized universal opt-out signal enabled.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To turn off our use of unique identifiers generated from your email address or phone number for such purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Please review our Privacy and Data Rights, Choices and Cookies page for more information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Additional European Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Superhuman Platform Inc., 2261 Market Street, STE 85232, San Francisco, CA 94114",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can contact us at privacy@superhuman.com .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For users in the EEA: You can contact VeraSafe at VeraSafe Ireland Ltd, Unit 3D North Point House, North Point Business Park, New Mallow Road, Cork T23AT2P, Ireland.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For users in the UK: You can contact VeraSafe at VeraSafe United Kingdom Ltd., 37 Albert Embankment, London SE1 7TL, United Kingdom.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Purpose",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Relevant Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legal Basis",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide and tailor our products to you",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "All categories of data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If there's a contractual obligation for us to process your information to fulfill our contract with you, or to take steps at your request prior to entering into a contract with you: contractual necessity (Art. 6 (1)(b) GDPR/UK GDPR) Otherwise, we process your information because we have a legitimate interest in providing a relevant, well-functioning service to you (Art.6(1)(f) GDPR/ UK GDPR)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Improve our products and build new ones",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account information Technical information Usage data User content Information we infer",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We have a legitimate interest in operating and improving our services and developing new products (Art. 6 (1)(f) GDPR/ UK GDPR)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Managing events",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We have a legitimate interest in organizing and managing events (Art. 6 (1)(f) GDPR/ UK GDPR)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To develop and improve AI",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "All categories of data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We have a legitimate interest in operating and improving our services and developing new products through the use of AI (Art. 6 (1)(f) GDPR/ UK GDPR)",
+      "ai_terms": [
+        "AI",
+        "improve our services",
+        "legitimate interest"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Secure our products and troubleshoot problems",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Technical information Usage data Account information Feedback and communications Cookie data Payment information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We have a legitimate interest in ensuring the security of our services and data (Art. 6 (1)(f) GDPR/ UK GDPR)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Process payments",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Payment information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "It is necessary for us to process your personal data in order to perform our contract with you, or to take steps at your request prior to entering into a contract with you (Art. 6 (1)(b) GDPR/ UK GDPR) We have a legitimate interest in improving and troubleshooting our payment processes (Art. 6 (1)(f) GDPR/ UK GDPR)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communicate with you and provide customer service",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account information Communications with us and feedback",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We have a legitimate interest in managing our relationship with you (Art. 6 (1)(f) GDPR/ UK GDPR)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Market and advertise our products to you",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account information Usage data Information we infer Cookie data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your consent where required (Art. 6 (1)(a) GDPR/ UK GDPR) We have a legitimate interest in promoting our products and conducting market research (Art. 6 (1)(f) GDPR/ UK GDPR)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Handle compliance issues and protect against harm",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "All categories of data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Where we have a legal obligation under EEA/UK laws (for EEA/ UK users respectively): We have a legal obligation to comply with applicable laws and regulations (Art. 6 (1)(c) GDPR/ UK GDPR) Where we have a legal obligation under other laws : We have a legitimate interest in protecting our business interests and legal rights, and the interests and legal rights of our users (Art. 6 (1)(f) GDPR. UK GDPR)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your European Privacy Rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The right of access, which enables you to receive a copy of your information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The right to rectification, which enables you to correct any inaccurate or incomplete information we hold about you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The right to erasure, which enables you to ask us to delete your information in certain circumstances.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The right to restrict processing, which enables you to ask us to halt the processing of your information in certain circumstances.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The right to object, which enables you to object to us processing your information on the basis of our legitimate interests (or those of a third party), including processing for direct marketing purposes or profiling for purposes of direct marketing.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The right to data portability, which enables you to ask us to transmit information that you have provided to us, to a third party without hindrance, or to give you a copy of it so that you can transmit it to a third party, where technically feasible.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you live in France : the right to instruct us on use of your information after your death, which enables you to instruct us now on the retention, deletion, and disclosure of your information after your death. You can change or revoke such instructions at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you live in Italy : the right to stop your heirs exercising your GDPR rights after your death through a written declaration. You may change or revoke these instructions at any time. This does not affect the exercise, by third parties, of property rights arising from your death, nor the right to defend their interests in court.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Request a personal data report. You can submit an access request for your data through your Grammarly account settings .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Correct or update your data. You can update your name, email address, and language preferences through your Grammarly account settings. If you registered for Grammarly using Google or Facebook, or if you otherwise have problems updating this information, please submit a support ticket .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Delete your data. You can remove your personal data from Grammarly by deleting your account . Note that if you use a paid Grammarly account as part of an account managed by your employer, organization, or other legal entity, you may need to ask the administrator of your account to request deletion or remove you from their account before we can act on your request.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Move your data out of Grammarly. You can download the documents you've stored in your Grammarly account by following the steps here . You can download your billing receipts by following the instructions here and download a copy of your document statistics by following the instructions here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Coda. If you would like to submit a request to exercise your rights related to Coda, please submit a request by emailing support@coda.io with the subject line \"Rights Request,\" or complete an Export My Data or Delete My Account request through the Coda Account Settings page under \"Advanced Settings.\"",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "California Notice at Collection & Additional Information for Residents of Certain US States",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Grammarly and Coda offer controls on our websites to turn off use of cookies, pixels, and similar technologies for such purposes. Please follow the prompts behind the \"Your Privacy Choices\" links offered in the footer of Grammarly websites and Coda websites to opt out of such activities for each service. (For Coda, you can also access such controls here .) Your opt-out choice will be linked to your browser only; therefore, you will need to renew your opt-out choice if you visit Grammarly or Coda websites from a new device or browser, or if you clear your browser's cookies. You can also opt out by visiting Grammarly or Coda websites with a legally recognized universal opt-out signal enabled, such as the Global Privacy Control.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You may also opt out of Grammarly sharing a hashed version of your email address with advertising partners to promote Grammarly on third-party websites and services. If you have a Grammarly account, use the control in your account settings to do so. If you do not have a Grammarly account, please contact us at privacy@grammarly.com to opt out. You may opt out of Coda sharing a hashed version of your email address with advertising partners by contacting support@coda.io.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Notice to End Users on a Grammarly Business or Grammarly for Education or Certain Grammarly Pro Plans",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Access information related to your account, such as usage data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Control your account, including restricting or terminating your access to it",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contact Information"
+    }
+  ]
+}

@@ -1,0 +1,1091 @@
+{
+  "id": "a-20240502-docusign--privacy",
+  "app_id": "docusign",
+  "app_name": "DocuSign",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.docusign.com/privacy",
+  "detected_at": "2024-05-02T18:54:56Z",
+  "previous_check": "2024-04-01",
+  "wayback_url": "https://web.archive.org/web/20240502185456/https://www.docusign.com/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20240401112401/https://www.docusign.com/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "model training",
+    "models"
+  ],
+  "summary": "31 paragraphs edited. Changed wording mentions “AI”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "AI Model Training. AI models must be trained in order to perform accurately. Through training, an AI model learns to recognize patterns and make predictions. Docusign has implemented role-based access controls and technical and organizational security measures to help minimize the privacy impact to individuals when…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 31
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Purpose"
+    },
+    {
+      "kind": "change",
+      "before": "At DocuSign, protecting privacy is a key priority. The purpose of this document is to set out how DocuSign, Inc. and its affiliates (\"us,\" \"our,\" or \"we\") collect, use, store, or otherwise process personal information about customers and other individuals (collectively \"you\") who access or use our websites, including docusign.com and docusign.net, our mobile applications, our web client or professional client, and/or any of our other websites, products, or services that link to this Privacy Notice (the \"Services\"). By using our Services, you understand that we will collect and use your personal information as described in this Privacy Notice.",
+      "after": "At Docusign, protecting privacy is a key priority. The purpose of this document is to set out how Docusign, Inc. and its affiliates (\"us,\" \"our,\" or \"we\") collect, use, store, or otherwise process personal information about customers and other individuals (collectively \"you\") who access or use our websites, including docusign.com and docusign.net, our mobile applications, our web client or professional client, and/or any of our other websites, products, or services that link to this Privacy Notice (the \"Services\"). By using our Services, you understand that we will collect and use your personal information as described in this Privacy Notice.",
+      "words": [
+        [
+          "=",
+          "At "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          ", protecting privacy is a key priority. The purpose of this document is to set out how "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          ", Inc. and its affiliates (\"us,\" \"our,\" or \"we\") collect, use, store, or otherwise process personal information about customers and other individuals (collectively \"you\") who access or use our websites, including docusign.com and docusign.net, our mobile applications, our web client or professional client, and/or any of our other websites, products, or services that link to this Privacy Notice (the \"Services\"). By using our Services, you understand that we will collect and use your personal information as described in this Privacy Notice."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "In some cases, we may process your personal information pursuant to an agreement with a third-party organization. In those cases, the terms of that agreement may govern how we process your personal information. If you believe a third-party organization has asked us to process your personal information on their behalf, please consult with them in the first instance, as they will be responsible for how we process your information. This Privacy Notice (\"Notice\") does not apply to any third-party websites and apps that you may use, including those to which we link in our Services. You should review the terms and policies for third-party websites and apps before clicking on any links."
+    },
+    {
+      "kind": "change",
+      "before": "DocuSign's core product and Services help users create, complete, and show the validity of digital or electronic transactions, such as electronically signing a contract for mobile phone services or placing a digital signature on a loan application. As part of our Services, users want us to collect and record information that helps the parties prove the validity of the transactions, such as the names of the persons who are involved in the transactions and the devices those persons use.",
+      "after": "Docusign's core product and Services help users create, complete, and show the validity of digital or electronic transactions, such as electronically signing a contract for mobile phone services or placing a digital signature on a loan application. As part of our Services, users want us to collect and record information that helps the parties prove the validity of the transactions, such as the names of the persons who are involved in the transactions and the devices those persons use.",
+      "words": [
+        [
+          "-",
+          "DocuSign's"
+        ],
+        [
+          "+",
+          "Docusign's"
+        ],
+        [
+          "=",
+          " core product and Services help users create, complete, and show the validity of digital or electronic transactions, such as electronically signing a contract for mobile phone services or placing a digital signature on a loan application. As part of our Services, users want us to collect and record information that helps the parties prove the validity of the transactions, such as the names of the persons who are involved in the transactions and the devices those persons use."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We recommend that you read this Notice in full to ensure you are fully informed about the way we collect, use, store, or otherwise process your personal information as well as your privacy rights. However, if you want to skip to a particular section of this Notice, please refer to the table of contents below."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You also provide us with personal information about others when you use parts of our Services, such as when you:"
+    },
+    {
+      "kind": "change",
+      "before": "Start or participate in an electronic transaction, such as an envelope within DocuSign Signature.",
+      "after": "Start or participate in an electronic transaction, such as an envelope within Docusign Signature.",
+      "words": [
+        [
+          "=",
+          "Start or participate in an electronic transaction, such as an envelope within "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Signature."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Share information in DocuSign Rooms Service.",
+      "after": "Share information in Docusign Rooms Service.",
+      "words": [
+        [
+          "=",
+          "Share information in "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Rooms Service."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Add others as a member to an existing account."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Personal Information We Collect from Other Sources. Subject to applicable law, we may collect personal information about you from others, such as:"
+    },
+    {
+      "kind": "change",
+      "before": "Third-Party Sources. Examples of third-party sources include marketers, partners, researchers, affiliates (companies under common ownership or control of DocuSign), service providers, and others where they are legally allowed to share your personal information with us. For example, if you register for our Services on another website, the website may provide your personal information to us.",
+      "after": "Third-Party Sources. Examples of third-party sources include marketers, partners, researchers, affiliates (companies under common ownership or control of Docusign), service providers, and others where they are legally allowed to share your personal information with us. For example, if you register for our Services on another website, the website may provide your personal information to us.",
+      "words": [
+        [
+          "=",
+          "Third-Party Sources. Examples of third-party sources include marketers, partners, researchers, affiliates (companies under common ownership or control of "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          "), service providers, and others where they are legally allowed to share your personal information with us. For example, if you register for our Services on another website, the website may provide your personal information to us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Other Customers. Other customers may give us your personal information. For example, if a customer wants you to sign an electronic document in our Services, he or she will give us your email address and name."
+    },
+    {
+      "kind": "same",
+      "text": "Combining Personal Information from Different Sources. We may combine the personal information we receive from other sources with personal information we collect from you (or your device) and use it as described in this Notice."
+    },
+    {
+      "kind": "change",
+      "before": "Personal Information We Collect & Process on Behalf of Customers. When our business customers use certain Services, we generally process and store limited personal information on their behalf as a data processor. For example, in the context of DocuSign eSignature, when a customer uploads contracts or other documents for review or signature, we act as a data processor and process the documents on the customer's behalf and in accordance with their instructions. In those instances, the customer is the data controller and is responsible for most aspects of the processing of the personal information. For certain products such as DocuSign's Contract Lifecycle Management (CLM) and Identity products, we may act as a processor and as a controller in certain circumstances (e.g., retention of transactional data to comply with DocuSign's legal obligations). If you have any questions or concerns about how personal information is processed in these cases, including how to exercise your rights as a data subject, you should contact the customer (either your employer or the individual or entity requesting your signature). If we receive any rights requests concerning instances where we act as a data processor, we will forward your query on to the relevant customer.",
+      "after": "Personal Information We Collect & Process on Behalf of Customers. When our business customers use certain Services, we generally process and store limited personal information on their behalf as a data processor. For example, in the context of Docusign eSignature, when a customer uploads contracts or other documents for review or signature, we act as a data processor and process the documents on the customer's behalf and in accordance with their instructions. In those instances, the customer is the data controller and is responsible for most aspects of the processing of the personal information. For certain products such as Docusign's Contract Lifecycle Management (CLM) and Identity products, we may act as a processor and as a controller in certain circumstances (e.g., retention of transactional data to comply with Docusign's legal obligations). If you have any questions or concerns about how personal information is processed in these cases, including how to exercise your rights as a data subject, you should contact the customer (either your employer or the individual or entity requesting your signature). If we receive any rights requests concerning instances where we act as a data processor, we will forward your query on to the relevant customer.",
+      "words": [
+        [
+          "=",
+          "Personal Information We Collect & Process on Behalf of Customers. When our business customers use certain Services, we generally process and store limited personal information on their behalf as a data processor. For example, in the context of "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " eSignature, when a customer uploads contracts or other documents for review or signature, we act as a data processor and process the documents on the customer's behalf and in accordance with their instructions. In those instances, the customer is the data controller and is responsible for most aspects of the processing of the personal information. For certain products such as "
+        ],
+        [
+          "-",
+          "DocuSign's"
+        ],
+        [
+          "+",
+          "Docusign's"
+        ],
+        [
+          "=",
+          " Contract Lifecycle Management (CLM) and Identity products, we may act as a processor and as a controller in certain circumstances (e.g., retention of transactional data to comply with "
+        ],
+        [
+          "-",
+          "DocuSign's"
+        ],
+        [
+          "+",
+          "Docusign's"
+        ],
+        [
+          "=",
+          " legal obligations). If you have any questions or concerns about how personal information is processed in these cases, including how to exercise your rights as a data subject, you should contact the customer (either your employer or the individual or entity requesting your signature). If we receive any rights requests concerning instances where we act as a data processor, we will forward your query on to the relevant customer."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2. Use of Personal Information and Lawful Bases for Processing"
+    },
+    {
+      "kind": "change",
+      "before": "In general, and subject to applicable law, we will use your personal information to provide, maintain, and improve our Services, develop new Services, and market our DocuSign products and Services. Please see the section below entitled \"Further Information on the Personal Information We Process and Our Purposes,\" which provides more specific information on these purposes, examples of the types of information processed for these purposes, and the lawful bases (i.e., legal grounds) on which we rely to process it.",
+      "after": "In general, and subject to applicable law, we will use your personal information to provide, maintain, and improve our Services, develop new Services, and market our Docusign products and Services. Please see the section below entitled \"Further Information on the Personal Information We Process and Our Purposes,\" which provides more specific information on these purposes, examples of the types of information processed for these purposes, and the lawful bases (i.e., legal grounds) on which we rely to process it.",
+      "words": [
+        [
+          "=",
+          "In general, and subject to applicable law, we will use your personal information to provide, maintain, and improve our Services, develop new Services, and market our "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " products and Services. Please see the section below entitled \"Further Information on the Personal Information We Process and Our Purposes,\" which provides more specific information on these purposes, examples of the types of information processed for these purposes, and the lawful bases (i.e., legal grounds) on which we rely to process it."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Lawful Basis for Processing Your Personal Information . If applicable data protection law requires a lawful basis for processing, and where DocuSign acts as a data controller, our lawful basis for collecting and using the personal information described in this Notice will depend on the type of personal information concerned and the specific context in which we collect or use it.",
+      "after": "Lawful Basis for Processing Your Personal Information . If applicable data protection law requires a lawful basis for processing, and where Docusign acts as a data controller, our lawful basis for collecting and using the personal information described in this Notice will depend on the type of personal information concerned and the specific context in which we collect or use it.",
+      "words": [
+        [
+          "=",
+          "Lawful Basis for Processing Your Personal Information . If applicable data protection law requires a lawful basis for processing, and where "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " acts as a data controller, our lawful basis for collecting and using the personal information described in this Notice will depend on the type of personal information concerned and the specific context in which we collect or use it."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We normally collect or use personal information only where we need the personal information to perform a contract with you or where the processing is in our legitimate interests and not overridden by your data protection interests or fundamental rights and freedoms. In some cases, we may have a legal obligation to collect or retain personal information or may need the personal information to protect your vital interests or those of another person. In certain circumstances, we may ask for your consent (separately from any contract between us) before we collect, use, or disclose your personal data."
+    },
+    {
+      "kind": "same",
+      "text": "If we process sensitive personal information about you, as well as ensuring that one of the lawful bases referenced above applies, we will make sure that one or more of the grounds for processing sensitive personal information applies."
+    },
+    {
+      "kind": "change",
+      "before": "Note that in situations where DocuSign acts as a processor, it is our customer who determines the appropriate legal basis associated with processing activities, and queries about the applicable lawful basis should be directed to them.",
+      "after": "Note that in situations where Docusign acts as a processor, it is our customer who determines the appropriate legal basis associated with processing activities, and queries about the applicable lawful basis should be directed to them.",
+      "words": [
+        [
+          "=",
+          "Note that in situations where "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " acts as a processor, it is our customer who determines the appropriate legal basis associated with processing activities, and queries about the applicable lawful basis should be directed to them."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Further Information on the Personal Information We Process and Our Purposes"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Building, training and maintaining our artificial intelligence models through machine learning that power certain of our Services using de-identified Customer Data (with customer consent)"
+    },
+    {
+      "kind": "change",
+      "before": "Customer Data (as defined in DocuSign Master Services Agreement or DocuSign Sites & Services Terms and Conditions (as applicable))",
+      "after": "Customer Data (as defined in Docusign Master Services Agreement or Docusign Sites & Services Terms and Conditions (as applicable))",
+      "words": [
+        [
+          "=",
+          "Customer Data (as defined in "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Master Services Agreement or "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Sites & Services Terms and Conditions (as applicable))"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Usage Data"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Other Uses. We may aggregate the personal information we collect, or insights generated or derived from the use of our Services, or remove pieces of personal information (\"de-identify\") to limit or prevent identification of any particular user or device to help with goals like marketing, research and product development (including training our artificial intelligence models that power certain of our Services). Where such information has been aggregated and anonymized so that it is no longer considered personal information under applicable data protection law, this Notice does not apply."
+    },
+    {
+      "kind": "change",
+      "before": "AI Model Training. AI models must be trained in order to perform accurately. Through training, an AI model learns to recognize patterns and make predictions. DocuSign has implemented role-based access controls and technical and organizational security measures to help minimize the privacy impact to individuals when we train our AI models. We intentionally design our systems with functionality to avoid training models using personal information that customers may enter into our Services (except when we have consent from a customer to do so). DocuSign is committed to developing our Services that involve AI technology in accordance with our AI Innovation Principles.",
+      "after": "AI Model Training. AI models must be trained in order to perform accurately. Through training, an AI model learns to recognize patterns and make predictions. Docusign has implemented role-based access controls and technical and organizational security measures to help minimize the privacy impact to individuals when we train our AI models. We intentionally design our systems with functionality to avoid training models using personal information that customers may enter into our Services (except when we have consent from a customer to do so). Docusign is committed to developing our Services that involve AI technology in accordance with our AI Innovation Principles.",
+      "words": [
+        [
+          "=",
+          "AI Model Training. AI models must be trained in order to perform accurately. Through training, an AI model learns to recognize patterns and make predictions. "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " has implemented role-based access controls and technical and organizational security measures to help minimize the privacy impact to individuals when we train our AI models. We intentionally design our systems with functionality to avoid training models using personal information that customers may enter into our Services (except when we have consent from a customer to do so). "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " is committed to developing our Services that involve AI technology in accordance with our AI Innovation Principles."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "3. Disclosures of Personal Information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Service Providers. We disclose your personal information to service providers we use to support our Services. These companies provide services like intelligent search technology, intelligent analytics, advertising, authentication systems, bill collection, fraud detection, and customer support. We have contracts with our service providers with applicable privacy and data protection language and controls that require the safeguarding and lawful and proper use of your personal information."
+    },
+    {
+      "kind": "change",
+      "before": "Affiliates. We may disclose your personal information to other companies under common ownership or control with DocuSign. These companies use your personal information as described in this Notice.",
+      "after": "Affiliates. We may disclose your personal information to other companies under common ownership or control with Docusign. These companies use your personal information as described in this Notice.",
+      "words": [
+        [
+          "=",
+          "Affiliates. We may disclose your personal information to other companies under common ownership or control with "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          ". These companies use your personal information as described in this Notice."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Joint Marketing Partners. We may provide your personal information to sponsors of events, webinars, or sweepstakes for which you register, or other parties with whom we may engage in joint marketing activities."
+    },
+    {
+      "kind": "change",
+      "before": "Advertising and Marketing Partners. We may allow third-party advertising and marketing technologies and parties that support our advertising and marketing efforts (e.g., ad networks, ad measurement services, advertising analytics providers, remarketing providers, etc.) on our marketing websites that use cookies and similar technologies to deliver relevant and targeted content and advertising to you on the marketing websites and other websites you visit and applications you use.",
+      "after": "Advertising and Marketing Partners. We may allow third-party advertising and marketing technologies and parties that support our advertising and marketing efforts (e.g., ad networks, ad measurement services, advertising analytics providers, remarketing providers, etc.) on our marketing websites that use cookies and similar technologies to deliver relevant and targeted content and advertising to you on the marketing websites and other websites you visit and applications you use. Note that we do not deploy third-party advertising cookies in our products used by customers, such as eSignature, Contact Lifecycle, and Identify or disclose customer data to advertising and marketing partners.",
+      "words": [
+        [
+          "=",
+          "Advertising and Marketing Partners. We may allow third-party advertising and marketing technologies and parties that support our advertising and marketing efforts (e.g., ad networks, ad measurement services, advertising analytics providers, remarketing providers, etc.) on our marketing websites that use cookies and similar technologies to deliver relevant and targeted content and advertising to you on the marketing websites and other websites you visit and applications you use."
+        ],
+        [
+          "+",
+          " Note that we do not deploy third-party advertising cookies in our products used by customers, such as eSignature, Contact Lifecycle, and Identify or disclose customer data to advertising and marketing partners."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Public or Government Authorities. We may disclose your personal information to comply with our legal obligations, regulations, or contracts, or to respond to a court order, administrative, or judicial process, such as a subpoena, government audit, or search warrant where we are legally compelled to do so. We also may disclose your information when there are threats to the physical safety of any person, violations of DocuSign policies or other agreements, or to protect the legal rights of third parties, including our employees, users, or the public.",
+      "after": "Public or Government Authorities. We may disclose your personal information to comply with our legal obligations, regulations, or contracts, or to respond to a court order, administrative, or judicial process, such as a subpoena, government audit, or search warrant where we are legally compelled to do so. We also may disclose your information when there are threats to the physical safety of any person, violations of Docusign policies or other agreements, or to protect the legal rights of third parties, including our employees, users, or the public.",
+      "words": [
+        [
+          "=",
+          "Public or Government Authorities. We may disclose your personal information to comply with our legal obligations, regulations, or contracts, or to respond to a court order, administrative, or judicial process, such as a subpoena, government audit, or search warrant where we are legally compelled to do so. We also may disclose your information when there are threats to the physical safety of any person, violations of "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " policies or other agreements, or to protect the legal rights of third parties, including our employees, users, or the public."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Corporate Transactions. Your personal information may be disclosed or transferred to relevant third parties in the event of, or as part of the due diligence for, any proposed or actual reorganization, sale, merger, consolidation, joint venture, assignment, transfer, or other disposition of all or part of our business, assets, or stock (including in connection with any bankruptcy or similar proceeding). If a corporate transaction occurs, we will provide notification of any changes to the control of your information, as well as choices you may have."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Your personal information may also be disclosed as described below:"
+    },
+    {
+      "kind": "change",
+      "before": "Other DocuSign users. When you allow others to access, use, or edit content in your account, we provide that content to them. For example, if you send an envelope to others for review or signature, we make the contents of the envelope available to them.",
+      "after": "Other Docusign users. When you allow others to access, use, or edit content in your account, we provide that content to them. For example, if you send an envelope to others for review or signature, we make the contents of the envelope available to them.",
+      "words": [
+        [
+          "=",
+          "Other "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " users. When you allow others to access, use, or edit content in your account, we provide that content to them. For example, if you send an envelope to others for review or signature, we make the contents of the envelope available to them."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Payment Processors . When you make a payment to another user within our Services, we disclose your payment method details to the third-party payment processor selected by you."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "User-Generated Content. When you comment on our blogs or in our community forums, this information may also be read, collected, and used by others."
+    },
+    {
+      "kind": "change",
+      "before": "Profile Information . When you create a DocuSign profile, other DocuSign users can view your profile information. If you would like to make this information private, please visit your account settings.",
+      "after": "Profile Information . When you create a Docusign profile, other Docusign users can view your profile information. If you would like to make this information private, please visit your account settings.",
+      "words": [
+        [
+          "=",
+          "Profile Information . When you create a "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " profile, other "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " users can view your profile information. If you would like to make this information private, please visit your account settings."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your Employer or Organization. When you create an account or user role with an email address assigned to you as an employee, contractor, or member of an organization (e.g., yourname@youremployer.com or yourname@nonprofit.org), that organization (if it is a DocuSign customer with certain features) can find your account and take certain actions that may affect your account.",
+      "after": "Your Employer or Organization. When you create an account or user role with an email address assigned to you as an employee, contractor, or member of an organization (e.g., yourname@youremployer.com or yourname@nonprofit.org), that organization (if it is a Docusign customer with certain features) can find your account and take certain actions that may affect your account.",
+      "words": [
+        [
+          "=",
+          "Your Employer or Organization. When you create an account or user role with an email address assigned to you as an employee, contractor, or member of an organization (e.g., yourname@youremployer.com or yourname@nonprofit.org), that organization (if it is a "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " customer with certain features) can find your account and take certain actions that may affect your account."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4. Retention of Personal Information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Profile. You are not required to fill out a profile. If you do, you can access and review this personal information. If any personal information is inaccurate or incomplete, you can make changes in your account settings."
+    },
+    {
+      "kind": "change",
+      "before": "Marketing Messages . You can opt out of email marketing messages we send you by clicking on the \"unsubscribe\" link in the email message or unsubscribe here ( https://pref.docusign.com/preference-center ). Please note that we may send you one message to confirm that you want to opt-out. If you are a registered user of our Services, or if you have engaged in transactions with us, we may continue to send transactional or relationship messages (e.g., signing notifications or account notifications) after you opt out of marketing messages. If you would like your phone number added to our internal Do-Not-Call list to opt out of telemarketing messages, please contact us via the DocuSign Privacy Request Portal . Please include your first name, last name, company, and phone number. You can also let us know at any time, including during a telemarketing call, that you do not want to be called again for telemarketing purposes.",
+      "after": "Marketing Messages . You can opt out of email marketing messages we send you by clicking on the \"unsubscribe\" link in the email message or unsubscribe here ( https://pref.docusign.com/preference-center ). Please note that we may send you one message to confirm that you want to opt-out. If you are a registered user of our Services, or if you have engaged in transactions with us, we may continue to send transactional or relationship messages (e.g., signing notifications or account notifications) after you opt out of marketing messages. If you would like your phone number added to our internal Do-Not-Call list to opt out of telemarketing messages, please contact us via the Docusign Privacy Request Portal . Please include your first name, last name, company, and phone number. You can also let us know at any time, including during a telemarketing call, that you do not want to be called again for telemarketing purposes.",
+      "words": [
+        [
+          "=",
+          "Marketing Messages . You can opt out of email marketing messages we send you by clicking on the \"unsubscribe\" link in the email message or unsubscribe here ( https://pref.docusign.com/preference-center ). Please note that we may send you one message to confirm that you want to opt-out. If you are a registered user of our Services, or if you have engaged in transactions with us, we may continue to send transactional or relationship messages (e.g., signing notifications or account notifications) after you opt out of marketing messages. If you would like your phone number added to our internal Do-Not-Call list to opt out of telemarketing messages, please contact us via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal . Please include your first name, last name, company, and phone number. You can also let us know at any time, including during a telemarketing call, that you do not want to be called again for telemarketing purposes."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Cookies and Other Related Technology. You can decline cookies through your browser settings or via the DocuSign Cookie Preference Center and other methods detailed in our Cookie Notice ( https://www.docusign.com/company/cookie-policy ). However, if you decline cookies, you may not be able to use some parts of our Services. Please note we do not recognize or respond to browser-initiated Do Not Track signals.",
+      "after": "Cookies and Other Related Technology. You can decline cookies through your browser settings or via the Docusign Cookie Preference Center and other methods detailed in our Cookie Notice ( https://www.docusign.com/company/cookie-policy ). However, if you decline cookies, you may not be able to use some parts of our Services. Please note we do not recognize or respond to browser-initiated Do Not Track signals.",
+      "words": [
+        [
+          "=",
+          "Cookies and Other Related Technology. You can decline cookies through your browser settings or via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Cookie Preference Center and other methods detailed in our Cookie Notice ( https://www.docusign.com/company/cookie-policy ). However, if you decline cookies, you may not be able to use some parts of our Services. Please note we do not recognize or respond to browser-initiated Do Not Track signals."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Device and Usage Information. If you do not want us to see your device location, you can turn off location sharing on your device, change your device privacy settings, or decline to share location on your browser."
+    },
+    {
+      "kind": "same",
+      "text": "Closing Your Account. If you wish to close your account, please log in to your account and edit your plan. For more information, click here: https://support.docusign.com/en/articles/How-do-I-cancel-or-downgrade-my-account ."
+    },
+    {
+      "kind": "change",
+      "before": "Complaints . We are committed to resolving valid complaints about your privacy and our collection, use, storage, or other processing of your personal information. For questions or complaints regarding our data use practices or this Notice, please contact us via the DocuSign Privacy Request Portal .",
+      "after": "Complaints . We are committed to resolving valid complaints about your privacy and our collection, use, storage, or other processing of your personal information. For questions or complaints regarding our data use practices or this Notice, please contact us via the Docusign Privacy Request Portal .",
+      "words": [
+        [
+          "=",
+          "Complaints . We are committed to resolving valid complaints about your privacy and our collection, use, storage, or other processing of your personal information. For questions or complaints regarding our data use practices or this Notice, please contact us via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "6. Your Privacy Rights and Choices"
+    },
+    {
+      "kind": "change",
+      "before": "Rights Regarding Your Personal Information. You may have certain rights related to your personal information, subject to local data protection laws, as described in more detail below. To exercise any of these rights, please contact us via the DocuSign Privacy Request Portal . If you are a California resident, you can find more information about your rights with respect to your personal information in Section 8 (\"Notice to California Residents\") below.",
+      "after": "Rights Regarding Your Personal Information. You may have certain rights related to your personal information, subject to local data protection laws, as described in more detail below. To exercise any of these rights, please contact us via the Docusign Privacy Request Portal . If you are a California resident, you can find more information about your rights with respect to your personal information in Section 8 (\"Notice to California Residents\") below.",
+      "words": [
+        [
+          "=",
+          "Rights Regarding Your Personal Information. You may have certain rights related to your personal information, subject to local data protection laws, as described in more detail below. To exercise any of these rights, please contact us via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal . If you are a California resident, you can find more information about your rights with respect to your personal information in Section 8 (\"Notice to California Residents\") below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can access and review personal information associated with your account at any time by clicking here: https://support.docusign.com/en/guides/ndse-user-guide-manage-your-identity ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Certain personal information may be exempt from such requests under applicable law. We need certain types of personal information so that we can provide the product and Services to you. If you ask us to delete it, you may no longer be able to access or use our product and Services."
+    },
+    {
+      "kind": "change",
+      "before": "If you wish to exercise these rights, please contact us via the DocuSign Privacy Request Portal .",
+      "after": "If you wish to exercise these rights, please contact us via the Docusign Privacy Request Portal .",
+      "words": [
+        [
+          "=",
+          "If you wish to exercise these rights, please contact us via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Right to Opt-Out of Sales of Personal Information and Processing of Personal Information for Targeted Advertising Purposes. Depending on your jurisdiction, you may also have the right to opt out of \"sales\" of your information and \"processing of your information for targeted advertising purposes.\""
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Please note that if you have a legally recognized browser-based opt-out preference signal turned on via your device browser, we recognize such preference in accordance with applicable law."
+    },
+    {
+      "kind": "change",
+      "before": "Transfers to the U.S. and Third Countries. Subject to applicable law, we may transfer your personal information outside of your jurisdiction, including for further processing. DocuSign has adopted Binding Corporate Rules to facilitate the transfer of personal information from the European Economic Area and/or United Kingdom (\"EEA\") to DocuSign outside of the EEA. Transfers outside the DocuSign group are only made to organizations that agree to adhere to the standards in our Binding Corporate Rules or use another valid alternative (such as EU Standard Contractual Clauses) under data protection law. You may view our Binding Corporate Rules at https://www.docusign.com/trust/privacy/bcrp-privacy-code and https://www.docusign.com/trust/privacy/bcrc-csb-code and our Law Enforcement Guidelines at https://www.docusign.com/legal/law-enforcement.",
+      "after": "Transfers to the U.S. and Third Countries. Subject to applicable law, we may transfer your personal information outside of your jurisdiction, including for further processing. Docusign has adopted Binding Corporate Rules to facilitate the transfer of personal information from the European Economic Area and/or United Kingdom (\"EEA\") to Docusign outside of the EEA. Transfers outside the Docusign group are only made to organizations that agree to adhere to the standards in our Binding Corporate Rules or use another valid alternative (such as EU Standard Contractual Clauses) under data protection law. You may view our Binding Corporate Rules at https://www.docusign.com/trust/privacy/bcrp-privacy-code and https://www.docusign.com/trust/privacy/bcrc-csb-code and our Law Enforcement Guidelines at https://www.docusign.com/legal/law-enforcement.",
+      "words": [
+        [
+          "=",
+          "Transfers to the U.S. and Third Countries. Subject to applicable law, we may transfer your personal information outside of your jurisdiction, including for further processing. "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " has adopted Binding Corporate Rules to facilitate the transfer of personal information from the European Economic Area and/or United Kingdom (\"EEA\") to "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " outside of the EEA. Transfers outside the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " group are only made to organizations that agree to adhere to the standards in our Binding Corporate Rules or use another valid alternative (such as EU Standard Contractual Clauses) under data protection law. You may view our Binding Corporate Rules at https://www.docusign.com/trust/privacy/bcrp-privacy-code and https://www.docusign.com/trust/privacy/bcrc-csb-code and our Law Enforcement Guidelines at https://www.docusign.com/legal/law-enforcement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "7. Children's Privacy"
+    },
+    {
+      "kind": "change",
+      "before": "Our Services are not designed for and are not marketed to people under the age of 18 or such other age designated by applicable law (\"minors\"). We do not knowingly collect or ask for personal information from minors. We do not knowingly allow minors to use our Services. If you are a minor, please do not use our Services or send us your personal information. We delete personal information that we learn is collected from a minor without verified parental consent. Please contact us via the DocuSign Privacy Request Portal if you believe we might have personal information from or about a minor that should be removed from our system.",
+      "after": "Our Services are not designed for and are not marketed to people under the age of 18 or such other age designated by applicable law (\"minors\"). We do not knowingly collect or ask for personal information from minors. We do not knowingly allow minors to use our Services. If you are a minor, please do not use our Services or send us your personal information. We delete personal information that we learn is collected from a minor without verified parental consent. Please contact us via the Docusign Privacy Request Portal if you believe we might have personal information from or about a minor that should be removed from our system.",
+      "words": [
+        [
+          "=",
+          "Our Services are not designed for and are not marketed to people under the age of 18 or such other age designated by applicable law (\"minors\"). We do not knowingly collect or ask for personal information from minors. We do not knowingly allow minors to use our Services. If you are a minor, please do not use our Services or send us your personal information. We delete personal information that we learn is collected from a minor without verified parental consent. Please contact us via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal if you believe we might have personal information from or about a minor that should be removed from our system."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "8. Notice to California Residents"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can access and review personal information associated with your account at any time by clicking here ( https://support.docusign.com/en/guides/ndse-user-guide-manage-your-identity )."
+    },
+    {
+      "kind": "change",
+      "before": "You may contact us via the DocuSign Privacy Request Portal or by mail as outlined in Section 11 .",
+      "after": "You may contact us via the Docusign Privacy Request Portal or by mail as outlined in Section 11 .",
+      "words": [
+        [
+          "=",
+          "You may contact us via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal or by mail as outlined in Section 11 ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For security purposes, we will attempt to verify your identity prior to fulfilling your request. If you have an account with us, we may verify your identity through your login to your account. If you do not have an account with us, we may need to respond to your request or otherwise contact you to request additional information from you to verify your identity (including, but not limited to your name, email address, or telephone number)."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "E. \"Shine the Light\""
+    },
+    {
+      "kind": "change",
+      "before": "California residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information shared. We provide this list at no cost. If you are a California resident and would like to request this information, please contact us via the DocuSign Privacy Request Portal .",
+      "after": "California residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information shared. We provide this list at no cost. If you are a California resident and would like to request this information, please contact us via the Docusign Privacy Request Portal .",
+      "words": [
+        [
+          "=",
+          "California residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information shared. We provide this list at no cost. If you are a California resident and would like to request this information, please contact us via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "9. How We Protect Your Personal Information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11. How to Contact Us"
+    },
+    {
+      "kind": "change",
+      "before": "For questions or complaints regarding our use of your personal information or this Notice, please contact us at privacy@docusign.com or by sending a letter to DocuSign Inc., Attention: Privacy Team, 221 Main Street, Suite 1550, San Francisco, CA 94105.",
+      "after": "For questions or complaints regarding our use of your personal information or this Notice, please contact us at privacy@docusign.com or by sending a letter to Docusign Inc., Attention: Privacy Team, 221 Main Street, Suite 1550, San Francisco, CA 94105.",
+      "words": [
+        [
+          "=",
+          "For questions or complaints regarding our use of your personal information or this Notice, please contact us at privacy@docusign.com or by sending a letter to "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Inc., Attention: Privacy Team, 221 Main Street, Suite 1550, San Francisco, CA 94105."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you are a visitor from the EEA, please contact Docusign International (EMEA) Ltd. at privacy@docusign.com or by sending a letter to DocuSign International (EMEA) Ltd, Attention: Privacy Team, 5 Hanover Quay, Ground Floor, Dublin 2, Republic of Ireland.",
+      "after": "If you are a visitor from the EEA, please contact Docusign International (EMEA) Ltd. at privacy@docusign.com or by sending a letter to Docusign International (EMEA) Ltd, Attention: Privacy Team, 5 Hanover Quay, Ground Floor, Dublin 2, Republic of Ireland.",
+      "words": [
+        [
+          "=",
+          "If you are a visitor from the EEA, please contact Docusign International (EMEA) Ltd. at privacy@docusign.com or by sending a letter to "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " International (EMEA) Ltd, Attention: Privacy Team, 5 Hanover Quay, Ground Floor, Dublin 2, Republic of Ireland."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "12. Supplemental Privacy Disclosures for Customers and/or Users in Certain Countries"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Obtain information about the entities to which we disclose your personal information; and"
+    },
+    {
+      "kind": "change",
+      "before": "Brazilian residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information disclosed. We provide this list at no cost. We will provide this information within 15 (fifteen) days from the date of your request, respecting our commercial and industrial secrecy. If you are a Brazilian resident and would like to request this information, please contact us via the DocuSign Privacy Request Portal ).",
+      "after": "Brazilian residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information disclosed. We provide this list at no cost. We will provide this information within 15 (fifteen) days from the date of your request, respecting our commercial and industrial secrecy. If you are a Brazilian resident and would like to request this information, please contact us via the Docusign Privacy Request Portal ).",
+      "words": [
+        [
+          "=",
+          "Brazilian residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information disclosed. We provide this list at no cost. We will provide this information within 15 (fifteen) days from the date of your request, respecting our commercial and industrial secrecy. If you are a Brazilian resident and would like to request this information, please contact us via the "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal )."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canada"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "France"
+    },
+    {
+      "kind": "change",
+      "before": "Purpose. For customers or users located in France, the controller is DocuSign France SAS, located at Immeuble Central Park, 9-15 rue Maurice Mallet, 92130 Issy-les-Moulineaux, France.",
+      "after": "Purpose. For customers or users located in France, the controller is Docusign France SAS, located at Immeuble Central Park, 9-15 rue Maurice Mallet, 92130 Issy-les-Moulineaux, France.",
+      "words": [
+        [
+          "=",
+          "Purpose. For customers or users located in France, the controller is "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          " France SAS, located at Immeuble Central Park, 9-15 rue Maurice Mallet, 92130 Issy-les-Moulineaux, France."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your Privacy Rights."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Philippines"
+    },
+    {
+      "kind": "change",
+      "before": "How to Contact Us. For questions or complaints regarding our processing of your personal information or this Notice, you may contact Cindy Rosser (Chief Privacy Officer) by sending an email to privacy@docusign.com , by phone at +1 877 720 2040, or by sending a letter to DocuSign, Inc., Attention: Chief Privacy Officer, Legal Department, 221 Main Street, Suite 1550, San Francisco, CA 94105.",
+      "after": "How to Contact Us. For questions or complaints regarding our processing of your personal information or this Notice, you may contact Cindy Rosser (Chief Privacy Officer) by sending an email to privacy@docusign.com , by phone at +1 877 720 2040, or by sending a letter to Docusign, Inc., Attention: Chief Privacy Officer, Legal Department, 221 Main Street, Suite 1550, San Francisco, CA 94105.",
+      "words": [
+        [
+          "=",
+          "How to Contact Us. For questions or complaints regarding our processing of your personal information or this Notice, you may contact Cindy Rosser (Chief Privacy Officer) by sending an email to privacy@docusign.com , by phone at +1 877 720 2040, or by sending a letter to "
+        ],
+        [
+          "-",
+          "DocuSign"
+        ],
+        [
+          "+",
+          "Docusign"
+        ],
+        [
+          "=",
+          ", Inc., Attention: Chief Privacy Officer, Legal Department, 221 Main Street, Suite 1550, San Francisco, CA 94105."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

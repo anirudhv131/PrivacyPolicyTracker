@@ -1,0 +1,4649 @@
+{
+  "id": "a-20261019-salesforce--privacy",
+  "app_id": "salesforce",
+  "app_name": "Salesforce",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.salesforce.com/company/privacy/",
+  "detected_at": "2026-10-19T16:08:37Z",
+  "previous_check": "2024-07-03",
+  "wayback_url": "https://web.archive.org/web/20261019160837/https://www.salesforce.com/company/privacy/",
+  "previous_wayback_url": "https://web.archive.org/web/20240703201806/https://www.salesforce.com/company/privacy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Low",
+  "direction": "removes AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "generative AI"
+  ],
+  "summary": "58 paragraphs added, 86 paragraphs edited, 204 paragraphs removed. Wording that mentioned “AI”, “artificial intelligence”, “generative AI” was removed.",
+  "excerpt": "Service providers: With our contracted service providers, who provide services such as IT and system administration and hosting, credit card processing, research and analytics, marketing, events planning, customer support and data enrichment for the purposes and pursuant to the legal bases described above in…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 58,
+    "removed": 204,
+    "edited": 86
+  },
+  "blocks": [
+    {
+      "kind": "add",
+      "after": "Our cloud services are designed to help customers comply with privacy laws around the world. Discover more about our commitment to protecting customer data as a processor.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Global Privacy Resources for Salesforce Products"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Trust and Compliance Documentation"
+    },
+    {
+      "kind": "remove",
+      "before": "Salesforce Audience Studio Privacy Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce's Notice of APEC CBPR and PRP Certifications"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce Group Affiliates for UK Binding Corporate Rules for Processors"
+    },
+    {
+      "kind": "add",
+      "after": "We continuously monitor the global privacy landscape and adapt our privacy program accordingly. Discover more about our commitment to compliance with global privacy laws as a controller",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Privacy Statement",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce Candidate Privacy Statement"
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce Apps, Add-ins and Extensions Privacy Statement"
+    },
+    {
+      "kind": "add",
+      "after": "Privacy Statement (Bahasa Indonesia)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce Data Privacy Framework Covered U.S. Entities",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "South Africa PAIA Manual",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about Salesforce's principles for handling government requests for customer data and the relevant annual figures regarding such requests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce's Transparency Report (H2 2025)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce's Transparency Report (H1 2025)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce's Transparency Report (2024)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce's Transparency Report (2023)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce's Transparency Report (2022)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce's Transparency Report (2021)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce's Transparency Report (2020-2021)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "COMPLIANCE CONTACT INFORMATION",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To exercise your rights relating to your personal data, or if you have questions regarding our privacy practices, please fill out this form , or email us at privacy@salesforce.com. For more information about contacting us, see the âContacting Usâ section below.",
+      "after": "To exercise your rights relating to your personal data, or if you have questions regarding our privacy practices, please fill out this form , or email us at privacy@salesforce.com. For more information about contacting us, see the \"Contacting Us\" section below.",
+      "words": [
+        [
+          "=",
+          "To exercise your rights relating to your personal data, or if you have questions regarding our privacy practices, please fill out this form , or email us at privacy@salesforce.com. For more information about contacting us, see the "
+        ],
+        [
+          "-",
+          "â"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          "Contacting "
+        ],
+        [
+          "-",
+          "Usâ"
+        ],
+        [
+          "+",
+          "Us\""
+        ],
+        [
+          "=",
+          " section below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "HDS 2.0 FAQ",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce's full Privacy Statement contains more information about Salesforce's privacy practices.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce, Inc. and/or its affiliated entities (\"Salesforce, \"we\", \"us\", or the \"Company\") act as the controllers of your Personal Data and are responsible for its processing, unless expressly specified otherwise in our full Privacy Statement. For the avoidance of doubt, our Privacy Statement does not apply to the extent we process Personal Data in the role of a processor on behalf of our customers. A list of Salesforce's affiliates can be found in the List of Subsidiaries section of Salesforce's most recent Form 10-K, available under the SEC Filings tab by selecting the \"Annual Filings\" filter on the page located here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Important information",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Responsible Salesforce entity",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Purposes for which we process Personal Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We collect and process Personal Data for a variety of purposes, including:",
+      "after": "We collect and process Personal Data for a variety of purposes, including but not limited to the following:",
+      "words": [
+        [
+          "=",
+          "We collect and process Personal Data for a variety of purposes, including"
+        ],
+        [
+          "+",
+          " but not limited to the following"
+        ],
+        [
+          "=",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "to provide our websites and social media branded pages;",
+      "after": "to provide our websites (including our social media pages);",
+      "words": [
+        [
+          "=",
+          "to provide our websites "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "(including our"
+        ],
+        [
+          "=",
+          " social media "
+        ],
+        [
+          "-",
+          "branded "
+        ],
+        [
+          "=",
+          "pages"
+        ],
+        [
+          "+",
+          ")"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "to display personalized advertisements and content;"
+    },
+    {
+      "kind": "change",
+      "before": "to manage event registrations and attendance (including ensuring the health and safety of our visitors and employees);Â",
+      "after": "to manage event registrations, attendance, and participation in webinars, contests or promotions;",
+      "words": [
+        [
+          "=",
+          "to manage event registrations"
+        ],
+        [
+          "+",
+          ", attendance,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "attendance"
+        ],
+        [
+          "+",
+          "participation"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(including"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "ensuring"
+        ],
+        [
+          "+",
+          "webinars,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "contests"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "health"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and safety of our visitors and employees)"
+        ],
+        [
+          "+",
+          "promotions"
+        ],
+        [
+          "=",
+          ";"
+        ],
+        [
+          "-",
+          "Â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "to send communications;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "to handle contact and user support requests;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "to provide and optimize the performance of our services;Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "to bill for our services and manage our accounts (including usage and licensing compliance);Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "to maintain the security of Salesforce and its services;",
+      "after": "to ensure the safety and security of our offices, premises, employees and events;",
+      "words": [
+        [
+          "=",
+          "to "
+        ],
+        [
+          "-",
+          "maintain"
+        ],
+        [
+          "+",
+          "ensure"
+        ],
+        [
+          "=",
+          " the"
+        ],
+        [
+          "+",
+          " safety and"
+        ],
+        [
+          "=",
+          " security of "
+        ],
+        [
+          "-",
+          "Salesforce"
+        ],
+        [
+          "+",
+          "our offices, premises, employees"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "its services"
+        ],
+        [
+          "+",
+          "events"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "to send marketing communications;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "to handle support or service-related requests;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "to prospect sales leads;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "to develop and optimize the performance of our services;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "to manage and document our customer and user accounts;",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "to administer surveys and conduct research; and"
+    },
+    {
+      "kind": "change",
+      "before": "to comply with our legal obligations.",
+      "after": "to comply with our legal obligations and defend Salesforce.",
+      "words": [
+        [
+          "=",
+          "to comply with our legal obligations"
+        ],
+        [
+          "+",
+          " and defend Salesforce"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "For the list of purposes for which we Process your Personal Data, please see the full Privacy Statement",
+      "after": "For the entire list of purposes for which we Process your Personal Data, please see the full Privacy Statement.",
+      "words": [
+        [
+          "=",
+          "For the"
+        ],
+        [
+          "+",
+          " entire"
+        ],
+        [
+          "=",
+          " list of purposes for which we Process your Personal Data, please see the full Privacy Statement"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We only collect and process your Personal Data to the extent it is necessary for fulfilling these purposes and where we can rely on a legal basis for such processing as set out in our full Privacy Statement. Where required, we will ask you for your prior consent to processing.",
+      "after": "We only collect and process your Personal Data to the extent it is necessary for fulfilling these purposes and where we can rely on a legal basis for such processing as set out in our full Privacy Statement. Where legally required, we will ask you for your prior consent to processing.",
+      "words": [
+        [
+          "=",
+          "We only collect and process your Personal Data to the extent it is necessary for fulfilling these purposes and where we can rely on a legal basis for such processing as set out in our full Privacy Statement. Where "
+        ],
+        [
+          "+",
+          "legally "
+        ],
+        [
+          "=",
+          "required, we will ask you for your prior consent to processing."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Please review the \"What Personal Data do we collect?\" and \"Purposes for which we process Personal Data and the legal bases on which we rely\" sections in our full Privacy Statement for further details. Also, please review the \"How long do we keep your Personal Data?\" section to learn how long we store your Personal Data.",
+      "after": "Please review the \"What Personal Data do we collect?\" and \"Purposes for which we process your Personal Data and the legal bases on which we rely\" sections in our full Privacy Statement for further details. Also, please review the \"How long do we keep your Personal Data?\" section to learn how long we store your Personal Data.",
+      "words": [
+        [
+          "=",
+          "Please review the \"What Personal Data do we collect?\" and \"Purposes for which we process"
+        ],
+        [
+          "+",
+          " your"
+        ],
+        [
+          "=",
+          " Personal Data and the legal bases on which we rely\" sections in our full Privacy Statement for further details. Also, please review the \"How long do we keep your Personal Data?\" section to learn how long we store your Personal Data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Who do we share Personal Data with?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may share Personal Data with various parties, including:"
+    },
+    {
+      "kind": "add",
+      "after": "service providers;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce affiliates;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "event sponsors;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "partners;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "customers with whom you are affiliated and/or the applicable partner responsible for access to your services;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "contest and promotion sponsors;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Our contracted service providers that process Personal Data on our behalf for IT and system administration, credit card processing, research and analytics, marketing, customer support and data enrichment;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Affiliates within our current or future corporate group that process Personal Data for customer support, marketing, event management, technical operations and account management;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you are using our services as an authorized user, with the Salesforce customer responsible for your access to the services for verifying your account, and reviewing compliance with our usage terms and policies;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Sponsors of events, webinar or contests for which you register;",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Third-partyÂ networks and websites so that we can advertise on their platforms;",
+      "after": "third-party networks and websites;",
+      "words": [
+        [
+          "-",
+          "Third-partyÂ"
+        ],
+        [
+          "+",
+          "third-party"
+        ],
+        [
+          "=",
+          " networks and websites"
+        ],
+        [
+          "-",
+          " so that we can advertise on their platforms"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Salesforce-affiliated App Exchange partners;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "professional advisors;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "third parties involved in a corporate transaction;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "third party accounts (in relation to Tableau); and",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "public authorities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Specifically in relation to our AppExchange website, with our third-party partners who may contact you regarding their products or services; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Professional advisers who provide consultancy, banking, legal, insurance and accounting services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Please review the \"Who do we share Personal Data with\" section in our full Privacy Statement for the full list and more detailed information.",
+      "after": "Please review the \"Who do we share Personal Data with\" section in our full Privacy Statement for the full list and more detailed information about each category listed above.",
+      "words": [
+        [
+          "=",
+          "Please review the \"Who do we share Personal Data with\" section in our full Privacy Statement for the full list and more detailed information"
+        ],
+        [
+          "+",
+          " about each category listed above"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your Personal Data may be transferred to, and stored by us, in the United States and by our affiliates and third parties (as disclosed in the full Privacy Statement). Therefore, your Personal Data may be processed and stored outside your country or jurisdiction, including in places that may not provide the same level of protection. As described in the \"International transfers of Personal Data\" section of our full Privacy Statement, we have implemented safeguards to ensure an adequate level of protection where your Personal Data is transferred, including, where required, standard contractual clauses or an alternative mechanism for the transfer of Personal Data as approved by the European Commission. Salesforce also commits to comply with the EU-U.S. Data Privacy Framework, the Swiss-U.S. Data Privacy Framework, and the UK Extension to the EU-U.S. Data Privacy Framework (collectively, the \"DPF\") and certifies its adherence to the DPF Principles as set forth by the U.S. Department of Commerce.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "For more information, please see the full Privacy Statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "International transfer of Personal Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your rights relating to your Personal Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You have certain rights relating to your Personal Data, subject to local data protection laws. Depending on the applicable laws, these rights may include the right to:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Restrict our processing of your Personal Data;"
+    },
+    {
+      "kind": "change",
+      "before": "Transfer your Personal Data to another controller, to the extent possible;",
+      "after": "Transfer your Personal Data to another controller (data portability), to the extent possible;",
+      "words": [
+        [
+          "=",
+          "Transfer your Personal Data to another controller"
+        ],
+        [
+          "+",
+          " (data portability)"
+        ],
+        [
+          "=",
+          ", to the extent possible;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Object to any processing of your Personal Data;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Opt out of the sharing of your Personal Data for delivering advertisements on non-Salesforce websites, applications, and services;"
+    },
+    {
+      "kind": "change",
+      "before": "If youâre under the age of 16, or such other applicable age of consent for privacy purposes in relevant individual jurisdictions, opt in to certain disclosures of your Personal Data to third parties;Â",
+      "after": "If you're under the age of 16, or such other applicable age of consent for privacy purposes in relevant individual jurisdictions, opt in to certain disclosures of your Personal Data to third parties;",
+      "words": [
+        [
+          "=",
+          "If "
+        ],
+        [
+          "-",
+          "youâre"
+        ],
+        [
+          "+",
+          "you're"
+        ],
+        [
+          "=",
+          " under the age of 16, or such other applicable age of consent for privacy purposes in relevant individual jurisdictions, opt in to certain disclosures of your Personal Data to third parties;"
+        ],
+        [
+          "-",
+          "Â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Not be subject to a decision based solely on automated processing, including profiling, which produces legal effects;",
+      "after": "Not be subject to a decision based solely on automated processing, including profiling, which produces legal effects (\"automated decision-making\");",
+      "words": [
+        [
+          "=",
+          "Not be subject to a decision based solely on automated processing, including profiling, which produces legal effects"
+        ],
+        [
+          "+",
+          " (\"automated decision-making\")"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Withdraw your consent at any time (to the extent we base processing on consent); andÂ",
+      "after": "Withdraw your consent at any time (to the extent we rely on consent as our legal basis for processing);",
+      "words": [
+        [
+          "=",
+          "Withdraw your consent at any time (to the extent we "
+        ],
+        [
+          "-",
+          "base processing"
+        ],
+        [
+          "+",
+          "rely"
+        ],
+        [
+          "=",
+          " on consent"
+        ],
+        [
+          "+",
+          " as our legal basis for processing"
+        ],
+        [
+          "=",
+          ");"
+        ],
+        [
+          "-",
+          " andÂ"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Complain about the use of your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Not be discriminated against for exercising your rights as described above.",
+      "after": "Not be discriminated against for exercising your rights as described above; and",
+      "words": [
+        [
+          "=",
+          "Not be discriminated against for exercising your rights as described above"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          "; and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Appeal our refusal to act upon your request to exercise a right relating to your Personal Data by following the steps provided in response to your inquiry.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For more details on your rights and choices and how to exercise them, please review the \"Your rights relating to your Personal Data\" section in our full Privacy Statement."
+    },
+    {
+      "kind": "remove",
+      "before": "Contacting us",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To exercise your rights relating to your Personal Data, or if you have questions regarding our privacy practices, please fill out this form , email us at privacy@salesforce.com or datasubjectrequest@salesforce.com , call us atÂ tel:1-855-938-3410 or write to us at:",
+      "after": "To exercise your rights relating to your Personal Data, or if you have questions regarding our privacy practices, please fill out this form, email us at privacy@salesforce.com, call us at tel:1-800-931-7365 or write to us at:",
+      "words": [
+        [
+          "=",
+          "To exercise your rights relating to your Personal Data, or if you have questions regarding our privacy practices, please fill out this form"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ", email us at privacy@salesforce.com"
+        ],
+        [
+          "-",
+          " or datasubjectrequest@salesforce.com "
+        ],
+        [
+          "=",
+          ", call us "
+        ],
+        [
+          "-",
+          "atÂ"
+        ],
+        [
+          "+",
+          "at"
+        ],
+        [
+          "=",
+          " tel:"
+        ],
+        [
+          "-",
+          "1-855-938-3410"
+        ],
+        [
+          "+",
+          "1-800-931-7365"
+        ],
+        [
+          "=",
+          " or write to us at:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce Data Protection Officer (Salesforce Privacy Team) (and in India, a Grievance Officer)"
+    },
+    {
+      "kind": "remove",
+      "before": "415 Mission St., 3rd Floor",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "San Francisco, CA 94105, USA",
+      "after": "415 Mission St., 3rd Floor San Francisco, CA 94105, USA",
+      "words": [
+        [
+          "+",
+          "415 Mission St., 3rd Floor "
+        ],
+        [
+          "=",
+          "San Francisco, CA 94105, USA"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you contact us, please indicate in which country and/or state you reside."
+    },
+    {
+      "kind": "change",
+      "before": "If you believe that we have not been able to assist with your complaint or concern, and you are located in the EEA or the UK, you have the right to lodge a complaint with the competent supervisory authority.Â If you work or reside in a country that is a member of the European Union or that is in the EEA, you may find the contact details for your appropriate data protection authority on the following website .",
+      "after": "We are committed to working with you to obtain a fair resolution of any complaint or concern about privacy. If, however, you believe that we have not been able to assist with your complaint or concern, and you are located in the European Economic Area or the United Kingdom, you have the right to lodge a complaint with the competent supervisory authority. If you work or reside in a country that is a member of the European Union or that is in the EEA, you may find the contact details for your appropriate data protection authority on the following website .",
+      "words": [
+        [
+          "+",
+          "We are committed to working with you to obtain a fair resolution of any complaint or concern about privacy. "
+        ],
+        [
+          "=",
+          "If"
+        ],
+        [
+          "+",
+          ", however,"
+        ],
+        [
+          "=",
+          " you believe that we have not been able to assist with your complaint or concern, and you are located in the "
+        ],
+        [
+          "-",
+          "EEA"
+        ],
+        [
+          "+",
+          "European Economic Area"
+        ],
+        [
+          "=",
+          " or the "
+        ],
+        [
+          "-",
+          "UK"
+        ],
+        [
+          "+",
+          "United Kingdom"
+        ],
+        [
+          "=",
+          ", you have the right to lodge a complaint with the competent supervisory authority."
+        ],
+        [
+          "-",
+          "Â"
+        ],
+        [
+          "=",
+          " If you work or reside in a country that is a member of the European Union or that is in the EEA, you may find the contact details for your appropriate data protection authority on the following website ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Salesforce, Inc. and/or its affiliated entities Â (âSalesforce, âweâ, âusâ, or the âCompanyâ) are responsible for the processing of your Personal Data as described in this Privacy Statement, unless specified otherwise, and act as the controller of such Personal Data.Â A list of Salesforceâs affiliates can be found in the List of Subsidiaries section of Salesforceâs most recent Form 10-K, available under the SEC Filings tab by selecting the âAnnual Filingsâ filter on the page located here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "This Privacy Statement does not apply to the extent we process Personal Data in the role of a processor or service provider on behalf of our customers, including where we offer to our customers various products and services through which our customers (or their affiliates): (i) create their own websites and applications running on our platforms; (ii) sell or offer their own products and services; (iii) send electronic communications to others; or (iv) otherwise collect, use, share or process Personal Data via our products and services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For detailed privacy information related to a Salesforce customer or a customer affiliate who uses Salesforce products and services as the controller, please contact our customer directly. We are not responsible for the privacy or data security practices of our customers, which may differ from those explained in this Privacy Statement. For more information, please also see Section 10.3 below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "This Privacy Statement applies to the processing of Personal Data collected by us when you:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Visit our websites that display or link to this Privacy Statement;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Visit our branded social media pages;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Visit our offices;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Receive communications from us or otherwise communicate with us, including but not limited to emails, phone calls, texts or faxes;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Use our products and services where we act as a controller of your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Register for, attend or take part in our events, webinars, programs, trainings, certifications or contests;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Act as or work for a service provider or supplier to Salesforce, to the extent Salesforce acts as a controller with respect to your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Are employed by a customer of our products and services where your information has been shared with us in our capacity as a controller (for example, during the contracting process);Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Participate inÂ a Salesforce communityÂ such as that focused on open source development; or",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Participate in surveys, research or other similar data collection facilitated by us.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We also host several online marketplaces such as AppExchange, which is an online marketplace for on-demand web applications that run on the Salesforce platform and that may be provided by us or by third parties (see https://appexchange.salesforce.com/ ), Tableauâs Extension Gallery ( https://extensiongallery.tableau.com ) which offers connectors and solutions that provide additional functionality for Tableau, such as dashboard extensions, and the Slack App Directory ( https://tinyspeck.slack.com/apps ), which offers number applications that integrate with Slack. When applications, connectors, extensions or other solutions are provided by us and they link to this Privacy Statement, this Privacy Statement applies. When these offerings are provided by third parties, the privacy statement of the third party applies and this Privacy Statement does not.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Our websites and services may contain links to other websites, applications, platforms and services maintained by third parties. The information practices of these third parties, including the social media platforms that host our branded social media pages, are governed by their privacy statements, which you should review to better understand their privacy practices",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In some circumstances, we also collect, or our partners provide us with, publicly available information which may contain Personal Data that you have published or that has been made available online. The way in which our partners collect this is detailed in their own privacy policies, available on their websites.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "3.1 Personal Data we collect directly from you",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The Personal Data we collect directly from youÂ may include identifiers, professional or employment-related information, financial account information, commercial information, visual information, and internet activity information, among others. We may collect such information in the following situations:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Situations",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Categories of Personal Data"
+    },
+    {
+      "kind": "remove",
+      "before": "If you express an interest in obtaining additional information about our services; request customer support (including accessing the Help & Training Portal); use our âContact Usâ or similar features; register to use our websites or to receive communications; sign up for an event, webinar or contest; participate in a program, training, certification or survey; use our products and services; download certain content; or are employed by a customer of our products and services where your information has been shared with us",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Contact information, such as your name, job title, company name, address, phone number, email address, username and password, other information you have voluntarily chosen to share",
+      "after": "Contact information, such as your name, job title, company name, address, phone number, email address, username and password, other information you have voluntarily chosen to share or communicate to Salesforce",
+      "words": [
+        [
+          "=",
+          "Contact information, such as your name, job title, company name, address, phone number, email address, username and password, other information you have voluntarily chosen to share"
+        ],
+        [
+          "+",
+          " or communicate to Salesforce"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you make purchases via our websites or register for an event or webinar",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contact information, financial and billing information, such as billing name and address, credit card number or bank account information"
+    },
+    {
+      "kind": "remove",
+      "before": "If you attend an event",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Attendee badge information which may include name, title, company name, address, country, phone number and email address, image and video",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you give your explicit consent and only for specified events, your biometric information, such as an image of your facial features for identification purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "During the Covid-19 pandemic, this may also include health status, including your temperature, COVID-19-related symptoms, exposure to COVID-19 positive individuals, vaccination status, testing results, and recent travel history",
+      "after": "Attendee badge information which may include name, title, company name, address, country, phone number and email address, image and video, such as from CCTV footage If you give your explicit consent and only for specified events, your biometric information, such as an image of your facial features for identification purposes To the extent that national or local laws require it, this may also include health status, including your temperature, COVID-19-related symptoms, exposure to COVID-19 positive individuals, vaccination status, testing results, and recent travel history",
+      "words": [
+        [
+          "-",
+          "During"
+        ],
+        [
+          "+",
+          "Attendee badge information which may include name, title, company name, address, country, phone number and email address, image and video, such as from CCTV footage If you give your explicit consent and only for specified events, your biometric information, such as an image of your facial features for identification purposes To"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "Covid-19"
+        ],
+        [
+          "+",
+          "extent"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "pandemic"
+        ],
+        [
+          "+",
+          "that national or local laws require it"
+        ],
+        [
+          "=",
+          ", this may also include health status, including your temperature, COVID-19-related symptoms, exposure to COVID-19 positive individuals, vaccination status, testing results, and recent travel history"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you register with us for a variety of purposes, including joining a community that we host or participating in a program, training or certification",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Username, photo, video or other biographical information, such as your occupation, location, social media profiles or usernames, company name, areas of expertise and interests",
+      "after": "Username, photo, video (such as during an online certification exam) or other biographical information, such as your occupation, location, social media profiles or usernames, company name, areas of expertise and interests",
+      "words": [
+        [
+          "=",
+          "Username, photo, video"
+        ],
+        [
+          "+",
+          " (such as during an online certification exam)"
+        ],
+        [
+          "=",
+          " or other biographical information, such as your occupation, location, social media profiles or usernames, company name, areas of expertise and interests"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you interact with our websites or emails",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information about your device and your usage of our websites or emails (such as Internet Protocol (IP) addresses or other identifiers), which may qualify as Personal Data (please see Section 4 below) using cookies, web beacons, or similar technologies"
+    },
+    {
+      "kind": "remove",
+      "before": "If you use and interact with our products and services",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information about your device and your usage of our services through log files and other technologies, some of which may qualify as Personal Data (including Usage Data) (please see Section 4 below)"
+    },
+    {
+      "kind": "remove",
+      "before": "If you communicate with us via a phone call",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information such as your name, voice and any other Personal Data voluntarily share",
+      "after": "Information such as your name, voice, telephone number and any other Personal Data voluntarily shared",
+      "words": [
+        [
+          "=",
+          "Information such as your name, voice"
+        ],
+        [
+          "+",
+          ", telephone number"
+        ],
+        [
+          "=",
+          " and any other Personal Data voluntarily "
+        ],
+        [
+          "-",
+          "share"
+        ],
+        [
+          "+",
+          "shared"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you visit our offices",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Name, email address, phone number, company name, time and date of arrival, image or video",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "During the Covid-19 pandemic, this may also include health status, including your temperature, COVID-19-related symptoms, exposure to COVID-19 positive individuals, vaccination status, testing results, and recent travel history",
+      "after": "Name, email address, phone number, company name, time and date of arrival, image or video, such as from CCTV footage To the extent that national or local laws require it, this may also include health status, including your temperature, COVID-19-related symptoms, exposure to COVID-19 positive individuals, vaccination status, testing results, and recent travel history",
+      "words": [
+        [
+          "-",
+          "During"
+        ],
+        [
+          "+",
+          "Name, email address, phone number, company name, time and date of arrival, image or video, such as from CCTV footage To"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "Covid-19"
+        ],
+        [
+          "+",
+          "extent"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "pandemic"
+        ],
+        [
+          "+",
+          "that national or local laws require it"
+        ],
+        [
+          "=",
+          ", this may also include health status, including your temperature, COVID-19-related symptoms, exposure to COVID-19 positive individuals, vaccination status, testing results, and recent travel history"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you voluntarily submit certain information to us, such as filling out a survey, responding to a questionnaire or participating in other forms of research",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information you have provided as part of that request, which may include Personal Data and special categories of Personal Data, to the extent you voluntarily choose to provide it"
+    },
+    {
+      "kind": "remove",
+      "before": "If you are a supplier or service provider to Salesforce (or work for a supplier or service provider)",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contact information, payment and billing information"
+    },
+    {
+      "kind": "add",
+      "after": "If you provide us, our service providers or our affiliates with any Personal Data relating to other individuals, you:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "• represent that you have the authority to do so,",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "• where required, have obtained their necessary consent(s) to share their Personal Data with us for processing, and",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "• acknowledge and accept that it may be used in accordance with this Privacy Statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you provide us, our service providers or our affiliates with any Personal Data relating to other individuals, you represent that you have the authority to do so, and where required, have obtained the necessary consent, and acknowledge that it may be used in accordance with this Privacy Statement. If you believe that your Personal Data has been provided to us improperly, or want to exercise your rights relating to your Personal Data, please contact us by using the information in Section 13 below.",
+      "after": "If you believe that your Personal Data has been provided to us improperly, or want to exercise your rights relating to your Personal Data, please contact us by using the information in Section 13 below.",
+      "words": [
+        [
+          "-",
+          "If you provide us, our service providers or our affiliates with any Personal Data relating to other individuals, you represent that you have the authority to do so, and where required, have obtained the necessary consent, and acknowledge that it may be used in accordance with this Privacy Statement. "
+        ],
+        [
+          "=",
+          "If you believe that your Personal Data has been provided to us improperly, or want to exercise your rights relating to your Personal Data, please contact us by using the information in Section 13 below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.2 Personal Data we collect from other sources"
+    },
+    {
+      "kind": "change",
+      "before": "We also collect information about you from other sources includingÂ partners from whom weÂ collect or purchase Personal DataÂ or who provide us with publicly available information which may contain Personal Data. We may combine this information with Personal Data provided by you.",
+      "after": "We also collect information about you from other sources including partners from whom we collect or purchase Personal Data, or who provide us with publicly available information which may contain Personal Data. We may combine this information with Personal Data provided by you.",
+      "words": [
+        [
+          "=",
+          "We also collect information about you from other sources "
+        ],
+        [
+          "-",
+          "includingÂ"
+        ],
+        [
+          "+",
+          "including"
+        ],
+        [
+          "=",
+          " partners from whom "
+        ],
+        [
+          "-",
+          "weÂ"
+        ],
+        [
+          "+",
+          "we"
+        ],
+        [
+          "=",
+          " collect or purchase Personal "
+        ],
+        [
+          "-",
+          "DataÂ"
+        ],
+        [
+          "+",
+          "Data,"
+        ],
+        [
+          "=",
+          " or who provide us with publicly available information which may contain Personal Data. We may combine this information with Personal Data provided by you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Provision of the services:",
+      "after": "Provision of our services:",
+      "words": [
+        [
+          "=",
+          "Provision of "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " services:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The Personal Data we collect to provideÂ our products and services may include information you have made publicly available online (such as when using social media sites) or thatÂ is published by third parties and contains information about you (such as news articles). For a select number of services, we collect this Personal Data from partners who may receive this data when you visit or use their services or through the third parties they work with.",
+      "after": "• The Personal Data we collect to provide our services may include information you have made publicly available online (such as when using social media sites) or that is published by third parties and contains information about you (such as news articles). For a select number of services, we collect this Personal Data from partners who may receive this data when you visit or use their services or through the third parties they work with.",
+      "words": [
+        [
+          "+",
+          "• "
+        ],
+        [
+          "=",
+          "The Personal Data we collect to "
+        ],
+        [
+          "-",
+          "provideÂ"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " our"
+        ],
+        [
+          "-",
+          " products and"
+        ],
+        [
+          "=",
+          " services may include information you have made publicly available online (such as when using social media sites) or "
+        ],
+        [
+          "-",
+          "thatÂ"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " is published by third parties and contains information about you (such as news articles). For a select number of services, we collect this Personal Data from partners who may receive this data when you visit or use their services or through the third parties they work with."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "In addition, the Personal Data we collect to provide our products and services may include location information from third parties, which helps us offer features like identity management and multi-factor authentication.",
+      "after": "• In addition, the Personal Data we collect to provide our services may include location information from third parties, which helps us offer features like identity management and multi-factor authentication for security purposes.",
+      "words": [
+        [
+          "+",
+          "• "
+        ],
+        [
+          "=",
+          "In addition, the Personal Data we collect to provide our"
+        ],
+        [
+          "-",
+          " products and"
+        ],
+        [
+          "=",
+          " services may include location information from third parties, which helps us offer features like identity management and multi-factor authentication"
+        ],
+        [
+          "+",
+          " for security purposes"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Advertising: Â The Personal Data we collect from other sourcesÂ for the purposes of tailored advertising includes identifiers, professional or employment-related information, education information, commercial information, visual information, internet activity information, and inferences about preferences and behaviors. We, collect this from third party providers of business contact information, including mailing addresses, job titles, email addresses, phone numbers, intent data (or user behavior data), IP addresses, social media profiles, LinkedIn URLs and custom profiles for purposes of targeted advertising, delivering relevant email content, event promotion and profiling, determining eligibility and verifying contact information. This helps us update, expand, and analyze our records, identify new customers, and create more tailored advertising to provide services that may be of interest to you.",
+      "after": "Advertising: The Personal Data we collect from other sources for the purposes of tailored advertising includes personal identifiers professional or employment-related information, education information, commercial information, internet activity information, and inferences about preferences and behaviors. We collect this from third party providers of business contact information, including mailing addresses, job titles, email addresses, phone numbers, user behavior data, IP addresses, social media profiles, LinkedIn URLs and custom profiles for purposes of tailored advertising, delivering relevant email content, event promotion and profiling, marketing campaign eligibility, and verifying contact information. This helps us update, expand, and analyze our records, identify new customers, and create more tailored and relevant advertising to provide services that may be of interest to you.",
+      "words": [
+        [
+          "=",
+          "Advertising:"
+        ],
+        [
+          "-",
+          " Â"
+        ],
+        [
+          "=",
+          " The Personal Data we collect from other "
+        ],
+        [
+          "-",
+          "sourcesÂ"
+        ],
+        [
+          "+",
+          "sources"
+        ],
+        [
+          "=",
+          " for the purposes of tailored advertising includes "
+        ],
+        [
+          "+",
+          "personal "
+        ],
+        [
+          "=",
+          "identifiers"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " professional or employment-related information, education information, commercial"
+        ],
+        [
+          "-",
+          " information, visual"
+        ],
+        [
+          "=",
+          " information, internet activity information, and inferences about preferences and behaviors. We"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " collect this from third party providers of business contact information, including mailing addresses, job titles, email addresses, phone numbers, "
+        ],
+        [
+          "-",
+          "intent data (or "
+        ],
+        [
+          "=",
+          "user behavior data"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          ", IP addresses, social media profiles, LinkedIn URLs and custom profiles for purposes of "
+        ],
+        [
+          "-",
+          "targeted"
+        ],
+        [
+          "+",
+          "tailored"
+        ],
+        [
+          "=",
+          " advertising, delivering relevant email content, event promotion and profiling, "
+        ],
+        [
+          "-",
+          "determining"
+        ],
+        [
+          "+",
+          "marketing campaign"
+        ],
+        [
+          "=",
+          " eligibility"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and verifying contact information. This helps us update, expand, and analyze our records, identify new customers, and create more tailored "
+        ],
+        [
+          "+",
+          "and relevant "
+        ],
+        [
+          "=",
+          "advertising to provide services that may be of interest to you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Additional sources: In addition to the aforementioned, we collect Personal Data from the following sources:",
+      "after": "Additional sources: In addition, we also collect Personal Data from the following sources:",
+      "words": [
+        [
+          "=",
+          "Additional sources: In addition"
+        ],
+        [
+          "-",
+          " to the aforementioned"
+        ],
+        [
+          "=",
+          ", we"
+        ],
+        [
+          "+",
+          " also"
+        ],
+        [
+          "=",
+          " collect Personal Data from the following sources:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Another individual at your organization who may provide us with your personal information, which may include Personal Data and special categories of Personal Data, to the extent you consent to providing it and sharing it, for the purposes of obtaining services and assessing our goals related to encouraging diversity within our vendors; andÂ",
+      "after": "• Another individual at your organization who may provide us with your personal information, which may include Personal Data and special categories of Personal Data, to the extent you consent to providing it and sharing it;",
+      "words": [
+        [
+          "+",
+          "• "
+        ],
+        [
+          "=",
+          "Another individual at your organization who may provide us with your personal information, which may include Personal Data and special categories of Personal Data, to the extent you consent to providing it and sharing it"
+        ],
+        [
+          "-",
+          ", for the purposes of obtaining services and assessing our goals related to encouraging diversity within our vendors"
+        ],
+        [
+          "=",
+          ";"
+        ],
+        [
+          "-",
+          " andÂ"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Platforms such as GitHub to manage code check-ins and pull requests. If you participate in an open-source or community development project, we may associate your code repository username with your community account so we can inform you of program changes that are important to your participation or relate to additional security requirements.",
+      "after": "• Platforms such as GitHub to manage code check-ins and pull requests. If you participate in an open source or community development project, we may associate your code repository username with your community account so we can inform you of program changes that are important to your participation or relate to additional security requirements; and",
+      "words": [
+        [
+          "+",
+          "• "
+        ],
+        [
+          "=",
+          "Platforms such as GitHub to manage code check-ins and pull requests. If you participate in an "
+        ],
+        [
+          "-",
+          "open-source"
+        ],
+        [
+          "+",
+          "open source"
+        ],
+        [
+          "=",
+          " or community development project, we may associate your code repository username with your community account so we can inform you of program changes that are important to your participation or relate to additional security requirements"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          "; and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Only where necessary for security purposes, we may collect information that is publicly available online (such as accessible through search engines or public social media sites), as well as images, physical descriptions and other pertinent information necessary to address a credible security threat to our employees, events or premises.",
+      "after": "• Only where necessary for security purposes, we may collect information that is publicly available online (such as accessible through search engines or public social media sites), as well as images, physical descriptions and other pertinent information necessary to address a credible security threat to our employees, events or premises.",
+      "words": [
+        [
+          "+",
+          "• "
+        ],
+        [
+          "=",
+          "Only where necessary for security purposes, we may collect information that is publicly available online (such as accessible through search engines or public social media sites), as well as images, physical descriptions and other pertinent information necessary to address a credible security threat to our employees, events or premises."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We use common information-gathering tools, such as tools for collecting data, cookies, web beacons, pixels, and similar technologies to collect information that may contain Personal Data as you navigate our websites, our services, or interact with emails we have sent to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "4.1 Device andÂ Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "As is true of most websites, we gather certain device information when individual users visit our websites. This information may include identifiers, commercial information, and internet activity information such as IP address (or proxy server information), device and application information, identification numbers and features, location, browser type, plug-ins, integrations, Internet service provider, mobile carrier, the pages and files viewed, searches, referring website, app or ad, operating system, system configuration information, advertising and language preferences, date and time stamps associated with your usage, and frequency of visits to the websites. This information is used for the purposes set out in section 5 of this Privacy Statement below.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In addition, we gather certain information as part of your use of our products and services (âUsage Dataâ). This information may include: (i) identifiers, such as user ID, organization ID, username, email address and user type; (ii) commercial information; and (iii) internet activity information such as IP address (or proxy server), mobile device number, device and application identification numbers, location, language, browser type, Internet service provider or mobile carrier, user interactions such as the pages and files viewed, website and webpage interactions including searches and other actions you take, operating system type and version, system configuration information, date and time stamps associated with your usage and details of which of our products and product versions you are using. This information is used for the purposes set out in detail in section 5 of this Privacy Statement below. In addition, we may use aggregated Usage Data for other internal business purposes, such as to identify additional customer opportunities and to ensure that we are meeting the demands of our customers and their users. Please note that this Usage Data is primarily used to identify the uniqueness of each user logging on (as opposed to specific individuals), apart from where it is strictly required to identify an individual for security purposes or as required as part of our provision of the services to our customers. For more information regarding Tableau specifically, please see here and here . When data is used for controller purposes, Slack may refer to the aforementioned categories of personal data as Other Information within Slackâs websites.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "4.2 Cookies, web beacons and other tracking technologies on our website and in email communications",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We use technologies such as web beacons, pixels, tags, and JavaScript, alone or in conjunction with cookies, to gather information about the use of our websites and how people interact with our emails.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you visit our websites, we, or an authorized third party, may place a cookie on your device that collects information, including Personal Data, about your online activities over time and across different sites. Cookies allow us to track use, infer browsing preferences, and improve and customize your browsing experience.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We use both session-based and persistent cookies on our websites. Session-based cookies exist only during a single session and disappear from your device when you close your browser or turn off the device. Persistent cookies remain on your device after you close your browser or turn your device off. To change your cookie settings and preferences for one of our websites, click the Cookie Preferences link in the footer of the page. You can also control the use of cookies on your device, but choosing to disable cookies on your device may limit your ability to use some features on our websites and services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We also use web beacons and pixels on our websites and in emails. For example, we may place a pixel in a marketing email that notifies us when you click on a link in the email. We use these technologies to operate and improve our websites and marketing emails. â please see more details in the âAdvertising Cookiesâ row in the table below. For instructions on how to unsubscribe from our marketing emails, please see Section 10.4 below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The following describes how we use different categories of cookies and similar technologies and your options for managing the data collection settings of these technologies:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Type of Cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Description"
+    },
+    {
+      "kind": "same",
+      "text": "Managing Settings"
+    },
+    {
+      "kind": "remove",
+      "before": "Required cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Required cookies are necessary for basic website functionality. Some examples include: session cookies needed to transmit the website, authentication cookies, and security cookies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you have chosen to identify yourself to us, we may place on your browser a cookie that allows us to uniquely identify you when you are logged into the websites and to process your online transactions and requests.",
+      "after": "Required cookies are necessary for basic website functionality. Some examples include: session cookies needed to transmit the website, aggregate site analytics cookies, authentication cookies, and security cookies. If you have chosen to identify yourself to us, we may place on your browser a cookie that allows us to uniquely identify you when you are logged into the websites and to process your online transactions and requests.",
+      "words": [
+        [
+          "+",
+          "Required cookies are necessary for basic website functionality. Some examples include: session cookies needed to transmit the website, aggregate site analytics cookies, authentication cookies, and security cookies. "
+        ],
+        [
+          "=",
+          "If you have chosen to identify yourself to us, we may place on your browser a cookie that allows us to uniquely identify you when you are logged into the websites and to process your online transactions and requests."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Because required cookies are essential to operate the websites, there is no option to opt out of these cookies."
+    },
+    {
+      "kind": "remove",
+      "before": "Functional cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Functional cookies enhance functions, performance, and services on the website. Some examples include: cookies used to analyze site traffic, cookies used for market research, and cookies used to display advertising that is not directed to a particular individual.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Functional cookies may also be used to improve how our websites function and to help us provide you with more relevant communications, including marketing communications. These cookies collect information about how our websites are used, including which pages are viewed most often.",
+      "after": "Functional cookies enhance functions, performance, and services on the website. Some examples include: cookies used to analyze site traffic, cookies used for market research, and cookies used to display advertising that is not directed to a particular individual. Functional cookies may also be used to improve how our websites function and to help us provide you with more relevant communications, including marketing communications. These cookies collect information about how our websites are used, including which pages are viewed most often. We may use our own technology or third-party technology to track and analyze usage information to provide enhanced interactions and more relevant communications, and to track the performance of our advertisements. Salesforce may also use HTML5 local storage or Flash cookies for the above-mentioned purposes. These technologies differ from browser cookies in the amount and type of data they store, and how they store it.",
+      "words": [
+        [
+          "+",
+          "Functional cookies enhance functions, performance, and services on the website. Some examples include: cookies used to analyze site traffic, cookies used for market research, and cookies used to display advertising that is not directed to a particular individual. "
+        ],
+        [
+          "=",
+          "Functional cookies may also be used to improve how our websites function and to help us provide you with more relevant communications, including marketing communications. These cookies collect information about how our websites are used, including which pages are viewed most often."
+        ],
+        [
+          "+",
+          " We may use our own technology or third-party technology to track and analyze usage information to provide enhanced interactions and more relevant communications, and to track the performance of our advertisements. Salesforce may also use HTML5 local storage or Flash cookies for the above-mentioned purposes. These technologies differ from browser cookies in the amount and type of data they store, and how they store it."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We may use our own technology or third-party technology to track and analyze usage information to provide enhanced interactions and more relevant communications, and to track the performance of our advertisements.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Salesforce may also use HTML5 local storage or Flash cookies for the above-mentioned purposes. These technologies differ from browser cookies in the amount and type of data they store, and how they store it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We need your prior consent to use functional cookies. To change your cookie settings and preferences, including those for functional cookies, click the Cookie Preferences link in the footer of the page.",
+      "after": "We need your prior consent to use functional cookies. To change your cookie settings and preferences, including those for functional cookies, click the Cookie Preferences link in the footer of the page. To learn how to control functional cookies via your individual browser settings, click her e . To learn how to manage privacy and storage settings for Flash cookies, click here .",
+      "words": [
+        [
+          "=",
+          "We need your prior consent to use functional cookies. To change your cookie settings and preferences, including those for functional cookies, click the Cookie Preferences link in the footer of the page."
+        ],
+        [
+          "+",
+          " To learn how to control functional cookies via your individual browser settings, click her e . To learn how to manage privacy and storage settings for Flash cookies, click here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To learn how to control functional cookies via your individual browser settings, click here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To learn how to manage privacy and storage settings for Flash cookies, click here",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Advertising cookies",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Advertising cookies track activity across websites in order to understand a viewerâs interests and to direct marketing to them.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We sometimes use cookies delivered by us or by third parties to show you ads for our products that we think may interest you on devices you use and to track the performance of our advertisements. For example, these cookies collect information such as which browser you used when visiting our websites.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Salesforce also contracts with third-party advertising networks that collect IP addresses and other information from web beacons on our websites, from emails and on third-party websites. Advertising networks follow your online activities over time and across different websites or other online services by collecting certain data through automated means, including through the use of cookies. These technologies may recognize you across the different devices you use. When we work with third party advertising networks, we require them to restrict their data processing to only what is necessary to provide us with the advertising services we request.",
+      "after": "Advertising cookies track activity across websites in order to understand a viewer's interests and to direct marketing to them. We sometimes use cookies delivered by us or by third parties to show you ads for our services that we think may interest you on devices you use and to track the performance of our advertisements. For example, these cookies collect information such as which browser you used when visiting our websites. Salesforce also contracts with third-party advertising networks that collect IP addresses and other information from web beacons on our websites, from emails and on third-party websites. Advertising networks follow your online activities over time and across different websites or other online services by collecting certain data through automated means, including through the use of cookies. These technologies may recognize you across the different devices you use. When we work with third party advertising networks, we require them to restrict their data processing to only what is necessary to provide us with the advertising services we request.",
+      "words": [
+        [
+          "+",
+          "Advertising cookies track activity across websites in order to understand a viewer's interests and to direct marketing to them. We sometimes use cookies delivered by us or by third parties to show you ads for our services that we think may interest you on devices you use and to track the performance of our advertisements. For example, these cookies collect information such as which browser you used when visiting our websites. "
+        ],
+        [
+          "=",
+          "Salesforce also contracts with third-party advertising networks that collect IP addresses and other information from web beacons on our websites, from emails and on third-party websites. Advertising networks follow your online activities over time and across different websites or other online services by collecting certain data through automated means, including through the use of cookies. These technologies may recognize you across the different devices you use. When we work with third party advertising networks, we require them to restrict their data processing to only what is necessary to provide us with the advertising services we request."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We need your prior consent to use of targeting and advertising cookies. To change your cookie settings and preferences, including those for targeting and advertising cookies, click the Cookie Preferences link in the footer of the page.",
+      "after": "We need your prior consent to use of targeting and advertising cookies. To change your cookie settings and preferences, including those for targeting and advertising cookies, click the Cookie Preferences link in the footer of the page. See Section 4.3, below, to learn more about these and other advertising networks and your ability to opt out of collection by certain third parties.",
+      "words": [
+        [
+          "=",
+          "We need your prior consent to use of targeting and advertising cookies. To change your cookie settings and preferences, including those for targeting and advertising cookies, click the Cookie Preferences link in the footer of the page."
+        ],
+        [
+          "+",
+          " See Section 4.3, below, to learn more about these and other advertising networks and your ability to opt out of collection by certain third parties."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "See Section 4.3, below, to learn more about these and other advertising networks and your ability to opt out of collection by certain third parties.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "For more information about Tableau and Slackâs use of cookies specifically, please see the Tableau Cookie Policy Â and the Slack Cookie Policy .",
+      "after": "For more information about Tableau's use of cookies specifically, please see the .",
+      "words": [
+        [
+          "=",
+          "For more information about "
+        ],
+        [
+          "-",
+          "Tableau and Slackâs"
+        ],
+        [
+          "+",
+          "Tableau's"
+        ],
+        [
+          "=",
+          " use of cookies specifically, please see the "
+        ],
+        [
+          "-",
+          "Tableau Cookie Policy Â and the Slack Cookie Policy "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.3 Notices on behavioral advertising and opt-out for website visitors"
+    },
+    {
+      "kind": "change",
+      "before": "As described above, we or one of our authorized partners may place or read cookies on your device when you visit our websites for the purpose of serving you targeted advertising (also referred to as âonline behavioral advertisingâ or âinterest-based advertisingâ). To learn more about targeted advertising and advertising networks, please visit the opt-out pages of the Network Advertising Initiative, here , and the Digital Advertising Alliance, here . To opt-out of targeted advertising that is provided to us and to third parties by Salesforce Audience Studio, click here .",
+      "after": "As described above, we or one of our authorized partners may place, and read the data collected by, cookies on your device when you visit our websites for the purpose of serving you tailored advertising (also referred to as \"online behavioral advertising\" or \"interest-based advertising\"). To learn more about tailored advertising and advertising networks, please visit the opt-out pages of the Network Advertising Initiative, here , and the Digital Advertising Alliance, here .",
+      "words": [
+        [
+          "=",
+          "As described above, we or one of our authorized partners may place"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " read"
+        ],
+        [
+          "+",
+          " the data collected by,"
+        ],
+        [
+          "=",
+          " cookies on your device when you visit our websites for the purpose of serving you "
+        ],
+        [
+          "-",
+          "targeted"
+        ],
+        [
+          "+",
+          "tailored"
+        ],
+        [
+          "=",
+          " advertising (also referred to as "
+        ],
+        [
+          "-",
+          "â"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          "online behavioral "
+        ],
+        [
+          "-",
+          "advertisingâ"
+        ],
+        [
+          "+",
+          "advertising\""
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "â"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          "interest-based "
+        ],
+        [
+          "-",
+          "advertisingâ"
+        ],
+        [
+          "+",
+          "advertising\""
+        ],
+        [
+          "=",
+          "). To learn more about "
+        ],
+        [
+          "-",
+          "targeted"
+        ],
+        [
+          "+",
+          "tailored"
+        ],
+        [
+          "=",
+          " advertising and advertising networks, please visit the opt-out pages of the Network Advertising Initiative, here , and the Digital Advertising Alliance, here ."
+        ],
+        [
+          "-",
+          " To opt-out of targeted advertising that is provided to us and to third parties by Salesforce Audience Studio, click here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To manage the use of targeting and advertising cookies on this website, click the Cookie Preferences link in the footer of the page or consult your individual browser settings for cookies. To learn how to manage privacy and storage settings for Flash cookies, click here . Various browsers may also offer their own management tools for removing HTML5 local storage.Â",
+      "after": "To manage the use of targeting and advertising cookies on this website, navigate to the \"Cookie Preferences\" link available in any salesforce.com website footer or consult your individual browser settings for cookies. To learn how to manage privacy and storage settings for Flash cookies, click here . Various browsers may also offer their own management tools for removing HTML5 local storage.",
+      "words": [
+        [
+          "=",
+          "To manage the use of targeting and advertising cookies on this website, "
+        ],
+        [
+          "-",
+          "click"
+        ],
+        [
+          "+",
+          "navigate to"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          "Cookie Preferences"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          " link "
+        ],
+        [
+          "+",
+          "available "
+        ],
+        [
+          "=",
+          "in "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "any salesforce.com website"
+        ],
+        [
+          "=",
+          " footer"
+        ],
+        [
+          "-",
+          " of the page"
+        ],
+        [
+          "=",
+          " or consult your individual browser settings for cookies. To learn how to manage privacy and storage settings for Flash cookies, click here . Various browsers may also offer their own management tools for removing HTML5 local storage."
+        ],
+        [
+          "-",
+          "Â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.4 Opt-Out from the setting of cookies on your individual browser"
+    },
+    {
+      "kind": "change",
+      "before": "In addition to using the user preference center, in many cases you may opt-out from the collection of non-essential device data on your web browser (see Section 4.1 above) by managing your cookies at the browser or device level. In addition, if you wish to opt-out of interest-based advertising, click here (or, if located in the European Union or United Kingdom, click here ).Â To opt-out of targeted advertising that is provided to us and to third parties by Salesforce Audience Studio, click here . Please note, however, that by blocking or deleting cookies and similar technologies used on our websites, you may not be able to take full advantage of the websites.",
+      "after": "In addition to using the user preference center, in many cases you may opt-out from the collection of non-essential device data on your web browser (see Section 4.1 above) by managing your cookies at the browser or device level. In addition, if you wish to opt-out of interest-based advertising, navigate to the \"Cookie Preferences\" link available in any salesforce.com website footer to choose your settings. Please note, however, that by blocking or deleting cookies and similar technologies used on our websites, you may not be able to take advantage of the full functionality of the websites.",
+      "words": [
+        [
+          "=",
+          "In addition to using the user preference center, in many cases you may opt-out from the collection of non-essential device data on your web browser (see Section 4.1 above) by managing your cookies at the browser or device level. In addition, if you wish to opt-out of interest-based advertising, "
+        ],
+        [
+          "-",
+          "click"
+        ],
+        [
+          "+",
+          "navigate"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "here"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(or,"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "if"
+        ],
+        [
+          "+",
+          "\"Cookie"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "located"
+        ],
+        [
+          "+",
+          "Preferences\" link available"
+        ],
+        [
+          "=",
+          " in "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "any"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "European"
+        ],
+        [
+          "+",
+          "salesforce.com"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Union"
+        ],
+        [
+          "+",
+          "website"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or United Kingdom, click here ).Â To opt-out of targeted advertising that is provided"
+        ],
+        [
+          "+",
+          "footer"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "us"
+        ],
+        [
+          "+",
+          "choose"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to third parties by Salesforce Audience Studio, click here "
+        ],
+        [
+          "+",
+          "settings"
+        ],
+        [
+          "=",
+          ". Please note, however, that by blocking or deleting cookies and similar technologies used on our websites, you may not be able to take "
+        ],
+        [
+          "+",
+          "advantage of the "
+        ],
+        [
+          "=",
+          "full "
+        ],
+        [
+          "-",
+          "advantage"
+        ],
+        [
+          "+",
+          "functionality"
+        ],
+        [
+          "=",
+          " of the websites."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "While some internet browsers offer a âdo not trackâ or âDNTâ option that lets you tell websites that you do not want to have your online activities tracked, these features are not yet uniform and there is no common standard adopted by industry groups, technology companies, or regulators. Therefore, we do not currently commit to responding to browsersâ DNT signals with respect to our websites. Salesforce takes privacy and meaningful choice seriously and will make efforts to continue to monitor developments around DNT browser technology and the implementation of a standard.",
+      "after": "While some internet browsers offer a \"do not track\" or \"DNT\" option that lets you tell websites that you do not want to have your online activities tracked, these features are not yet uniform and there is no common standard adopted by industry groups, technology companies, or regulators. Therefore, we do not currently commit to responding to browsers' DNT signals with respect to our websites. Salesforce takes privacy and meaningful choice seriously and will continue to monitor developments around DNT browser technology and the implementation of a universal standard.",
+      "words": [
+        [
+          "=",
+          "While some internet browsers offer a "
+        ],
+        [
+          "-",
+          "â"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          "do not "
+        ],
+        [
+          "-",
+          "trackâ"
+        ],
+        [
+          "+",
+          "track\""
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "âDNTâ"
+        ],
+        [
+          "+",
+          "\"DNT\""
+        ],
+        [
+          "=",
+          " option that lets you tell websites that you do not want to have your online activities tracked, these features are not yet uniform and there is no common standard adopted by industry groups, technology companies, or regulators. Therefore, we do not currently commit to responding to "
+        ],
+        [
+          "-",
+          "browsersâ"
+        ],
+        [
+          "+",
+          "browsers'"
+        ],
+        [
+          "=",
+          " DNT signals with respect to our websites. Salesforce takes privacy and meaningful choice seriously and will "
+        ],
+        [
+          "-",
+          "make efforts to "
+        ],
+        [
+          "=",
+          "continue to monitor developments around DNT browser technology and the implementation of a "
+        ],
+        [
+          "+",
+          "universal "
+        ],
+        [
+          "=",
+          "standard."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.5 Social Media Features"
+    },
+    {
+      "kind": "change",
+      "before": "Our websites may use social media features, such as the âTweetâ button and other sharing widgets (âSocial Media Featuresâ). Social Media Features may allow you to post information about your activities on our website to outside platforms and social networks. Social Media Features may also allow you to like or highlight information we have posted on our website or our branded social media pages. Social Media Features are either hosted by each respective platform or hosted directly on our website. To the extent the Social Media Features are hosted by the platforms themselves, and you click through to these from our websites, the platform may receive information showing that you have visited our websites. If you are logged in to your social media account, it is possible that the respective social media network can link your visit to our websites with your social media profile.",
+      "after": "Our websites may use social media features, such as the \"Post\" button and other sharing widgets (\"Social Media Features\"). Social Media Features may allow you to post information about your activities on our website to outside platforms and social networks. Social Media Features may also allow you to like or highlight information we have posted on our website or our branded social media pages. Social Media Features are either hosted by each respective platform or hosted directly on our website. To the extent the Social Media Features are hosted by the platforms themselves, and you click through to these from our websites, the platform may receive information showing that you have visited our websites. If you are logged in to your social media account, it is possible that the respective social media network can link your visit to our websites with your social media profile.",
+      "words": [
+        [
+          "=",
+          "Our websites may use social media features, such as the "
+        ],
+        [
+          "-",
+          "âTweetâ"
+        ],
+        [
+          "+",
+          "\"Post\""
+        ],
+        [
+          "=",
+          " button and other sharing widgets ("
+        ],
+        [
+          "-",
+          "â"
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          "Social Media "
+        ],
+        [
+          "-",
+          "Featuresâ"
+        ],
+        [
+          "+",
+          "Features\""
+        ],
+        [
+          "=",
+          "). Social Media Features may allow you to post information about your activities on our website to outside platforms and social networks. Social Media Features may also allow you to like or highlight information we have posted on our website or our branded social media pages. Social Media Features are either hosted by each respective platform or hosted directly on our website. To the extent the Social Media Features are hosted by the platforms themselves, and you click through to these from our websites, the platform may receive information showing that you have visited our websites. If you are logged in to your social media account, it is possible that the respective social media network can link your visit to our websites with your social media profile."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Salesforce also allows you to log in to certain of our websites using sign-in services. These services authenticate your identity and provide you the option to share certain Personal Data from these services with us such as your name and email address to pre-populate our sign-up form."
+    },
+    {
+      "kind": "change",
+      "before": "Your interactions with Social Media Features are governed by the privacy policies of the companies providing them.",
+      "after": "Your interactions with Social Media Features and their uses of your Personal Data are governed by the privacy statements of the companies providing these features Salesforce has no control over these.",
+      "words": [
+        [
+          "=",
+          "Your interactions with Social Media Features "
+        ],
+        [
+          "+",
+          "and their uses of your Personal Data "
+        ],
+        [
+          "=",
+          "are governed by the privacy "
+        ],
+        [
+          "-",
+          "policies"
+        ],
+        [
+          "+",
+          "statements"
+        ],
+        [
+          "=",
+          " of the companies providing "
+        ],
+        [
+          "-",
+          "them"
+        ],
+        [
+          "+",
+          "these features Salesforce has no control over these"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.6 Telephony log information"
+    },
+    {
+      "kind": "same",
+      "text": "If you use certain features of our services on a mobile device, we may also collect telephony log information (like phone numbers, time and date of calls, duration of calls, SMS routing information and types of calls), device event information (such as crashes, system activity, hardware settings, browser language), and location information (through IP address, GPS, and other sensors that may, for example, provide us with information on nearby devices, Wi-Fi access points and cell towers)."
+    },
+    {
+      "kind": "remove",
+      "before": "We collect and process your Personal Data (including, where legally permissible, special categories of Personal Data) for the following purposes and relying on the following legal bases:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Purpose",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Description"
+    },
+    {
+      "kind": "same",
+      "text": "Legal basis"
+    },
+    {
+      "kind": "remove",
+      "before": "Â Providing our websites (including our social media pages)",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Â We process your Personal Data to operate and administer our websites and to provide you with the content you access and requestÂ",
+      "after": "We process your Personal Data to operate and administer our websites, and to provide you with the content you access and request",
+      "words": [
+        [
+          "-",
+          "Â "
+        ],
+        [
+          "=",
+          "We process your Personal Data to operate and administer our websites"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and to provide you with the content you access and "
+        ],
+        [
+          "-",
+          "requestÂ"
+        ],
+        [
+          "+",
+          "request"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Â Our legitimate interest in providing online content to our customers and prospective customers regarding our service offering and related information",
+      "after": "Our legitimate interest in providing online content to our customers and prospective customers regarding our service offerings and related information",
+      "words": [
+        [
+          "-",
+          "Â "
+        ],
+        [
+          "=",
+          "Our legitimate interest in providing online content to our customers and prospective customers regarding our service "
+        ],
+        [
+          "-",
+          "offering"
+        ],
+        [
+          "+",
+          "offerings"
+        ],
+        [
+          "=",
+          " and related information"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Â Improving our websites",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Â We process your Personal Data to analyze overall trends and help us improve the user experience on our websites",
+      "after": "We process your Personal Data to analyze overall trends and help us improve the user experience on our websites",
+      "words": [
+        [
+          "-",
+          "Â "
+        ],
+        [
+          "=",
+          "We process your Personal Data to analyze overall trends and help us improve the user experience on our websites"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Our legitimate interest in providing a relevant and well-functioning website for the benefit of our website visitorsÂ",
+      "after": "Our legitimate interest in providing a relevant and well-functioning website for the benefit of our website visitors",
+      "words": [
+        [
+          "=",
+          "Our legitimate interest in providing a relevant and well-functioning website for the benefit of our website "
+        ],
+        [
+          "-",
+          "visitorsÂ"
+        ],
+        [
+          "+",
+          "visitors"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Promoting the security of our websites",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data by tracking use of our websites and verifying and investigating activity",
+      "after": "We process your Personal Data by monitoring your use of our websites, and verifying and investigating activity",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data by "
+        ],
+        [
+          "-",
+          "tracking"
+        ],
+        [
+          "+",
+          "monitoring your"
+        ],
+        [
+          "=",
+          " use of our websites"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and verifying and investigating activity"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Our legitimate interest in promoting the safety and security of our websites and in protecting our rights and the rights of others",
+      "after": "Our legitimate interest in maintaining the safety and security of our websites, and in protecting our rights and the rights of others",
+      "words": [
+        [
+          "=",
+          "Our legitimate interest in "
+        ],
+        [
+          "-",
+          "promoting"
+        ],
+        [
+          "+",
+          "maintaining"
+        ],
+        [
+          "=",
+          " the safety and security of our websites"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and in protecting our rights and the rights of others"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Displaying personalized advertisements and contentÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data to conduct market research, advertise to you, provide personalized information about us on and off our websites and to provide other personalized content based upon your activities and interests",
+      "after": "We process your Personal Data (including Usage Data) to conduct market research, advertise to you, provide tailored/personalized information about us on and off our websites and within the services, as well as to provide other personalized content based upon your activities and interests",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data"
+        ],
+        [
+          "+",
+          " (including Usage Data)"
+        ],
+        [
+          "=",
+          " to conduct market research, advertise to you, provide "
+        ],
+        [
+          "+",
+          "tailored/"
+        ],
+        [
+          "=",
+          "personalized information about us on and off our websites and"
+        ],
+        [
+          "+",
+          " within the services, as well as"
+        ],
+        [
+          "=",
+          " to provide other personalized content based upon your activities and interests"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Our legitimate interest in advertising our products and services or, where necessary, to the extent you have provided your prior consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Please see Section 10 below, to learn how you can control the processing of your Personal Data by Salesforce for personalized advertising purposes",
+      "after": "Our legitimate interest in advertising our services or, where necessary, to the extent you have provided your prior consent Please see Section 10 below, to learn how you can control the processing of your Personal Data by Salesforce for tailored/personalized advertising purposes",
+      "words": [
+        [
+          "+",
+          "Our legitimate interest in advertising our services or, where necessary, to the extent you have provided your prior consent "
+        ],
+        [
+          "=",
+          "Please see Section 10 below, to learn how you can control the processing of your Personal Data by Salesforce for "
+        ],
+        [
+          "+",
+          "tailored/"
+        ],
+        [
+          "=",
+          "personalized advertising purposes"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Registering visitorsÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We process your Personal Data, including registration information and associated non-disclosure information, for security reasons"
+    },
+    {
+      "kind": "change",
+      "before": "Our legitimate interest in protecting our offices, staff, visitors and our confidential information against unauthorized access",
+      "after": "Our legitimate interest in protecting our offices, premises, employees, visitors and our confidential information against unauthorized access",
+      "words": [
+        [
+          "=",
+          "Our legitimate interest in protecting our offices, "
+        ],
+        [
+          "-",
+          "staff"
+        ],
+        [
+          "+",
+          "premises, employees"
+        ],
+        [
+          "=",
+          ", visitors and our confidential information against unauthorized access"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Managing event registrations and attendance",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data to plan and host events or webinars for which you have registered or that you attend, including sending related communications to you",
+      "after": "We process your Personal Data to plan and host events, webinars, contests, and promotions, (including participation in each) for which you have registered or that you attend, including sending related communications to you Where you explicitly consent, we also may process your biometric Personal Data to facilitate event registration and for security reasons Some events, webinars, contests and promotions have additional rules setting out containing information about how we will process your Personal Data",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data to plan and host events"
+        ],
+        [
+          "-",
+          " or"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " webinars"
+        ],
+        [
+          "+",
+          ", contests, and promotions, (including participation in each)"
+        ],
+        [
+          "=",
+          " for which you have registered or that you attend, including sending related communications to you"
+        ],
+        [
+          "+",
+          " Where you explicitly consent, we also may process your biometric Personal Data to facilitate event registration and for security reasons Some events, webinars, contests and promotions have additional rules setting out containing information about how we will process your Personal Data"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (where required by law), necessary for the performance of a contract or our legitimate interest in providing the event, webinar, contest or promotion",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Where you explicitly consent, we also may process your biometric Personal Data to facilitate event registration and for security reasons",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Performance of a contract or where we receive your explicit consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Ensuring the health of our visitors and employees",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data (which may include special categories of Personal Data) (where legally permitted) during office visits and at events during the COVID-19 pandemic to ensure the health and safety of our visitors and employeesÂ",
+      "after": "We process your Personal Data (which may include special categories of Personal Data) (where legally permitted) to the extent that national or local laws require it and to ensure the health and safety of our visitors and employees",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data (which may include special categories of Personal Data) (where legally permitted) "
+        ],
+        [
+          "-",
+          "during office visits and at events during"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "COVID-19"
+        ],
+        [
+          "+",
+          "extent"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "pandemic"
+        ],
+        [
+          "+",
+          "that national or local laws require it and"
+        ],
+        [
+          "=",
+          " to ensure the health and safety of our visitors and "
+        ],
+        [
+          "-",
+          "employeesÂ"
+        ],
+        [
+          "+",
+          "employees"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Consent and explicit consent or in our legitimate interest to ensure the health of our employees and visitors where necessary for reasons of public interest in the area of public healthÂ",
+      "after": "Consent and explicit consent or in our legitimate interest to ensure the health of our employees and visitors where necessary for reasons of public interest in the area of public health",
+      "words": [
+        [
+          "=",
+          "Consent and explicit consent or in our legitimate interest to ensure the health of our employees and visitors where necessary for reasons of public interest in the area of public "
+        ],
+        [
+          "-",
+          "healthÂ"
+        ],
+        [
+          "+",
+          "health"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Ensuring the safety and security of our employees, events and premises",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data where necessary based on a credible threat to our employees, events or premises",
+      "after": "We process your Personal Data where necessary based on a credible threat to our employees , events or premises",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data where necessary based on a credible threat to our employees"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", events or premises"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Our legitimate interest in protecting our employees, events and premises",
+      "after": "Our legitimate interest in protecting our employees events and premises",
+      "words": [
+        [
+          "=",
+          "Our legitimate interest in protecting our employees"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " events and premises"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We process your Personal data via CCTV for purposes related with ensuring the safety and security at our offices, premises and events",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Our legitimate interest in ensuring the safety and security of our office visitors and employees via CCTV video surveillance or where it is necessary for Salesforce to comply with its legal obligations",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Sending communications",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data to send you marketing information, product recommendations and other non-transactional communications (e.g., marketing newsletters, telemarketing calls, SMS or push notifications, information about our products, news or events) about us, our affiliates and partners",
+      "after": "We process your Personal Data (including Usage Data) to send you marketing information, service recommendations and other non-transactional communications (e.g., marketing newsletters, telemarketing calls, SMS, in-app nudges or push notifications, information about our services, news or events) about us, our affiliates and partners",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data"
+        ],
+        [
+          "+",
+          " (including Usage Data)"
+        ],
+        [
+          "=",
+          " to send you marketing information, "
+        ],
+        [
+          "-",
+          "product"
+        ],
+        [
+          "+",
+          "service"
+        ],
+        [
+          "=",
+          " recommendations and other non-transactional communications (e.g., marketing newsletters, telemarketing calls, SMS"
+        ],
+        [
+          "+",
+          ", in-app nudges"
+        ],
+        [
+          "=",
+          " or push notifications, information about our "
+        ],
+        [
+          "-",
+          "products"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          ", news or events) about us, our affiliates and partners"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Our legitimate interest in conducting direct marketing or where you have provided your prior consent (please see Section 10 below to learn how you can control the processing of your Personal Data by Salesforce for marketing purposes)"
+    },
+    {
+      "kind": "add",
+      "after": "We process your Personal Data to communicate with you, where legally permitted, following the expression of your interest in learning more about Salesforce",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Recording phone calls",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We process your Personal Data, including recording phone calls (in accordance with applicable laws) for training, quality assurance, and administration purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If required under applicable law, we will give you the option to object to a call being recorded",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Consent or our legitimate interest in maintaining the high quality of our phone calls with users",
+      "after": "Our legitimate interest in communicating with interested prospects about our services",
+      "words": [
+        [
+          "-",
+          "Consent or our"
+        ],
+        [
+          "+",
+          "Our"
+        ],
+        [
+          "=",
+          " legitimate interest in "
+        ],
+        [
+          "-",
+          "maintaining"
+        ],
+        [
+          "+",
+          "communicating"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "with"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "high"
+        ],
+        [
+          "+",
+          "interested"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "quality"
+        ],
+        [
+          "+",
+          "prospects"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "about"
+        ],
+        [
+          "=",
+          " our "
+        ],
+        [
+          "-",
+          "phone calls with users"
+        ],
+        [
+          "+",
+          "services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We process your Personal Data to increase productivity, streamline tasks, improve efficiency and increase deal velocity through the automation of our sales process",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Our legitimate interest in creating efficiencies in our sales process",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We process your Personal Data to create summaries of our interactions with you, such as calls or emails",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Handling contact and user support requests",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We process your Personal Data, if you fill out a âContact Meâ web form or request user support, or if you contact us by other means including but not limited to via phone",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Necessary for the performance of a contract or our legitimate interest in fulfilling your requests and communicating with you",
+      "after": "Our legitimate interest in documenting our interactions with you",
+      "words": [
+        [
+          "-",
+          "Necessary for the performance of a contract or our"
+        ],
+        [
+          "+",
+          "Our"
+        ],
+        [
+          "=",
+          " legitimate interest in "
+        ],
+        [
+          "-",
+          "fulfilling"
+        ],
+        [
+          "+",
+          "documenting"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "requests and communicating"
+        ],
+        [
+          "+",
+          "interactions"
+        ],
+        [
+          "=",
+          " with you"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We process your Personal Data, including recording phone calls (in accordance with applicable laws) for training, enablement, quality assurance, customer experience, business intelligence and administration purposes If required under applicable law, we will give you the option to object to a call being recorded",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent or our legitimate interest in: (i) maintaining the high quality of our phone calls with users; (ii) coaching and enablement of our employees; (iii) gathering business intelligence and administration; and (iv) improving the experience of our customers and prospects.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We process your Personal Data if you request support, or raise service questions",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Necessary for the performance of a contract or our legitimate interest in fulfilling your requests or questions as well as communicating with you",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Providing our servicesÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We process your Personal Data to perform our contract with you for the provision of our services and to satisfy our obligations under the applicable terms of use"
+    },
+    {
+      "kind": "change",
+      "before": "Necessary for the performance of a contract or our legitimate interest to provide and administer our services",
+      "after": "Necessary for the performance of a contract or our legitimate interest to provide, and administer our services",
+      "words": [
+        [
+          "=",
+          "Necessary for the performance of a contract or our legitimate interest to provide"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and administer our services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Developing and optimizing the performance of the services",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data to develop, optimize, and improve the performance of the services",
+      "after": "We process your Personal Data to develop, optimize, and improve the performance of our services",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data to develop, optimize, and improve the performance of "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Legitimate interestÂ to develop services and ensure that the services are performing in line with customer expectations; if special categories of Personal Data are processed, where the Personal Data is manifestly made public by the data subject",
+      "after": "Our legitimate interest in developing our services and ensuring that these are performing in line with customer expectations; if special categories of Personal Data are processed, where the Personal Data is manifestly made public by the data subject",
+      "words": [
+        [
+          "-",
+          "Legitimate"
+        ],
+        [
+          "+",
+          "Our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "interestÂ"
+        ],
+        [
+          "+",
+          "legitimate"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "interest"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "develop"
+        ],
+        [
+          "+",
+          "in developing our"
+        ],
+        [
+          "=",
+          " services and "
+        ],
+        [
+          "-",
+          "ensure"
+        ],
+        [
+          "+",
+          "ensuring"
+        ],
+        [
+          "=",
+          " that "
+        ],
+        [
+          "-",
+          "the services"
+        ],
+        [
+          "+",
+          "these"
+        ],
+        [
+          "=",
+          " are performing in line with customer expectations; if special categories of Personal Data are processed, where the Personal Data is manifestly made public by the data subject"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Providing personalized interactions",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data to customize our interactions with you",
+      "after": "We process your Personal Data (including Usage Data) to tailor/customize our interactions with you",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data "
+        ],
+        [
+          "+",
+          "(including Usage Data) "
+        ],
+        [
+          "=",
+          "to "
+        ],
+        [
+          "+",
+          "tailor/"
+        ],
+        [
+          "=",
+          "customize our interactions with you"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Legitimate interest to offer the best-in class services to our customers",
+      "after": "Consent or our legitimate interest in offering the best-in class services",
+      "words": [
+        [
+          "-",
+          "Legitimate"
+        ],
+        [
+          "+",
+          "Consent or our legitimate"
+        ],
+        [
+          "=",
+          " interest "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "offer"
+        ],
+        [
+          "+",
+          "offering"
+        ],
+        [
+          "=",
+          " the best-in class services"
+        ],
+        [
+          "-",
+          " to our customers"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We process your Personal Data to assess your skills and grant you with Salesforce credentials and certifications (e.g., Trailhead credentials), some of which may be shared with your employer to provide them with the outcome of any Salesforce program or certification",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (where required by law) or our legitimate interest in assessing your skills prior to issuing Salesforce certifications/credentials and enabling the development of the Salesforce ecosystem",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Managing our customer and user accounts",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data (including Usage Data) to manage customerÂ and user accounts generally, such as billing, customer correspondence and customer relationship management",
+      "after": "We process your Personal Data (including Usage Data) to manage customer and user accounts generally and to document our interactions with you for purposes such as billing, customer correspondence, marketing and customer relationship management",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data (including Usage Data) to manage "
+        ],
+        [
+          "-",
+          "customerÂ"
+        ],
+        [
+          "+",
+          "customer"
+        ],
+        [
+          "=",
+          " and user accounts generally"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " and to document our interactions with you for purposes"
+        ],
+        [
+          "=",
+          " such as billing, customer correspondence"
+        ],
+        [
+          "+",
+          ", marketing"
+        ],
+        [
+          "=",
+          " and customer relationship management"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Necessary for the performance of a contract or our legitimate interest in the management of customer and user accounts",
+      "after": "Necessary for the performance of a contract or our legitimate interest in the management of customer and user accounts as well as support for our sales function",
+      "words": [
+        [
+          "=",
+          "Necessary for the performance of a contract or our legitimate interest in the management of customer and user accounts"
+        ],
+        [
+          "+",
+          " as well as support for our sales function"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Managing usage and licensing compliance",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We process your Personal Data (including Usage Data) to assess and manage usage and licensing compliance with the applicable terms of use of our services"
+    },
+    {
+      "kind": "same",
+      "text": "Necessary for the performance of a contract or our legitimate interest in managing the provision of our services to customers"
+    },
+    {
+      "kind": "remove",
+      "before": "Preparing internal reports and business modelingÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data (including Usage Data) for internal reporting and business modeling purposes (e.g., forecasting, revenue, capacity planning, product strategy)Â Â",
+      "after": "We process your Personal Data (including Usage Data) for internal reporting, and business modeling purposes such as, forecasting, revenue, capacity planning, product strategy",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data (including Usage Data) for internal reporting"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and business modeling purposes "
+        ],
+        [
+          "-",
+          "(e.g."
+        ],
+        [
+          "+",
+          "such as"
+        ],
+        [
+          "=",
+          ", forecasting, revenue, capacity planning, product strategy"
+        ],
+        [
+          "-",
+          ")Â Â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Our legitimate interest in the management of our business operations"
+    },
+    {
+      "kind": "remove",
+      "before": "Maintaining our securityÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data (including your Usage Data) for the purposes of maintaining Salesforceâs own security, including investigating, detecting and preventing suspicious activity, fraud and cybercrime that may affect Salesforce or its services",
+      "after": "We process your Personal Data (including your Usage Data) for the purposes of maintaining Salesforce's own security, including investigating, detecting and preventing suspicious activity, fraud and cybercrime that may affect Salesforce or our services",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data (including your Usage Data) for the purposes of maintaining "
+        ],
+        [
+          "-",
+          "Salesforceâs"
+        ],
+        [
+          "+",
+          "Salesforce's"
+        ],
+        [
+          "=",
+          " own security, including investigating, detecting and preventing suspicious activity, fraud and cybercrime that may affect Salesforce or "
+        ],
+        [
+          "-",
+          "its"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Our legitimate interest in promoting the safety and security of Salesforce generally and to protect our rights and the rights of others",
+      "after": "Our legitimate interest in promoting the safety and security of Salesforce generally, and to protect our rights and the rights of others",
+      "words": [
+        [
+          "=",
+          "Our legitimate interest in promoting the safety and security of Salesforce generally"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and to protect our rights and the rights of others"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Managing compensation for employeesÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data (including your Usage Data) for the purposes of determining compensation for Salesforce employees, such as commission",
+      "after": "We process your Personal Data (including your Usage Data) for the purposes of determining compensation for our employees, such as commission",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data (including your Usage Data) for the purposes of determining compensation for "
+        ],
+        [
+          "-",
+          "Salesforce"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " employees, such as commission"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Necessary for the performance of a contract with an employee or our legitimate interest in fairly compensating our employees"
+    },
+    {
+      "kind": "remove",
+      "before": "Undertaking financial reportingÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We process your Personal Data (including your Usage Data) for the purposes of financial reporting"
+    },
+    {
+      "kind": "same",
+      "text": "Our legitimate interest in meeting our obligations associated with the reporting of our finances"
+    },
+    {
+      "kind": "remove",
+      "before": "Aggregating data",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We process your Personal Data (including your Usage Data) for the purposes of aggregating this information to ensure that it is no longer identifying"
+    },
+    {
+      "kind": "change",
+      "before": "Our legitimate interest in minimizing the amount of Personal Data processed as part of the noted processing activityÂ Â",
+      "after": "Our legitimate interest in minimizing the amount of Personal Data processed as part of the noted processing activity",
+      "words": [
+        [
+          "=",
+          "Our legitimate interest in minimizing the amount of Personal Data processed as part of the noted processing "
+        ],
+        [
+          "-",
+          "activityÂ Â"
+        ],
+        [
+          "+",
+          "activity"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you have provided financial information to us, we process your Personal Data to verify that information, to collect payments to the extent that doing so is necessary to complete a transaction and to perform our contract with you",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Managing, and participating in, webinars, contests, programs, training, certifications or promotions",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We process your Personal Data if you register for a webinar, contest, promotion, training, certification or a program.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In some cases where the training or certification is through your employer, we will share your we will share your Personal Data with your employer",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Some webinars, contests, programs, trainings, certifications and promotions have additional rules containing information about how we will process your Personal Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consent, necessary for the performance of a contractÂ or our legitimate interest in providing the webinar, contest, promotion, training, certification or promotion",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Managing payments",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you have provided financial information to us, we process your Personal Data to verify that information and to collect payments to the extent that doing so is necessary to complete a transaction and perform our contract with you",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Necessary for the performance of a contract"
+    },
+    {
+      "kind": "remove",
+      "before": "Administering surveys and conducting research",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We process your Personal Data (including, where legally permitted, special categories of Personal Data) in order to meet the goals set out in surveys or research as well as to analyze our compliance with internal policies"
+    },
+    {
+      "kind": "change",
+      "before": "Consent or explicit consent (if required under applicable law) or our legitimate interest in conducting the survey or research based on its stated goals (where no special categories of Personal Data are in scope)",
+      "after": "Consent or explicit consent (if required under applicable law) or our legitimate interest in conducting the survey or research based on its stated goals (where no special categories of Personal Data are processed)",
+      "words": [
+        [
+          "=",
+          "Consent or explicit consent (if required under applicable law) or our legitimate interest in conducting the survey or research based on its stated goals (where no special categories of Personal Data are "
+        ],
+        [
+          "-",
+          "in scope"
+        ],
+        [
+          "+",
+          "processed"
+        ],
+        [
+          "=",
+          ")"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Participating in a Salesforce community, such as that focused on open-source developmentÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We process your Personal Data, such as your username associated with your community account, in order to host and maintain the community for the benefit of its members"
+    },
+    {
+      "kind": "same",
+      "text": "Our legitimate interest in hosting and maintaining such a community for the benefits of its members, as well as in order to inform you of program changes that are important to your participation or relate to additional security measures"
+    },
+    {
+      "kind": "remove",
+      "before": "Collecting diversity information",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data (including special categories of Personal Data) to the extent you voluntarily consent to provide it to meet our broader community goals related to diversity and equality of opportunityÂ",
+      "after": "We process your Personal Data (including special categories of Personal Data) to the extent you voluntarily consent to provide it to meet our broader community goals related to diversity, equality of opportunity and inclusion",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data (including special categories of Personal Data) to the extent you voluntarily consent to provide it to meet our broader community goals related to diversity"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " equality of "
+        ],
+        [
+          "-",
+          "opportunityÂ"
+        ],
+        [
+          "+",
+          "opportunity and inclusion"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Consent or explicit consent (if required under applicable law)"
+    },
+    {
+      "kind": "remove",
+      "before": "Complying with legal obligations",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We process your Personal Data (including Usage Data) when cooperating with public and government authorities, courts or regulators in accordance with our legal obligations under applicable laws to the extent this requires the processing or disclosure of Personal Data to protect our rights",
+      "after": "We process your Personal Data (including Usage Data) when cooperating with public and government authorities, courts or regulators in accordance with our legal obligations under applicable laws or to defend the company, our employees or our property to the extent this requires the processing or disclosure of Personal Data to protect our rights",
+      "words": [
+        [
+          "=",
+          "We process your Personal Data (including Usage Data) when cooperating with public and government authorities, courts or regulators in accordance with our legal obligations under applicable laws "
+        ],
+        [
+          "+",
+          "or to defend the company, our employees or our property "
+        ],
+        [
+          "=",
+          "to the extent this requires the processing or disclosure of Personal Data to protect our rights"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Legal obligation or our legitimate interest in protecting against misuse or abuse of our websites or services, protecting personal property or safety, pursuing remedies available to us and limiting our damages, complying with judicial proceedings, court orders or legal processes, responding to lawful requests, or for auditing purposes",
+      "after": "Legal obligation or our legitimate interest in protecting against misuse or abuse of our websites or services, protecting personal property or safety, pursuing remedies available to us and limiting our damages, investigating actual or suspected breaches of law, our terms of service or other relevant policies, complying with judicial proceedings, court orders or legal processes, preparing for litigation, responding to lawful requests, or for regulatory, tax and/or auditing purposes",
+      "words": [
+        [
+          "=",
+          "Legal obligation or our legitimate interest in protecting against misuse or abuse of our websites or services, protecting personal property or safety, pursuing remedies available to us and limiting our damages, "
+        ],
+        [
+          "+",
+          "investigating actual or suspected breaches of law, our terms of service or other relevant policies, "
+        ],
+        [
+          "=",
+          "complying with judicial proceedings, court orders or legal processes, "
+        ],
+        [
+          "+",
+          "preparing for litigation, "
+        ],
+        [
+          "=",
+          "responding to lawful requests, or for "
+        ],
+        [
+          "+",
+          "regulatory, tax and/or "
+        ],
+        [
+          "=",
+          "auditing purposes"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If we need to collect and process Personal Data by law, or under a contract we have entered into with you, and you fail to provide the required Personal Data when requested, we may not be able to perform our contract with you."
+    },
+    {
+      "kind": "remove",
+      "before": "We may share your Personal Data as follows:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Service providers: With our contracted service providers, who provide services such as IT and system administration and hosting, credit card processing, research and analytics, marketing, events planning, customer support and data enrichment for the purposes and pursuant to the legal bases described above in Section 5. Contracted service providers may also deliver artificial intelligence and generative artificial intelligence capabilities to analyze data, determine trends, make predictions and create AI-generated responses or other content for the purposes and pursuant to the legal bases described above in Section 5;Â",
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Salesforce affiliates: With affiliates within the Salesforce corporate group and companies that we acquire in the future after they are made part of the Salesforce corporate group, to the extent such sharing of data is necessary to fulfill a request you have submitted via our websites or for customer support, marketing, technical operations, event registration and account management purposes. A list of Salesforceâs affiliates can be found in the List of Subsidiaries section of Salesforceâs most recent Form 10-K, available under the SEC Filings tab by selecting the âAnnual Filingsâ filter on the page located here ;Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Event sponsors: If you attend an event or webinar organized by us, or download or access an asset on our website, we may share your Personal Data with sponsors of the event. If required by applicable law, you may consent to such sharing via the registration form or by allowing your attendee badge to be scanned at a sponsor booth. In these circumstances, your information will be subject to the sponsorsâ privacy statements. If you do not wish for your information to be shared, you may choose to not opt-in via event/webinar registration or elect to not have your badge scanned, or you can opt-out in accordance with Section 10 below;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Partners:Â With specific partners that offer supplementary services to those provided by Salesforce, such as partners that offer sustainability resources, or that resell Salesforce services, to the extent you consent to such sharing (where required by applicable law);",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Customers with whom you are affiliated and the applicable partner responsible for access to your services: If you use our services as an authorized user, we may share your Personal Data with your affiliated customer and/or the applicable partner responsible for your access to the services to the extent this is necessary for verifying accounts and activity, investigating suspicious activity, or enforcing our terms and policies;Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Contest and promotion sponsors: With sponsors of contests or promotions for which you register in order to fulfill the contest or promotion;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Third party networks and websites: With third-party social media networks, advertising networks and websites, so that Salesforce can market and advertise on third party platforms and websites;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Salesforce-affiliated App Exchange partners:Â Specifically in relation to the AppExchange website, if you choose to interact with or use third-party tools, we may share your Personal Data with our third party partners who may contact you regarding their products or services in accordance with law or our contractual commitments;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Professional advisers: In individual instances, we may share your Personal Data with professional advisers acting as service providers, processors, or joint controllers - including lawyers, bankers, auditors, and insurers who provide consultancy, banking, legal, insurance and accounting services, and to the extent we are legally obliged to share or have a legitimate interest in sharing your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Third parties involved in a corporate transaction: If we are involved in a merger, reorganization, dissolution or other fundamental corporate change, or sell a website or business unit, or if all or a portion of our business, assets or stock are acquired by a third party. In accordance with applicable laws, we will use reasonable efforts to notify you of any transfer of Personal Data to an unaffiliated third party;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Third party accounts: In relation to Tableau, if you connect to your third party accounts through our products, we will use that information to authenticate you, enumerate the data sources available to you, download any data you request us to, and download and refresh authentication tokens or persist authentication information such as user names and passwords as necessary to continue to connect to these data; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Public authorities: With public and government authorities, to the extent we are compelled to disclose Personal Data to comply with our legal obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We may also shareÂ aggregated Usage Data with Salesforceâs service providers for the purpose of helping Salesforce in such analysis and improvements. Additionally, Salesforce may share Usage Data on an aggregate basis in the normal course of operating our business; for example, we may share information publicly to show trends about the general use of our services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Anyone using our communities, forums, blogs, or chat rooms on our websites may read any Personal Data or other information you choose to submit and post.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For more information on the recipients of your Personal Data, please contact us by using the information in Section 13 below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Personal Data may be collected, transferred to and stored by us in the United States and by our affiliates and third-parties disclosed in Section 6, above, that are based in other countries.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Therefore, your Personal Data may be processed outside your country or jurisdiction, including inÂ places that are not subject to an adequacy decision by the European Commission or your local legislature or regulator, and that may not provide for the same level of data protection. We ensure that the recipient of your Personal Data offers an adequate level of protection and security, for instance by entering into the appropriate back-to-back agreements and, if required, standard contractual clauses or an alternative mechanism for the transfer of data as approved by the European Commission (Art. 46 GDPR) or other applicable regulators or legislators. Where required by applicable law, we will only share, transfer or store your Personal Data outside of your jurisdiction with your prior consent.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We may retain your Personal Data for a period of time consistent with the original purpose of collection (see Section 5 above) or as long as required to fulfill our legal obligations. We determine the appropriate retention period for Personal Data on the basis of the amount, nature, and sensitivity of the Personal Data being processed, the potential risk of harm from unauthorized use or disclosure of the Personal Data, whether we can achieve the purposes of the processing through other means, and on the basis of applicable legal requirements (such as applicable statutes of limitation).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "After expiry of the applicable retention periods, your Personal Data will be deleted. If there is any data that we are unable, for technical reasons, to delete entirely from our systems, we will implement appropriate measures to prevent any further use of such data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For more information on data retention periods, please contact us by using the information in the Section 13 below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "10.1 Your rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You may have certain rights relating to your Personal Data, subject to local data protection laws. Depending on the applicable laws these rights may include the right to:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Access your Personal Data held by us;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Know more about how we process your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Rectify inaccurate Personal Data and, taking into account the purpose of processing the Personal Data, ensure it is complete;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Erase or delete your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Restrict our processing of your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Transfer your Personal Data to another controller, to the extent possible;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Object to any processing of your Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Opt out of certain disclosures of your Personal Data to third parties;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Know what categories of Personal Data are shared for delivering advertisements on non-Salesforce websites, applications, and services and the categories of recipients of such Personal Data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Opt out of the sharing of your Personal Data for delivering advertisements on non-Salesforce websites, applications, and services;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If youâre under the age of 16, or such other applicable age of consent for privacy purposes in relevant individual jurisdictions, opt in to certain disclosures of your Personal Data to third parties;Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Not be subject to a decision based solely on automated processing, including profiling, which produces legal effects (\"Automated Decision-Making\");",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Withdraw your consent at any time (to the extent we base processing on consent), without affecting the lawfulness of the processing based on such consent before its withdrawal; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Not be discriminated against for exercising your rights as described above.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Where we process your Personal Data for direct marketing purposes or share it with third parties for their own direct marketing purposes, you can exercise your right to object at any time to such processing without having to provide any specific reason for such objection.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Please note that Automated Decision-Making currently does not take place on our websites or in our services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "10.2 How to exercise your rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To exercise your rights, please contact us by using the information in Section 13 below. Your Personal Data may be processed in responding to these rights. We try to respond to all legitimate requests within one month unless otherwise required by law, and will contact you if we need additional information from you in order to honor your request or verify your identity. Occasionally it may take us longer than a month, taking into account the complexity and number of requests we receive. If you are an employee of a Salesforce customer, we recommend you contact your employerâs system administrator for assistance in correcting or updating your information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Some registered users may update their user settings, profiles, organization settings and event registrations by logging into their accounts and editing their settings or profiles.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To update your billing information, discontinue your account or request return or deletion of your Personal Data and other information associated with your account, please contact us by using the information in Section 13 below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "10.3 Your rights relating to customer data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "As described above, we may also process Personal Data submitted by or for a customer to our products and services. To this end, if not stated otherwise in this Privacy Statement or in a separate disclosure, we process such Personal Data as a processor on behalf of our customer (and its affiliates) who is the controller of the Personal Data (see Section 1 above). We are not responsible for and have no control over the privacy and data security practices of our customers, which may differ from those explained in this Privacy Statement. If your data has been submitted to us in our role as a processor by or on behalf of a Salesforce customer and you wish to exercise any rights you may have under applicable data protection laws, please inquire with them directly. Because we may only access a customerâs data upon their instructions, if you wish to make your request directly to us, please provide us the name of the Salesforce customer who submitted your data to us. We will refer your request to that customer, and will support them as needed in responding to your request within a reasonable timeframe.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "10.4 Your preferences for email and SMS marketing communications",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If we process your Personal Data for the purpose of sending you marketing communications, you may manage your receipt of marketing and non-transactional communications from Salesforce by clicking on the âunsubscribeâ link located on the bottom of Salesforce marketing emails, by replying or texting âSTOPâ if you receive Salesforce SMS communications, or by unsubscribing here . Please note that, notwithstanding the above, you will continue to receive marketing and non-transactional communications from CMO Club unless you manage your receipt of such communications by clicking on the âunsubscribeâ link located on the bottom of CMO Clubâs marketing emails.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You may also turn off push notifications on Salesforce apps on your device, or unsubscribe by contacting us using the information in the âContacting usâ section, below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Please note that opting out of marketing communications does not opt you out of receiving important business communications related to your current relationship with us, such as communications about your subscriptions or event registrations, service announcements or security information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "10.5 Your preferences for telemarketing communications",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you want your phone number to be added to our internal Do-Not-Call telemarketing register, please contact us by using the information in Section 13 below. Please include your first name, last name, company and the phone number you wish to add to our Do-Not-Call register.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Alternatively, you can always let us know during a telemarketing call that you do not want to be called again for marketing purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We take appropriate precautions including organizational, technical, and physical measures to help safeguard against accidental or unlawful destruction, loss, alteration, and unauthorized disclosure of, or access to, the Personal Data we process or use.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "While we follow generally accepted standards to protect Personal Data, no method of storage or transmission is 100% secure. You are solely responsible for protecting your password, limiting access to your devices and signing out of websites after your sessions. If you have any questions about the security of our websites, please contact us by using the information in Section 13 below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We will update this Privacy Statement from time to time to reflect changes in our practices, technologies, legal requirements, and other factors. If we do, we will update the âeffective dateâ at the top. If we make a material update, we may provide you with notice prior to the update taking effect, such as by posting a notice on our website or by contacting you directly, or where required under applicable law and feasible, seek your consent to these changes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We encourage you to periodically review this Privacy Statement to stay informed about our collection, processing and sharing of your Personal Data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Salesforce has appointed a Data Protection Officer and, in India, a Grievance Officer. To exercise your rights regarding your Personal Data, or if you have questions regarding this Privacy Statement or our privacy practices please fill out this form , email us at privacy@salesforce.com or datasubjectrequest@salesforce.com ,Â call us at +1-855-938-3410, or write to us at:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Salesforce Data Protection Officer (Salesforce Privacy Team)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "415 Mission St, 3rd Floor",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "San Francisco, CA 94105, USAÂ",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you contact us, please indicate in which country and/or state you reside.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We are committed to working with you to obtain a fair resolution of any complaint or concern about privacy. If, however, you believe that we have not been able to assist with your complaint or concern, and you are located in the European Economic Area or the United Kingdom, you have the right to lodge a complaint with the competent supervisory authority.Â Â If you work or reside in a country that is a member of the European Union or that is in the EEA, you may find the contact details for your appropriate data protection authority on the following website .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The California Consumer Privacy Act (as amended by the California Privacy Rights Act) requires businesses to disclose whether they sell or share Personal Data. As a business covered by the CCPA, we do not sell Personal Data.Â We may share Personal Data (in the form of identifiers and internet activity information) with third party advertisers for purposes of targeting advertisements on non-Salesforce websites, applications and services. In addition, we may allow third parties to collect Personal Data from our sites or services if those third parties are authorized service providers who have agreed to our contractual limitations as to their retention, use, and disclosure of such Personal Data, or if you use Salesforce sites or services to interact with third parties or direct us to disclose your Personal Data to third parties.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "California law requires that we detail the categories of Personal Data that we disclose for certain âbusiness purposes,â such as to service providers that assist us with securing our services or marketing our products, and to such other entities as described in Sections 5 and 6 of this Privacy Statement. We disclose the following categories of Personal Data for our business purposes:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Identifiers;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Commercial information;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Internet activity information;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Financial information;Â Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Professional and employment-related information;Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Education information;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Geolocation data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Audio and visual data;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In limited circumstances where allowed by law, information that may be protected characteristics under California or United States law; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Inferences drawn from any of the above information categories.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "California law grants state residents certain rights, including the rights to know and access specific types of Personal Data, to learn how we process Personal Data, to request deletion of Personal Data, to request correction of Personal Data, to opt-out of sharing your Personal Data for third party advertising purposes, and not to be denied goods or services for exercising these rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you are a California resident under the age of 18 and have registered for an account with us, you may ask us to remove content or information that you have posted to our website(s). Please note that your request does not ensure complete or comprehensive removal of the content or information, because, for example, some of your content may have been reposted by another user.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "For information on how to exercise your rights, please refer to Section 10.2 of this Privacy Statement. If you are an authorized agent wishing to exercise rights on behalf of a California resident, please contact us using the information in the âContacting Usâ section above and provide us with a copy of the consumerâs written authorization designating you as their agent.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you would like to opt-out of shares using your cookie identifiers, turn on a Global Privacy Control in your web browser or browser extension. Please see the California Privacy Protection Agencyâs website at https://oag.ca.gov/privacy/ccpa for more information on valid Global Privacy Controls.Â If you would like to opt-out of shares using other identifiers (like email address), please refer to Section 10.2 of this Privacy Statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We may need to verify your identity and place of residence before completing your rights request.Â",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Requests Submitted",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Requests Fulfilled in Whole Or In Part*",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Average Days to Respond",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "AverageÂ Days to Complete a Request**",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Requests for access to Personal Data"
+    },
+    {
+      "kind": "remove",
+      "before": "44",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "32",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "49",
+      "after": "19",
+      "words": [
+        [
+          "-",
+          "49"
+        ],
+        [
+          "+",
+          "19"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "12",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Requests to delete Personal Data"
+    },
+    {
+      "kind": "add",
+      "after": "234",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "232",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "210",
+      "after": "10",
+      "words": [
+        [
+          "-",
+          "210"
+        ],
+        [
+          "+",
+          "10"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "143",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "29",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Requests to correct Personal Data"
+    },
+    {
+      "kind": "add",
+      "after": "11",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Objections to processing Personal Data"
+    },
+    {
+      "kind": "change",
+      "before": "15",
+      "after": "12",
+      "words": [
+        [
+          "-",
+          "15"
+        ],
+        [
+          "+",
+          "12"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Requests to opt-out of Sharing"
+    },
+    {
+      "kind": "change",
+      "before": "2,064",
+      "after": "2,414",
+      "words": [
+        [
+          "=",
+          "2,"
+        ],
+        [
+          "-",
+          "064"
+        ],
+        [
+          "+",
+          "414"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "N/A"
+    },
+    {
+      "kind": "change",
+      "before": "*Requests may be unable to be completed due to factors like duplicate requests, the inability to verify the residentâs identity or lack of response.",
+      "after": "*Requests may be unable to be completed due to factors like duplicate requests, the inability to verify the resident's identity or lack of response.",
+      "words": [
+        [
+          "=",
+          "*Requests may be unable to be completed due to factors like duplicate requests, the inability to verify the "
+        ],
+        [
+          "-",
+          "residentâs"
+        ],
+        [
+          "+",
+          "resident's"
+        ],
+        [
+          "=",
+          " identity or lack of response."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "**Time to complete a request may depend in part on receipt of information from the person making the request, such as information to verify the personâs identity or information about the action requested.",
+      "after": "**Time to complete a request may depend in part on receipt of information from the person making the request, such as information to verify the person's identity or information about the action requested.",
+      "words": [
+        [
+          "=",
+          "**Time to complete a request may depend in part on receipt of information from the person making the request, such as information to verify the "
+        ],
+        [
+          "-",
+          "personâs"
+        ],
+        [
+          "+",
+          "person's"
+        ],
+        [
+          "=",
+          " identity or information about the action requested."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Data is for all requests received by the Salesforce Family Affiliates from California residents between January 1 and December 31, 2023.",
+      "after": "Data is for all requests received by the Salesforce Family Affiliates from California residents between January 1 and December 31, 2025.",
+      "words": [
+        [
+          "=",
+          "Data is for all requests received by the Salesforce Family Affiliates from California residents between January 1 and December 31, "
+        ],
+        [
+          "-",
+          "2023"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "id": "a-20240201-hubspot--tos",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://legal.hubspot.com/terms-of-service",
+  "detected_at": "2024-02-01T00:26:54Z",
+  "previous_check": "2024-01-01",
+  "wayback_url": "https://web.archive.org/web/20240201002654/https://legal.hubspot.com/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20240101120909/https://legal.hubspot.com/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "machine learning"
+  ],
+  "summary": "2 paragraphs added, 6 paragraphs edited. Changed wording mentions “AI”, “machine learning”. It appears to cover training on user content.",
+  "excerpt": "We may use Customer Data for machine learning to support and develop features and functionality within the Subscription Service and similar products and services. You instruct us to use Customer Data for such purposes. You may opt-out of having your Customer Data used for machine learning by emailing…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 6
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Acceptable Use Policy (AUP) : This is the rulebook setting out what you can and can't do while using our products and services."
+    },
+    {
+      "kind": "change",
+      "before": "Your Order Form is the HubSpot-approved form created following your purchase of one of our products or services through our online payment process or via in-app purchase. It contains all of the details about your purchase, including your subscription term, products and services purchased and your fees. You'll find your Order Form(s) in the Accounts and Billing section of your HubSpot portal. You can learn more about how to locate your Order Form, invoices and receipts at this knowledge base article https://knowledge.hubspot.com/account/view-your-hubspot-invoices-and-receipts .",
+      "after": "Your Order Form is the HubSpot-approved form created following your purchase of one of our products or services through our online payment process or via in-app purchase. It contains all of the details about your purchase, including your subscription term, products and services purchased and your fees. You'll find your Order Form(s) in the Accounts and Billing section of your HubSpot account. You can learn more about how to locate your Order Form, invoices and receipts at this knowledge base article https://knowledge.hubspot.com/account/view-your-hubspot-invoices-and-receipts .",
+      "words": [
+        [
+          "=",
+          "Your Order Form is the HubSpot-approved form created following your purchase of one of our products or services through our online payment process or via in-app purchase. It contains all of the details about your purchase, including your subscription term, products and services purchased and your fees. You'll find your Order Form(s) in the Accounts and Billing section of your HubSpot "
+        ],
+        [
+          "-",
+          "portal"
+        ],
+        [
+          "+",
+          "account"
+        ],
+        [
+          "=",
+          ". You can learn more about how to locate your Order Form, invoices and receipts at this knowledge base article https://knowledge.hubspot.com/account/view-your-hubspot-invoices-and-receipts ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We've aimed to keep these documents as readable as possible, but in some cases for legal reasons, some of the language is necessarily \"legalese\". By using the Subscription Service or receiving the Consulting Services, you are agreeing to these terms."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "\"Affiliate\" means any entity which directly or indirectly controls, is controlled by, or is under common control with a party to this Agreement. For purposes of this definition, control means direct or indirect ownership or control of more than 50% of the voting interests of the subject entity."
+    },
+    {
+      "kind": "change",
+      "before": "\"Agreement\" or \"Customer Terms of Service\" means these General Terms and all materials referred or linked to in here, unless otherwise stated. Throughout this Agreement, we link to knowledge base articles to help facilitate your use of our products and services and manage your HubSpot Account; however, these knowledge base articles are for your information only, and they are not incorporated into this Agreement.",
+      "after": "\"Agreement\" or \"Customer Terms of Service\" means these General Terms and all materials referred or linked to in here, unless otherwise stated. Throughout this Agreement, we link to knowledge base articles to help facilitate your use of our products and services and manage your HubSpot account; however, these knowledge base articles are for your information only, and they are not incorporated into this Agreement.",
+      "words": [
+        [
+          "=",
+          "\"Agreement\" or \"Customer Terms of Service\" means these General Terms and all materials referred or linked to in here, unless otherwise stated. Throughout this Agreement, we link to knowledge base articles to help facilitate your use of our products and services and manage your HubSpot "
+        ],
+        [
+          "-",
+          "Account"
+        ],
+        [
+          "+",
+          "account"
+        ],
+        [
+          "=",
+          "; however, these knowledge base articles are for your information only, and they are not incorporated into this Agreement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Authorized Payment Method\" means a current, valid, payment method accepted by us, as may be updated from time to time and which may include payment through your account with a third party."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "2.8 Acceptable Use. You will comply with our Acceptable Use Policy at http://legal.hubspot.com/acceptable-use (\"AUP\")."
+    },
+    {
+      "kind": "change",
+      "before": "2.9 Prohibited and Unauthorized Use. You will not use the Subscription Service in any way that violates the terms of the AUP or for any purpose or in any manner that is unlawful or prohibited by this Agreement.",
+      "after": "2.9 Prohibited and Unauthorized Use. You will not use the Subscription Service in any way that violates the terms of the AUP or for any purpose or in any manner that is unlawful or prohibited by this Agreement. You will not (i) directly or indirectly reverse engineer, decompile, disassemble or otherwise attempt to uncover or discover the source code, object code or underlying structure, ideas, know-how or algorithms relevant to the Subscription Services or any software, documentation or data related to the Subscription Services; (ii) modify, translate, or create derivative works based on the Subscription Services (except to the extent expressly permitted by us); (iii) or remove any proprietary notices or labels.",
+      "words": [
+        [
+          "=",
+          "2.9 Prohibited and Unauthorized Use. You will not use the Subscription Service in any way that violates the terms of the AUP or for any purpose or in any manner that is unlawful or prohibited by this Agreement."
+        ],
+        [
+          "+",
+          " You will not (i) directly or indirectly reverse engineer, decompile, disassemble or otherwise attempt to uncover or discover the source code, object code or underlying structure, ideas, know-how or algorithms relevant to the Subscription Services or any software, documentation or data related to the Subscription Services; (ii) modify, translate, or create derivative works based on the Subscription Services (except to the extent expressly permitted by us); (iii) or remove any proprietary notices or labels."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You may not use the Subscription Service if you are legally prohibited from receiving or using the Subscription Service under the laws of the country in which you are resident or from which you access or use the Subscription Service."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may, without notice, review and delete any Customer Data or Customer Materials that we determine in good faith violate these terms or the AUP , provided that, we have no duty (unless applicable laws or regulations provide otherwise) to prescreen, control, monitor or edit your Customer Data or Customer Materials."
+    },
+    {
+      "kind": "add",
+      "after": "You can find details about HubSpot and the European Union Digital Services Act of 2024 at https://legal.hubspot.com/digital-services-act which is not incorporated into this Agreement and provided for your information only.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.5.2 Suspension for Non-Payment"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.3.2 Machine Learning."
+    },
+    {
+      "kind": "change",
+      "before": "We may use Customer Data for machine learning to support and develop features and functionality within the Subscription Service and similar products and services. You instruct us to use Customer Data for such purposes. You may opt-out of having your Customer Data used for machine learning purposes by emailing privacy@hubspot.com .",
+      "after": "We may use Customer Data for machine learning to support and develop features and functionality within the Subscription Service and similar products and services. You instruct us to use Customer Data for such purposes. You may opt-out of having your Customer Data used for machine learning by emailing privacy@hubspot.com .",
+      "words": [
+        [
+          "=",
+          "We may use Customer Data for machine learning to support and develop features and functionality within the Subscription Service and similar products and services. You instruct us to use Customer Data for such purposes. You may opt-out of having your Customer Data used for machine learning "
+        ],
+        [
+          "-",
+          "purposes "
+        ],
+        [
+          "=",
+          "by emailing privacy@hubspot.com ."
+        ]
+      ],
+      "ai_terms": [
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "For more information about our Machine Learning and AI products on our AI Products, visit our AI Product FAQ at https://legal.hubspot.com/pst-ai-faq , which is provided for information purposes only and not incorporated into the legal terms of this agreement.",
+      "ai_terms": [
+        "AI",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "5.3.3 Privacy Policy."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11.1 Amendment; No Waiver."
+    },
+    {
+      "kind": "change",
+      "before": "We may modify any part or all of the Agreement by posting a revised version at http://legal.hubspot.com . The revised version will become effective and binding the next business day after it is posted. We will provide you notice of this revision by email or in-app notification. If you would like to receive an email notification when we update the Agreement, complete the form found at https://legal.hubspot.com/subscribe-tos-updates.",
+      "after": "We may modify any part or all of the Agreement by posting a revised version at http://legal.hubspot.com . The revised version will become effective and binding the next business day after it is posted. We will provide you notice of this revision by email or in-app notification. If you would like to receive an email notification when we update the Agreement, complete the form found at https://legal.hubspot.com/subscribe-tos-updates .",
+      "words": [
+        [
+          "=",
+          "We may modify any part or all of the Agreement by posting a revised version at http://legal.hubspot.com . The revised version will become effective and binding the next business day after it is posted. We will provide you notice of this revision by email or in-app notification. If you would like to receive an email notification when we update the Agreement, complete the form found at https://legal.hubspot.com/subscribe-tos-updates"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you do not agree with a modification to the Agreement, you must notify us in writing within thirty (30) days after we send notice of the revision. If you give us this notice, then your subscription will continue to be governed by the terms and conditions of the Agreement prior to modification until your next renewal date, after which the current terms posted at http://legal.hubspot.com will apply . However, if we can no longer reasonably provide the subscription to you under the terms prior to modification (for example, if the modifications are required by law or result from general product changes), then the Agreement and/or affected Subscription Services will terminate upon our notice to you and we will promptly refund any prepaid but unused fees covering use of the Subscription Service after termination in accordance with the 'Effect of Termination or Expiration' provision of this Agreement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11.14 U.S. Government Entities. If you are a U.S. local, state or federal government entity, then the HubSpot Government Customer Additional Terms available at Appendix 2 to these General Terms will apply to your Agreement. If these terms apply to you, then they are incorporated into the Agreement and will control in the event of any conflict with the Agreement."
+    },
+    {
+      "kind": "change",
+      "before": "11.15 Survival. The following sections will survive the expiration or termination of this Agreement: 'Definitions', 'Fees', 'Prohibited and Unauthorized Use', 'Early Cancellation', 'Termination for Cause', 'Suspension for Prohibited Acts', 'Suspension for Non-Payment', 'Suspension for Present Harm', 'Suspension and Termination of Free Services', 'Effect of Termination or Expiration', 'Intellectual Property', 'Customer's Proprietary Rights', 'Confidentiality', 'Publicity', 'Indemnification', 'Disclaimers; Limitations of Liability', 'Miscellaneous' and 'Contracting Entity and Applicable Law'. Additionally, the 'Retrieval of Customer Data' sections and the 'Beta Services' section of the Product Specific Terms page will survive expiration or termination of this Agreement.",
+      "after": "11.15 Survival. The following sections will survive the expiration or termination of this Agreement: 'Definitions,' 'Fees,' 'Prohibited and Unauthorized Use,' 'Early Cancellation,' 'Termination for Cause,' 'Suspension for Prohibited Acts,' 'Suspension for Non-Payment,' 'Suspension for Present Harm,' 'Suspension and Termination of Free Services,' 'Effect of Termination or Expiration,' 'Intellectual Property,' 'Customer's Proprietary Rights,' 'Confidentiality,' 'Publicity,' 'Indemnification,' 'Disclaimers; Limitations of Liability,' 'Miscellaneous' and 'Contracting Entity and Applicable Law.' Additionally, the 'Retrieval of Customer Data' sections, and the 'Beta Services' section of the Product Specific Terms page will survive expiration or termination of this Agreement.",
+      "words": [
+        [
+          "=",
+          "11.15 Survival. The following sections will survive the expiration or termination of this Agreement: "
+        ],
+        [
+          "-",
+          "'Definitions'"
+        ],
+        [
+          "+",
+          "'Definitions"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "'Fees'"
+        ],
+        [
+          "+",
+          "'Fees"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Prohibited and Unauthorized "
+        ],
+        [
+          "-",
+          "Use'"
+        ],
+        [
+          "+",
+          "Use"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Early "
+        ],
+        [
+          "-",
+          "Cancellation'"
+        ],
+        [
+          "+",
+          "Cancellation"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Termination for "
+        ],
+        [
+          "-",
+          "Cause'"
+        ],
+        [
+          "+",
+          "Cause"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Suspension for Prohibited "
+        ],
+        [
+          "-",
+          "Acts'"
+        ],
+        [
+          "+",
+          "Acts"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Suspension for "
+        ],
+        [
+          "-",
+          "Non-Payment'"
+        ],
+        [
+          "+",
+          "Non-Payment"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Suspension for Present "
+        ],
+        [
+          "-",
+          "Harm'"
+        ],
+        [
+          "+",
+          "Harm"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Suspension and Termination of Free "
+        ],
+        [
+          "-",
+          "Services'"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Effect of Termination or "
+        ],
+        [
+          "-",
+          "Expiration'"
+        ],
+        [
+          "+",
+          "Expiration"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Intellectual "
+        ],
+        [
+          "-",
+          "Property'"
+        ],
+        [
+          "+",
+          "Property"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Customer's Proprietary "
+        ],
+        [
+          "-",
+          "Rights'"
+        ],
+        [
+          "+",
+          "Rights"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "'Confidentiality'"
+        ],
+        [
+          "+",
+          "'Confidentiality"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "'Publicity'"
+        ],
+        [
+          "+",
+          "'Publicity"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "'Indemnification'"
+        ],
+        [
+          "+",
+          "'Indemnification"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Disclaimers; Limitations of "
+        ],
+        [
+          "-",
+          "Liability'"
+        ],
+        [
+          "+",
+          "Liability"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " 'Miscellaneous' and 'Contracting Entity and Applicable "
+        ],
+        [
+          "-",
+          "Law'"
+        ],
+        [
+          "+",
+          "Law"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          "'"
+        ],
+        [
+          "=",
+          " Additionally, the 'Retrieval of Customer Data' sections"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and the 'Beta Services' section of the Product Specific Terms page will survive expiration or termination of this Agreement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11.16 Precedence. In the event of a conflict between the terms of the Agreement and an Order, the terms of the Order will control, but only as to that Order."
+    }
+  ]
+}

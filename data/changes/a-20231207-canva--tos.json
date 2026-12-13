@@ -1,0 +1,119 @@
+{
+  "id": "a-20231207-canva--tos",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.canva.com/policies/terms-of-use/",
+  "detected_at": "2023-12-07T21:17:20Z",
+  "previous_check": "2023-11-07",
+  "wayback_url": "https://web.archive.org/web/20231207211720/https://www.canva.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20231107131816/https://www.canva.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "7 paragraphs added, 7 paragraphs removed. Changed wording mentions “AI”.",
+  "excerpt": "AI Product Terms",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 7,
+    "removed": 7,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Other policies"
+    },
+    {
+      "kind": "add",
+      "after": "Cookies Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Canva for Education Additional Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data Processing Addendum",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Acceptable Use Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Canva for Teams Subscription Service Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contributor Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "add",
+      "after": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Canva's Content License Agreement"
+    },
+    {
+      "kind": "remove",
+      "before": "AI Product Terms",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Contributor Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva for Teams Subscription Service Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Acceptable Use Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Data Processing Addendum",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Canva for Education Additional Terms",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Cookies Policy",
+      "ai_terms": []
+    }
+  ]
+}

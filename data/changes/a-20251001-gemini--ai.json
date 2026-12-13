@@ -1,0 +1,3277 @@
+{
+  "id": "a-20251001-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2025-10-01T17:27:25Z",
+  "previous_check": "2025-09-01",
+  "wayback_url": "https://web.archive.org/web/20251001172725/https://support.google.com/gemini/answer/13594961",
+  "previous_wayback_url": "https://web.archive.org/web/20250901085752/https://support.google.com/gemini/answer/13594961",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "removes a promise about AI training",
+  "ai_terms": [
+    "AI",
+    "de-identified data",
+    "generative AI",
+    "improve our services",
+    "large language model",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "101 paragraphs added, 45 paragraphs edited, 84 paragraphs removed. Changed wording mentions “AI”, “de-identified data”, “generative AI”, “improve our services”, “large language model”. A sentence that limited AI training appears to have been removed or weakened.",
+  "excerpt": "How Gemini Apps get help from Google services",
+  "mentions_opt_out": false,
+  "removed_promise": true,
+  "stats": {
+    "added": 101,
+    "removed": 84,
+    "edited": 45
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Table of contents"
+    },
+    {
+      "kind": "change",
+      "before": "Your data and Gemini Apps",
+      "after": "Information you provide Gemini Apps",
+      "words": [
+        [
+          "-",
+          "Your"
+        ],
+        [
+          "+",
+          "Information"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "provide"
+        ],
+        [
+          "=",
+          " Gemini Apps"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information we collect as you use Gemini Apps",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How your data is used",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "What data is collected and how it's used",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "How human reviewers improve Google AI",
+      "after": "How Gemini Apps get help from Google services",
+      "words": [
+        [
+          "=",
+          "How "
+        ],
+        [
+          "-",
+          "human"
+        ],
+        [
+          "+",
+          "Gemini"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "reviewers"
+        ],
+        [
+          "+",
+          "Apps"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "improve"
+        ],
+        [
+          "+",
+          "get help from"
+        ],
+        [
+          "=",
+          " Google "
+        ],
+        [
+          "-",
+          "AI"
+        ],
+        [
+          "+",
+          "services"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "How Gemini Apps work with connected apps",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audio Features",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Canvas",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Configuring your settings"
+    },
+    {
+      "kind": "add",
+      "after": "How long we retain your data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How Gemini Apps Activity works with other services and settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Requesting content removal and exporting your information"
+    },
+    {
+      "kind": "add",
+      "after": "Gemini Apps can make mistakes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Respect others' rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Using Gemini as your device assistant on Android",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Things to know",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What are Gemini Apps?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Who has access to my chats, and how does human review improve Gemini for everyone?"
+    },
+    {
+      "kind": "change",
+      "before": "How long does Google retain my temporary chats and chats I have when Gemini Apps Activity is off, and what does Google do with this data?",
+      "after": "How long does Google retain my temporary chats and chats I have when Keep Activity is off, and what does Google do with this data?",
+      "words": [
+        [
+          "=",
+          "How long does Google retain my temporary chats and chats I have when "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity is off, and what does Google do with this data?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How does Google use my feedback?"
+    },
+    {
+      "kind": "add",
+      "after": "What does the Keep Activity setting control?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How can I control whether Google uses my audio & Live recordings to improve its services?"
+    },
+    {
+      "kind": "add",
+      "after": "How does Gemini Apps use my saved info and instructions?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How can I control whether Gemini Apps use my data to personalize responses?"
+    },
+    {
+      "kind": "remove",
+      "before": "How does Gemini Apps use my saved info and instructions?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What location information do Gemini Apps collect, why, and how is it used?"
+    },
+    {
+      "kind": "same",
+      "text": "How do I know if Gemini Apps have access to and are using my precise location?"
+    },
+    {
+      "kind": "add",
+      "after": "Where is my data saved when Gemini and Google Assistant work together?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How do I manage my mobile permissions when Gemini is my device assistant?"
+    },
+    {
+      "kind": "same",
+      "text": "How does Google work with my uploaded images?"
+    },
+    {
+      "kind": "add",
+      "after": "What happens when I share a photo or video from Google Photos with Gemini Apps?",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How does Google use my uploaded files?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What happens with my data that Gemini shares with connected apps?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "What happens to my data when I use Gemini in Chrome?"
+    },
+    {
+      "kind": "remove",
+      "before": "What happens with my data when I use Gems?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What happens to my data when I interact with Canvas web apps?"
+    },
+    {
+      "kind": "add",
+      "after": "What terms apply to use of Gemini Apps?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps Privacy Notice"
+    },
+    {
+      "kind": "remove",
+      "before": "Your data and Gemini Apps",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "This notice and our Privacy Policy describe how Google handles your data when you interact with Gemini, your personal AI assistant from Google, through the apps and services listed here (\" Gemini Apps \" or \" Gemini \" for short).",
+      "after": "This notice supplements the Google Privacy Policy , and they explain how Google processes your data when you interact with Gemini, your personal AI assistant from Google, through the services listed here (\" Gemini Apps \" or \" Gemini \" for short).",
+      "words": [
+        [
+          "=",
+          "This notice "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "supplements"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "the Google"
+        ],
+        [
+          "=",
+          " Privacy Policy "
+        ],
+        [
+          "-",
+          "describe"
+        ],
+        [
+          "+",
+          ", and they explain"
+        ],
+        [
+          "=",
+          " how Google "
+        ],
+        [
+          "-",
+          "handles"
+        ],
+        [
+          "+",
+          "processes"
+        ],
+        [
+          "=",
+          " your data when you interact with Gemini, your personal AI assistant from Google, through the "
+        ],
+        [
+          "-",
+          "apps and "
+        ],
+        [
+          "=",
+          "services listed here (\" Gemini Apps \" or \" Gemini \" for short)."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "In the European Economic Area and Switzerland, Gemini Apps are provided by Google Ireland Limited. Gemini Apps are provided by Google LLC everywhere else. We refer to Google Ireland Limited and Google LLC below as Google.",
+      "after": "Gemini Apps are provided by Google Ireland Limited in the European Economic Area and Switzerland and by Google LLC everywhere else. We refer to both companies as \"Google\" below.",
+      "words": [
+        [
+          "-",
+          "In the European Economic Area and Switzerland, "
+        ],
+        [
+          "=",
+          "Gemini Apps are provided by Google Ireland Limited"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Gemini"
+        ],
+        [
+          "+",
+          "in"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Apps"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "are"
+        ],
+        [
+          "+",
+          "European"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "provided"
+        ],
+        [
+          "+",
+          "Economic Area and Switzerland and"
+        ],
+        [
+          "=",
+          " by Google LLC everywhere else. We refer to "
+        ],
+        [
+          "-",
+          "Google"
+        ],
+        [
+          "+",
+          "both"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Ireland Limited and Google LLC below"
+        ],
+        [
+          "+",
+          "companies"
+        ],
+        [
+          "=",
+          " as "
+        ],
+        [
+          "+",
+          "\""
+        ],
+        [
+          "=",
+          "Google"
+        ],
+        [
+          "+",
+          "\" below"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "What data is collected and how it's used",
+      "after": "What data is collected",
+      "words": [
+        [
+          "=",
+          "What data is collected"
+        ],
+        [
+          "-",
+          " and how it's used"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information you provide Gemini Apps",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "What you say to Gemini Apps (like the prompts you submit or speak)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "What you share with Gemini Apps (like files, videos, screens you ask about , photos, and page content you share from your browser)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transcripts and recordings of your interactions with Gemini Live (including audio, video and screens you share with Live)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your feedback",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Names and custom instructions of your Gems",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Instructions for Gemini (or \"Saved Info\"in some locales)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information we collect as you use Gemini Apps",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Content that Gemini Apps generates (like text, code, audio, images, video, public links , citations, chat summaries and personalized insights)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information from your connected apps and other Google services you use with Gemini Apps (such as your Search or YouTube history, or your page context and URL from Chrome)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about the apps, browsers, and devices you use to access Gemini Apps (such as identifiers, browser type and settings, device type and settings, operating system)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Interaction of your apps, browsers, and devices with Gemini Apps (such as interaction logs, performance metrics, crash and debug information)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "System permissions and device data when you use Gemini mobile apps, such as call and message logs, contacts (to help you keep in touch), installed apps (like Clock), language preferences (to help you speak to Gemini), screen content (to help you act on it), and other app info like page context and URL (when you use Gemini overlay to ask questions)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Context info from devices and services you use with Gemini (such as smart home device names and playlists)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Data about your interactions with public Gemini Apps content",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Supplemental info: information collected through supplemental Gemini Apps features you opt into.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Google collects your chats (including recordings of your Gemini Live interactions), what you share with Gemini Apps (like files, images, screens , page content from your browser), related product usage information, your feedback, info from connected apps, and location info. Info about your location includes the general area from your device, IP address, or Home or Work addresses in your Google Account. Learn more about location data at g.co/privacypolicy/location .",
+      "after": "Location information: the general area from your device, IP address, or Home or Work addresses in your Google Account. Learn more at g.co/privacypolicy/location .",
+      "words": [
+        [
+          "-",
+          "Google collects your chats (including recordings of your Gemini Live interactions), what you share with Gemini Apps (like files, images, screens , page content from your browser), related product usage"
+        ],
+        [
+          "+",
+          "Location"
+        ],
+        [
+          "=",
+          " information"
+        ],
+        [
+          "-",
+          ", your feedback, info from connected apps, and location info. Info about your location includes"
+        ],
+        [
+          "+",
+          ":"
+        ],
+        [
+          "=",
+          " the general area from your device, IP address, or Home or Work addresses in your Google Account. Learn more "
+        ],
+        [
+          "-",
+          "about location data "
+        ],
+        [
+          "=",
+          "at g.co/privacypolicy/location ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Subscription information: if you have a paid subscription to Gemini, subscription related information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How your data is used",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Google uses this data, as described in our Privacy Policy , to:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide our services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Maintain and improve our services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Develop new services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Personalize our services ( learn more )",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customize our services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communicate with you",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Measure performance",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Protect Google, our users, and the public",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "These uses extend to the generative AI models and other machine-learning technologies powering our services.",
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Google uses this data, consistent with our Privacy Policy , to provide, improve, develop, and personalize Google products and services and machine-learning technologies, including Google's enterprise products such as Google Cloud.",
+      "ai_terms": [
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Gemini Apps Activity is on by default if you are 18 or older. Users between 13 (or the applicable age in your country ) and under 18 can choose to turn it on. If you're under 13 (or the applicable age in your country ) and Gemini Apps is available to you, Gemini Apps Activity is off. If your Gemini Apps Activity setting is on, Google stores your Gemini Apps activity with your Google Account for up to 18 months. You can change this to 3 or 36 months in your Gemini Apps Activity setting .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How human reviewers improve Google AI",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "To help with quality and improve our products (such as the generative machine-learning models that power Gemini Apps), human reviewers (including service providers) read, annotate, and process your Gemini Apps conversations. We take steps to protect your privacy as part of this process. This includes disconnecting your conversations with Gemini Apps from your Google Account before reviewers see or annotate them. Please don't enter confidential information in your conversations or any data you wouldn't want a reviewer to see or Google to use to improve our products, services, and machine-learning technologies.",
+      "after": "Human reviewers (including trained reviewers from our service providers) review some of the data we collect for these purposes. Please don't enter confidential information that you wouldn't want a reviewer to see or Google to use to improve our services, including machine-learning technologies.",
+      "words": [
+        [
+          "-",
+          "To help with quality and improve our products (such as the generative machine-learning models that power Gemini Apps), human"
+        ],
+        [
+          "+",
+          "Human"
+        ],
+        [
+          "=",
+          " reviewers (including "
+        ],
+        [
+          "+",
+          "trained reviewers from our "
+        ],
+        [
+          "=",
+          "service providers) "
+        ],
+        [
+          "-",
+          "read,"
+        ],
+        [
+          "+",
+          "review"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "annotate, and process your Gemini Apps conversations. We take steps to protect your privacy as part"
+        ],
+        [
+          "+",
+          "some"
+        ],
+        [
+          "=",
+          " of "
+        ],
+        [
+          "-",
+          "this"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "process."
+        ],
+        [
+          "+",
+          "data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "This"
+        ],
+        [
+          "+",
+          "we"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "includes"
+        ],
+        [
+          "+",
+          "collect"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "disconnecting"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "these"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "conversations with Gemini Apps from your Google Account before reviewers see or annotate them"
+        ],
+        [
+          "+",
+          "purposes"
+        ],
+        [
+          "=",
+          ". Please don't enter confidential information "
+        ],
+        [
+          "-",
+          "in your conversations or any data"
+        ],
+        [
+          "+",
+          "that"
+        ],
+        [
+          "=",
+          " you wouldn't want a reviewer to see or Google to use to improve our "
+        ],
+        [
+          "-",
+          "products, "
+        ],
+        [
+          "=",
+          "services, "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "including"
+        ],
+        [
+          "=",
+          " machine-learning technologies."
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "machine learning",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "How Gemini Apps get help from Google services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We rely on other Google services and infrastructure to provide Gemini Apps. For example, some Gemini responses are grounded on Search results.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gemini also gets help from other Google services such as Google Assistant. When Gemini gets help from Google Assistant for certain actions, relevant Google Assistant settings apply.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you are 18 or older and upgrade to Gemini Apps, your calling or texting history may be imported from your Web & App Activity to Gemini Apps Activity in some regions. This helps improve your Gemini Apps experience, like contact suggestions. Learn more .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How Gemini Apps work with connected apps",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gemini Apps work with connected apps, including Google apps and third-party services. Gemini saves and uses info from connected apps according to this notice, including to provide and improve Gemini Apps. Connected Google apps save and use your data, per their policies and the Google Privacy Policy , including to provide and improve their services. If you use Gemini Apps to interact with third-party services, they process your data according to their own privacy policies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Audio Features",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gemini Apps may activate when you didn't intend them to, for example, if there's a noise that sounds like \"Hey Google\" or if you activate them accidentally by touch. If Gemini Apps respond, they will treat your input like a normal activation. Depending on your settings, this data is used to improve Google services. These include Gemini models , other generative AI models that power Gemini Apps, and technologies that help reduce unintended activations.",
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Canvas",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When you interact with a user-generated Canvas app, the creator of the app can see any data you share and can save it where they choose. Google provides storage for Canvas app data in Firebase, but the app creator can also save your data elsewhere. Anyone with the public link can also view and edit data saved with the app. Be cautious and only share data with Canvas apps you trust.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Configuring your settings"
+    },
+    {
+      "kind": "change",
+      "before": "Visit your Google Account to access settings and tools that let you safeguard your data and protect your privacy.",
+      "after": "You can visit your Google Account to manage your data and privacy. Gemini Apps also provide settings to help you manage your data and experience, like:",
+      "words": [
+        [
+          "-",
+          "Visit"
+        ],
+        [
+          "+",
+          "You can visit"
+        ],
+        [
+          "=",
+          " your Google Account to "
+        ],
+        [
+          "-",
+          "access settings and tools that let you safeguard"
+        ],
+        [
+          "+",
+          "manage"
+        ],
+        [
+          "=",
+          " your data and "
+        ],
+        [
+          "-",
+          "protect"
+        ],
+        [
+          "+",
+          "privacy. Gemini Apps also provide settings to help you manage"
+        ],
+        [
+          "=",
+          " your "
+        ],
+        [
+          "-",
+          "privacy."
+        ],
+        [
+          "+",
+          "data and experience, like:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Visit Gemini Apps Activity to review and delete your activity, change your auto-delete period, and control whether your data is used to improve Google AI. These services include, for example, the generative AI models powering Gemini Apps. The settings in Gemini Apps Activity don't control processing of your chats to create anonymized data to improve Google services. When your Keep Activity setting is off, Google still uses your chats to respond to you and help keep Gemini safe and secure, including with help from human reviewers.",
+      "ai_terms": [
+        "AI",
+        "de-identified data",
+        "generative AI",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Manage Gems in Gem Manager .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Manage public links in Your Public Links .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To stop future conversations from being reviewed or used to improve Google machine-learning technologies, turn off Gemini Apps Activity . You can also review and delete past conversations in Gemini Apps Activity .",
+      "ai_terms": [
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Conversations that have been reviewed or annotated by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your Gemini Apps activity. Instead, they are retained for up to three years.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Even when Gemini Apps Activity is off, your conversations will be saved with your account for up to 72 hours. This lets Google provide the service and process any feedback. This activity won't appear in your Gemini Apps Activity. Learn more .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "How Gemini Apps Activity works with other services and settings",
+      "after": "Manage Gemini Apps' access to other apps and data in Apps settings.",
+      "words": [
+        [
+          "-",
+          "How"
+        ],
+        [
+          "+",
+          "Manage"
+        ],
+        [
+          "=",
+          " Gemini "
+        ],
+        [
+          "-",
+          "Apps"
+        ],
+        [
+          "+",
+          "Apps'"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Activity"
+        ],
+        [
+          "+",
+          "access"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "works with"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " other "
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "+",
+          "data in Apps "
+        ],
+        [
+          "=",
+          "settings"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Manage info you have asked Gemini to save .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you turn off this setting or delete your Gemini Apps activity, other Google settings won't change. Those settings, like Web & App Activity or Location History , may keep saving location and other data as you use other Google services. You can also integrate and use Gemini Apps with other Google services. When you do, those services save and use your data to provide and improve their services, consistent with their policies and the Google Privacy Policy . If you use Gemini Apps to interact with third-party services, they will process your data according to their own privacy policies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Gemini as your personalized AI assistant",
+      "after": "Learn more about how to manage personalization.",
+      "words": [
+        [
+          "-",
+          "Gemini"
+        ],
+        [
+          "+",
+          "Learn"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "more"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "about"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "personalized"
+        ],
+        [
+          "+",
+          "how"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "AI"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "assistant"
+        ],
+        [
+          "+",
+          "manage personalization."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "You can use Gemini, hosted by the Google app, as your device assistant on Android. Learn more about how to manage your Google app permissions (such as device location, microphone, and camera permissions).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Learn more about how to manage your Gemini Apps mobile app settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Learn more about how to set the Google app as the default digital assistant app.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you change your Gemini Apps settings, other Google settings won't change. Those settings, like Web & App Activity or Location History , may keep saving location and other data as you use other Google services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How long we retain your data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We retain your data for different periods of time, depending on what it is and how we use it, as explained in Google's Privacy Policy and How Google Retains Data We Collect .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can change your auto-delete setting in Gemini Apps Activity from the default of 18 months to 3 months, 36 months, or indefinite. You can also manually delete your Gemini Apps chats anytime.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Chats reviewed by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your activity. Instead, they are retained for up to three years.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We keep some data until you delete your Google Account, such as information about how often you use Gemini Apps.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We retain some data for longer when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Learn more about Google's data retention periods , including how long it takes us to delete your information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Depending on your region and settings, Gemini Apps can personalize your experience. Learn more .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Requesting content removal and exporting your information"
+    },
+    {
+      "kind": "same",
+      "text": "You can request the removal of content under our policies or applicable laws. You can also export your information."
+    },
+    {
+      "kind": "add",
+      "after": "Gemini Apps can make mistakes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gemini Apps are continuously evolving and may sometimes produce inaccurate or offensive information (including about people) that doesn't represent Google's views.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Don't rely on responses from Gemini Apps as medical, legal, financial, or other professional advice.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Learn more in the Gemini Apps Privacy Hub and Google Privacy Policy .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Respect others' rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Please respect others' rights when using Gemini Apps and ask permission before recording them in a Live chat. Only upload, generate, and edit content you have rights to.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Using Gemini as your device assistant on Android",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Additional data handling. As your device assistant, Gemini also processes, consistent with our Privacy Policy , info from your devices and services to understand you, respond, and help you get things done. For example, Gemini accesses certain system permissions and data (including through Google Assistant), like dialer, call and message logs, contacts (to help you keep in touch), installed apps like Clock, language preferences (to help you speak to Gemini), and screen content (to help you act on it). It also accesses context info from devices and services you use with Gemini and Google Assistant (such as smart home device names and playlists). Learn more about how to manage your app permissions (such as device location, microphone, and camera) for Gemini.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Help from Google Assistant. When Gemini gets help from Google Assistant for certain actions, relevant Google Assistant settings apply. When Gemini handles actions directly through connected apps, those Google Assistant settings don't apply. Learn more about how Gemini and Google Assistant work together . To help with communications quality when you upgrade from Google Assistant to Gemini, your recent Google Assistant communications request history (for example, \"Send a message to Sasha\") may be imported to Gemini Apps Activity in some regions. Learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Speaking to Gemini . If \"Hey Google\" & Voice Match (powered by Google Assistant) are on in your settings, you can talk to Gemini or Google Assistant (whichever one is active ) hands-free. Gemini may activate when you didn't intend it to. This can happen, for instance, if there's a noise that sounds like \"Hey Google,\" or if you activate it accidentally by touch. If Gemini responds, it will treat your input like a normal activation. If your Gemini Apps Activity setting is on, this data is used consistent with this notice and Google's Privacy Policy , including to improve Google AI with help from human reviewers.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Supplemental Features",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can use various supplemental features (such as Gems or Saved Info ) in Gemini Apps. When you use these supplemental features, additional data you provide (such as Gem names and custom instructions) are collected, and used consistent with this notice and our Privacy Policy , including to improve Google AI with help from human reviewers.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Things to know",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Gemini Apps are continuously evolving and may sometimes give inaccurate, offensive, or inappropriate information that doesn't represent Google's views.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Don't rely on responses from Gemini as medical, legal, financial, or other professional advice.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Only upload, generate, and edit content you have rights to.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your feedback will help make Gemini better.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "See the Gemini Apps Privacy Hub to learn more.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Terms of Service",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Note: The Google Terms and the Generative AI Prohibited Use Policy apply to Gemini Apps.",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "If you're a Korea-based consumer, you also agree that your use of Gemini Apps is subject to the Korean Location Terms of Service .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy questions"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The Gemini web app available through gemini.google.com and browser sidebars"
+    },
+    {
+      "kind": "change",
+      "before": "The Gemini app , including as your mobile assistant , on Android. Note that Gemini is hosted by the Google app, even if you download the Gemini app .",
+      "after": "The Gemini app , including as your default assistant , on Android. Note that Gemini is hosted by the Google app, even if you download the Gemini app .",
+      "words": [
+        [
+          "=",
+          "The Gemini app , including as your "
+        ],
+        [
+          "-",
+          "mobile"
+        ],
+        [
+          "+",
+          "default"
+        ],
+        [
+          "=",
+          " assistant , on Android. Note that Gemini is hosted by the Google app, even if you download the Gemini app ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The Gemini app on iOS"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you are signed in and use Gemini Apps, Google processes your information for the purposes, and on the legal grounds, described below."
+    },
+    {
+      "kind": "change",
+      "before": "When we refer to \"your Gemini Apps information\" below we mean data categories listed in the Gemini Apps Privacy Notice, consisting of: (i) information you provide Gemini Apps (such as your prompts and uploaded content, recordings and transcripts of your Gemini Live interactions, your feedback, and saved info and instructions); (ii) Information we collect as you use Gemini Apps (such as content that Gemini Apps generates, info from your apps, browsers, devices, and connected apps, and device data collected when Gemini is your mobile assistant); (iii) information collected through supplemental Gemini Apps features you opt into; (iv) location information; and (v) subscription information.",
+      "after": "When we refer to \"your Gemini Apps information\" below we mean data categories listed in the Gemini Apps Privacy Notice, consisting of: (i) information you provide Gemini Apps (such as your prompts and uploaded content, recordings and transcripts of your Gemini Live interactions, your feedback, and instructions for Gemini); (ii) Information we collect as you use Gemini Apps (such as content that Gemini Apps generates, info from your apps, browsers, devices, and connected apps, and device data collected when you use the Gemini mobile apps); (iii) information collected through supplemental Gemini Apps features you opt into; (iv) location information; and (v) subscription information.",
+      "words": [
+        [
+          "=",
+          "When we refer to \"your Gemini Apps information\" below we mean data categories listed in the Gemini Apps Privacy Notice, consisting of: (i) information you provide Gemini Apps (such as your prompts and uploaded content, recordings and transcripts of your Gemini Live interactions, your feedback, and "
+        ],
+        [
+          "-",
+          "saved"
+        ],
+        [
+          "+",
+          "instructions"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "info"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and instructions"
+        ],
+        [
+          "+",
+          "Gemini"
+        ],
+        [
+          "=",
+          "); (ii) Information we collect as you use Gemini Apps (such as content that Gemini Apps generates, info from your apps, browsers, devices, and connected apps, and device data collected when "
+        ],
+        [
+          "+",
+          "you use the "
+        ],
+        [
+          "=",
+          "Gemini"
+        ],
+        [
+          "-",
+          " is your"
+        ],
+        [
+          "=",
+          " mobile "
+        ],
+        [
+          "-",
+          "assistant"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          "); (iii) information collected through supplemental Gemini Apps features you opt into; (iv) location information; and (v) subscription information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Google's legal bases are:"
+    },
+    {
+      "kind": "change",
+      "before": "Performance of a contract. We process your Gemini Apps information, and any of your other information you give Gemini Apps permission to process when you integrate Gemini Apps with another service, so that we can provide and maintain the Gemini Apps service you have requested under the Google Terms of Service . For example, we process your Gemini Apps information to respond to your queries, and to provide various Gemini Apps features and functionalities such as code, image, and video generation.",
+      "after": "Performance of a contract. We process your Gemini Apps information, and any of your other information you give Gemini Apps permission to process, including when you integrate Gemini Apps with another service, so that we can provide and maintain the Gemini Apps service you have requested under the Google Terms of Service . For example, we process your Gemini Apps information to respond to your queries, and to provide various Gemini Apps features and functionalities such as video generation, image editing, and using screen actions to chat with Gemini.",
+      "words": [
+        [
+          "=",
+          "Performance of a contract. We process your Gemini Apps information, and any of your other information you give Gemini Apps permission to process"
+        ],
+        [
+          "+",
+          ", including"
+        ],
+        [
+          "=",
+          " when you integrate Gemini Apps with another service, so that we can provide and maintain the Gemini Apps service you have requested under the Google Terms of Service . For example, we process your Gemini Apps information to respond to your queries, and to provide various Gemini Apps features and functionalities such as "
+        ],
+        [
+          "-",
+          "code"
+        ],
+        [
+          "+",
+          "video generation"
+        ],
+        [
+          "=",
+          ", image"
+        ],
+        [
+          "+",
+          " editing"
+        ],
+        [
+          "=",
+          ", and "
+        ],
+        [
+          "-",
+          "video"
+        ],
+        [
+          "+",
+          "using"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "generation"
+        ],
+        [
+          "+",
+          "screen actions to chat with Gemini"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Providing, maintaining, and improving our services to meet the needs of our users (such as using chats to fine-tune models and improve Gemini Apps' responses for safety and accuracy).",
+      "after": "Providing, maintaining, and improving our services to meet the needs of our users (such as using chats to improve models and Gemini Apps' responses for safety and accuracy).",
+      "words": [
+        [
+          "=",
+          "Providing, maintaining, and improving our services to meet the needs of our users (such as using chats to "
+        ],
+        [
+          "-",
+          "fine-tune"
+        ],
+        [
+          "+",
+          "improve"
+        ],
+        [
+          "=",
+          " models and"
+        ],
+        [
+          "-",
+          " improve"
+        ],
+        [
+          "=",
+          " Gemini Apps' responses for safety and accuracy)."
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "model training"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Developing new products and features that are useful for our users (such as learning how to route requests to new large language models best suited to answer a particular question or training new models to handle these requests).",
+      "after": "Developing new products and features that are useful for our users (such as learning how to route requests to new models best suited to answer a particular question or training new models to handle these requests).",
+      "words": [
+        [
+          "=",
+          "Developing new products and features that are useful for our users (such as learning how to route requests to new "
+        ],
+        [
+          "-",
+          "large language "
+        ],
+        [
+          "=",
+          "models best suited to answer a particular question or training new models to handle these requests)."
+        ]
+      ],
+      "ai_terms": [
+        "large language model",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Understanding how people use our services to ensure and improve the performance of our services (such as generating metrics to understand how users are using Gemini Apps to better tailor user experience)."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Processing this information for this purpose is also necessary for the legitimate interests of Google and our commercial partners in fulfilling obligations to our partners like developers and rights holders (such as honoring removal requests from intellectual property rights holders)."
+    },
+    {
+      "kind": "change",
+      "before": "To respond to your request, for example to summarize an email from a named contact, we process personal data about others that you've given Gemini Apps (such as when you integrate Gemini Apps with another service like Google Workspace).",
+      "after": "To respond to your request, for example to summarize an email from a named contact, we process personal data about others that you've given Gemini Apps (such as when you integrate Gemini Apps with another service like Google Workspace or Google Photos).",
+      "words": [
+        [
+          "=",
+          "To respond to your request, for example to summarize an email from a named contact, we process personal data about others that you've given Gemini Apps (such as when you integrate Gemini Apps with another service like Google Workspace"
+        ],
+        [
+          "+",
+          " or Google Photos"
+        ],
+        [
+          "=",
+          ")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Legal obligations. We'll also process your Gemini Apps information to meet any applicable law, regulation, legal process, or enforceable governmental request (such as if we get a legal request for information from a governmental authority)."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How you can control what's shared with reviewers"
+    },
+    {
+      "kind": "change",
+      "before": "To stop your future chats from being reviewed to improve Google services, turn off your Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services.",
+      "after": "To stop your future chats from being reviewed to improve Google services, turn off your Keep Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services.",
+      "words": [
+        [
+          "=",
+          "To stop your future chats from being reviewed to improve Google services, turn off your"
+        ],
+        [
+          "+",
+          " Keep"
+        ],
+        [
+          "=",
+          " Activity setting. If that setting is on, don't enter data that's confidential or that you wouldn't want a reviewer to see or Google to use to improve its services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Google needs to retain these chats to respond to you, to help keep Gemini safe and secure, and to process any feedback you choose to provide."
+    },
+    {
+      "kind": "same",
+      "text": "Here are more details:"
+    },
+    {
+      "kind": "change",
+      "before": "Temporary chats and chats you have when Gemini Apps Activity is off are retained with your account for 72 hours and used to:",
+      "after": "Temporary chats and chats you have when Keep Activity is off are retained with your account for 72 hours and used to:",
+      "words": [
+        [
+          "=",
+          "Temporary chats and chats you have when "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity is off are retained with your account for 72 hours and used to:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "respond to you, using the last 24 hours of your chat as context, and"
+    },
+    {
+      "kind": "same",
+      "text": "maintain the safety and security of Gemini Apps. For example, Google stores your chats with your account for 72 hours so it is available in case of a potential system failure."
+    },
+    {
+      "kind": "change",
+      "before": "Temporary chats are not used to train Google's AI models. If Gemini Apps Activity is off and you don't submit feedback, Google also does not use your future chats to improve its AI models.",
+      "after": "Temporary chats are not used to train Google's AI models. If Keep Activity is off and you don't submit feedback, Google also does not use your future chats to improve its AI models.",
+      "words": [
+        [
+          "=",
+          "Temporary chats are not used to train Google's AI models. If "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity is off and you don't submit feedback, Google also does not use your future chats to improve its AI models."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "If Gemini Apps Activity is off and you choose to submit feedback, Google collects and uses the following data to help maintain and improve Gemini Apps:",
+      "after": "If Keep Activity is off and you choose to submit feedback, Google collects and uses the following data to help maintain and improve Gemini Apps:",
+      "words": [
+        [
+          "=",
+          "If "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity is off and you choose to submit feedback, Google collects and uses the following data to help maintain and improve Gemini Apps:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "your feedback.",
+      "after": "your feedback,",
+      "words": [
+        [
+          "=",
+          "your feedback"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ","
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "context that can help us better understand your feedback. This includes the last 24 hours of your chats, and",
+      "after": "context that can help us better understand your feedback, including the last 24 hours of your chats, and",
+      "words": [
+        [
+          "=",
+          "context that can help us better understand your feedback"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "This includes"
+        ],
+        [
+          "+",
+          "including"
+        ],
+        [
+          "=",
+          " the last 24 hours of your chats, and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "any content included in those chats (like uploads and data from connected apps)."
+    },
+    {
+      "kind": "change",
+      "before": "Learn how Google uses my feedback .",
+      "after": "Learn more about how Google uses feedback .",
+      "words": [
+        [
+          "=",
+          "Learn"
+        ],
+        [
+          "+",
+          " more about"
+        ],
+        [
+          "=",
+          " how Google uses "
+        ],
+        [
+          "-",
+          "my "
+        ],
+        [
+          "=",
+          "feedback ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your feedback, any included content (like files or your personal content from connected apps), associated conversations (like your prompts and Gemini Apps' responses), and related data are:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Learn how to send feedback or report a problem with Gemini Apps ."
+    },
+    {
+      "kind": "add",
+      "after": "If the Keep Activity setting is on:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your chats and what you share with Gemini (like files, videos, screens, and photos) will be saved in your Activity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your saved activity also includes audio, recordings and transcripts of your Gemini Live interactions, your feedback, info from websites you visit with Gemini, product usage, and location info (including your device's general location, IP address, or Home or Work addresses in your Google Account).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How your activity is used",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Google uses your activity to provide, develop, and improve its services (including training generative AI models), as well as to protect Google, its users, and the public with the help of human reviewers. Data reviewed by service providers is disconnected from your account and saved for 3 years. Your audio and Gemini Live recordings aren't used to improve Google services by default. Depending on your settings and region, Google also uses your activity to personalize your experience .",
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "You're in control",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your activity is auto-deleted after 18 months. You can change this to 3 or 36 months, or choose not to auto-delete. You can turn this setting off or review and delete your activity anytime in Gemini Apps Activity .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Keep in mind",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gemini Apps are designed to wait in standby mode until they're activated, for example when they detect \"Hey Google.\" Recordings may begin a few seconds before activation.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gemini can activate accidentally, like if it detects a noise like \"Hey Google.\" Transcripts of these recordings are also used to help reduce unintended activations for everyone.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Turning this setting on restores Gemini's access to apps that were previously connected.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If the Keep Activity setting is off:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your future chats won't appear in your Activity, and won't be used to train our AI models, unless you choose to send Google feedback. Future chats are still saved for 72 hours so Gemini can respond to you, process your feedback, and protect Google, its users, and the public.",
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Keep in mind",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you delete your activity, past chats already reviewed by service providers aren't deleted because they aren't connected to your Google Account. Instead, they're retained for up to 3 years.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Some connected apps are unavailable when this setting is off.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other settings like Web & App Activity or Location History may continue to save location and other data as part of your use of other Google services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Connected apps retain data shared with them, subject to their own policies. When you delete the relevant chats from your Gemini Apps Activity, it doesn't delete the information shared with connected apps.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can manage this setting anytime.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can choose to let Google use your audio and Live recordings to improve its services for everyone in Gemini Apps Activity ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Some recordings are reviewed by human reviewers. To protect your privacy, recordings sent to service providers aren't connected with your Google Account."
+    },
+    {
+      "kind": "change",
+      "before": "Keep in mind:",
+      "after": "Keep in mind",
+      "words": [
+        [
+          "=",
+          "Keep in mind"
+        ],
+        [
+          "-",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps are designed to wait in standby mode until they're activated, for example when they detect \"Hey Google.\" Recordings may begin a few seconds before activation."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can turn this setting off or manage and delete your audio and Live recordings anytime."
+    },
+    {
+      "kind": "add",
+      "after": "If you turn this setting off:",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you turn this setting off: Your future audio and Gemini Live recordings won't be used to improve our services (including AI models), unless you choose to send Google feedback.",
+      "after": "Your future audio and Gemini Live recordings won't be used to improve our services (including AI models), unless you choose to send Google feedback.",
+      "words": [
+        [
+          "-",
+          "If you turn this setting off: "
+        ],
+        [
+          "=",
+          "Your future audio and Gemini Live recordings won't be used to improve our services (including AI models), unless you choose to send Google feedback."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "improve our services",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Keep in mind:",
+      "after": "Keep in mind",
+      "words": [
+        [
+          "=",
+          "Keep in mind"
+        ],
+        [
+          "-",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your future audio and Gemini Live recordings will still be used to respond to you and help make Gemini safe."
+    },
+    {
+      "kind": "change",
+      "before": "Transcripts of your Live chats and any other files, images, & YouTube videos you share with Live are covered by the Gemini Apps Activity setting, which you can turn off anytime.",
+      "after": "Transcripts of your Live chats and any other files, images, & YouTube videos you share with Live are covered by the Keep Activity setting, which you can turn off anytime.",
+      "words": [
+        [
+          "=",
+          "Transcripts of your Live chats and any other files, images, & YouTube videos you share with Live are covered by the "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity setting, which you can turn off anytime."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps use your info and instructions to provide more customized responses. This data remains saved until you choose to delete it. You can stop saving info and instructions anytime. Learn more ."
+    },
+    {
+      "kind": "change",
+      "before": "Outside of the European Economic Area, Switzerland, and the UK, Gemini personalizes your experience by referencing your chats in Gemini Apps Activity and using them to generate personalized insights. You can stop this by turning off the setting called \"Your past chats with Gemini. \" Gemini Apps Activity must be on to use this feature.",
+      "after": "Outside of the European Economic Area, Switzerland, and the UK, Gemini personalizes your experience by referencing your chats in Gemini Apps Activity and using them to generate personalized insights. You can stop this by turning off the setting called \"Your past chats with Gemini.\" Keep Activity must be on to use this feature.",
+      "words": [
+        [
+          "=",
+          "Outside of the European Economic Area, Switzerland, and the UK, Gemini personalizes your experience by referencing your chats in Gemini Apps Activity and using them to generate personalized insights. You can stop this by turning off the setting called \"Your past chats with Gemini."
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\" "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity must be on to use this feature."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If this feature is on:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can start a Temporary Chat to discuss info that you don't want Gemini to remember or use to personalize your experience."
+    },
+    {
+      "kind": "change",
+      "before": "To stop Gemini from personalizing your experience using info from a past chat, delete that chat.",
+      "after": "To stop Gemini from personalizing your experience using info from a past chat, delete that chat .",
+      "words": [
+        [
+          "=",
+          "To stop Gemini from personalizing your experience using info from a past chat, delete that chat"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Location & other permissions information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Review and delete your Gemini Apps activity. Learn how to manage your Gemini Apps activity ."
+    },
+    {
+      "kind": "remove",
+      "before": "Gemini web app",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The Gemini web app shows user-interface elements at the bottom of the Menu that offer continuous transparency about location data processed by the app.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "To check if gemini.google.com is accessing and using your precise location:",
+      "after": "Check if Gemini Apps have access to and are using your precise location.",
+      "words": [
+        [
+          "-",
+          "To check"
+        ],
+        [
+          "+",
+          "Check"
+        ],
+        [
+          "=",
+          " if "
+        ],
+        [
+          "-",
+          "gemini.google.com"
+        ],
+        [
+          "+",
+          "Gemini"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "is"
+        ],
+        [
+          "+",
+          "Apps"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "accessing"
+        ],
+        [
+          "+",
+          "have access to"
+        ],
+        [
+          "=",
+          " and"
+        ],
+        [
+          "+",
+          " are"
+        ],
+        [
+          "=",
+          " using your precise location"
+        ],
+        [
+          "-",
+          ":"
+        ],
+        [
+          "+",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "How to check in:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Go to gemini.google.com .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "At the top left, tap Menu .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If the dot is blue, gemini.google.com has access to and is using your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If the dot is gray, gemini.google.com isn't using your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Gemini mobile app (on Android)",
+      "after": "The Gemini web app",
+      "words": [
+        [
+          "+",
+          "The "
+        ],
+        [
+          "=",
+          "Gemini "
+        ],
+        [
+          "-",
+          "mobile"
+        ],
+        [
+          "+",
+          "web"
+        ],
+        [
+          "=",
+          " app"
+        ],
+        [
+          "-",
+          " (on Android)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Gemini mobile app on an Android device",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Gemini mobile app on an iPhone or iPad",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gemini on Watch on a WearOS device",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gemini in Chrome",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Gemini is hosted by the Google app, even if you download the Gemini app . To check if Gemini is accessing and using your precise location:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "On your Android device, open the Settings app.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Tap Location App location permissions .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Tap Google .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If it's on , Gemini and other services in the Google app (like Search) can access and use your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If it's off , Gemini and other services in the Google app (like Search) cannot access and use your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Choose location access for the app: Allow all the time , Allow only while using the app , Ask every time , or Don't allow .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Gemini mobile app (on iOS)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To check if Gemini in the Google app is accessing and using your precise location:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "On your iPhone, open the Settings app.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Tap Privacy & Security Location Services .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Tap Google .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If it's on , Gemini and other services in the Google app (like Search) can access and use your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If it's off , Gemini and other services in the Google app (like Search) are not using your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Choose location access for the app: Always , While Using the App , Ask Next Time Or When I Share , or Never .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Gemini on Watch (WearOS)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To check if Gemini is accessing and using your precise location on your smart watch:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "On your Wear OS device, open Settings .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Tap Location App location permissions Google Digital Assistant .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Check whether \"Use precise location\" is on .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If it's on , Gemini can access your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If it's off , Gemini cannot access and use your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Choose location access for the app: Allow all the time, Allow only while using the app, Ask every time, or Don't allow .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini in Google Messages"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Learn more about your location and how to manage it ."
+    },
+    {
+      "kind": "remove",
+      "before": "Gemini in Chrome",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "To check if the Gemini in Chrome feature is accessing and using your precise location:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "On your computer, open Chrome.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "At the top right, click More Settings .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Under AI Innovations click Gemini in Chrome Permissions .",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "If it's on , Gemini can access and use your precise location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If it's off , Gemini cannot access and use your precise location, and will only be able to derive an estimated location from your IP address.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini mobile app (on Android)"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To change a permission setting, tap it, then choose Allow or Don't allow ."
+    },
+    {
+      "kind": "change",
+      "before": "Uploaded files",
+      "after": "Uploads",
+      "words": [
+        [
+          "-",
+          "Uploaded files"
+        ],
+        [
+          "+",
+          "Uploads"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How images in prompts work"
+    },
+    {
+      "kind": "same",
+      "text": "You can include an image with your prompt to ask Gemini questions about it, edit it, or use it to generate other content (such as a video). When you add an image to your prompt, or a screenshot through a screen action, such as \"Ask about this screen,\" Gemini Apps also use Google Lens technology to understand what's in the image and to read the text. Google uses this information just like any other prompt, as explained in the Gemini Apps Privacy Notice ."
+    },
+    {
+      "kind": "add",
+      "after": "If you share a photo or video from Google Photos with Gemini Apps, your photo or video is processed according to the Gemini Apps Privacy Notice . This means, for example, that if you use screen actions or the Gemini upload feature to share a photo or video from Google Photos with Gemini Apps, and if your Keep Activity setting is on, your photo or video is used to improve Google services with the help of human reviewers. Learn more about the Keep Activity setting .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How we limit use of your actual images",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "At this time, we don't use the actual images you upload to train our generative machine-learning technologies, unless they're included in feedback. This info is used to provide the service, process feedback, and protect Google, its users, and the public, including with help from human reviewers. If you submit feedback on a Gemini App response , the last image uploaded in the same conversation (including an edited version) before that response is included as part of your feedback, unless you opt out. Google uses this data like all other feedback you provide. Learn more about how Google uses your feedback .",
+      "ai_terms": [
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "As we provide new features and improve our services, we will be transparent if we use your images differently.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "When you upload a file with your prompt, Gemini Apps can interpret it in connection with your prompt. This may include analyzing that file to provide information about it in a response.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Google doesn't currently train its generative AI models using your uploaded files, unless you include them in your feedback.",
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "As we provide new features and improve our services, we will be transparent if we use your uploaded files differently.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Connected apps in Gemini"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can manage what apps Gemini connects to at any time on the Apps page in Gemini settings."
+    },
+    {
+      "kind": "change",
+      "before": "Some connected apps such as Phone, Messages, WhatsApp and Utilities are available whether Gemini Apps Activity is on or off. At this time, other connected apps such as Google Workspace are unavailable if Gemini Apps Activity is off. Turning it back on restores Gemini's access to apps that were previously connected.",
+      "after": "Some connected apps such as Phone, Messages, WhatsApp and Utilities are available whether Keep Activity is on or off. At this time, other connected apps such as Google Workspace are unavailable if you turn off Keep Activity . Turning it back on restores Gemini's access to apps that were previously connected.",
+      "words": [
+        [
+          "=",
+          "Some connected apps such as Phone, Messages, WhatsApp and Utilities are available whether "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity is on or off. At this time, other connected apps such as Google Workspace are unavailable if "
+        ],
+        [
+          "-",
+          "Gemini"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Apps"
+        ],
+        [
+          "+",
+          "turn off Keep"
+        ],
+        [
+          "=",
+          " Activity "
+        ],
+        [
+          "-",
+          "is off"
+        ],
+        [
+          "=",
+          ". Turning it back on restores Gemini's access to apps that were previously connected."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can use apps to help connect Gemini Apps with:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You can manage what apps Gemini connects to at any time on the Apps page in Gemini settings."
+    },
+    {
+      "kind": "change",
+      "before": "If you turn Gemini Apps Activity back on, any connected apps that you had on previously will be available again.",
+      "after": "Some connected apps such as Phone, Messages, WhatsApp and Utilities are available whether Keep Activity is on or off. At this time, other connected apps such as Google Workspace are unavailable if you turn off Keep Activity . If you turn Keep Activity back on, any connected apps that you had on previously will be available again.",
+      "words": [
+        [
+          "+",
+          "Some connected apps such as Phone, Messages, WhatsApp and Utilities are available whether Keep Activity is on or off. At this time, other connected apps such as Google Workspace are unavailable if you turn off Keep Activity . "
+        ],
+        [
+          "=",
+          "If you turn "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity back on, any connected apps that you had on previously will be available again."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What data is collected & processed"
+    },
+    {
+      "kind": "change",
+      "before": "When you use connected apps in Gemini to help you make calls or send messages, the Gemini mobile app collects and processes your:",
+      "after": "When you use connected apps in Gemini to help you make calls or send messages, Gemini mobile apps collect and process your:",
+      "words": [
+        [
+          "=",
+          "When you use connected apps in Gemini to help you make calls or send messages, "
+        ],
+        [
+          "-",
+          "the "
+        ],
+        [
+          "=",
+          "Gemini mobile "
+        ],
+        [
+          "-",
+          "app"
+        ],
+        [
+          "+",
+          "apps"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "collects"
+        ],
+        [
+          "+",
+          "collect"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "processes"
+        ],
+        [
+          "+",
+          "process"
+        ],
+        [
+          "=",
+          " your:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps activity (if available)"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Device info and settings"
+    },
+    {
+      "kind": "change",
+      "before": "If you previously used the Gemini mobile app to make calls or send messages with the help of Google Assistant, up to 90 days of your saved Google Assistant communications request history (for example, \"Send a message to Sasha\") may be imported from your Web & App Activity to Your Gemini Apps Activity . Learn more about how Gemini Apps Activity works with other services and settings .",
+      "after": "If you previously used the Gemini mobile app to make calls or send messages with the help of Google Assistant, up to 90 days of your saved Google Assistant communications request history (for example, \"Send a message to Sasha\") may be imported from your Web & App Activity to your Gemini Apps Activity . Learn more about how Gemini Apps get help from Google services .",
+      "words": [
+        [
+          "=",
+          "If you previously used the Gemini mobile app to make calls or send messages with the help of Google Assistant, up to 90 days of your saved Google Assistant communications request history (for example, \"Send a message to Sasha\") may be imported from your Web & App Activity to "
+        ],
+        [
+          "-",
+          "Your"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " Gemini Apps Activity . Learn more about how Gemini Apps "
+        ],
+        [
+          "-",
+          "Activity"
+        ],
+        [
+          "+",
+          "get"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "works"
+        ],
+        [
+          "+",
+          "help"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "from"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "other"
+        ],
+        [
+          "+",
+          "Google"
+        ],
+        [
+          "=",
+          " services "
+        ],
+        [
+          "-",
+          "and settings "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How data is used"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How to control & manage your data"
+    },
+    {
+      "kind": "change",
+      "before": "If you don't want Gemini mobile apps to use your activity to make calls or send messages, you can delete your activity any time in Your Gemini Apps Activity .",
+      "after": "If you don't want Gemini mobile apps to use your activity to make calls or send messages, you can delete your activity any time in your Gemini Apps Activity .",
+      "words": [
+        [
+          "=",
+          "If you don't want Gemini mobile apps to use your activity to make calls or send messages, you can delete your activity any time in "
+        ],
+        [
+          "-",
+          "Your"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " Gemini Apps Activity ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can disable calling and messaging apps at any time on your Apps page in Gemini settings. Learn how to manage apps in Gemini ."
+    },
+    {
+      "kind": "change",
+      "before": "You can use calling and messaging apps with Gemini Apps Activity off.",
+      "after": "You can use calling and messaging apps with Keep Activity off.",
+      "words": [
+        [
+          "=",
+          "You can use calling and messaging apps with "
+        ],
+        [
+          "-",
+          "Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity off."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Important: Google Assistant settings, like Assistant on lock screen settings, do not apply to apps connected to Gemini."
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Live"
+    },
+    {
+      "kind": "change",
+      "before": "Recordings and transcripts of your interactions with Gemini Live, as well as other content you share with Gemini Live, are processed per the Gemini Apps Privacy Notice and stored in Gemini Apps Activity if it's on. You can manage and delete your Gemini Apps activity anytime.",
+      "after": "Recordings and transcripts of your interactions with Gemini Live, as well as other content you share with Gemini Live, are processed per the Gemini Apps Privacy Notice and stored in Gemini Apps Activity if your Keep Activity setting is on. You can manage and delete your Gemini Apps activity anytime.",
+      "words": [
+        [
+          "=",
+          "Recordings and transcripts of your interactions with Gemini Live, as well as other content you share with Gemini Live, are processed per the Gemini Apps Privacy Notice and stored in Gemini Apps Activity if "
+        ],
+        [
+          "-",
+          "it's"
+        ],
+        [
+          "+",
+          "your Keep Activity setting is"
+        ],
+        [
+          "=",
+          " on. You can manage and delete your Gemini Apps activity anytime."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If your Gemini Apps Activity is off, your Gemini Live chats are stored in your Google Account for up to 72 hours so Google can provide the service and process any feedback. Learn more .",
+      "after": "If Keep Activity is off, your Gemini Live chats are stored in your Google Account for up to 72 hours so Google can provide the service and process any feedback. Learn more .",
+      "words": [
+        [
+          "=",
+          "If "
+        ],
+        [
+          "-",
+          "your Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity is off, your Gemini Live chats are stored in your Google Account for up to 72 hours so Google can provide the service and process any feedback. Learn more ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Live transcripts"
+    },
+    {
+      "kind": "change",
+      "before": "If your Gemini Apps Activity is on, transcripts of your Live chats are used to improve Google services including AI model. Learn more about your choices .",
+      "after": "If Keep Activity is on, transcripts of your Live chats are used to improve Google services, including AI models. Learn more about your Keep Activity setting .",
+      "words": [
+        [
+          "=",
+          "If "
+        ],
+        [
+          "-",
+          "your Gemini Apps"
+        ],
+        [
+          "+",
+          "Keep"
+        ],
+        [
+          "=",
+          " Activity is on, transcripts of your Live chats are used to improve Google services"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " including AI "
+        ],
+        [
+          "-",
+          "model"
+        ],
+        [
+          "+",
+          "models"
+        ],
+        [
+          "=",
+          ". Learn more about your "
+        ],
+        [
+          "-",
+          "choices"
+        ],
+        [
+          "+",
+          "Keep Activity setting"
+        ],
+        [
+          "=",
+          " ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Live recordings"
+    },
+    {
+      "kind": "change",
+      "before": "Gemini Live recordings (including audio, video and screenshares) are not used to improve Google services by default. Learn how to change this anytime .",
+      "after": "Gemini Live recordings (including audio, video and screenshares) are not used to improve Google services by default. Learn more about how to change this anytime .",
+      "words": [
+        [
+          "=",
+          "Gemini Live recordings (including audio, video and screenshares) are not used to improve Google services by default. Learn "
+        ],
+        [
+          "+",
+          "more about "
+        ],
+        [
+          "=",
+          "how to change this anytime ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please respect others' privacy and ask permission before you record or include them in a Live chat."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Gemini in Chrome"
+    },
+    {
+      "kind": "change",
+      "before": "When you use the Gemini in Chrome feature, Gemini will collect and process page context and the URL from the browser tab you're viewing, by default. Some of the page context Gemini uses might not be visible to you.",
+      "after": "When you use the Gemini in Chrome feature, Gemini collects and processes page content and the URL from the browser tab you're viewing by default. Some of the page content Gemini uses might not be visible to you.",
+      "words": [
+        [
+          "=",
+          "When you use the Gemini in Chrome feature, Gemini "
+        ],
+        [
+          "-",
+          "will collect"
+        ],
+        [
+          "+",
+          "collects"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "process"
+        ],
+        [
+          "+",
+          "processes"
+        ],
+        [
+          "=",
+          " page "
+        ],
+        [
+          "-",
+          "context"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " and the URL from the browser tab you're viewing"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " by default. Some of the page "
+        ],
+        [
+          "-",
+          "context"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " Gemini uses might not be visible to you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How data is stored"
+    },
+    {
+      "kind": "change",
+      "before": "Info from websites you visit with the Gemini in Chrome feature, and audio and files you share with it, will be stored in Gemini Apps Activity . Page content will be logged to your Google Account temporarily and will not appear in your Gemini Apps Activity.",
+      "after": "Info from websites you visit with the Gemini in Chrome feature, and audio and files you share with it, are stored in Gemini Apps Activity if your Keep Activity setting is on. Page content will be logged to your Google Account temporarily and will not appear in your Gemini Apps Activity.",
+      "words": [
+        [
+          "=",
+          "Info from websites you visit with the Gemini in Chrome feature, and audio and files you share with it, "
+        ],
+        [
+          "-",
+          "will be"
+        ],
+        [
+          "+",
+          "are"
+        ],
+        [
+          "=",
+          " stored in Gemini Apps Activity "
+        ],
+        [
+          "+",
+          "if your Keep Activity setting is on"
+        ],
+        [
+          "=",
+          ". Page content will be logged to your Google Account temporarily and will not appear in your Gemini Apps Activity."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How to control & manage your data"
+    },
+    {
+      "kind": "same",
+      "text": "You can choose to stop sharing browser tab info with Gemini. Learn more ."
+    },
+    {
+      "kind": "remove",
+      "before": "Gems",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How data is used",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can create and save Gems to customize Gemini Apps responses. Gemini Apps uses the information you provide to generate tailored responses. Your Gem name, custom instructions, and related information are used consistent with the Gemini Apps Privacy Notice and the Google Privacy Policy , including to improve Google AI with the help of human reviewers.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "If your Gemini Apps Activity is turned off:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Any Gems you create will still be saved in Gemini Apps.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Any chats with Gems will not be saved except as set forth in the Gemini Apps Privacy Notice .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Whether Gemini Apps Activity is on or off, preview chats that are created when building a new Gem are not saved.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How you can delete Gems",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Gems are deleted if you delete them in the Gemini web app. You can delete Gems in the Gems manager page of the Gemini web app .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How to control & manage your data",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can manage your Gems in the Gems manager page Gemini web app .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canvas"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Be cautious and only interact with apps you trust. Once you share any data with a Canvas app, you do not have the option to delete it, but the app creator does."
+    },
+    {
+      "kind": "add",
+      "after": "Terms of service",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The Google Terms of Service and the Generative AI Prohibited Use Policy apply to Gemini Apps.",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "If you're a Korea-based consumer, you also agree that your use of Gemini Apps is subject to the Korean Location Terms of Service .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Related resources"
+    }
+  ]
+}

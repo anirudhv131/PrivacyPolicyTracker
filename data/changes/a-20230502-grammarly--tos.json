@@ -1,0 +1,65 @@
+{
+  "id": "a-20230502-grammarly--tos",
+  "app_id": "grammarly",
+  "app_name": "Grammarly",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.grammarly.com/terms",
+  "detected_at": "2023-05-02T09:49:22Z",
+  "previous_check": "2023-04-01",
+  "wayback_url": "https://web.archive.org/web/20230502094922/https://www.grammarly.com/terms",
+  "previous_wayback_url": "https://web.archive.org/web/20230401220840/https://www.grammarly.com/terms",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "large language model",
+    "models"
+  ],
+  "summary": "4 paragraphs added. Changed wording mentions “large language model”, “models”.",
+  "excerpt": "To develop foundation or large language models that compete with Grammarly or GrammarlyGO;",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 4,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Our Intellectual Property Rights and License to You"
+    },
+    {
+      "kind": "add",
+      "after": "Your Use of GrammarlyGO",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To develop foundation or large language models that compete with Grammarly or GrammarlyGO;",
+      "ai_terms": [
+        "large language model",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "To mislead any third party that any output from GrammarlyGO was solely human generated;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In a manner that violates these terms, Grammarly documentation, usage guidelines, or our Acceptable Use Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Grammarly Business and Grammarly for Education Users"
+    }
+  ]
+}

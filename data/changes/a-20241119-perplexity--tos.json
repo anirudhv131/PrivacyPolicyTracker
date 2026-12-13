@@ -1,0 +1,342 @@
+{
+  "id": "a-20241119-perplexity--tos",
+  "app_id": "perplexity",
+  "app_name": "Perplexity",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
+  "detected_at": "2024-11-19T06:06:43Z",
+  "previous_check": "2024-08-06",
+  "wayback_url": "https://web.archive.org/web/20241119060643/https://www.perplexity.ai/hub/legal/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20240806053851/https://www.perplexity.ai/hub/legal/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "10 paragraphs added, 5 paragraphs edited. Changed wording mentions “AI”.",
+  "excerpt": "Notices of copyright infringement claims should be sent by mail to: 115 Sansome St. Suite 900, San Francisco, CA 94104 (US); DataRep, The Cube, Monahan Road, Cork, T12 H1XY, Republic of Ireland (EU); or by e-mail to support@perplexity.ai . It is our policy, in appropriate circumstances and at our discretion, to…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 10,
+    "removed": 0,
+    "edited": 5
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "attempt to gain unauthorized access to, interfere with, damage or disrupt the Services, accounts registered to other users, or the computer systems or networks connected to the Services;"
+    },
+    {
+      "kind": "change",
+      "before": "circumvent, remove, alter, deactivate, degrade or thwart any technological measure or content protections of the Services;",
+      "after": "circumvent, remove, alter, deactivate, degrade or thwart any technological measure or content protections of the Services, third-party systems or third-party content;",
+      "words": [
+        [
+          "=",
+          "circumvent, remove, alter, deactivate, degrade or thwart any technological measure or content protections of the Services"
+        ],
+        [
+          "+",
+          ", third-party systems or third-party content"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "use any robot, spider, crawlers, scraper, or other automatic device, process, software or queries that intercepts, âmines,â scrapes, extracts, or otherwise accesses the Services to monitor, extract, copy or collect information or data from or through the Services, or engage in any manual process to do the same;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "the physical or electronic signature of a person authorized to act on behalf of the owner of the copyright or of an exclusive right that is allegedly infringed."
+    },
+    {
+      "kind": "change",
+      "before": "Notices of copyright infringement claims should be sent by mail to: Perplexity AI, Inc., Attn: Paloma Baltazar, 575 Market St. Fl. 4, San Francisco, CA 94105; or by e-mail to support@perplexity.ai. It is our policy, in appropriate circumstances and at our discretion, to disable or terminate the accounts of users who repeatedly infringe copyrights or intellectual property rights of others.",
+      "after": "Notices of copyright infringement claims should be sent by mail to: 115 Sansome St. Suite 900, San Francisco, CA 94104 (US); DataRep, The Cube, Monahan Road, Cork, T12 H1XY, Republic of Ireland (EU); or by e-mail to support@perplexity.ai . It is our policy, in appropriate circumstances and at our discretion, to disable or terminate the accounts of users who repeatedly infringe copyrights or intellectual property rights of others.",
+      "words": [
+        [
+          "=",
+          "Notices of copyright infringement claims should be sent by mail to: "
+        ],
+        [
+          "-",
+          "Perplexity"
+        ],
+        [
+          "+",
+          "115"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "AI, Inc., Attn: Paloma Baltazar, 575 Market"
+        ],
+        [
+          "+",
+          "Sansome"
+        ],
+        [
+          "=",
+          " St. "
+        ],
+        [
+          "-",
+          "Fl."
+        ],
+        [
+          "+",
+          "Suite"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "4"
+        ],
+        [
+          "+",
+          "900"
+        ],
+        [
+          "=",
+          ", San Francisco, CA "
+        ],
+        [
+          "-",
+          "94105"
+        ],
+        [
+          "+",
+          "94104 (US); DataRep, The Cube, Monahan Road, Cork, T12 H1XY, Republic of Ireland (EU)"
+        ],
+        [
+          "=",
+          "; or by e-mail to support@perplexity.ai"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". It is our policy, in appropriate circumstances and at our discretion, to disable or terminate the accounts of users who repeatedly infringe copyrights or intellectual property rights of others."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "A user of the Services who has uploaded or posted materials identified as infringing as described above may supply a counter-notification pursuant to sections 512(g)(2) and (3) of the DMCA. When we receive a counter-notification, we may reinstate the posts or material in question, in our sole discretion. To file a counter-notification with us, you must provide a written communication (by fax or regular mail or by email) that sets forth all of the items required by sections 512(g)(2) and (3) of the DMCA. Please note that you will be liable for damages if you materially misrepresent that content or an activity is not infringing the copyrights of others."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "9.7 WAIVER OF RIGHT TO BRING CLASS ACTION AND REPRESENTATIVE CLAIMS. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, YOU AND THE COMPANY EACH AGREE THAT ANY PROCEEDING TO RESOLVE ANY DISPUTE, CLAIM, OR CONTROVERSY WILL BE BROUGHT AND CONDUCTED ONLY IN THE RESPECTIVE PARTYâS INDIVIDUAL CAPACITY AND NOT AS PART OF ANY CLASS (OR PURPORTED CLASS), CONSOLIDATED, MULTIPLE-PLAINTIFF, OR REPRESENTATIVE ACTION OR PROCEEDING (âCLASS ACTIONâ). YOU AND THE COMPANY AGREE TO WAIVE THE RIGHT TO PARTICIPATE AS A PLAINTIFF OR CLASS MEMBER IN ANY CLASS ACTION. YOU AND THE COMPANY EXPRESSLY WAIVE ANY ABILITY TO MAINTAIN A CLASS ACTION IN ANY FORUM. IF THE DISPUTE IS SUBJECT TO ARBITRATION, THE ARBITRATOR WILL NOT HAVE THE AUTHORITY TO COMBINE OR AGGREGATE CLAIMS, CONDUCT A CLASS ACTION, OR MAKE AN AWARD TO ANY PERSON OR ENTITY NOT A PARTY TO THE ARBITRATION. FURTHER, YOU AND THE COMPANY AGREE THAT THE ARBITRATOR MAY NOT CONSOLIDATE PROCEEDINGS FOR MORE THAN ONE PERSONâS CLAIMS, AND IT MAY NOT OTHERWISE PRESIDE OVER ANY FORM OF A CLASS ACTION. FOR THE AVOIDANCE OF DOUBT, HOWEVER, YOU CAN SEEK PUBLIC INJUNCTIVE RELIEF TO THE EXTENT AUTHORIZED BY LAW AND CONSISTENT WITH THE EXCEPTIONS CLAUSE ABOVE. IF THIS CLASS ACTION WAIVER IS LIMITED, VOIDED, OR FOUND UNENFORCEABLE, THEN, UNLESS THE PARTIES MUTUALLY AGREE OTHERWISE, THE PARTIESâ AGREEMENT TO ARBITRATE SHALL BE NULL AND VOID WITH RESPECT TO SUCH PROCEEDING SO LONG AS THE PROCEEDING IS PERMITTED TO PROCEED AS A CLASS ACTION. IF A COURT DECIDES THAT THE LIMITATIONS OF THIS PARAGRAPH ARE DEEMED INVALID OR UNENFORCEABLE, ANY PUTATIVE CLASS, PRIVATE ATTORNEY GENERAL, OR CONSOLIDATED OR REPRESENTATIVE ACTION MUST BE BROUGHT IN A COURT OF PROPER JURISDICTION AND NOT IN ARBITRATION."
+    },
+    {
+      "kind": "add",
+      "after": "ProShop",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "PROSHOP. If you are a subscriber to Perplexity Pro, you may have the ability to shop certain products offered by third-party merchants (â Merchants â and such products, â Products â), and the Perplexity Engine [and Perplexity Pages (as defined below)] may facilitate the purchase of such Products from Merchants through the ProShop checkout experience (â ProShop â). We reserve the right, with or without prior notice and in our sole and complete discretion, to refuse to allow any user to purchase any Products through ProShop. You acknowledge and agree that:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "All purchases of any products using ProShop are from the Merchant directly and not the Company; Additional terms and conditions from Merchants will apply to any purchases you make using ProShop, and you are responsible for reviewing and complying with such additional terms and conditions; Additional terms and conditions from Merchants will apply to any purchases you make using ProShop, and you are responsible for reviewing and complying with such additional terms and conditions;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Additional terms and conditions from Merchants will apply to any purchases you make using ProShop, and you are responsible for reviewing and complying with such additional terms and conditions; Company may send you text messages in connection with your order, and you consent to receiving such text messages in accordance with Section 10.1 above, [provided that, if you do not provide or opt-out of such consent, you will be unable to make any purchases using ProShop]; and Company may send you text messages in connection with your order, and you consent to receiving such text messages in accordance with Section 10.1 above, [provided that, if you do not provide or opt-out of such consent, you will be unable to make any purchases using ProShop]",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Company may send you text messages in connection with your order, and you consent to receiving such text messages in accordance with Section 10.1 above, [provided that, if you do not provide or opt-out of such consent, you will be unable to make any purchases using ProShop]",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Company is not party to any transactions entered into using ProShop and will have no responsibility or liability to you for any products you purchase from Merchants, including any product liability claims or for any additional or improper charges, delivery issues, pricing errors or product descriptions.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Linked Payment Method. To use ProShop, you must provide a payment method, which may be a U.S. credit or debit card, PayPal account or other payment method approved by us (â Payment Method â). You acknowledge and agree the Payment Method is accurate, current and complete. You represent and warrant that you have the legal right to use the Payment Method you provide to us or our payment processor, including, without limitation, any credit card you provide when completing a transaction.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Payment. When you complete a transaction through ProShop or make a purchase of Products using the Services, we will provide necessary purchase funds for the purchase on your behalf pursuant to these Terms. We are not a lender and do not provide loans. We do not charge interest or fees on amounts advanced on your behalf pursuant to the purchases of Products through ProShop.At the time of each transaction through ProShop, you contemporaneously authorize us to initiate one or more debits to your Payment Method to deduct total funds equaling the transaction amount, which includes the purchase price of the Products, plus all shipping and handling charges and all applicable taxes in connection with your purchase. These debits are for the purpose of reimbursing Company for purchases made on your behalf via ProShop. Please contact us if you want to cancel this authorization. You also authorize us to retry any failed authorizations. We may use data provided to us by our partners to determine when to schedule such retries. Unless otherwise noted, all currency references are in U.S. Dollars.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cancellations, Returns & Refunds. If you have an issue with your order, would like to cancel your order or would like to initiate a return or request a refund, please contact the Merchant directly first. The Merchant will follow their own policy on returns, refunds, cancellations, missing orders and damaged or defective items. If the Merchant confirms you are eligible for a refund, any refunds will be made to the payment method you originally used to make the purchase.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Release. To the maximum extent permitted by applicable law, you release Company and its officers, directors, employees, agents, and successors from any claims, demands, and damages of every kind or nature, known or unknown, suspected or unsuspected, disclosed or undisclosed, arising out of or in any way related to any dispute you have with a Merchant in connection purchases made using ProShop. If you are a California resident, you shall and hereby do waive California Civil Code Section 1542, which says: âA GENERAL RELEASE DOES NOT EXTEND TO CLAIMS THAT THE CREDITOR OR RELEASING PARTY DOES NOT KNOW OR SUSPECT TO EXIST IN HIS OR HER FAVOR AT THE TIME OF EXECUTING THE RELEASE AND THAT, IF KNOWN BY HIM OR HER, WOULD HAVE MATERIALLY AFFECTED HIS OR HER SETTLEMENT WITH THE DEBTOR OR RELEASED PARTY.â We do not endorse, warrant or guarantee any such products or services from Merchants. If you have a dispute with any Merchant, as applicable, we have no obligation or responsibility to become involved, though we may do so at our election in our sole discretion.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Additional Provisions"
+    },
+    {
+      "kind": "change",
+      "before": "10.1 SMS Messaging and Phone Calls. Certain portions of the Services may allow us to contact you via telephone or text messages. You agree that the Company may contact you via telephone or text messages (including by an automatic telephone dialing system) at any of the phone numbers provided by you or on your behalf in connection with your use of the Services, including for marketing purposes. You understand that you are not required to provide this consent as a condition of purchasing any Offerings or Services. You also understand that you may opt out of receiving text messages from us at any time. If you do not choose to opt out, we may contact you as outlined in our Privacy Policy.",
+      "after": "11.1 SMS Messaging and Phone Calls. Certain portions of the Services may allow us to contact you via telephone or text messages. You agree that the Company may contact you via telephone or text messages (including by an automatic telephone dialing system) at any of the phone numbers provided by you or on your behalf in connection with your use of the Services, including for marketing purposes. You understand that you are not required to provide this consent as a condition of purchasing any Offerings or Services. You also understand that you may opt out of receiving text messages from us at any time. If you do not choose to opt out, we may contact you as outlined in our Privacy Policy.",
+      "words": [
+        [
+          "-",
+          "10"
+        ],
+        [
+          "+",
+          "11"
+        ],
+        [
+          "=",
+          ".1 SMS Messaging and Phone Calls. Certain portions of the Services may allow us to contact you via telephone or text messages. You agree that the Company may contact you via telephone or text messages (including by an automatic telephone dialing system) at any of the phone numbers provided by you or on your behalf in connection with your use of the Services, including for marketing purposes. You understand that you are not required to provide this consent as a condition of purchasing any Offerings or Services. You also understand that you may opt out of receiving text messages from us at any time. If you do not choose to opt out, we may contact you as outlined in our Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.2 Updating These Terms. We may modify these Terms from time to time in which case we will update the âLast Revisedâ date at the top of these Terms. If we make changes that are material, we will use reasonable efforts to attempt to notify you, such as by e-mail and/or by placing a prominent notice on the first page of the Website. However, it is your sole responsibility to review these Terms from time to time to view any such changes. The updated Terms will be effective as of the time of posting, or such later date as may be specified in the updated Terms. Your continued access or use of the Services after the modifications have become effective will be deemed your acceptance of the modified Terms. No amendment shall apply to a dispute for which an arbitration has been initiated prior to the change in Terms.",
+      "after": "11.2 Updating These Terms. We may modify these Terms from time to time in which case we will update the âLast Revisedâ date at the top of these Terms. If we make changes that are material, we will use reasonable efforts to attempt to notify you, such as by e-mail and/or by placing a prominent notice on the first page of the Website. However, it is your sole responsibility to review these Terms from time to time to view any such changes. The updated Terms will be effective as of the time of posting, or such later date as may be specified in the updated Terms. Your continued access or use of the Services after the modifications have become effective will be deemed your acceptance of the modified Terms. No amendment shall apply to a dispute for which an arbitration has been initiated prior to the change in Terms.",
+      "words": [
+        [
+          "-",
+          "10"
+        ],
+        [
+          "+",
+          "11"
+        ],
+        [
+          "=",
+          ".2 Updating These Terms. We may modify these Terms from time to time in which case we will update the âLast Revisedâ date at the top of these Terms. If we make changes that are material, we will use reasonable efforts to attempt to notify you, such as by e-mail and/or by placing a prominent notice on the first page of the Website. However, it is your sole responsibility to review these Terms from time to time to view any such changes. The updated Terms will be effective as of the time of posting, or such later date as may be specified in the updated Terms. Your continued access or use of the Services after the modifications have become effective will be deemed your acceptance of the modified Terms. No amendment shall apply to a dispute for which an arbitration has been initiated prior to the change in Terms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10.3 Termination of License and Your Account. If you breach any of the provisions of these Terms, all licenses granted by the Company will terminate automatically. Additionally, the Company may suspend, disable, or delete your Account and/or the Services (or any part of the foregoing) with or without notice, for any or no reason. If the Company deletes your Account for any suspected breach of these Terms by you, you are prohibited from re-registering for the Services under a different name. In the event of Account deletion for any reason, the Company may, but is not obligated to, delete any of Your Content. the Company shall not be responsible for the failure to delete or deletion of Your Content. All sections which by their nature should survive the termination of these Terms shall continue in full force and effect subsequent to and notwithstanding any termination of these Terms by the Company or you. Termination will not limit any of the Companyâs other rights or remedies at law or in equity."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "10.7 Miscellaneous. If any provision of these Terms shall be unlawful, void or for any reason unenforceable, then that provision shall be deemed severable from these Terms and shall not affect the validity and enforceability of any remaining provisions. These Terms and the licenses granted hereunder may be assigned by the Company but may not be assigned by you without the prior express written consent of the Company. No waiver by either party of any breach or default hereunder shall be deemed to be a waiver of any preceding or subsequent breach or default. The section headings used herein are for reference only and shall not be read to have any legal effect. The Services are operated by us in the United States. Those who choose to access the Services from locations outside the United States do so at their own initiative and are responsible for compliance with applicable local laws. These Terms are governed by the laws of the State of California, without regard to conflict of laws rules, and the proper venue for any disputes arising out of or relating to any of the same will be the arbitration venue set forth in Section 9, or if arbitration does not apply, then the state and federal courts located in San Francisco, California. You and the Company agree that the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms."
+    },
+    {
+      "kind": "change",
+      "before": "10.8 How to Contact Us. You may contact us regarding the Services or these Terms at: 575 Market St. Fl. 4, San Francisco, CA 94105, by phone at +1 (510) 270-0840 or by e-mail at support@perplexity.ai.",
+      "after": "10.8 How to Contact Us. You may contact us regarding the Services or these Terms at: 115 Sansome St. Suite 900, San Francisco, CA 94104, by phone at +1 (510) 270-0840 or by e-mail at support@perplexity.ai.",
+      "words": [
+        [
+          "=",
+          "10.8 How to Contact Us. You may contact us regarding the Services or these Terms at: "
+        ],
+        [
+          "-",
+          "575"
+        ],
+        [
+          "+",
+          "115"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Market"
+        ],
+        [
+          "+",
+          "Sansome"
+        ],
+        [
+          "=",
+          " St. "
+        ],
+        [
+          "-",
+          "Fl."
+        ],
+        [
+          "+",
+          "Suite"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "4"
+        ],
+        [
+          "+",
+          "900"
+        ],
+        [
+          "=",
+          ", San Francisco, CA "
+        ],
+        [
+          "-",
+          "94105"
+        ],
+        [
+          "+",
+          "94104"
+        ],
+        [
+          "=",
+          ", by phone at +1 (510) 270-0840 or by e-mail at support@perplexity.ai."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Terms of Service"
+    }
+  ]
+}

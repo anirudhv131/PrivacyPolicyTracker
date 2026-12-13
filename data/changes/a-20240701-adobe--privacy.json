@@ -1,0 +1,564 @@
+{
+  "id": "a-20240701-adobe--privacy",
+  "app_id": "adobe",
+  "app_name": "Adobe Creative Cloud",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.adobe.com/privacy/policy.html",
+  "detected_at": "2024-07-01T04:59:49Z",
+  "previous_check": "2024-06-01",
+  "wayback_url": "https://web.archive.org/web/20240701045949/https://www.adobe.com/privacy/policy.html",
+  "previous_wayback_url": "https://web.archive.org/web/20240601030006/https://www.adobe.com/privacy/policy.html",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "removes a promise about AI training",
+  "ai_terms": [
+    "improve our services",
+    "machine learning"
+  ],
+  "summary": "10 paragraphs added, 10 paragraphs edited, 3 paragraphs removed. Changed wording mentions “improve our services”, “machine learning”. A sentence that limited AI training appears to have been removed or weakened.",
+  "excerpt": "Analyzing your use and navigation of our Services and Software, your content, your profile information, and your interaction with our communications, through both automated (e.g., machine learning) and manual methods to tailor, customize, and improve the Services and Software, and marketing communications ( learn…",
+  "mentions_opt_out": false,
+  "removed_promise": true,
+  "stats": {
+    "added": 10,
+    "removed": 3,
+    "edited": 10
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Summary of Key Points"
+    },
+    {
+      "kind": "add",
+      "after": "At Adobe we take data privacy seriously. We believe in transparency so you can control your data and make informed choices about how it is used. We are here to support and protect your privacy decisions wherever you use our products and services. Adobe prioritizes your control over the data you store in the cloud in the following ways:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Where your consent is required, we will obtain your permission before (i) sending you news and promotional material about Adobe; (ii) accessing information stored on your device relating to your use of, and engagement with, Services and Software (e.g., Adobe Connect meetings) and crash reports; and (iii) analyzing your content. You can withdraw your consent to such activities at any time. Learn more .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This policy explains when we process personal information for our legitimate interests. You can ask us to stop processing this information. Learn more about your rights and how you can exercise them ."
+    },
+    {
+      "kind": "add",
+      "after": "This policy also explains when we will first get your consent before processing your personal information, including when doing so is required by law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We use your personal information to enable you to register with Adobe and to provide you with our Services and Software, and other products or services that you request. Learn more ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Use and navigation of Services and Software, including how you interact with Adobe websites (collected through cookies and similar technologies, or by Adobe servers when you are logged into the app or website);"
+    },
+    {
+      "kind": "change",
+      "before": "Analysis of your use and navigation of the Services and Software as well as your content",
+      "after": "Analysis of your use and navigation of the Services and Software;",
+      "words": [
+        [
+          "=",
+          "Analysis of your use and navigation of the Services and Software"
+        ],
+        [
+          "-",
+          " as well as your content"
+        ],
+        [
+          "+",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analysis of your content subject to your opt-out and consent rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Professional, Education or other demographic information, such as:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe product improvement program ;"
+    },
+    {
+      "kind": "change",
+      "before": "Creative Cloud, Document Cloud, and Substance App Diagnostic and Usage Information FAQ",
+      "after": "Usage Data FAQ: Creative Cloud and Document Cloud Apps",
+      "words": [
+        [
+          "+",
+          "Usage Data FAQ: "
+        ],
+        [
+          "=",
+          "Creative Cloud"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " and"
+        ],
+        [
+          "=",
+          " Document Cloud"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and Substance App Diagnostic and Usage Information FAQ"
+        ],
+        [
+          "+",
+          "Apps"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Experience Cloud usage information FAQ ;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "In certain instances, Adobe is acting only on your behalf for personal information collected and processed by our services (for example, for the address book contacts shared by users when entering recipient information). In such cases, Adobe is acting only on your instructions in order to facilitate the Service requested by you, and you will be responsible for the information shared. In these instances, we will inform you through in-app notifications or other in-time communications. If you submit any information relating to other people to us or to our service providers in connection with your use of Adobe apps or websites, you represent that you have the authority to do so and to permit us to use the information in accordance with this policy."
+    },
+    {
+      "kind": "change",
+      "before": "How we analyze your content to deliver features requested by you",
+      "after": "How we process your content to deliver features requested by you",
+      "words": [
+        [
+          "=",
+          "How we "
+        ],
+        [
+          "-",
+          "analyze"
+        ],
+        [
+          "+",
+          "process"
+        ],
+        [
+          "=",
+          " your content to deliver features requested by you"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Adobe offers certain features that let you edit and organize your photographs, videos, and other types of content using characteristics like face and voice (e.g., you can group similar faces, places, and image characteristics within your collection), and such characteristics may be considered biometric identifiers or biometric information under certain US laws or other applicable privacy laws. When you choose to use these features, Adobe is acting only on your instructions in order to facilitate the service requested by you. These features are off by default and, should you choose to enable them, you can always disable these features. Where we process biometric identifiers or biometric information to deliver a feature requested by you, we delete this information once you turn off the feature, unless otherwise specified in the Software or Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Providing customer service or support."
+    },
+    {
+      "kind": "add",
+      "after": "Operational Use . Our Services and Software will access your content stored locally on your device (\"Local Content\") and content that you have uploaded to our servers or create using our cloud-based Services (\" Cloud Content \"), to enable the normal running of the Services and Software.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Content Analytics with Cloud Content . Subject to your opt-out rights, including those described here , we may perform analytics with Cloud Content to help us understand how our users are using our Services and Software to allow us to improve your Services and Software experience, provide recommendations to you, and customize your experience. Insights from Content Analytics may be used to inform our marketing to you, subject to your opt-out rights regarding our marketing.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Illegal and Abusive Cloud Content . Cloud Content may be automatically scanned to ensure we are not hosting illegal or abusive content, like Child Sexual Abuse Material. Human review may occur when your Cloud Content is flagged or reported as illegal or abusive.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public and Shared Cloud Content . All public and shared Cloud Content is subject to review for intellectual property issues and safety issues (for example, violence and nudity). If you choose to share your Cloud Content with others using our Software and Services, we may automatically review this shared Cloud Content to flag abusive behavior (such as spam or phishing). When you make your Cloud Content publicly available, additional human review may occur.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Providing you with the Adobe Services and Software for which you have registered and any other products and services you have requested;"
+    },
+    {
+      "kind": "same",
+      "text": "Analyzing your use and measuring effectiveness of our Services and Software, including recordings, to better understand how they are being used so we can improve them and engage and retain users;"
+    },
+    {
+      "kind": "change",
+      "before": "Sending you information about Adobe products and services, special offers and similar information, and sharing your information with third parties for their own marketing purposes (where your consent is not required);",
+      "after": "Sending you information about Adobe products and services, special offers and similar information, and sharing your information with third parties for their own marketing purposes, where your consent is not required;",
+      "words": [
+        [
+          "=",
+          "Sending you information about Adobe products and services, special offers and similar information, and sharing your information with third parties for their own marketing purposes"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "("
+        ],
+        [
+          "=",
+          "where your consent is not required"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Analyzing your use and navigation of our Services and Software, your content, your profile information, and your interaction with our communications, through both automated (e.g., machine learning) and manual methods to tailor, customize, and improve the Services and Software, and marketing communications ( learn more ) (where your consent is not required);",
+      "ai_terms": [
+        "improve our services",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Detect and prevent fraudulent, deceptive, or, illegal activity, or misuse of our Services and Software (where your consent is not required)",
+      "after": "Detect and prevent fraudulent, deceptive, or, illegal activity, or misuse of our Services and Software;",
+      "words": [
+        [
+          "=",
+          "Detect and prevent fraudulent, deceptive, or, illegal activity, or misuse of our Services and Software"
+        ],
+        [
+          "-",
+          " (where your consent is not required)"
+        ],
+        [
+          "+",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Improve our Services and Software, and the user experience (where your consent is not required, and subject to settings we may provide you, including those described here );",
+      "after": "Improve our Services and Software, and the user experience, subject to your opt-out and consent rights, including those described here; and",
+      "words": [
+        [
+          "=",
+          "Improve our Services and Software, and the user experience"
+        ],
+        [
+          "-",
+          " (where your consent is not required"
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "=",
+          " subject to "
+        ],
+        [
+          "-",
+          "settings"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "we"
+        ],
+        [
+          "+",
+          "opt-out"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "may"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "provide"
+        ],
+        [
+          "+",
+          "consent"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "rights"
+        ],
+        [
+          "=",
+          ", including those described here"
+        ],
+        [
+          "+",
+          ";"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          ");"
+        ],
+        [
+          "+",
+          "and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Tailor and customize the Services and Software through marketing communications ( learn more )",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Diagnosing problems in our Services and Software;"
+    },
+    {
+      "kind": "remove",
+      "before": "Detecting, preventing, or otherwise addressing fraudulent, deceptive, or illegal activity, and misuse of Services and Software, security or technical issues, as well as protecting against harm to the rights, property or safety of Adobe, our users, or the public;",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Conducting surveys and market research about our customers, their interests, the effectiveness of our marketing campaigns, and customer satisfaction (unless we need consent to undertake such surveys, in which case we will only do this with your permission);"
+    },
+    {
+      "kind": "same",
+      "text": "Investigating and responding to any comments or complaints that you may send us;"
+    },
+    {
+      "kind": "change",
+      "before": "Checking the validity of the sort code, account number, and card number you submit if you use a credit or debit card for payment, in order to prevent payment fraud or other illegal or deceptive payment practices (we use third parties for this - see \"Does Adobe disclose my personal information to others?\" below);",
+      "after": "Checking the validity of the sort code, account number and card number you submit if you use a credit or debit card for payment, in order to prevent payment fraud or other illegal or deceptive payment practices (we use third parties for this - see \"Does Adobe disclose my personal information to others?\" below);",
+      "words": [
+        [
+          "=",
+          "Checking the validity of the sort code, account number"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " and card number you submit if you use a credit or debit card for payment, in order to prevent payment fraud or other illegal or deceptive payment practices (we use third parties for this - see \"Does Adobe disclose my personal information to others?\" below);"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Sharing account information registered under a business email address with employers for account migration purposes;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Placing cookies and using similar technologies in our Services and Software and in email communications, in accordance with our Cookies Policy and the information provided to you when those technologies are used;"
+    },
+    {
+      "kind": "change",
+      "before": "Accessing information stored on your device relating to your use of, and engagement with, Services and Software (e.g., Adobe Connect meetings) and crash reports;",
+      "after": "Information relating to your use of, and engagement with, Services and Software related to crash reports in order to fix the underlying problem causing the crash;",
+      "words": [
+        [
+          "-",
+          "Accessing information stored on your device"
+        ],
+        [
+          "+",
+          "Information"
+        ],
+        [
+          "=",
+          " relating to your use of, and engagement with, Services and Software "
+        ],
+        [
+          "-",
+          "(e.g.,"
+        ],
+        [
+          "+",
+          "related"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Adobe Connect meetings) and"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " crash reports"
+        ],
+        [
+          "+",
+          " in order to fix the underlying problem causing the crash"
+        ],
+        [
+          "=",
+          ";"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Accessing information stored on your device which you allow us to receive through device-based settings (e.g., photos, location and camera) in order to provide certain functionality within our Services and Software;",
+      "after": "Information which you allow us to receive through device-based settings (e.g., photos, location and camera) in order to provide certain functionality within our Services and Software;",
+      "words": [
+        [
+          "-",
+          "Accessing information stored on your device"
+        ],
+        [
+          "+",
+          "Information"
+        ],
+        [
+          "=",
+          " which you allow us to receive through device-based settings (e.g., photos, location and camera) in order to provide certain functionality within our Services and Software;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Analyzing your use and navigation of the Services and Software or your content (including metadata about your content) using techniques such as machine learning in order to detect and prevent fraudulent, deceptive, or illegal activity or misuse of the Services and Software, and improve our services and the user experience; and",
+      "after": "Detect and prevent fraudulent, deceptive, or illegal activity or misuse of the Services and Software;",
+      "words": [
+        [
+          "-",
+          "Analyzing your use and navigation of the Services and Software or your content (including metadata about your content) using techniques such as machine learning in order to detect"
+        ],
+        [
+          "+",
+          "Detect"
+        ],
+        [
+          "=",
+          " and prevent fraudulent, deceptive, or illegal activity or misuse of the Services and Software"
+        ],
+        [
+          "-",
+          ", and improve our services and the user experience"
+        ],
+        [
+          "=",
+          ";"
+        ],
+        [
+          "-",
+          " and"
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Improve our services and the user experience, such as through the Adobe Product Improvement Program as described here ; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Respond to your request (e.g., customer service).",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Allowing you to participate in sweepstakes, contests, and similar promotions and to administer these activities."
+    }
+  ]
+}

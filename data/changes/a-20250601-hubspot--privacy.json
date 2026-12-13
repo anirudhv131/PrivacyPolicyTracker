@@ -1,0 +1,666 @@
+{
+  "id": "a-20250601-hubspot--privacy",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://legal.hubspot.com/privacy-policy",
+  "detected_at": "2025-06-01T06:05:37Z",
+  "previous_check": "2025-05-01",
+  "wayback_url": "https://web.archive.org/web/20250601060537/https://legal.hubspot.com/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20250501002118/https://legal.hubspot.com/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "removes a promise about AI training",
+  "ai_terms": [
+    "AI",
+    "ML",
+    "model training",
+    "models"
+  ],
+  "summary": "6 paragraphs added, 13 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”, “ML”, “model training”, “models”. A sentence that limited AI training appears to have been removed or weakened.",
+  "excerpt": "By using the Gmail integration with the Subscription Service you will grant the Subscription Service access to information associated with your account, including contacts, emails, calendar, distribution lists, subject lines, and URLs of tracked links from your email, if you use the email tracking functionality. In…",
+  "mentions_opt_out": false,
+  "removed_promise": true,
+  "stats": {
+    "added": 6,
+    "removed": 1,
+    "edited": 13
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "3.1 Service Providers. We may share Personal Data with our third party service providers to support our websites, products, and services. For example, we use service providers for data hosting, application development, marketing, sales support and customer support. We may need to share your information with service providers to provide information about products or services to you. Examples may include removing repetitive information from prospect lists, analyzing data or performing statistical analysis on your use of the Subscription Service or interactions on our websites, providing marketing assistance, processing credit card payments, supplementing the information you provide us in order to provide you with better service, developing and improving the product and services, and providing customer service or support. These service providers are prohibited from using your Personal Data except for these purposes, and they are required to maintain the confidentiality of your information. In all cases where we share your information in this way, we explicitly require the third party service providers to acknowledge and adhere to our privacy and data protection policies and standards."
+    },
+    {
+      "kind": "change",
+      "before": "3.2 Partners. We may share your personal data with trusted HubSpot partners to: (i) contact you based on your communication preferences; (ii) help us perform statistical analysis; (iii) provide sales support; (iv) provide customer support; and (v) to improve our partner programs and Subscriptions Services. Partners are prohibited from using your Personal Data except for these purposes, and they are required to maintain the confidentiality of your data.",
+      "after": "3.2 Partners. We may share your personal data with HubSpot partners to: (i) contact you based on your communication preferences; (ii) help us perform statistical analysis; (iii) provide sales support; (iv) provide customer support; and (v) to improve our partner programs and Subscriptions Services. Partners are prohibited from using your Personal Data except for the purposes stated herein, and they are required to maintain the confidentiality of your data.",
+      "words": [
+        [
+          "=",
+          "3.2 Partners. We may share your personal data with"
+        ],
+        [
+          "-",
+          " trusted"
+        ],
+        [
+          "=",
+          " HubSpot partners to: (i) contact you based on your communication preferences; (ii) help us perform statistical analysis; (iii) provide sales support; (iv) provide customer support; and (v) to improve our partner programs and Subscriptions Services. Partners are prohibited from using your Personal Data except for "
+        ],
+        [
+          "-",
+          "these"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " purposes"
+        ],
+        [
+          "+",
+          " stated herein"
+        ],
+        [
+          "=",
+          ", and they are required to maintain the confidentiality of your data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We also partner with trusted third parties to provide you with co-marketing content that we think may be relevant to you. When you engage with these co-marketing partners, we will tell you who we are sharing data with, and provide a link to the co-marketing partner's privacy policy so you can learn more about their privacy practices and how to opt-out of the partner's communications. You will always have a choice as to whether to disclose your Personal Information to our co-marketing partners. These co-marketing partners are required to adhere to our privacy and data protection policies. For more information on our co-marketing program, see this page ."
+    },
+    {
+      "kind": "add",
+      "after": "3.3 HubSpot Marketplace. When you use a HubSpot Marketplace (such as the HubSpot App Marketplace , HubSpot Template Marketplace , HubSpot Solutions Directory ) we may share your Personal Data with our Marketplace Partners who may contact you to provide promotional materials on their offerings. We will only share your Personal Data with our Marketplace Partners when you visit and interact with their listing page. For more information on how our Marketplace Partners process your Personal Data, including how to opt out of these communications, please see their Privacy Policy located on their Marketplace listing page.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.3 Advertising Partners. We allow advertising networks to collect information about your interactions with our websites in order to deliver HubSpot's personalized ads. We may also share Personal Data, such as your email address, with our advertising partners to deliver HubSpot's personalized ads on other companies' sites or mobile apps. You can opt out of having your data disclosed to our advertising partners through this form .",
+      "after": "3.4 Advertising Partners. We allow advertising networks to collect information about your interactions with our websites in order to deliver HubSpot's personalized ads. We may also share Personal Data, such as your email address, with our advertising partners to deliver HubSpot's personalized ads on other companies' sites or mobile apps. You can opt out of having your data disclosed to our advertising partners through this form .",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "3"
+        ],
+        [
+          "+",
+          "4"
+        ],
+        [
+          "=",
+          " Advertising Partners. We allow advertising networks to collect information about your interactions with our websites in order to deliver HubSpot's personalized ads. We may also share Personal Data, such as your email address, with our advertising partners to deliver HubSpot's personalized ads on other companies' sites or mobile apps. You can opt out of having your data disclosed to our advertising partners through this form ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.4 Corporate Events. If we (or our assets) are acquired by another company, whether by merger, acquisition, bankruptcy or otherwise, that company would receive all information gathered by HubSpot on the websites and the Subscription Service. In this event, you will be notified via email and/or a prominent notice on our website, of any change in ownership, uses of your Personal Data, and choices you may have regarding your Personal Data.",
+      "after": "3.5 Corporate Events. If we (or our assets) are acquired by another company, whether by merger, acquisition, bankruptcy or otherwise, that company would receive all information gathered by HubSpot on the websites and the Subscription Service. In this event, you will be notified via email and/or a prominent notice on our website, of any change in ownership, uses of your Personal Data, and choices you may have regarding your Personal Data.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "4"
+        ],
+        [
+          "+",
+          "5"
+        ],
+        [
+          "=",
+          " Corporate Events. If we (or our assets) are acquired by another company, whether by merger, acquisition, bankruptcy or otherwise, that company would receive all information gathered by HubSpot on the websites and the Subscription Service. In this event, you will be notified via email and/or a prominent notice on our website, of any change in ownership, uses of your Personal Data, and choices you may have regarding your Personal Data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.5 Public Forums. Our websites may offer publicly accessible message boards, blogs, and community forums (e.g., HubSpot Community, Connect.com, etc.). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in the\"Your Privacy Rights and Choices\" section of this Privacy Notice. In some cases, we may not be able to remove your information; we will let you know if we are unable to and why, if permitted.",
+      "after": "3.6 Public Forums. Our websites may offer publicly accessible message boards, blogs, and community forums (e.g., HubSpot Community, Connect.com, etc.). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in the\"Your Privacy Rights and Choices\" section of this Privacy Notice. In some cases, we may not be able to remove your information; we will let you know if we are unable to and why, if permitted.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "5"
+        ],
+        [
+          "+",
+          "6"
+        ],
+        [
+          "=",
+          " Public Forums. Our websites may offer publicly accessible message boards, blogs, and community forums (e.g., HubSpot Community, Connect.com, etc.). Please keep in mind that if you directly disclose any information through our public message boards, blogs, or forums (including profile information associated with the account you use to post the information) it may be read, collected and used by any member of the public who accesses these websites. Your posts and certain profile information may remain even after you terminate your account. We urge you to consider the sensitivity of any information you may disclose in this way. We will correct or delete any information you have posted on the websites if you so request, as described in the\"Your Privacy Rights and Choices\" section of this Privacy Notice. In some cases, we may not be able to remove your information; we will let you know if we are unable to and why, if permitted."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.6 Compelled Disclosure. We reserve the right to use or disclose your Personal Data if required by law or if we reasonably believe that use or disclosure is necessary to protect our rights, protect your safety or the safety of others, investigate fraud, or comply with a law, court order, or legal process. If you use the Subscription Service, Customer Data is considered Confidential Information and you should review the Confidentiality terms in the Customer Terms of Service for more information. HubSpot shares data about requests for customer information, to learn more see our Data Disclosure and Transparency Report .",
+      "after": "3.7 Compelled Disclosure. We reserve the right to use or disclose your Personal Data if required by law or if we reasonably believe that use or disclosure is necessary to protect our rights, protect your safety or the safety of others, investigate fraud, or comply with a law, court order, or legal process. If you use the Subscription Service, Customer Data is considered Confidential Information and you should review the Confidentiality terms in the Customer Terms of Service for more information. HubSpot shares data about requests for customer information, to learn more see our Data Disclosure and Transparency Report .",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "6"
+        ],
+        [
+          "+",
+          "7"
+        ],
+        [
+          "=",
+          " Compelled Disclosure. We reserve the right to use or disclose your Personal Data if required by law or if we reasonably believe that use or disclosure is necessary to protect our rights, protect your safety or the safety of others, investigate fraud, or comply with a law, court order, or legal process. If you use the Subscription Service, Customer Data is considered Confidential Information and you should review the Confidentiality terms in the Customer Terms of Service for more information. HubSpot shares data about requests for customer information, to learn more see our Data Disclosure and Transparency Report ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.7 HubSpot, Other Companies, and Affiliates. We may share your Personal Data with our current and future parents, Affiliates, subsidiaries, and other entities under common control and ownership to the extent necessary to fulfill your request or for other purposes permitted under this Privacy Policy.",
+      "after": "3.8 HubSpot, Other Companies, and Affiliates. We may share your Personal Data with our current and future parents, Affiliates, subsidiaries, and other entities under common control and ownership to the extent necessary to fulfill your request or for other purposes permitted under this Privacy Policy.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "7"
+        ],
+        [
+          "+",
+          "8"
+        ],
+        [
+          "=",
+          " HubSpot, Other Companies, and Affiliates. We may share your Personal Data with our current and future parents, Affiliates, subsidiaries, and other entities under common control and ownership to the extent necessary to fulfill your request or for other purposes permitted under this Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.8 HubSpot Customers in Connection with Our Enrichment Products. We may share Personal Data about individuals in our commercial dataset with our customers that use our enrichment products. Customers may use this information for their sales and marketing activities. We rely on our legitimate interests, as well as those of our customers, to collect and share data for the purposes listed. HubSpot's and our customers' legitimate interests are not more important than your privacy rights, and we process your data on the basis that people would expect their work-related data to be shared in this way. See the \"Information We Collect and Process In Connection With Our Enrichment Products\" section for more information.",
+      "after": "3.9 HubSpot Customers in Connection with Our Enrichment Products. We may share Personal Data about individuals in our commercial dataset with our customers that use our enrichment products. Customers may use this information for their sales and marketing activities. We rely on our legitimate interests, as well as those of our customers, to collect and share data for the purposes listed. HubSpot's and our customers' legitimate interests are not more important than your privacy rights, and we process your data on the basis that people would expect their work-related data to be shared in this way. See the \"Information We Collect and Process In Connection With Our Enrichment Products\" section for more information.",
+      "words": [
+        [
+          "=",
+          "3."
+        ],
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "9"
+        ],
+        [
+          "=",
+          " HubSpot Customers in Connection with Our Enrichment Products. We may share Personal Data about individuals in our commercial dataset with our customers that use our enrichment products. Customers may use this information for their sales and marketing activities. We rely on our legitimate interests, as well as those of our customers, to collect and share data for the purposes listed. HubSpot's and our customers' legitimate interests are not more important than your privacy rights, and we process your data on the basis that people would expect their work-related data to be shared in this way. See the \"Information We Collect and Process In Connection With Our Enrichment Products\" section for more information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4 . HOW WE TRANSFER PERSONAL DATA INTERNATIONALLY"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "In compliance with the DPF Principles, HubSpot commits to resolve DPF Principles-related complaints about our collection and use of your Personal Data. EU, UK and Swiss individuals with inquiries or complaints regarding our handling of Personal Data received in reliance on the DPF Principles should first contact HubSpot at privacy@hubspot.com . We will investigate and attempt to resolve any DPF Principles-related complaints within 45 days."
+    },
+    {
+      "kind": "change",
+      "before": "In compliance with the Data Privacy Framework, HubSpot commits to refer unresolved complaints concerning our handling of personal data received in reliance on the Data Privacy Framework. You may refer your complaint to your local data protection authority and we will work with them to resolve your concern.",
+      "after": "In compliance with the Data Privacy Framework, HubSpot commits to cooperating and complying respectively with the advice of the panel established by the EU data protection authorities, the UK Information Commissioner's Office, and the Swiss Federal Data Protection and Information Commissioner with regard to unresolved complaints concerning our handling of personal data received in reliance on the Data Privacy Framework",
+      "words": [
+        [
+          "=",
+          "In compliance with the Data Privacy Framework, HubSpot commits to "
+        ],
+        [
+          "-",
+          "refer"
+        ],
+        [
+          "+",
+          "cooperating and complying respectively with the advice of the panel established by the EU data protection authorities, the UK Information Commissioner's Office, and the Swiss Federal Data Protection and Information Commissioner with regard to"
+        ],
+        [
+          "=",
+          " unresolved complaints concerning our handling of personal data received in reliance on the Data Privacy Framework"
+        ],
+        [
+          "-",
+          ". You may refer your complaint to your local data protection authority and we will work with them to resolve your concern."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Under certain conditions, more fully described on the DPF website, you may be entitled to invoke binding arbitration when other dispute resolution procedures have been exhausted. The U.S. Federal Trade Commission (FTC) has jurisdiction over HubSpot's compliance with the DPF Principles. HubSpot is subject to the investigatory and enforcement powers of the FTC."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "10. GOOGLE PRODUCTS AND INTEGRATIONS"
+    },
+    {
+      "kind": "change",
+      "before": "10.1 Google reCAPTCHA. We have implemented Google reCAPTCHA Enterprise on certain products and services to prevent malicious software from engaging in abusive activities on our websites. You can learn more about data collected by Google and what this data is used for in Google's Privacy Policy . Additional information on Google services and products is available in Google's Terms of Service .",
+      "after": "You can learn more about data collected by Google and what this data is used for in Google's Privacy Policy . Additional information on Google services and products is available in Google's Terms of Service .",
+      "words": [
+        [
+          "-",
+          "10.1 Google reCAPTCHA. We have implemented Google reCAPTCHA Enterprise on certain products and services to prevent malicious software from engaging in abusive activities on our websites. "
+        ],
+        [
+          "=",
+          "You can learn more about data collected by Google and what this data is used for in Google's Privacy Policy . Additional information on Google services and products is available in Google's Terms of Service ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "10.1 Google reCAPTCHA. We have implemented Google reCAPTCHA Enterprise on certain products and services to prevent malicious software from engaging in abusive activities on our websites.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "10.2 Google Speech to Text. We use Google Speech to Text to transcribe Customer Data that is in audio format (for example, a call audio recording) into text. We use the resulting text to provide our Subscription Services to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "10.2 Gmail Integration. If you use the Gmail integration or choose to integrate any other Google Workspace application with HubSpot, you will be asked to give us access to information from your Gmail or Google account.",
+      "after": "10.3 Gmail Integration. If you use the Gmail integration or choose to integrate any other Google Workspace application with HubSpot, you will be asked to give us access to information from your Gmail or Google account.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "2"
+        ],
+        [
+          "+",
+          "3"
+        ],
+        [
+          "=",
+          " Gmail Integration. If you use the Gmail integration or choose to integrate any other Google Workspace application with HubSpot, you will be asked to give us access to information from your Gmail or Google account."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "By using the Gmail integration with the Subscription Service you will grant the Subscription Service access to information associated with your account, including contacts, emails, calendar, distribution lists, subject lines, and URLs of tracked links from your email, if you use the email tracking functionality. In addition, the Subscription Service will be able to read, modify, create, and send emails from your connected Gmail account. The Subscription Service will scan the content of your emails to identify which emails you have elected to track in order to provide you with the notifications feature and updates to your Services. The Subscription Service will store replies, outgoing mail, email headers, subject line, distribution lists, aliases, time sent, and email bodies. Your email may contain sensitive, private, or highly confidential information, such as names of your contacts, your private communications, or financial or medical information. You understand that the correspondences you track will be visible to other users on your Subscription team. Google Workspace APIs are not used to develop, improve, or train generalized AI and/or ML models.",
+      "after": "By using the Gmail integration with the Subscription Service you will grant the Subscription Service access to information associated with your account, including contacts, emails, calendar, distribution lists, subject lines, and URLs of tracked links from your email, if you use the email tracking functionality. In addition, the Subscription Service will be able to read, modify, create, and send emails from your connected Gmail account. The Subscription Service will scan the content of your emails to identify which emails you have elected to track in order to provide you with the notifications feature and updates to your Services. The Subscription Service will store replies, outgoing mail, email headers, subject line, distribution lists, aliases, time sent, and email bodies. Your email may contain sensitive, private, or highly confidential information, such as names of your contacts, your private communications, or financial or medical information. You understand that the correspondences you track will be visible to other users on your Subscription team.",
+      "words": [
+        [
+          "=",
+          "By using the Gmail integration with the Subscription Service you will grant the Subscription Service access to information associated with your account, including contacts, emails, calendar, distribution lists, subject lines, and URLs of tracked links from your email, if you use the email tracking functionality. In addition, the Subscription Service will be able to read, modify, create, and send emails from your connected Gmail account. The Subscription Service will scan the content of your emails to identify which emails you have elected to track in order to provide you with the notifications feature and updates to your Services. The Subscription Service will store replies, outgoing mail, email headers, subject line, distribution lists, aliases, time sent, and email bodies. Your email may contain sensitive, private, or highly confidential information, such as names of your contacts, your private communications, or financial or medical information. You understand that the correspondences you track will be visible to other users on your Subscription team."
+        ],
+        [
+          "-",
+          " Google Workspace APIs are not used to develop, improve, or train generalized AI and/or ML models."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "ML",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "If you connect your Gmail account via IMAP (or Generic Inbox Connection), the Subscription Service will have access only to email address, password, server information, email metadata, and message bodies. Additionally, connecting your Gmail account via IMAP does not require you to connect any other Google Workspace applications."
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: You can learn more about how we access this data in the \" Connect your personal email \" knowledge base article."
+    },
+    {
+      "kind": "remove",
+      "before": "10.3 Additional Limits on Use of Your Google User Data. HubSpot's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy , including the Limited Use requirements.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10.4 Google Calendar Integration. The Subscription Service will have access to both your Google Calendar and any other calendar you access via Google in order to power our Meetings tool, and allow you to associate events with contacts in your HubSpot account. The Subscription Service will have the ability to: create or change your calendars, and update individual calendar events."
+    },
+    {
+      "kind": "change",
+      "before": "10.5 Google Drive Integration. As part of connecting your Google Drive, the Subscription Service will be able to: see your files, upload and download your files, and store file contents and titles. The Subscription Service uses these permissions to power the features of our Composer and Collect tools, allowing you to create drafts of blog posts in Drive and then upload directly for publishing.",
+      "after": "10.5 Google Drive Integration. As part of connecting your Google Drive, the Subscription Service will be able to: see your documents, sheets, and slides, upload and download your documents, sheets, and slides, and store contents and titles of your documents, sheets, and slides. The Subscription Service uses these permissions to power the content remix tool, allowing you to select documents, sheets, and slides from your Drive to use as content remix inputs.",
+      "words": [
+        [
+          "=",
+          "10.5 Google Drive Integration. As part of connecting your Google Drive, the Subscription Service will be able to: see your "
+        ],
+        [
+          "-",
+          "files"
+        ],
+        [
+          "+",
+          "documents, sheets, and slides"
+        ],
+        [
+          "=",
+          ", upload and download your "
+        ],
+        [
+          "-",
+          "files"
+        ],
+        [
+          "+",
+          "documents, sheets, and slides"
+        ],
+        [
+          "=",
+          ", and store "
+        ],
+        [
+          "-",
+          "file "
+        ],
+        [
+          "=",
+          "contents and titles"
+        ],
+        [
+          "+",
+          " of your documents, sheets, and slides"
+        ],
+        [
+          "=",
+          ". The Subscription Service uses these permissions to power the "
+        ],
+        [
+          "-",
+          "features"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "remix"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our Composer and Collect tools"
+        ],
+        [
+          "+",
+          "tool"
+        ],
+        [
+          "=",
+          ", allowing you to "
+        ],
+        [
+          "-",
+          "create"
+        ],
+        [
+          "+",
+          "select"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "drafts"
+        ],
+        [
+          "+",
+          "documents,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "sheets,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "blog"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "posts"
+        ],
+        [
+          "+",
+          "slides"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "from your"
+        ],
+        [
+          "=",
+          " Drive "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "then"
+        ],
+        [
+          "+",
+          "use"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "upload"
+        ],
+        [
+          "+",
+          "as"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "directly"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "remix"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "publishing"
+        ],
+        [
+          "+",
+          "inputs"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10.6 Google Search Console. You can integrate your Google Search Console with our Content Management System (CMS) and our Marketing Hub product. As part of this integration, the Subscription Service will be able to view, manage and store properties which include the list of sites and domains you control in HubSpot and the Search Console data for your connected properties."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "10.7.2 Social Extension. The HubSpot Social Chrome Extension allows sharing of pages, text, and images from around the web with the HubSpot Social Composer tool. You are able to draft or schedule posts, assign campaigns, and then see posts on the Social Calendar tool or in Social Reports once published."
+    },
+    {
+      "kind": "add",
+      "after": "10.8 Additional Limits on Use of Your Google User Data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "10.8.1 HubSpot's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy , including the Limited Use requirements.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "10.8.2 Google Workspace APIs are not used to develop, improve, or train generalized AI and/or ML models.",
+      "ai_terms": [
+        "AI",
+        "ML",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "HubSpot Terms Tip: The Social Extension only accesses information about the current page, after its toolbar button is clicked, utilizing the permissions granted at this '' Install and use the HubSpot Social Chrome extension \" knowledge base article."
+    },
+    {
+      "kind": "change",
+      "before": "10.8 YouTube Integration. If you are a HubSpot Customer and choose to use the YouTube integration with your HubSpot Subscription Services, you will be asked to give us access to information from your YouTube account and have the option to link your accounts.",
+      "after": "10.9 YouTube Integration. If you are a HubSpot Customer and choose to use the YouTube integration with your HubSpot Subscription Services, you will be asked to give us access to information from your YouTube account and have the option to link your accounts.",
+      "words": [
+        [
+          "=",
+          "10."
+        ],
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "9"
+        ],
+        [
+          "=",
+          " YouTube Integration. If you are a HubSpot Customer and choose to use the YouTube integration with your HubSpot Subscription Services, you will be asked to give us access to information from your YouTube account and have the option to link your accounts."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "By using the YouTube integration with the Subscription Service you grant the HubSpot Subscription Service access to information associated with your YouTube account. The Subscription Service will scan the content of your YouTube account to identify content you have elected to track in order to provide you with features in the Subscription Services. The Subscription Service will store information from your YouTube account. You understand that the information from your YouTube Account you track in the Subscription Services may be visible to other Users within your HubSpot Account."
+    }
+  ]
+}

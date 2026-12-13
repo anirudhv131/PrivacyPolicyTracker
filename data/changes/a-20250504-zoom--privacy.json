@@ -1,0 +1,369 @@
+{
+  "id": "a-20250504-zoom--privacy",
+  "app_id": "zoom",
+  "app_name": "Zoom",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.zoom.com/en/trust/privacy/privacy-statement/",
+  "detected_at": "2025-05-04T02:10:38Z",
+  "previous_check": "2025-04-01",
+  "wayback_url": "https://web.archive.org/web/20250504021038/https://www.zoom.com/en/trust/privacy/privacy-statement/",
+  "previous_wayback_url": "https://web.archive.org/web/20250401194201/https://www.zoom.com/en/trust/privacy/privacy-statement/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "artificial intelligence",
+    "model training"
+  ],
+  "summary": "2 paragraphs added, 7 paragraphs edited, 6 paragraphs removed. Changed wording mentions “artificial intelligence”, “model training”. It appears to cover training on user content.",
+  "excerpt": "Zoom employees do not access or use Customer Content including meeting, webinar, messaging, or email content (specifically, audio, video, files, in-meeting whiteboards, messaging, or email contents), or any content generated or shared as part of other collaborative features (such as out-of-meeting whiteboards),…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 6,
+    "edited": 7
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Device Information : Information about the computers, phones, and other devices used when interacting with Zoom products and services, which may include information about the speakers, microphone, camera, OS version, hard disk ID, PC name, MAC address, IP address (which may be used to infer general location at a city or country level), device attributes (like operating system version and battery level), WiFi information, and other device information (like Bluetooth signals)."
+    },
+    {
+      "kind": "change",
+      "before": "Content and Context from Meetings, Webinars, Messaging, and Other Collaborative Features: Content generated in meetings, webinars, or messages that are hosted on Zoom products and services (\"Customer Content\"), which may include audio, video, in-meeting messages, in-meeting and out-of-meeting whiteboards, chat messaging content, transcriptions, transcript edits and recommendations, responses to account owner / host-sponsored post-meeting or webinar feedback requests, responses to polls and Q&A, and files, as well as related context, such as invitation details, meeting or chat name, or meeting agenda. Customer Content may contain your voice and image, depending on the account owner's settings, what you choose to share, your settings, and what you do on Zoom products and services. As referenced below, Zoom employees do not access or use Customer Content without the authorization of the hosting account owner, or as required for legal, safety, or security reasons.",
+      "after": "Content and Context from Meetings, Webinars, Messaging, and Other Collaborative Features: Content generated in meetings, webinars, or messages that are hosted on Zoom products and services (\"Customer Content\"), which may include audio, video, in-meeting messages, in-meeting and out-of-meeting whiteboards, chat messaging content, transcriptions, transcript edits and recommendations, responses to account owner / host-sponsored post-meeting or webinar feedback requests, responses to polls and Q&A, and files, as well as related context, such as invitation details, meeting or chat name, or meeting agenda. Customer Content may contain your voice and image, depending on the account owner's settings, what you choose to share, your settings, and what you do on Zoom products and services. As referenced below, Zoom employees do not access or use Customer Content without the authorization of the hosting account owner, or as required for legal, safety, security or support reasons.",
+      "words": [
+        [
+          "=",
+          "Content and Context from Meetings, Webinars, Messaging, and Other Collaborative Features: Content generated in meetings, webinars, or messages that are hosted on Zoom products and services (\"Customer Content\"), which may include audio, video, in-meeting messages, in-meeting and out-of-meeting whiteboards, chat messaging content, transcriptions, transcript edits and recommendations, responses to account owner / host-sponsored post-meeting or webinar feedback requests, responses to polls and Q&A, and files, as well as related context, such as invitation details, meeting or chat name, or meeting agenda. Customer Content may contain your voice and image, depending on the account owner's settings, what you choose to share, your settings, and what you do on Zoom products and services. As referenced below, Zoom employees do not access or use Customer Content without the authorization of the hosting account owner, or as required for legal, safety, "
+        ],
+        [
+          "+",
+          "security "
+        ],
+        [
+          "=",
+          "or "
+        ],
+        [
+          "-",
+          "security"
+        ],
+        [
+          "+",
+          "support"
+        ],
+        [
+          "=",
+          " reasons."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Usage Information Regarding Meetings, Webinars, Messaging, Collaborative Features and the Website: Information about how people and their devices interact with Zoom products and services, such as: when participants join and leave a meeting; whether participants sent messages and who they message with; performance data; mouse movements, clicks, keystrokes or actions (such as mute/unmute or video on/off), edits to transcript text, where authorized by the account owner and other inputs that help Zoom to understand feature usage, improve product design, and suggest features; which third-party apps are added to a meeting or other product or service and what information and actions the app is authorized to access and perform; use of third-party apps and the Zoom App Marketplace; features used (such as screen sharing, emojis, or filters); and other usage information and metrics. This also includes information about when and how people visit and interact with Zoom's websites, including what pages are accessed, interaction with website features including Zoom's website's virtual chat feature, and whether or not the person signed up for a Zoom product or service.",
+      "after": "Usage Information Regarding Meetings, Webinars, Messaging, Collaborative Features and the Website: Information about how people and their devices interact with Zoom products and services, such as: when participants join and leave a meeting; whether participants sent messages and who they message with; performance data; mouse movements, clicks, keystrokes or actions (such as mute/unmute or video on/off), edits to transcript text, where authorized by the account owner and other inputs that help Zoom to understand feature usage, improve product design, and suggest features; which third-party apps are added to a meeting or other product or service and what information and actions the app is authorized to access and perform; use of third-party apps and the Zoom App Marketplace; features used (such as screen sharing, emojis, or filters); and other usage information and metrics. This also includes information about when and how people visit and interact with Zoom's websites, including what pages are accessed, interaction with website features including Zoom's website's virtual chat feature, and whether or not the person signed up for a Zoom product or service. Some usage data collection is optional and may be controlled by your Diagnostic Data Preferences Setting.",
+      "words": [
+        [
+          "=",
+          "Usage Information Regarding Meetings, Webinars, Messaging, Collaborative Features and the Website: Information about how people and their devices interact with Zoom products and services, such as: when participants join and leave a meeting; whether participants sent messages and who they message with; performance data; mouse movements, clicks, keystrokes or actions (such as mute/unmute or video on/off), edits to transcript text, where authorized by the account owner and other inputs that help Zoom to understand feature usage, improve product design, and suggest features; which third-party apps are added to a meeting or other product or service and what information and actions the app is authorized to access and perform; use of third-party apps and the Zoom App Marketplace; features used (such as screen sharing, emojis, or filters); and other usage information and metrics. This also includes information about when and how people visit and interact with Zoom's websites, including what pages are accessed, interaction with website features including Zoom's website's virtual chat feature, and whether or not the person signed up for a Zoom product or service."
+        ],
+        [
+          "+",
+          " Some usage data collection is optional and may be controlled by your Diagnostic Data Preferences Setting."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Limited Information from Zoom Email and Calendar Services: \"Zoom Email\" refers to Zoom's native email service and emails sent from Zoom's native email service. Zoom Email is designed to be end-to-end encrypted by Zoom by default for emails sent and received directly between active Zoom Email users. Support for end-to-end encryption requires Zoom Email users to have added a device to their Zoom Email account with the associated email address and to use a supported Zoom client. When an email is end-to-end encrypted, only the users, and, depending on their settings, account owners, or designated account administrators control the encryption key and therefore access to the email content, including body text, subject line, attachments and custom labels applied to messages by users in their inboxes. Emails sent to or received from non-Zoom Email users are encrypted after the email is sent or received from Zoom's servers, if the Zoom Email user chooses to send them with encryption. In all cases, Zoom does have access to email metadata used for basic email delivery-specifically, email addresses in the from, to, cc, and bcc fields, time, mimeID, and the number and size of attachments. From use of Zoom's native calendar service, Zoom receives information regarding meeting invitations, body text, sender and recipients, and other calendar information."
+    },
+    {
+      "kind": "change",
+      "before": "Content from Third-Party Integrations: Account owners and/or their licensed end users can access emails, calendars, files and other information from third-party services through their Zoom client, if they choose to integrate them. This information is not end-to-end encrypted by Zoom, but Zoom employees do not access the contents of third-party-service email, calendar entries, files or other information, unless authorized to, or required for legal, safety, or security reasons. If account owners and/or their licensed end users integrate their third-party emails, calendars, files and/or other information with products and services offered or powered by Zoom. Zoom may collect or process Customer Content and email, calendar, files and other information, including content, headers, titles, and metadata, from such third-party services.",
+      "after": "Content from Third-Party Integrations: Account owners and/or their licensed end users can access emails, calendars, files and other information from third-party services through their Zoom client, if they choose to integrate them. This information is not end-to-end encrypted by Zoom, but Zoom employees do not access the contents of third-party-service email, calendar entries, files or other information, unless authorized to, or required for legal, safety, security or support reasons. If account owners and/or their licensed end users integrate their third-party emails, calendars, files and/or other information with products and services offered or powered by Zoom, then Zoom may collect or process Customer Content and email, calendar, files and other information, including content, headers, titles, and metadata, from such third-party services.",
+      "words": [
+        [
+          "=",
+          "Content from Third-Party Integrations: Account owners and/or their licensed end users can access emails, calendars, files and other information from third-party services through their Zoom client, if they choose to integrate them. This information is not end-to-end encrypted by Zoom, but Zoom employees do not access the contents of third-party-service email, calendar entries, files or other information, unless authorized to, or required for legal, safety, "
+        ],
+        [
+          "+",
+          "security "
+        ],
+        [
+          "=",
+          "or "
+        ],
+        [
+          "-",
+          "security"
+        ],
+        [
+          "+",
+          "support"
+        ],
+        [
+          "=",
+          " reasons. If account owners and/or their licensed end users integrate their third-party emails, calendars, files and/or other information with products and services offered or powered by Zoom"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ", then"
+        ],
+        [
+          "=",
+          " Zoom may collect or process Customer Content and email, calendar, files and other information, including content, headers, titles, and metadata, from such third-party services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Communications with Zoom: Information about, and contents of, your communications with Zoom, including relating to support questions, website virtual chats, your account, feedback provided by users to Zoom about Zoom's products and services (which is owned by Zoom), and other inquiries."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How Do We Use Personal Data?"
+    },
+    {
+      "kind": "change",
+      "before": "Zoom employees do not access or use Customer Content including meeting, webinar, messaging, or email content (specifically, audio, video, files, in-meeting whiteboards, messaging, or email contents), or any content generated or shared as part of other collaborative features (such as out-of-meeting whiteboards), unless authorized by the account owner hosting the Zoom product or service where the Customer Content was generated, or as required for legal, safety, or security reasons. Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom's or its third-party artificial intelligence models.",
+      "after": "Zoom employees do not access or use Customer Content including meeting, webinar, messaging, or email content (specifically, audio, video, files, in-meeting whiteboards, messaging, or email contents), or any content generated or shared as part of other collaborative features (such as out-of-meeting whiteboards), unless authorized by the account owner hosting the Zoom product or service where the Customer Content was generated, or as required for legal, safety, security or support reasons. Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom's or its third-party artificial intelligence models.",
+      "words": [
+        [
+          "=",
+          "Zoom employees do not access or use Customer Content including meeting, webinar, messaging, or email content (specifically, audio, video, files, in-meeting whiteboards, messaging, or email contents), or any content generated or shared as part of other collaborative features (such as out-of-meeting whiteboards), unless authorized by the account owner hosting the Zoom product or service where the Customer Content was generated, or as required for legal, safety, "
+        ],
+        [
+          "+",
+          "security "
+        ],
+        [
+          "=",
+          "or "
+        ],
+        [
+          "-",
+          "security"
+        ],
+        [
+          "+",
+          "support"
+        ],
+        [
+          "=",
+          " reasons. Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom's or its third-party artificial intelligence models."
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "As discussed below, and where technically feasible, Zoom uses personal data to conduct the following activities:"
+    },
+    {
+      "kind": "same",
+      "text": "Local Device Video Features: If you elect to enable certain video features, if available in your area, such as filters, studio effects, avatars, and gestures, information about your movements or the positioning of your face or hands may be processed on your device to apply the selected features. Such data does not leave your device, is not retained, cannot be used to identify you, and is only used to generate the selected effects."
+    },
+    {
+      "kind": "add",
+      "after": "Enhanced Features: If you elect to enable certain features and you provide the requisite consent, Zoom may process data about your unique physical characteristics, including your facial geometry and /or voiceprint, for the purpose of offering the features. This data will be deleted when no longer necessary, adequate, or relevant to offering the features or when two years have passed since your last interaction with Zoom, whichever occurs first. Your account owner or administrator may need to enable these features before you can elect to enable them and/or may have the ability to disable the features on your behalf.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Enhanced Video Features: If your account owner or administrator and you elect to enable \"automatic smart name tags,\" and you provide the requisite consent and a reference photo, Zoom may analyze your facial geometry and features from the reference photo you submit and video from the Zoom Room to identify you and tag you by name in the Zoom Room during your meeting. Zoom will store and use your reference photo and data about your facial geometry and features for this purpose while your account owner or administrator and you have this feature enabled. You can disable the automatic smart name tags feature and delete this data any time in your Settings. Zoom will retain this data for this purpose until and unless you choose to delete this data or for up to three years after your last interaction with Zoom.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Enhanced Audio Features: If you elect to enable enhanced audio features, such as personalized audio isolation or automatic smart speaker tags, and provide the requisite consent, Zoom may analyze your voice and create a voiceprint to enhance your audio quality (such as suppressing background noise) and/or to identify you by name. To do this, Zoom may generate your voiceprint from a recording of your voice (if you upload it for this purpose) and/or from meetings that you participate in. Zoom will store and use your voiceprint and reference audio recording for these purposes while you have features that use your voiceprint enabled. You can disable these features and delete this data any time in your Settings. Zoom will retain this data for this purpose until and unless you choose to disable these features and delete this data or for up to three years after your last interaction with Zoom.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Intelligent Features: Zoom provides intelligent features and products to its customers, their licensed end users and guests, such as Zoom AI or other tools to recommend chat, email, or other content, including content from third-party integrations. These tools may use artificial intelligence, machine learning, or other technology to process Customer Content and context solely to provide the intelligent features."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "As necessary for our contract: When we enter into a contract directly with you, we process your personal data on the basis of our contract in order to prepare and enter into the contract, as well as to perform and manage our contract (i.e., providing Zoom products and services, features and services to account owners, their users, and those they invite to join meetings and webinars hosted on their accounts, and manage our relationship and contract, including billing, compliance with contractual obligations, and related administration). If we do not process your personal data for these purposes, we may not be able to provide you with all products and services;"
+    },
+    {
+      "kind": "change",
+      "before": "Consistent with specific revocable consents: We rely on your prior consent in order to utilize cookies to engage advertising and analytics partners to deliver tailored advertising and analysis of our website usage. You have the right to withdraw your consent at any time by visiting our cookie management tool, available Cookies Settings;",
+      "after": "Consistent with specific revocable consents: We rely on your prior consent in order to utilize cookies to engage advertising and analytics partners to deliver tailored advertising and analysis of our website usage. You have the right to withdraw your consent at any time by visiting our cookie management tool, available in Cookies Settings;",
+      "words": [
+        [
+          "=",
+          "Consistent with specific revocable consents: We rely on your prior consent in order to utilize cookies to engage advertising and analytics partners to deliver tailored advertising and analysis of our website usage. You have the right to withdraw your consent at any time by visiting our cookie management tool, available "
+        ],
+        [
+          "+",
+          "in "
+        ],
+        [
+          "=",
+          "Cookies Settings;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "As necessary to comply with our legal obligations: We process your personal data to comply with the legal obligations to which we are subject for the purposes of compliance with EEA laws, regulations, codes of practice, guidelines, or rules applicable to us, and for responses to requests from, and other communications with, competent EEA public, governmental, judicial, or other regulatory authorities. This includes detecting, investigating, preventing, and stopping fraudulent, harmful, unauthorized, or illegal activity (\"fraud and abuse detection\") and compliance with privacy laws;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Correct personal data under certain circumstances; and"
+    },
+    {
+      "kind": "change",
+      "before": "Opt out of the \"sale\" of personal data or \"sharing\" of personal data for targeted advertising purposes. We do not sell your personal data in the conventional sense. However, like many companies, we may use advertising and analytics services that are intended to analyze your interactions with our website or app, based on information obtained from cookies or other trackers, including for delivering advertising to you (such as interest-based, targeted, or cross-context behavioral advertising). You can get more information and opt out of the use of cookies and other trackers on our website and app by clicking the Your Privacy Choices, also on our homepage, and setting your preferences. You will need to set your preferences from each device and each web browser from which you wish to opt out. This feature uses a cookie to remember your preference, so if you clear all cookies from your browser, you will need to re-select your preferred settings. California and Connecticut residents may also set the Global Privacy Control (GPC) to opt out of the \"sale\" or \"sharing\" of your personal information for targeted advertising for each participating browser system that you use. Zoom does not have actual knowledge that it \"sells\" or \"shares\" the personal information of consumers under 16 years of age.",
+      "after": "Opt out of the \"sale\" of personal data or \"sharing\" of personal data for targeted advertising purposes. We do not sell your personal data in the conventional sense. However, like many companies, we may use advertising and analytics services that are intended to analyze your interactions with our website or app, based on information obtained from cookies or other trackers, including for delivering advertising to you (such as interest-based, targeted, or cross-context behavioral advertising). You can get more information and opt out of the use of cookies and other trackers on our website and app by clicking the Your Privacy Choices, also on our homepage, and setting your preferences. You will need to set your preferences from each device and each web browser from which you wish to opt out. This feature uses a cookie to remember your preference, so if you clear all cookies from your browser, you will need to re-select your preferred settings. Residents of California, Colorado, Connecticut, Montana, Nebraska, New Hampshire, and Texas may also set the Global Privacy Control (GPC) to opt out of the \"sale\" or \"sharing\" of your personal information for targeted advertising for each participating browser system that you use. Zoom does not have actual knowledge that it \"sells\" or \"shares\" the personal information of consumers under 16 years of age.",
+      "words": [
+        [
+          "=",
+          "Opt out of the \"sale\" of personal data or \"sharing\" of personal data for targeted advertising purposes. We do not sell your personal data in the conventional sense. However, like many companies, we may use advertising and analytics services that are intended to analyze your interactions with our website or app, based on information obtained from cookies or other trackers, including for delivering advertising to you (such as interest-based, targeted, or cross-context behavioral advertising). You can get more information and opt out of the use of cookies and other trackers on our website and app by clicking the Your Privacy Choices, also on our homepage, and setting your preferences. You will need to set your preferences from each device and each web browser from which you wish to opt out. This feature uses a cookie to remember your preference, so if you clear all cookies from your browser, you will need to re-select your preferred settings. "
+        ],
+        [
+          "+",
+          "Residents of "
+        ],
+        [
+          "=",
+          "California"
+        ],
+        [
+          "+",
+          ", Colorado, Connecticut, Montana, Nebraska, New Hampshire,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "Connecticut residents"
+        ],
+        [
+          "+",
+          "Texas"
+        ],
+        [
+          "=",
+          " may also set the Global Privacy Control (GPC) to opt out of the \"sale\" or \"sharing\" of your personal information for targeted advertising for each participating browser system that you use. Zoom does not have actual knowledge that it \"sells\" or \"shares\" the personal information of consumers under 16 years of age."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Appeal a denial of your request. Some states provide additional rights to their residents. If we decline to process your request, you may have the right to appeal our decision. You can do so by replying directly to our denial or emailing privacy@zoom.us ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may update this Privacy Statement periodically to account for changes in our collection and/or processing of personal data, and will post the updated Privacy Statement on our website, with a \"Last Updated\" date at the top and an Update Note at the bottom. If we make material changes to this Privacy Statement, we will notify you and provide you an opportunity to review before you choose to continue using our products and services."
+    },
+    {
+      "kind": "remove",
+      "before": "Privacy Statement Update Notes (August 2, 2024):",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Updates to describe the processing of personal data related to enhanced audio and video features.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Privacy Statement Update Notes (October 11, 2024):",
+      "after": "Privacy Statement Update Notes (April 15, 2025):",
+      "words": [
+        [
+          "=",
+          "Privacy Statement Update Notes ("
+        ],
+        [
+          "-",
+          "October"
+        ],
+        [
+          "+",
+          "April"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "11"
+        ],
+        [
+          "+",
+          "15"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "2024"
+        ],
+        [
+          "+",
+          "2025"
+        ],
+        [
+          "=",
+          "):"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Update to clarify that residents of certain U.S. states may opt out of the \"sale\" or \"sharing\" of personal information in their privacy settings Update to clarify that Zoom may access Customer Content for support reasons Update to simplify the description of processing of data about a user's unique physical characteristics Update to reference the Diagnostic Data Processing setting",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Updates to describe the processing of personal data related to enhanced audio features.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Updates to describe new intelligent feature functionality, including related integration options.",
+      "ai_terms": []
+    }
+  ]
+}

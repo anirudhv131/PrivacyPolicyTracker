@@ -1,0 +1,991 @@
+{
+  "id": "a-20260501-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2026-05-01T03:19:45Z",
+  "previous_check": "2026-04-01",
+  "wayback_url": "https://web.archive.org/web/20260501031945/https://support.google.com/gemini/answer/13594961",
+  "previous_wayback_url": "https://web.archive.org/web/20260401012841/https://support.google.com/gemini/answer/13594961",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI",
+    "improve our services",
+    "model training",
+    "models"
+  ],
+  "summary": "3 paragraphs added, 17 paragraphs edited, 11 paragraphs removed. Changed wording mentions “AI”, “generative AI”, “improve our services”, “model training”, “models”.",
+  "excerpt": "Google uses your activity to provide, develop, and improve its services (including training generative AI models), as well as to protect Google, its users, and the public with the help of human reviewers. Data reviewed by service providers is disconnected from your account and saved for 3 years. Your audio and…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 3,
+    "removed": 11,
+    "edited": 17
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "What does the Keep Activity setting control?"
+    },
+    {
+      "kind": "change",
+      "before": "How can I control whether Google uses my audio & Live recordings to improve its services?",
+      "after": "How can I control whether Google uses my audio and Gemini Live videos & screenshares to improve its services?",
+      "words": [
+        [
+          "=",
+          "How can I control whether Google uses my audio "
+        ],
+        [
+          "-",
+          "&"
+        ],
+        [
+          "+",
+          "and Gemini"
+        ],
+        [
+          "=",
+          " Live "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "videos & screenshares"
+        ],
+        [
+          "=",
+          " to improve its services?"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How does Gemini Apps use my saved info and instructions?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps are provided by Google Ireland Limited in the European Economic Area and Switzerland and by Google LLC everywhere else. We refer to both companies as \"Google\" below."
+    },
+    {
+      "kind": "add",
+      "after": "Expand all Collapse all",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "What data is collected",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information you provide Gemini Apps"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Subscription information: if you have a paid subscription to Gemini, subscription related information."
+    },
+    {
+      "kind": "remove",
+      "before": "How your data is used",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Google uses this data, as described in our Privacy Policy , to:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Human reviewers (including trained reviewers from our service providers) review some of the data we collect for these purposes. Please don't enter confidential information that you wouldn't want a reviewer to see or Google to use to improve our services, including machine-learning technologies."
+    },
+    {
+      "kind": "remove",
+      "before": "How Gemini Apps get help from Google services",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We rely on other Google services and infrastructure to provide Gemini Apps. For example, some Gemini responses are grounded on Search results."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you are 18 or older and upgrade to Gemini Apps, your calling or texting history may be imported from your Web & App Activity to Gemini Apps Activity in some regions. This helps improve your Gemini Apps experience, like contact suggestions. Learn more ."
+    },
+    {
+      "kind": "remove",
+      "before": "How Gemini Apps work with Connected Apps",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps work with Connected Apps, including Google apps and third-party services. Gemini saves and uses info from Connected Apps according to this notice, including to provide and improve Gemini Apps. Connected Google apps save and use your data, per their policies and the Google Privacy Policy , including to provide and improve their services. If you use Gemini Apps to interact with third-party services, they process your data according to their own privacy policies."
+    },
+    {
+      "kind": "remove",
+      "before": "Audio Features",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps may activate when you didn't intend them to, for example, if there's a noise that sounds like \"Hey Google\" or if you activate them accidentally by touch. If Gemini Apps respond, they will treat your input like a normal activation. Depending on your settings, this data is used to improve Google services. These include Gemini models , other generative AI models that power Gemini Apps, and technologies that help reduce unintended activations."
+    },
+    {
+      "kind": "remove",
+      "before": "Canvas",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "When you interact with a user-generated Canvas app, the creator of the app can see any data you share and can save it where they choose. Google provides storage for Canvas app data in Firebase, but the app creator can also save your data elsewhere. Anyone with the public link can also view and edit data saved with the app. Be cautious and only share data with Canvas apps you trust."
+    },
+    {
+      "kind": "remove",
+      "before": "Configuring your settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can visit your Google Account to manage your data and privacy. Gemini Apps also provide settings to help you manage your data and experience, like:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you change your Gemini Apps settings, other Google settings won't change. Those settings, like Web & App Activity or Location History , may keep saving location and other data as you use other Google services."
+    },
+    {
+      "kind": "remove",
+      "before": "How long we retain your data",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We retain your data for different periods of time, depending on what it is and how we use it, as explained in Google's Privacy Policy and How Google Retains Data We Collect ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Learn more about Google's data retention periods , including how long it takes us to delete your information."
+    },
+    {
+      "kind": "remove",
+      "before": "Requesting content removal and exporting your information",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can request the removal of content under our policies or applicable laws. You can also export your information."
+    },
+    {
+      "kind": "remove",
+      "before": "Other things to know",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps are continuously evolving and may produce inaccurate or offensive information (including about people) that doesn't represent Google's views."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Learn more in the Gemini Apps Privacy Hub and Google Privacy Policy ."
+    },
+    {
+      "kind": "remove",
+      "before": "Respect others' rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please respect others' rights when using Gemini Apps and ask permission before recording them in a Live chat. Only upload, generate, and edit content you have rights to."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Legal obligations. We'll also process your Gemini Apps information to meet any applicable law, regulation, legal process, or enforceable governmental request (such as if we get a legal request for information from a governmental authority)."
+    },
+    {
+      "kind": "change",
+      "before": "Your consent. We rely on your consent when you use certain features such as Voice Match and when you allow Google to use your audio & Live recordings to improve Google services for everyone . Where we rely on your consent to process information, you will have the right to withdraw your consent at any time.",
+      "after": "Your consent. We rely on your consent when you use certain features such as Voice Match , Memory , and when you allow Google to use your audio & Live recordings to improve Google services for everyone . Where we rely on your consent to process information, you will have the right to withdraw your consent at any time.",
+      "words": [
+        [
+          "=",
+          "Your consent. We rely on your consent when you use certain features such as Voice Match"
+        ],
+        [
+          "+",
+          " , Memory ,"
+        ],
+        [
+          "=",
+          " and when you allow Google to use your audio & Live recordings to improve Google services for everyone . Where we rely on your consent to process information, you will have the right to withdraw your consent at any time."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your Gemini Apps chats are not being used to show you ads. If this changes, we will clearly communicate it to you."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Your chats and what you share with Gemini (like files, videos, screens, and photos) will be saved in your Activity."
+    },
+    {
+      "kind": "change",
+      "before": "Your saved activity also includes audio, recordings and transcripts of your Gemini Live interactions, your feedback, info from websites you visit with Gemini, product usage, and location info (including your device's general location, IP address, or Home or Work addresses in your Google Account).",
+      "after": "Your saved activity also includes audio, Gemini Live videos and screenshares , feedback, info from websites you visit with Gemini, product usage, and location info (including your device's general location, IP address, or Home or Work addresses in your Google Account).",
+      "words": [
+        [
+          "=",
+          "Your saved activity also includes audio, "
+        ],
+        [
+          "-",
+          "recordings and transcripts of your "
+        ],
+        [
+          "=",
+          "Gemini Live "
+        ],
+        [
+          "-",
+          "interactions"
+        ],
+        [
+          "+",
+          "videos and screenshares "
+        ],
+        [
+          "=",
+          ","
+        ],
+        [
+          "-",
+          " your"
+        ],
+        [
+          "=",
+          " feedback, info from websites you visit with Gemini, product usage, and location info (including your device's general location, IP address, or Home or Work addresses in your Google Account)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How your activity is used"
+    },
+    {
+      "kind": "change",
+      "before": "Google uses your activity to provide, develop, and improve its services (including training generative AI models), as well as to protect Google, its users, and the public with the help of human reviewers. Data reviewed by service providers is disconnected from your account and saved for 3 years. Your audio and Gemini Live recordings aren't used to improve Google services by default. Depending on your settings and region, Google also uses your activity to personalize your experience .",
+      "after": "Google uses your activity to provide, develop, and improve its services (including training generative AI models), as well as to protect Google, its users, and the public with the help of human reviewers. Data reviewed by service providers is disconnected from your account and saved for 3 years. Your audio and Gemini Live videos and screenshares aren't used to improve Google services by default. Depending on your settings and region, Google also uses your activity to personalize your experience .",
+      "words": [
+        [
+          "=",
+          "Google uses your activity to provide, develop, and improve its services (including training generative AI models), as well as to protect Google, its users, and the public with the help of human reviewers. Data reviewed by service providers is disconnected from your account and saved for 3 years. Your audio and Gemini Live "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "videos and screenshares"
+        ],
+        [
+          "=",
+          " aren't used to improve Google services by default. Depending on your settings and region, Google also uses your activity to personalize your experience ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "You're in control"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Keep in mind"
+    },
+    {
+      "kind": "change",
+      "before": "Gemini Apps are designed to wait in standby mode until they're activated, for example when they detect \"Hey Google.\" Recordings may begin a few seconds before activation.",
+      "after": "Gemini Apps are designed to wait in standby mode until they're activated, for example when they detect \"Hey Google.\" Audio recordings may begin a few seconds before activation.",
+      "words": [
+        [
+          "=",
+          "Gemini Apps are designed to wait in standby mode until they're activated, for example when they detect \"Hey Google.\" "
+        ],
+        [
+          "-",
+          "Recordings"
+        ],
+        [
+          "+",
+          "Audio recordings"
+        ],
+        [
+          "=",
+          " may begin a few seconds before activation."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini can activate accidentally, like if it detects a noise like \"Hey Google.\" Transcripts of these recordings are also used to help reduce unintended activations for everyone."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Turning off Keep Activity or deleting Gemini Apps activity doesn't delete data in other Google services. Learn more about how Google services retain data ."
+    },
+    {
+      "kind": "add",
+      "after": "Source files you add to your Notebooks are saved in Notebooks. View the Privacy and Terms of Use in NotebookLM .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can manage this setting anytime."
+    },
+    {
+      "kind": "change",
+      "before": "You can choose to let Google use your audio and Live recordings to improve its services for everyone in Gemini Apps Activity .",
+      "after": "You can choose to let Google use your audio and Gemini Live videos and screenshares to improve its services for everyone in Gemini Apps Activity .",
+      "words": [
+        [
+          "=",
+          "You can choose to let Google use your audio and "
+        ],
+        [
+          "+",
+          "Gemini "
+        ],
+        [
+          "=",
+          "Live "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "videos and screenshares"
+        ],
+        [
+          "=",
+          " to improve its services for everyone in Gemini Apps Activity ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you turn this setting on:"
+    },
+    {
+      "kind": "change",
+      "before": "Google uses your audio recordings and Gemini Live recordings (including audio, video, and screenshares) in Gemini Apps Activity to improve and develop our services (including training generative AI models). This includes recordings already stored in Gemini Apps Activity as well as future ones.",
+      "after": "Google uses your audio and Gemini Live videos and screenshares in Gemini Apps Activity to improve and develop our services (including training generative AI models). This includes audio and Gemini Live videos and screenshares already stored in Gemini Apps Activity and added in the future.",
+      "words": [
+        [
+          "=",
+          "Google uses your audio "
+        ],
+        [
+          "-",
+          "recordings "
+        ],
+        [
+          "=",
+          "and Gemini Live "
+        ],
+        [
+          "-",
+          "recordings (including audio, video,"
+        ],
+        [
+          "+",
+          "videos"
+        ],
+        [
+          "=",
+          " and screenshares"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          " in Gemini Apps Activity to improve and develop our services (including training generative AI models). This includes "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "audio and Gemini Live videos and screenshares"
+        ],
+        [
+          "=",
+          " already stored in Gemini Apps Activity "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "well"
+        ],
+        [
+          "+",
+          "added"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "in the"
+        ],
+        [
+          "=",
+          " future"
+        ],
+        [
+          "-",
+          " ones"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "generative AI",
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Some recordings are reviewed by human reviewers. To protect your privacy, recordings sent to service providers aren't connected with your Google Account.",
+      "after": "Some audio and Gemini Live videos and screenshares are reviewed by human reviewers. To protect your privacy, activity sent to service providers isn't connected with your Google Account.",
+      "words": [
+        [
+          "=",
+          "Some "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "audio and Gemini Live videos and screenshares"
+        ],
+        [
+          "=",
+          " are reviewed by human reviewers. To protect your privacy, "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "activity"
+        ],
+        [
+          "=",
+          " sent to service providers "
+        ],
+        [
+          "-",
+          "aren't"
+        ],
+        [
+          "+",
+          "isn't"
+        ],
+        [
+          "=",
+          " connected with your Google Account."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Keep in mind"
+    },
+    {
+      "kind": "change",
+      "before": "Gemini Apps are designed to wait in standby mode until they're activated, for example when they detect \"Hey Google.\" Recordings may begin a few seconds before activation.",
+      "after": "Gemini Apps are designed to wait in standby mode until they're activated, for example when they detect \"Hey Google.\" Audio recordings may begin a few seconds before activation.",
+      "words": [
+        [
+          "=",
+          "Gemini Apps are designed to wait in standby mode until they're activated, for example when they detect \"Hey Google.\" "
+        ],
+        [
+          "-",
+          "Recordings"
+        ],
+        [
+          "+",
+          "Audio recordings"
+        ],
+        [
+          "=",
+          " may begin a few seconds before activation."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini can activate accidentally, like if it detects a noise like \"Hey Google.\" These recordings are also used to help reduce unintended activations for everyone."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You're in control"
+    },
+    {
+      "kind": "change",
+      "before": "You can turn this setting off or manage and delete your audio and Live recordings anytime.",
+      "after": "You can turn this setting off or manage and delete your audio and Gemini Live videos and screenshares anytime.",
+      "words": [
+        [
+          "=",
+          "You can turn this setting off or manage and delete your audio and "
+        ],
+        [
+          "+",
+          "Gemini "
+        ],
+        [
+          "=",
+          "Live "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "videos and screenshares"
+        ],
+        [
+          "=",
+          " anytime."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you turn this setting off:"
+    },
+    {
+      "kind": "change",
+      "before": "Your future audio and Gemini Live recordings won't be used to improve our services (including AI models), unless you choose to send Google feedback.",
+      "after": "Your future audio and Gemini Live videos and screenshares won't be used to improve our services (including AI models), unless you choose to send Google feedback.",
+      "words": [
+        [
+          "=",
+          "Your future audio and Gemini Live "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "videos and screenshares"
+        ],
+        [
+          "=",
+          " won't be used to improve our services (including AI models), unless you choose to send Google feedback."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "improve our services",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Keep in mind"
+    },
+    {
+      "kind": "change",
+      "before": "Your future audio and Gemini Live recordings will still be used to respond to you and help make Gemini safe.",
+      "after": "Future audio and Gemini Live videos and screenshares will still be used to respond to you and help make Gemini safe.",
+      "words": [
+        [
+          "-",
+          "Your future"
+        ],
+        [
+          "+",
+          "Future"
+        ],
+        [
+          "=",
+          " audio and Gemini Live "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "videos and screenshares"
+        ],
+        [
+          "=",
+          " will still be used to respond to you and help make Gemini safe."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Transcripts of your Live chats and any other files, images, & YouTube videos you share with Live are covered by the Keep Activity setting, which you can turn off anytime.",
+      "after": "Transcripts of your Live chats and any other content you share with Gemini are covered by the Keep Activity setting, which you can turn off anytime.",
+      "words": [
+        [
+          "=",
+          "Transcripts of your Live chats and any other "
+        ],
+        [
+          "-",
+          "files, images, & YouTube videos"
+        ],
+        [
+          "+",
+          "content"
+        ],
+        [
+          "=",
+          " you share with "
+        ],
+        [
+          "-",
+          "Live"
+        ],
+        [
+          "+",
+          "Gemini"
+        ],
+        [
+          "=",
+          " are covered by the Keep Activity setting, which you can turn off anytime."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gemini Apps use your info and instructions to provide more customized responses. This data remains saved until you choose to delete it. You can stop saving info and instructions anytime. Learn more ."
+    },
+    {
+      "kind": "change",
+      "before": "Outside of the European Economic Area, Switzerland, and the UK, Gemini personalizes your experience by referencing your chats in Gemini Apps Activity and using them to generate personalized insights. You can turn off Memory anytime to stop personalization based on your past Gemini chats. Keep Activity must be on to use this feature.",
+      "after": "Gemini can personalize your experience by referencing your chats in Gemini Apps Activity and using them to generate personalized insights. Learn how to turn this Memory feature on or off .",
+      "words": [
+        [
+          "-",
+          "Outside of the European Economic Area, Switzerland, and the UK, "
+        ],
+        [
+          "=",
+          "Gemini "
+        ],
+        [
+          "-",
+          "personalizes"
+        ],
+        [
+          "+",
+          "can personalize"
+        ],
+        [
+          "=",
+          " your experience by referencing your chats in Gemini Apps Activity and using them to generate personalized insights. "
+        ],
+        [
+          "-",
+          "You"
+        ],
+        [
+          "+",
+          "Learn"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "can"
+        ],
+        [
+          "+",
+          "how to"
+        ],
+        [
+          "=",
+          " turn "
+        ],
+        [
+          "-",
+          "off"
+        ],
+        [
+          "+",
+          "this"
+        ],
+        [
+          "=",
+          " Memory "
+        ],
+        [
+          "-",
+          "anytime to stop personalization based"
+        ],
+        [
+          "+",
+          "feature"
+        ],
+        [
+          "=",
+          " on "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "past"
+        ],
+        [
+          "+",
+          "off"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Gemini chats"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " Keep Activity must be on to use this feature."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If Memory is on:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If Keep Activity is on, transcripts of your Live chats are used to improve Google services, including AI models. Learn more about your Keep Activity setting ."
+    },
+    {
+      "kind": "change",
+      "before": "Gemini Live recordings",
+      "after": "Gemini Live audio, videos & screenshares",
+      "words": [
+        [
+          "=",
+          "Gemini Live "
+        ],
+        [
+          "-",
+          "recordings"
+        ],
+        [
+          "+",
+          "audio, videos & screenshares"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Gemini Live recordings (including audio, video and screenshares) are not used to improve Google services by default. Learn more about how to change this anytime .",
+      "after": "Your Gemini Live audio, video and screenshares are not used to improve Google services by default. Learn more about how to change this anytime .",
+      "words": [
+        [
+          "+",
+          "Your "
+        ],
+        [
+          "=",
+          "Gemini Live"
+        ],
+        [
+          "-",
+          " recordings (including"
+        ],
+        [
+          "=",
+          " audio, video and screenshares"
+        ],
+        [
+          "-",
+          ")"
+        ],
+        [
+          "=",
+          " are not used to improve Google services by default. Learn more about how to change this anytime ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please respect others' privacy and ask permission before you record or include them in a Live chat."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Related resources"
+    },
+    {
+      "kind": "change",
+      "before": "Manage & delete your Gemini Apps activity",
+      "after": "Manage & delete your activity in Gemini Apps",
+      "words": [
+        [
+          "=",
+          "Manage & delete your "
+        ],
+        [
+          "+",
+          "activity in "
+        ],
+        [
+          "=",
+          "Gemini Apps"
+        ],
+        [
+          "-",
+          " activity"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Manage your Location History"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Get started with the Gemini mobile app"
+    },
+    {
+      "kind": "add",
+      "after": "Manage or delete the Gemini app on your Android device",
+      "ai_terms": []
+    }
+  ]
+}

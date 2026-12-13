@@ -1,0 +1,66 @@
+{
+  "id": "a-20231001-adobe--tos",
+  "app_id": "adobe",
+  "app_name": "Adobe Creative Cloud",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.adobe.com/legal/terms.html",
+  "detected_at": "2023-10-01T07:20:16Z",
+  "previous_check": "2023-09-01",
+  "wayback_url": "https://web.archive.org/web/20231001072016/https://www.adobe.com/legal/terms.html",
+  "previous_wayback_url": "https://web.archive.org/web/20230901022025/https://www.adobe.com/legal/terms.html",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "generative AI"
+  ],
+  "summary": "2 paragraphs added. Changed wording mentions “AI”, “generative AI”.",
+  "excerpt": "Adobe Generative AI",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Adobe Fonts"
+    },
+    {
+      "kind": "add",
+      "after": "Adobe Generative AI",
+      "ai_terms": [
+        "AI",
+        "generative AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Adobe Spark"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Mixamo"
+    },
+    {
+      "kind": "add",
+      "after": "Photoshop Express",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Software"
+    }
+  ]
+}

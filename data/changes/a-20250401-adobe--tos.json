@@ -1,0 +1,937 @@
+{
+  "id": "a-20250401-adobe--tos",
+  "app_id": "adobe",
+  "app_name": "Adobe Creative Cloud",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.adobe.com/legal/terms.html",
+  "detected_at": "2025-04-01T05:02:00Z",
+  "previous_check": "2025-03-01",
+  "wayback_url": "https://web.archive.org/web/20250401050200/https://www.adobe.com/legal/terms.html",
+  "previous_wayback_url": "https://web.archive.org/web/20250301135753/https://www.adobe.com/legal/terms.html",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "removes a promise about AI training",
+  "ai_terms": [
+    "AI",
+    "ML",
+    "algorithm",
+    "artificial intelligence",
+    "machine learning",
+    "model training"
+  ],
+  "summary": "3 paragraphs added, 1 paragraph edited, 92 paragraphs removed. Wording that mentioned “AI”, “ML”, “algorithm”, “artificial intelligence”, “machine learning” was removed. A sentence that limited AI training appears to have been removed or weakened.",
+  "excerpt": "No Modifications, Reverse Engineering, Artificial Intelligence/Machine Learning (AI/ML)",
+  "mentions_opt_out": false,
+  "removed_promise": true,
+  "stats": {
+    "added": 3,
+    "removed": 92,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "We have updated our General Terms of Use to make the language easier to understand. Please watch the explainer video and read the terms below to learn about the clarifications we have made to more clearly describe how we are treating and protecting your data. Over the next several weeks we will roll these terms out to customers globally."
+    },
+    {
+      "kind": "add",
+      "after": "Watch the video",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Adobe General Terms of Use"
+    },
+    {
+      "kind": "add",
+      "after": "Our General Terms of Use is a legal agreement between you and Adobe. We know this language can seem complex, so as you're reading through our terms, we are providing summaries as a helpful overview of what you're agreeing to. Only the terms themselves are legally binding, not these summaries.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In any business relationship, you agree to a set of terms. These terms are our agreement with you for the use of Adobe products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Published June 18, 2024. Effective as of June 18, 2024. These General Terms of Use replace and supersede all prior versions.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Jump to section",
+      "after": "Jump to section:",
+      "words": [
+        [
+          "=",
+          "Jump to section"
+        ],
+        [
+          "+",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Agreement with Adobe",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Privacy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Use of Services and Software",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Account",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "User Conduct",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Fees and Payment",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Jump to section",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your Agreement with Adobe"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "DMCA"
+    },
+    {
+      "kind": "remove",
+      "before": "Jump to section",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Agreement with Adobe",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Privacy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Use of Services and Software",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Account",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "User Conduct",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Fees and Payment",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Jump to section",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Agreement with Adobe",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Privacy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Use of Services and Software",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Content",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Account",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "User Conduct",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Fees and Payment",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Warranty and Indemnification Obligations",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "DISCLAIMERS OF WARRANTIES",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "LIMITATION OF LIABILITY",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Termination",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Trade Sanctions and Export Control Compliance",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Australian Consumer Law",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Dispute Resolution, Class Action Waiver, Arbitration Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Audit Rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Updates to Services and Software and Availability",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "No Modifications, Reverse Engineering, Artificial Intelligence/Machine Learning (AI/ML)",
+      "ai_terms": [
+        "AI",
+        "ML",
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Miscellaneous",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "DMCA",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We have updated our General Terms of Use to make the language easier to understand. Please watch the explainer video and read the terms below to learn about the clarifications we have made to more clearly describe how we are treating and protecting your data. Over the next several weeks we will roll these terms out to customers globally.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Our General Terms of Use is a legal agreement between you and Adobe. We know this language can seem complex, so as you're reading through our terms, we are providing summaries as a helpful overview of what you're agreeing to. Only the terms themselves are legally binding, not these summaries.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In any business relationship, you agree to a set of terms. These terms are our agreement with you for the use of Adobe products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "These General Terms of Use (\" General Terms \"), along with any applicable Product Specific Terms (see section 1.2 (Product Specific Terms) below) (collectively, the \" Terms \") govern your use of and access to our websites, web-based applications and products, customer support, discussion forums or other interactive areas or services, and services such as Creative Cloud (collectively, the \" Services \") and your installation and use of any software that we include as part of the Services, including, without limitation, mobile and desktop applications, Sample Files and Content Files (defined below), scripts, instruction sets, and related documentation (collectively, the \" Software \"). If you have agreed to the Subscription and Cancellation Terms ( https://www.adobe.com/legal/subscription-terms.html ), then such terms are also considered part of the Terms. If you are using and accessing the Services and Software through Adobe's Value Incentive Plan (\"VIP\") program, then the Subscription and Cancellation Terms do not apply to you, but the remainder of the Terms will govern your use of and access to the Services and Software. If you have entered into another agreement with us concerning specific Services and Software, then the terms of that agreement control where it conflicts with the Terms."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The country and law(s) that this agreement falls under depends on where you live."
+    },
+    {
+      "kind": "remove",
+      "before": "If you reside in North America (inclusive of the United States, Canada, Mexico, United States territories and possessions, and United States military bases, wherever located), your relationship is with Adobe Inc., a United States company, and the Terms are governed by, and construed and interpreted in accordance with, the laws of the State of California, U.S.A., unless preempted by U.S. federal law, without regard to conflict of law rules. If you reside outside of North America, your relationship is with Adobe Systems Software Ireland Limited, and the Terms are governed by, and construed and interpreted in accordance with, the laws of Ireland, unless preempted by local law. For customers in Australia, Adobe Systems Software Ireland Limited is acting as an authorized agent of Adobe Systems Pty Ltd. and is entering into this contract in its capacity as agent for Adobe Systems Pty Ltd. You may have additional rights under your local law. We do not seek to limit those rights where it is prohibited to do so by law. For purposes of the Terms, \" Adobe ,\" \" us ,\" \" we ,\" and \" our \" mean either Adobe Inc., Adobe Systems Software Ireland Limited, or Adobe Systems Pty Ltd., as applicable.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "1.2 Product Specific Terms"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "These are general terms of use that apply to all of Adobe's products. However, there may also be terms that are specific to the products you use. Product-specific terms always override the general terms."
+    },
+    {
+      "kind": "remove",
+      "before": "Our Services and Software are licensed, not sold, to you, and also may be subject to one or more of the additional terms below (\" Product Specific Terms \"). If there is any conflict between the terms in the General Terms and the Product Specific Terms, then the Product Specific Terms govern in relation to those Services or Software. The Product Specific Terms are subject to change as described in section 1.5 (Updates to Terms) below. Product Specific Terms may also be referred to as Additional Terms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Adobe Acrobat Services (DC APIs)"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you're using an individual Adobe plan, you have control over your content and the work you create. If you're using a business plan, your organization has access to and control over your work."
+    },
+    {
+      "kind": "remove",
+      "before": "If you received an \" Entitlement \" (which is defined as the right to use, access, and consume the Services and Software) from an organization or group, including but not limited to a business or any other commercial entity, government entity, non-profit organization, or educational institution (each, a \" Business \") under one of Adobe's business plans (such as Creative Cloud for Teams, Creative Cloud for Enterprise, or Document Cloud), then (A) you are a \" Business User \" of such Business; (B) your Adobe profile associated with such Entitlement is a \" Business Profile \"; and (C) all references to \"you\" in the Terms will mean such Business and its Business Users, as applicable. If you are a Business User, you agree that, due to your receipt of Entitlements from such Business, (1) Adobe may provide such Business with the ability to access, use, remove, retain, and control your Business Profile and all Content therein whether uploaded or imported before or after the date the Terms were last updated; (2) your use of the Services and Software is governed by such Business's agreement with Adobe; and (3) Adobe may provide your personal information to such Business. Access to complimentary Entitlements (\"Complimentary Services\") may be provided to any users added to a Business's Admin Console (as defined in the Business Customers Additional Terms set forth in Section 1.2), and such users would be considered Business Users. If you are a Business User with Entitlements from multiple Businesses, you may have separate Business Profiles associated with each Business. As a Business User, you may have different agreements with or obligations to a Business, which may affect your Business Profile or your Content (defined in 4.1). Adobe is not responsible for any violation by you of such agreements or obligations. If you did not receive Entitlements from a Business (e.g., you subscribed to a Creative Cloud for individuals plan and received Entitlements through this plan), then (a) you are a \" Personal User \"; (b) your Adobe profile is a personal profile; (c) you maintain sole access and control over all Content in your personal account or personal profile (except as otherwise indicated in the Privacy Policy); and (d) all references to \"you\" in the Terms will mean you as an individual. If you receive Entitlements through a personal plan and from a Business, then you are both a Personal User and a Business User. You are a Personal User when you utilize the Entitlements you obtained through your personal plan, and you are a Business User when you utilize your Entitlements provided by a Business.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "1.4 Business Email Domains"
+    },
+    {
+      "kind": "remove",
+      "before": "As a Personal User or a Business User, you may create an Adobe account using an email address provided or assigned to you by a Business (such as your work email address). If the Business establishes a direct relationship with us, they may want to add your account to such relationship. If this happens, the Business may, with prior notice from the Business or us, roll your account into the Business's account. This means the Business may (A) access the account; (B) take control over the account and any Content therein whether stored, uploaded, or imported before or after the date the Terms were last updated; and (C) recommend any non-Business Content associated with such account to be moved to a new account that utilizes an email address not associated with such Business. You, as a Personal User with an Adobe account assigned to a Business or a Business User, also acknowledge that Adobe may provide your personal information to such Business (including, for clarity, sharing your information with an administrator of your Business), such as your name, email address and Entitlement information. If you do not want a Business to access, use, remove, retain, or control an account or profile, then do not use a Business email address with that account. Information regarding Content storage and access, and how you may change the email address associated with your account may be found here: https://adobe.com/go/business-storage-helpx . Adobe may share information about the Business, such as name and email address of the administrator, to a Business User.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "1.5 Updates to Terms"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Sometimes change happens. We'll notify you when there are important changes to these terms or to your subscription."
+    },
+    {
+      "kind": "remove",
+      "before": "We may make changes to the Terms from time to time ranging from cleaning up typos to changes in policy. If we make any important changes, we will notify you. Any such changes will not apply to any dispute between you and Adobe arising prior to the date on which we posted the revised Terms incorporating such changes, or when the Terms otherwise become effective. Please review the Terms regularly. If you do not agree to the amended Terms, you must stop using our Services and Software and, if applicable, cancel your subscription.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2. Privacy"
+    },
+    {
+      "kind": "same",
+      "text": "2.1 Privacy"
+    },
+    {
+      "kind": "remove",
+      "before": "For information about how we collect, use, share, or otherwise process information about you and your use of our Services and Software, please see our Privacy Policy ( http://www.adobe.com/go/privacy ). You have the option to manage information preferences here: https://www.adobe.com/privacy/opt-out.html .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2.2 Our Access to Your Content"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "2.4 Sensitive Personal Information"
+    },
+    {
+      "kind": "remove",
+      "before": "You agree not to collect, process, or store any Sensitive Personal Information (as defined below) using the Services and Software, except as (A) directly authorized by Adobe, (B) intended by the Services and Software, or (C) governed by the Product Specific Terms, as applicable. You agree not to transmit, disclose, or make available Sensitive Personal Information to Adobe or Adobe's third-party providers. \" Sensitive Personal Information \" means an individual's financial information, data concerning an individual's sexual behavior or sexual orientation, medical, or health information protected under any health data protection laws, biometric data, personal information of children protected under any child data protection laws (such as the personal information defined under the U.S. Children's Online Privacy Protection Act (\" COPPA \")) and any additional types of information included within this term or any similar term (such as \"sensitive personal data\" or \"special categories of personal information\") as used in applicable data protection or privacy laws. If you are a Business, you also agree to ensure Business Users' compliance with this section 2.4 (Sensitive Personal Information).",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2.5 Transfer of Personal Information"
+    },
+    {
+      "kind": "remove",
+      "before": "We process and store information in the U.S. and other countries. By using our Services and Software, you authorize Adobe to transfer your personal information across national borders and to other countries where Adobe and its partners operate.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. Use of Services and Software"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe grants you certain rights to use your license to Adobe's apps and services."
+    },
+    {
+      "kind": "remove",
+      "before": "Subject to your compliance with the Terms and applicable law, we hereby grant you a non-exclusive, limited, revocable right (as set forth herein) for you to install, access and use the Services and Software that we make available to you, and that you license from us. Each license is to be used by only one (1) person and cannot be shared. At the end of your license term, your license(s) will expire as set forth in your order document(s), or the Subscription and Cancellation Terms . The version(s) of the Services and Software available at your renewal date may be different from the version(s) available when you first licensed them from Adobe. The versions of the Services and Software that Adobe supports can be found here: https://www.adobe.com/go/software-support-guidelines . You agree that your decision to use, access, or license the Services and Software is not contingent on the delivery of any future functionality or features, or dependent on any oral or written public comments made by us regarding future functionality or features.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.2 Adobe Intellectual Property"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe owns its products and services and gives you a license to use them."
+    },
+    {
+      "kind": "remove",
+      "before": "We (and our licensors, as applicable) remain the sole owner of all right, title, and interest in the Services and Software. Except as stated in the Terms, we do not grant you any rights to patents, copyrights, trade secrets, trademarks, or any other rights in respect to the items in the Services or Software. This means you may not use our trade names, trademarks, service marks or logos in connection with any product or service that is not ours, or in any manner that is likely to cause confusion. We reserve all rights not granted under the Terms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.3 Storage"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you cancel your subscription, we try to save it for some time in case you need it later, but we reserve the right to delete content."
+    },
+    {
+      "kind": "remove",
+      "before": "We recommend that you back up your Content and Creative Cloud Customer Fonts elsewhere regularly, even if the Services provide storage and this functionality is enabled by the applicable Services. We may create reasonable technical limits, such as limits on file size, storage space, processing capacity, and other attributes. We may suspend the Services until you are within the storage space limit associated with your account. At the end of your license term, we will use commercially reasonable efforts to allow you to transition your Content out of the Services. The transition must be completed within thirty (30) days from the date of the termination or expiration of your license term. At the end of this 30-day transition period, we reserve the right to delete your Content. You should download any Content that you have stored in the Services before your license ends.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.4 User-Generated Content"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Users may upload and share their content using our products and we are not responsible for this content. If you find offensive content, you can flag this content for us to review."
+    },
+    {
+      "kind": "remove",
+      "before": "We may host user-generated content from our users. If you access our Services, you may come across user-generated content that is illegal or that you find offensive or upsetting. We bear no responsibility for such user-generated content. If available, you may also click on the \"Report\" button to report this content to us. You may learn more about our content moderation policies and practices, including how to report content to us at our Transparency Center .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.5 Sample Files"
+    },
+    {
+      "kind": "remove",
+      "before": "\" Sample Files \" means Adobe-provided audio, visual, video, or other content files for use in tutorials, demonstrations, and for other trial purposes, which may be identified as sample files. Sample Files cannot be used for any other purpose than for which they were provided. You cannot distribute Sample Files in any way that allows a third party to use, download, extract, or access the Sample Files as a stand-alone file, and you cannot claim any rights in the Sample Files.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.6 Content Files"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You have the right to use the content or assets that we make available to you. You can even change or modify this content in your work."
+    },
+    {
+      "kind": "remove",
+      "before": "\" Content Files \" means Adobe assets provided as part of the Services and Software. Unless documentation or specific licenses (including but not limited to Product Specific Terms) state otherwise, we grant you a personal, non-exclusive, non-sublicensable (except if you are a Business, then sublicensable only to your Business Users), and non-transferable license to use the Content Files to create your end use (i.e., the derivative application or product authored by you) into which the Content Files, or derivations thereof, are embedded for your use (\" End Use \"). You may modify the Content Files prior to embedding them in the End Use. You may reproduce and distribute Content Files only in connection with your End Use, however, under no circumstances can you distribute the Content Files on a stand-alone basis, outside of the End Use.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.7 Free Memberships, Complimentary Services, Offers, and Trials"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may offer our products and services to you at no charge, like free memberships or trial subscriptions."
+    },
+    {
+      "kind": "remove",
+      "before": "Adobe may provide free memberships, Complimentary Services, offers, and trial subscriptions in its sole discretion. If access to the Services and Software is provided to you for free, Complimentary Services, or for trial purposes, such access is governed by the Terms. At any time prior to or during the free, Complimentary Services, or trial period, Adobe may, in its sole discretion, terminate that access without prior notice and without any liability to you, to the extent permitted under applicable law, for any reason, including to prevent abuse of the free, Complimentary Services, or trial access. After the free, Complimentary Services, or trial access period expires, you may continue using the Services or Software in a paid subscription, if available, or as otherwise permitted by Adobe. During the free, Complimentary Services, or trial period, no express or implied warranties shall apply to the Services and Software; all Services and Software are provided \"as-is\" with all defects, and no technical or other support is included.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.8 NFR Version"
+    },
+    {
+      "kind": "remove",
+      "before": "Adobe may also designate the Services and Software as \"trial,\" \"evaluation,\" \"not for resale,\" or other similar designation (\" NFR Version \"). You may install and use the NFR Version only for the period and purposes stated when we provide the NFR Version. You must not use any materials you produce with the NFR Version for any commercial purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.9 Adobe Talent"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Some of our products allow you to access third-party apps or services, like social media apps and plug-ins, but Adobe isn't responsible for these tools. They are governed by the terms of the third-party providers."
+    },
+    {
+      "kind": "remove",
+      "before": "Adobe may make third-party software and services (including plug-ins and extensions) available to you through the Services and Software as a convenience. Third-party software and services are not Services and Software as defined in the Terms and your acquisition and use of such third-party software and services is solely between you and the third party. Some third-party terms that may be applicable to your use of the Services and Software are available here: ( https://www.adobe.com/go/thirdparty and https://www.adobe.com/legal/permissions/image-notice.html ). You are responsible for complying with all applicable third-party terms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4. Your Content"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "4.1 Content"
+    },
+    {
+      "kind": "remove",
+      "before": "\" Content \" means any text, information, communication, or material, such as audio files, video files, electronic documents, or images, that you upload, import into, embed for use by, or create using the Services and Software.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.2 Ownership"
+    },
+    {
+      "kind": "remove",
+      "before": "As between you and Adobe, you (as a Business User or a Personal User, as applicable) retain all rights and ownership of your Content. We do not claim any ownership rights to your Content.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.3 Licenses to Your Content"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "4.5 Content Removals and Appeals"
+    },
+    {
+      "kind": "remove",
+      "before": "If we remove your Content for violating the Terms, we will inform you of our decision via the email address you provided to us. If you believe that your Content was removed in error, you may submit an appeal by following the process outlined in our communication to you or at our Transparency Center .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "4.6 Feedback"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Your feedback is always appreciated! When you choose to share your feedback with us, it helps improve our products and services."
+    },
+    {
+      "kind": "remove",
+      "before": "You may choose to provide us with feedback regarding the Services and Software, including in the form of ideas, suggestions, proposals, or examples involving your Content (\" Feedback \"). In such event, you agree that we are free to use the Feedback for our business purposes, including by incorporation into the Services and Software without any payment or attribution or other obligation to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5. Your Account"
+    },
+    {
+      "kind": "same",
+      "text": "5.1 Account Information"
+    },
+    {
+      "kind": "remove",
+      "before": "You, as a Personal User or a Business User, are responsible for all activity that occurs via your account even if that activity is not by you or is without your knowledge or consent. You may not (A) share your account information (except with an authorized account administrator), whether intentionally or unintentionally; or (B) use another person's account. Your account administrator may use your account information to manage your use and access to the Services and Software. For PhoneGap, we reserve the right to monitor and enforce subscription plan limits and restrictions, including, but not limited to, the right to charge for overages.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.2 Account Security"
+    },
+    {
+      "kind": "remove",
+      "before": "You are responsible for taking reasonable steps to maintain the security and control of your Adobe Account. Adobe may require you to enable multi-factor authentication and provide a phone number or an alternate email for security purposes. Adobe assumes no responsibility for any loss that you may sustain due to a compromise of your account login credentials, or your failure to follow or act on any notices or alerts that we may send to your email address or telephone number. You are responsible for keeping your email address and telephone number up to date to receive any notices or alerts that we may send you, and you are also responsible for carefully reviewing any messages purporting to be from Adobe to ensure they are legitimate. We assume no responsibility if you are unable to access your Adobe Account because you cannot provide the appropriate login credentials, such as a password, email address, or telephone number. If you suspect that your Adobe Account or any of your security details have been compromised, please contact your account administrator or Adobe Customer Care https://www.adobe.com/go/csupport_subscripterms .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.3 Free Account Inactivity"
+    },
+    {
+      "kind": "remove",
+      "before": "You are responsible for keeping your account active, which means you must sign in and use your account periodically to avoid any Content deletion, disruption or loss of access to the Services and Software, or termination of your account. If you don't sign into your account periodically, we reserve the right to assume your account is inactive, and you agree that we may permanently delete your Content stored in the account or close your account entirely. Prior to permanently deleting your Content or closing your account for inactivity, we will attempt to provide notice to you. For the avoidance of doubt, this section 5.3 (Free Account Inactivity) does not apply to paid accounts in good standing.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "6. User Conduct"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "7.1 Taxes and Third-Party"
+    },
+    {
+      "kind": "remove",
+      "before": "You must pay any applicable taxes and third-party fees (including, for example, telephone toll charges, mobile carrier fees, ISP charges, data plan charges, credit card fees, VAT, foreign exchange fees, and foreign transaction fees). We are not responsible for these fees. Contact your financial institution with questions about fees. We may take steps to collect the fees you owe us. You are responsible for all related collection costs and expenses. If you are located in a different country from the applicable Adobe entity with which you are transacting (i.e., Adobe Inc. for North American customers and Adobe Systems Software Ireland Limited for customers in all other countries), your payments will be made to a foreign entity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "7.2 Credit Card Information"
+    },
+    {
+      "kind": "remove",
+      "before": "You authorize us or our authorized vendor(s) to store your payment method and use it in connection with your use of the Services and Software as described in your Subscription and Cancellation Terms. To avoid interruption of your service, we may participate in programs supported by your card provider to try to update your payment information. You authorize us or our authorized vendor(s) to continue billing and charging your account for amounts owed with the information that we obtain.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "8. Your Warranty and Indemnification Obligations"
+    },
+    {
+      "kind": "same",
+      "text": "8.1 Warranty"
+    },
+    {
+      "kind": "remove",
+      "before": "You must have: (A) all necessary licenses and permissions to use and Share your Content; and (B) the rights necessary to grant the licenses in the Terms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "8.2 Indemnification"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11.1 Termination by You"
+    },
+    {
+      "kind": "remove",
+      "before": "You may cancel your subscription and terminate your use of the Services and Software at any time. Cancellation or termination of your account does not relieve you of any obligation to pay any outstanding fees associated with your subscription, including, but not limited to early cancellation fees.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11.2 Termination by Us"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11.3 Survival"
+    },
+    {
+      "kind": "remove",
+      "before": "Upon the expiration or termination of the Terms, some or all of the Services and Software may cease to operate without prior notice. Your indemnification obligations, our warranty disclaimers and limitations of liabilities, and the dispute resolution provisions stated in the Terms will survive.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11.4 Account Deactivations and Appeals"
+    },
+    {
+      "kind": "remove",
+      "before": "If you believe your Adobe Account has been deactivated in error, you may submit an appeal by following the process outlined when you attempt to log into your account or at our Transparency Center . If you have any related questions, please contact Adobe Customer Care .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "12. Trade Sanctions and Export Control Compliance"
+    },
+    {
+      "kind": "remove",
+      "before": "The Services and Software, and your use of them, are subject to laws, restrictions, and regulations of the United States and other jurisdictions that govern the import, export, and use of the Services and Software. By using the Services and Software, you agree to comply with all such laws, restrictions, and regulations, and you warrant that you are not prohibited from receiving the Services and Software by the laws of any jurisdiction. Additionally, you agree not to upload to or transmit over any Services or Software any content that is controlled for export from the United States (including technical data controlled under the US International Traffic in Arms Regulations and technology controlled under the US Export Administration Regulations) without prior written approval from Adobe.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "13. Australian Consumer Law"
+    },
+    {
+      "kind": "remove",
+      "before": "Nothing in the Terms is intended to exclude, restrict, or modify any consumer rights under the Competition and Consumer Act 2010 (Cth) (\"CCA\") or any other legislation which may not be excluded, restricted, or modified by agreement. If the CCA or any other legislation implies a condition, warranty, or term into the Terms or provides statutory guarantees in connection with the Terms, in respect of goods or services supplied (if any), our liability for breach of such a condition, warranty, other term or guarantee is limited (at our election), to the extent it is able to do so: (A) in the case of supply of goods, our doing any one or more of the following: (1) replacing the goods or supplying equivalent goods; (2) repairing the goods; (3) paying the cost of replacing the goods or of acquiring equivalent goods; and (4) paying the cost of having the goods repaired; or (B) in the case of supply of services, our doing either or both of the following: (1) supplying the services again; and (2) paying the cost of having the services supplied again.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "14. Dispute Resolution, Class Action Waiver, Arbitration Agreement"
+    },
+    {
+      "kind": "remove",
+      "before": "Adobe Customer Care is available to address most concerns that you may have regarding Adobe's Services and Software. Contact Adobe Customer Care here: https://www.adobe.com/go/csupport_subscripterms .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "14.1 Notice of Claim and Required Information Dispute Resolution Process"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You agree to notify Adobe of any dispute and try to resolve it amicably. If that doesn't work, the dispute will be decided either in small claims court or through arbitration. But let's try the amicable route first."
+    },
+    {
+      "kind": "remove",
+      "before": "If you have any concern or dispute that Adobe Customer Care is unable to resolve (\"Claim\"), you agree to first try to resolve the dispute informally and in good faith by contacting us and providing a written Notice of Claim to the address provided in section 18.2 (Notice to Adobe). The Notice of Claim must provide Adobe with fair notice of your identity, a description of the nature and basis of your Claim, and the relief you are seeking, including the specific amount of any monetary relief you are seeking, and cannot be combined with a Notice of Claim for other individuals. If any dispute related to your Claim is not resolved within 30 days of receipt, any resulting legal actions must be resolved through either small claims court or final and binding arbitration, including any dispute about whether arbitration is required for the dispute, subject to the exceptions set forth below. Neither party shall initiate legal action until 30 days after the Notice of Claim is received. This agreement to arbitrate shall apply, without limitation, to all claims that arose or were asserted before the effective date of the Terms. The arbitrator, and not any federal, state, or local court or agency, shall have the exclusive authority to resolve any dispute relating to the interpretation, applicability or enforceability of the Terms or formation of the Terms, including whether any dispute between us is subject to arbitration (i.e., the arbitrator will decide the arbitrability of any dispute) and whether all or any part of these Terms are void or voidable. Claims related to the Terms, Services, or Software are permanently barred if not brought within one year of the event resulting in the Claim.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "14.2 No Class Actions"
+    },
+    {
+      "kind": "remove",
+      "before": "You may only resolve disputes with us on an individual basis, and you may not bring a claim as a plaintiff or a class member in a class, consolidated, or representative action. Nonetheless, if any portion of this class action waiver is deemed unenforceable or invalid as to a particular remedy, then that remedy (and only that remedy) must be severed from the arbitration and may be sought in court. The parties agree, however, that any adjudication of remedies not subject to arbitration shall be stayed pending the outcome of any arbitrable claims and remedies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "14.3 Arbitration Rules"
+    },
+    {
+      "kind": "remove",
+      "before": "If you reside in the Americas, JAMS will administer the arbitration in Santa Clara County, California, USA, pursuant to its Streamlined Arbitration Rules and Procedures. If you reside in Australia, New Zealand, Japan, mainland China, Hong Kong, Macau, Taiwan, South Korea, India, Sri Lanka, Bangladesh, Nepal, or a member state of the Association of Southeast Asian Nations (ASEAN), then the Singapore International Arbitration Centre (SIAC) will administer the arbitration in Singapore under its Rules of Arbitration, which rules are deemed to be incorporated by reference in this section. Otherwise, the London Court of International Arbitration (LCIA) will administer the arbitration in London, UK under the LCIA Arbitration Rules. There will be one arbitrator that you and Adobe mutually select. The arbitration will be conducted in the English language, but any witness whose native language is not English may give testimony in the witness's native language, with simultaneous translation into English (at the expense of the party presenting the witness). Judgment upon the award rendered may be entered and will be enforceable in any court of competent jurisdiction having jurisdiction over you and us. In the event of a conflict between the rules of the arbitration provider and the Terms, including with respect to the assessment of the fees and costs of arbitration, the Terms will govern.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "14.4 Arbitration Fees and Costs"
+    },
+    {
+      "kind": "remove",
+      "before": "Payment of all filing, administration, and arbitrator fees and costs of arbitration will be governed by the rules of the arbitration provider, except that to the extent that you bring a Claim as part of a Coordinated Action, we agree that the parties will equally share all of the fees and costs of arbitration (to the extent that allocation is not already required under applicable rules). For purposes of this section, a \"Coordinated Action\" is any action in which you are represented by a law firm or collection of law firms that has filed numerous coordinated individual arbitration demands of the same or similar nature against Adobe within a short time. Notwithstanding the above, if you are unable to afford fees or costs of arbitration, Adobe will pay them. If the arbitrator finds that either the substance of a Claim or the relief sought in arbitration was frivolous, or a Claim was brought for an improper purpose, the parties may seek to re-allocate the fees and costs of arbitration, according to the rules of the arbitration provider.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "14.5 Exceptions to Arbitration - Small Claims and Injunctive Relief"
+    },
+    {
+      "kind": "remove",
+      "before": "Notwithstanding the foregoing, either party may elect to have any Claim that is subject to the jurisdiction of small claims court decided in small claims court in Santa Clara County, California, USA, or the county of your residence. If either party files a Claim in arbitration that could have been brought in small claims court, the other party may provide notice that it wants the case decided in small claims court before the appointment of an arbitrator, and the arbitrator shall administratively close the case before assessing any fees, and the party bringing the Claim must proceed in small claims court in lieu of arbitration. Any dispute about whether a Claim qualifies for small claims court shall be resolved by that court, not by an arbitrator. In the event of any such dispute, the arbitration proceeding shall remain closed unless and until a decision by the small claims court that the Claim should proceed in arbitration. Additionally, either party shall be entitled to apply for preliminary injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction, such as in the event of your or others' unauthorized access to or use of the Services or Software in violation of the Terms. If a party has a dispute in which they seek to obtain both preliminary injunctive relief and other forms of relief, the party may go to court to seek preliminary injunctive relief but must arbitrate its claims or seek relief in small claims court for all other forms of relief.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "14.6 Acceptance of Arbitration and Right to Opt Out"
+    },
+    {
+      "kind": "remove",
+      "before": "Within the first thirty (30) days of your use of the Services and Software or the date of the last update to section 14 (Dispute Resolution, Class Action Waiver, Arbitration Agreement) of the Terms, whichever is later, you have the right to opt out of the arbitration and class action waiver provisions of section 14 (Dispute Resolution, Class Action Waiver, Arbitration Agreement) by sending us written notice of your decision at the address set forth in section 18.2 (Notice to Adobe) or via email at ContractNotifications@adobe.com. If you opt out of these provisions, Adobe will also not be bound by them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "15. Audit Rights"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Adobe has the right to verify that businesses' use of our products and services is in compliance with our terms. This doesn't apply to individuals using their personal (non-business) account or profile."
+    },
+    {
+      "kind": "remove",
+      "before": "If you are a Business, then we may, no more than once every twelve (12) months, upon at least seven (7) days' prior notice to you, appoint our personnel or an independent third-party auditor who is obliged to maintain confidentiality, to inspect (including manual inspection, electronic methods, or both) your records, systems, and facilities to verify that your installation and use of Services or Software comply with our Terms. Additionally, you will provide us with all records and information requested by us within thirty (30) days of our request in order for us to verify that the installation and use of any and all Services and Software is in conformity with your valid licenses. If the verification discloses a shortfall in conformity with the licenses for the Services and Software, you will immediately acquire any necessary licenses, subscriptions, and applicable back maintenance and support or other applicable action in order to remedy any such non-conformity(ies).",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "16. Updates to Services and Software and Availability"
+    },
+    {
+      "kind": "same",
+      "text": "16.1 Updates to the Services and Software"
+    },
+    {
+      "kind": "remove",
+      "before": "We may modify, update, or discontinue the Services and Software (including any portions or features), which modifications, updates or discontinuations may, for clarity, be detrimental or result in a diminishment of value to you, at any time, without liability to you or anyone else. For changes to paid offerings that, in Adobe's reasonable discretion, are detrimental or result in a material diminishment of value to you, we will make reasonable commercial efforts to notify you of such modification, update, or discontinuation. If we discontinue the Services or Software in its entirety, we will use reasonable commercial efforts to allow you to transition your Content, and we may provide you with a pro rata refund for any unused fees for that Service or Software that you prepaid.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "16.2 Availability"
+    },
+    {
+      "kind": "remove",
+      "before": "Our webpages may be accessible worldwide, but this does not mean all Services and Software are available in your country or that user-generated content available via the Services and Software is legal or available in your country. Access to certain Services (or certain Service features) or Software may be blocked in certain countries. Users in China are not permitted to access or use any online services within our Services and Software and must purchase the Services and Software specifically made available to users in China for use in China. It is your responsibility to make sure your use of the Services and Software is legal or available where you use them. Services and Software are not available in all languages.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "17. No Modifications, Reverse Engineering, Artificial Intelligence/Machine Learning (AI/ML)"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Other than the reverse engineering activities and attempts to recreate our products described below, you can use Firefly and our generative AI tools to generate content for any other legal purpose."
+    },
+    {
+      "kind": "remove",
+      "before": "Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you must not (and must not allow third parties to): (A) modify, port, adapt, or translate any portion of the Services or Software; (B) reverse engineer (including but not limited to monitoring or tracking the inputs and outputs flowing through a system or an application in order to recreate that system), decompile, disassemble, or otherwise attempt to discover, within any Service or Software, the source code, data representations or underlying algorithms, processes, methods, and any other portion of such Service or Software; or (C) use the Services or Software, or any content, data, output, or other information received or derived from the Services or Software, to directly or indirectly create, train, test, or otherwise improve any machine learning algorithms or artificial intelligence system, including but not limited to any architectures, models, or weights. If the laws of your jurisdiction give you the right to decompile the Services or Software to obtain information necessary to render the licensed portions of the Services or Software interoperable with other software, you must first request such information from us. We may, in our discretion, either provide such information to you or impose reasonable conditions, including a reasonable fee, on your decompilation of the Services or Software to ensure that our and our licensors' and suppliers' proprietary rights in the Services and Software are protected.",
+      "ai_terms": [
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "18. Miscellaneous"
+    },
+    {
+      "kind": "same",
+      "text": "18.1 English Version"
+    },
+    {
+      "kind": "remove",
+      "before": "The English version of the Terms will be the version used when interpreting or construing the Terms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18.2 Notice to Adobe"
+    },
+    {
+      "kind": "remove",
+      "before": "You may send notices to us at the following address: Adobe Inc., 345 Park Avenue, San Jose, California, 95110-2704, USA, Attention: General Counsel.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18.3 Notice to You"
+    },
+    {
+      "kind": "remove",
+      "before": "We may notify you by your email or postal mail associated with your account, postings within the Services, or other legally accepted means. It is your responsibility to keep your account information current to receive notifications.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18.4 Non-Assignment"
+    },
+    {
+      "kind": "remove",
+      "before": "You may not assign or otherwise transfer the Terms or your rights and obligations under the Terms, in whole or in part, without our written consent, and any such attempt will be void. We may assign or transfer our rights under the Terms to a third party without your consent.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18.5 Government Terms"
+    },
+    {
+      "kind": "remove",
+      "before": "If you are a U.S. government entity, or if the Terms are or become subject to the Federal Acquisition Regulations (FAR), then the Services and Software, provided under the Terms are \"Commercial Product(s) or Commercial Service(s)\", as those terms are defined at 48 C.F.R. §2.101, consisting of \"Commercial Computer Software\" and \"Commercial Computer Software Documentation,\" and services related thereto, as such terms are used in 48 C.F.R. §12.212 or 48 C.F.R. §227.7202, as applicable. Consistent with 48 C.F.R. §12.212 or 48 C.F.R. §227.7202-1 through §227.7202-4, as applicable, the Commercial Computer Software and Commercial Computer Software Documentation are licensed to U.S. Federal Government End Users (A) only as Commercial Products and Services; and (B) with only those rights as are granted to all other end users pursuant to the Terms. Unpublished rights are reserved under the laws of the United States.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18.6 Headings"
+    },
+    {
+      "kind": "remove",
+      "before": "Headings used in the Terms are provided for convenience only and will not be used to construe meaning or intent.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18.7 Severability"
+    },
+    {
+      "kind": "remove",
+      "before": "If any provision of the Terms is held invalid or unenforceable for any reason, the remainder of the Terms will continue in full force and effect and such provision shall be ineffective only to the extent of such invalidity or unenforceability.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18.8 No Waiver"
+    },
+    {
+      "kind": "remove",
+      "before": "Our failure to enforce or exercise any provision of the Terms is not a waiver of that provision.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18.9 Force Majeure"
+    },
+    {
+      "kind": "remove",
+      "before": "Neither party will be liable to the other for any delay or failure to perform any obligation (other than your payment obligations to Adobe) under the Terms if the delay or failure is due to unforeseen events, which occur after the effectiveness of the Terms and which are beyond the reasonable control of the parties, such as strikes, blockade, war, terrorism, riots, natural disasters, refusal of license by the government or other governmental agencies, in so far as such an event prevents or delays the affected party from fulfilling its obligations and such party is not able to prevent or remove the force majeure at reasonable cost.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "19. DMCA"
+    }
+  ]
+}

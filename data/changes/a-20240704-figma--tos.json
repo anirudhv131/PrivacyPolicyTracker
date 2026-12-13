@@ -1,0 +1,1415 @@
+{
+  "id": "a-20240704-figma--tos",
+  "app_id": "figma",
+  "app_name": "Figma",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.figma.com/legal/tos/",
+  "detected_at": "2024-07-04T18:22:37Z",
+  "previous_check": "2024-06-10",
+  "wayback_url": "https://web.archive.org/web/20240704182237/https://www.figma.com/legal/tos/",
+  "previous_wayback_url": "https://web.archive.org/web/20240610230343/https://www.figma.com/legal/tos/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence"
+  ],
+  "summary": "4 paragraphs added, 29 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”, “artificial intelligence”.",
+  "excerpt": "11.2. Figma AI Terms. The Figma AI Terms available at figma.com/legal/ai-terms/ outline additional terms and conditions that apply to your Customer Content, Figma artificial intelligence features, and how to control your AI-related settings. The Figma AI Terms form a part ofÂ theseÂ Terms.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 4,
+    "removed": 1,
+    "edited": 29
+  },
+  "blocks": [
+    {
+      "kind": "add",
+      "after": "Figma Legal",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The information provided here is for Figma customers and users who have questions about our terms, policies, intellectual property, and compliance."
+    },
+    {
+      "kind": "same",
+      "text": "Terms of Service"
+    },
+    {
+      "kind": "remove",
+      "before": "Last Updated: November 1,Â 2023.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Welcome to the Figma, Inc. (â Figma â, â us â â we â or â our â) website. Please read these Terms of Service (the â Terms â) carefully because they govern your use of our websites including figma.com, figma.com/community (âFigma Communityâ), designsystems.com and any other websites that we may later own or operate (each, a â Site ,â and collectively, the â Sites â); our mobile and desktop applications (â Apps â), our application program interfaces (â APIs â), our software development kits (â SDKs â) and our collaboration tools and other products and services we may later own or operate (collectively, with the Sites, Apps, APIs, and SDKs, the â Services â). Figma Community is our Site where Figma users can share and sell resources (âCommunity Resourcesâ) with other users. Figma Community is one of the Services we provide, but Community Resources, which are created by users, are not part of the Services we provide and are instead governed by your terms with the creator (âCommunity Creatorâ) of the Community Resource.",
+      "after": "Welcome to the Figma, Inc. (â Figma â, â us â â we â or â our â) website. Please read these Terms of Service (the â Terms â) carefully because they govern your use of our websites including figma.com , figma.com/community (â Figma Community â), designsystems.com and any other websites that we may later own or operate (each, a â Site ,â and collectively, the â Sites â); our mobile and desktop applications (â Apps â), our application program interfaces (â APIs â), our software development kits (â SDKs â) and our collaboration tools and other products and services we may later own or operate (collectively, with the Sites, Apps, APIs, and SDKs, the â Services â). Figma Community is our Site where Figma users can share and sell resources (â Community Resources â) with other users. Figma Community is one of the Services we provide, but Community Resources, which are created by users, are not part of the Services we provide and are instead governed by your terms with the creator (â Community Creator â) of the Community Resource.",
+      "words": [
+        [
+          "=",
+          "Welcome to the Figma, Inc. (â Figma â, â us â â we â or â our â) website. Please read these Terms of Service (the â Terms â) carefully because they govern your use of our websites including figma.com"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", figma.com/community (â"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Figma "
+        ],
+        [
+          "-",
+          "Communityâ"
+        ],
+        [
+          "+",
+          "Community â"
+        ],
+        [
+          "=",
+          "), designsystems.com and any other websites that we may later own or operate (each, a â Site ,â and collectively, the â Sites â); our mobile and desktop applications (â Apps â), our application program interfaces (â APIs â), our software development kits (â SDKs â) and our collaboration tools and other products and services we may later own or operate (collectively, with the Sites, Apps, APIs, and SDKs, the â Services â). Figma Community is our Site where Figma users can share and sell resources (â"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Community "
+        ],
+        [
+          "-",
+          "Resourcesâ"
+        ],
+        [
+          "+",
+          "Resources â"
+        ],
+        [
+          "=",
+          ") with other users. Figma Community is one of the Services we provide, but Community Resources, which are created by users, are not part of the Services we provide and are instead governed by your terms with the creator (â"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Community "
+        ],
+        [
+          "-",
+          "Creatorâ"
+        ],
+        [
+          "+",
+          "Creator â"
+        ],
+        [
+          "=",
+          ") of the Community Resource."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "ARBITRATION NOTICE : UNLESS YOU OPT OUT OF ARBITRATION WITHIN 30 DAYS OF THE DATE YOU FIRST AGREE TO THESE TERMS BY FOLLOWING THE OPT-OUT PROCEDURE SPECIFIED IN THE âDISPUTE RESOLUTIONâ SECTION BELOW, THESE TERMS WILL, WITH LIMITED EXCEPTION, REQUIRE YOU TO SUBMIT CLAIMS YOU HAVE AGAINST US TO BINDING AND FINAL ARBITRATION SOLELY ON AN INDIVIDUAL BASIS, AND NOT AS PART OF A CLASS, REPRESENTATIVE OR CONSOLIDATED ACTION."
+    },
+    {
+      "kind": "same",
+      "text": "1. Agreement to theseÂ Terms"
+    },
+    {
+      "kind": "change",
+      "before": "By using the Services, you agree to be bound by these Terms. If you donât agree to these Terms, do not use the Services. If you are accessing and using the Services on behalf of a company (such as your employer) or other legal entity, you represent and warrant that you have the authority to bind that company or other legal entity to these Terms. In that case, âyouâ and âyourâ will refer to that company or other legalÂ entity.",
+      "after": "By using the Services, you agree to be bound by these Terms. If you are accessing and using the Services on behalf of a company (such as your employer) or other legal entity, you represent and warrant that you have the authority to bind that company or other legal entity to these Terms. In that case, âyouâ and âyourâ will refer to that company or other legalÂ entity.",
+      "words": [
+        [
+          "=",
+          "By using the Services, you agree to be bound by these Terms"
+        ],
+        [
+          "-",
+          ". If you donât agree to these Terms, do not use the Services"
+        ],
+        [
+          "=",
+          ". If you are accessing and using the Services on behalf of a company (such as your employer) or other legal entity, you represent and warrant that you have the authority to bind that company or other legal entity to these Terms. In that case, âyouâ and âyourâ will refer to that company or other legalÂ entity."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2. Changes to the Terms orÂ Services"
+    },
+    {
+      "kind": "change",
+      "before": "We may modify the Terms at any time, at our sole discretion. If we do so, we will let you know either by posting the modified Terms on the Site or through other communications. If you continue to use the Services after such a change, you are indicating that you agree to the modified Terms. We may also change or discontinue all or any part of the Services, at any time and without notice or liability, at our sole discretion.",
+      "after": "We may modify the Terms at any time, at our sole discretion. If we do so, we will let you know either by posting the modified Terms on the Site or through other communications. If you continue to use the Services, including by keeping your files on the Services, after such a change, you are indicating that you agree to the modified Terms. We may also change or discontinue all or any part of the Services, at any time and without notice or liability, at our sole discretion.",
+      "words": [
+        [
+          "=",
+          "We may modify the Terms at any time, at our sole discretion. If we do so, we will let you know either by posting the modified Terms on the Site or through other communications. If you continue to use the Services"
+        ],
+        [
+          "+",
+          ", including by keeping your files on the Services,"
+        ],
+        [
+          "=",
+          " after such a change, you are indicating that you agree to the modified Terms. We may also change or discontinue all or any part of the Services, at any time and without notice or liability, at our sole discretion."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. Service Terms"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "3.4. Authorized Users; Accounts. As part of the registration process, you will identify an administrative username and password for your Figma account. You represent and warrant that all registration information, including with respect to the list of domains owned or controlled by you for purposes of domain capture, you provide is truthful, accurate, and complete, and that you will maintain the accuracy of such information. You are responsible and liable for maintaining control over your account, including the confidentiality of your username and password, and are solely responsible and liable for all activities that occur on or through your account and all Authorized Usersâ accounts, whether authorized byÂ youÂ orÂ not."
+    },
+    {
+      "kind": "change",
+      "before": "3.5. Feedback; Use Rights . We welcome feedback, comments, and suggestions (â Feedback â). As we need to be able to freely work with your Feedback to improve the Services, you hereby irrevocably transfer and assign all right, title, and interest (including all intellectual property rights, such as copyrights or trade secrets) in and to the Feedback, including any and all âmoral rightsâ that you might have in such Feedback, and you hereby forever waive and agree never to assert any and all âmoral rightsâ you may have in the Feedback. Additionally, Figma will have the right to collect and analyze data and other information relating to the provision, use, and performance of various aspects of the Services, and related systems and technologies, and Figma will be free (during and after the term) to use such data and information to maintain, improve, and enhance any products orÂ services.",
+      "after": "3.5. Feedback; Use Rights . We welcome feedback, comments, and suggestions (â Feedback â). As we need to be able to freely work with your Feedback to improve the Services, you hereby irrevocably transfer and assign all right, title, and interest (including all intellectual property rights, such as copyrights or trade secrets) in and to the Feedback, including any and all âmoral rightsâ that you might have in such Feedback, and you hereby forever waive and agree never to assert any and all âmoral rightsâ you may have in the Feedback. Figma will have the right to collect and analyze data and other information relating to the access, use, and performance of the Services (â Usage Data â) and Figma will be free (during and after the Term) to use Usage Data in de-identified and aggregated form to maintain, improve, and enhance Figmaâs products and services. Examples of Usage Data include technical logs, metadata, telemetry data, and usage information about Customer Content, such as how many times it is accessed. For clarity, Usage Data excludes Customer ContentÂ itself.",
+      "words": [
+        [
+          "=",
+          "3.5. Feedback; Use Rights . We welcome feedback, comments, and suggestions (â Feedback â). As we need to be able to freely work with your Feedback to improve the Services, you hereby irrevocably transfer and assign all right, title, and interest (including all intellectual property rights, such as copyrights or trade secrets) in and to the Feedback, including any and all âmoral rightsâ that you might have in such Feedback, and you hereby forever waive and agree never to assert any and all âmoral rightsâ you may have in the Feedback. "
+        ],
+        [
+          "-",
+          "Additionally, "
+        ],
+        [
+          "=",
+          "Figma will have the right to collect and analyze data and other information relating to the "
+        ],
+        [
+          "-",
+          "provision"
+        ],
+        [
+          "+",
+          "access"
+        ],
+        [
+          "=",
+          ", use, and performance of "
+        ],
+        [
+          "-",
+          "various aspects of "
+        ],
+        [
+          "=",
+          "the Services"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "(â"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "related"
+        ],
+        [
+          "+",
+          "Usage"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "systems"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and technologies,"
+        ],
+        [
+          "+",
+          "â)"
+        ],
+        [
+          "=",
+          " and Figma will be free (during and after the "
+        ],
+        [
+          "-",
+          "term"
+        ],
+        [
+          "+",
+          "Term"
+        ],
+        [
+          "=",
+          ") to use "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "Usage"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "Data in de-identified"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "aggregated form"
+        ],
+        [
+          "=",
+          " to maintain, improve, and enhance "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "Figmaâs"
+        ],
+        [
+          "=",
+          " products "
+        ],
+        [
+          "-",
+          "orÂ"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " services."
+        ],
+        [
+          "+",
+          " Examples of Usage Data include technical logs, metadata, telemetry data, and usage information about Customer Content, such as how many times it is accessed. For clarity, Usage Data excludes Customer ContentÂ itself."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.6. Reservation of Rights. As between the parties, Figma owns all right, title, and interest in the Services, and you own all right, title, and interest in any application(s) and/or material(s) that are developed by you on the Services or uploaded to the Services by you (â Customer Materials â). Except as expressly set forth in these Terms, each party retains all right, title, and interest in and to its intellectual property rights. All rights not expressly granted are reserved, and no license, covenant, immunity, transfer, authorization, or other right will be implied, by reason of statute, estoppel, or otherwise, under theseÂ Terms.",
+      "after": "3.6. Reservation of Rights. As between the parties, Figma owns all right, title, and interest in the Services, and you own all right, title, and interest in any application(s) and/or material(s) that are developed by you on the Services or uploaded to the Services by you (â Customer Content â). Except as expressly set forth in these Terms, each party retains all right, title, and interest in and to its intellectual property rights. All rights not expressly granted are reserved, and no license, covenant, immunity, transfer, authorization, or other right will be implied, by reason of statute, estoppel, or otherwise, under theseÂ Terms.",
+      "words": [
+        [
+          "=",
+          "3.6. Reservation of Rights. As between the parties, Figma owns all right, title, and interest in the Services, and you own all right, title, and interest in any application(s) and/or material(s) that are developed by you on the Services or uploaded to the Services by you (â Customer "
+        ],
+        [
+          "-",
+          "Materials"
+        ],
+        [
+          "+",
+          "Content"
+        ],
+        [
+          "=",
+          " â). Except as expressly set forth in these Terms, each party retains all right, title, and interest in and to its intellectual property rights. All rights not expressly granted are reserved, and no license, covenant, immunity, transfer, authorization, or other right will be implied, by reason of statute, estoppel, or otherwise, under theseÂ Terms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.7. Patent Assertion Entities . A âPatent Assertion Entity,â sometimes referred to as a ânon-practicing entityâ or a âpatent troll,â is (a) any entity that derives or seeks to derive most of its revenue from the offensive assertion of patent rights, or (b) directly or indirectly controls, is controlled by, or is under common control with an entity described in (a). If you are a Patent Assertion Entity or are acting on behalf of, or for the benefit of a Patent Assertion Entity, you will not assert, or authorize, assist, encourage, or enable any third party to assert, any claim, or pursue any actions, suits, proceedings, or demands, against Figma or its affiliates that allege that the Services infringe, misappropriate, or otherwise violate any intellectual property rights (including patents). This section will survive any termination or expiration ofÂ theseÂ Terms."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "4.1. License to Services. Subject to the terms and conditions of these Terms, we hereby grant you a limited, non-exclusive, non-transferable, non-sublicensable license worldwide (with the exception of (i) jurisdictions that are embargoed or designated as supporting terrorist activities by the United States Government and (ii) jurisdictions whose laws do not permit engaging in business with Figma or use of the Services) for you to access and use the Services for your internal business or personal purposes, depending on your account type. If you have a free account you may use the Services for business or personal purposes, but paid accounts are intended for business useÂ only."
+    },
+    {
+      "kind": "change",
+      "before": "4.2. License to Community Resources. If you use any Community Resources available on Figma Community, you acknowledge and agree that (i) you are obtaining a license to the Community Resource directly from the Community Creator (not Figma); (ii) your license is subject to the terms entered into between you and the Community Creator, (iii) Figma does not and will not have any responsibility or liability under any agreement between you and a Community Creator (or to enforce any such agreement); (iv) by obtaining any Community Resource on Figma Community, you have authorized us to share your relevant data (such as name and email address) with the Community Creator; and (v) Community Resources may be removed from Figma Community at any time forÂ anyÂ reason.",
+      "after": "4.2. License to Community Resources . If you use any Community Resources available on Figma Community, you acknowledge and agree that (i) you are obtaining a license to the Community Resource directly from the Community Creator (not Figma); (ii) your license is subject to the terms entered into between you and the Community Creator, (iii) Figma does not and will not have any responsibility or liability under any agreement between you and a Community Creator (or to enforce any such agreement); (iv) by obtaining any Community Resource on Figma Community, you have authorized us to share your relevant data (such as name and email address) with the Community Creator; and (v) Community Resources may be removed from Figma Community at any time forÂ anyÂ reason.",
+      "words": [
+        [
+          "=",
+          "4.2. License to Community Resources"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". If you use any Community Resources available on Figma Community, you acknowledge and agree that (i) you are obtaining a license to the Community Resource directly from the Community Creator (not Figma); (ii) your license is subject to the terms entered into between you and the Community Creator, (iii) Figma does not and will not have any responsibility or liability under any agreement between you and a Community Creator (or to enforce any such agreement); (iv) by obtaining any Community Resource on Figma Community, you have authorized us to share your relevant data (such as name and email address) with the Community Creator; and (v) Community Resources may be removed from Figma Community at any time forÂ anyÂ reason."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5. Charges andÂ Payment"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.2.2. Community Purchases. If you purchase any Community Resources on Figma Community, you acknowledge and agree that Figma is acting as the Community Creatorâs disclosed commercial agent for the sale, so you are required to make any payments directly to us and you expressly authorize us or our third-party payment processor to charge you for such Community Resources. The applicable fees, including any recurring fees, for Community Resources are specified during the payment process."
+    },
+    {
+      "kind": "change",
+      "before": "5.2.3. You represent and warrant that you have the legal right to use all payment methods that you provide to us. 5.2.4. All fees are stated and solely payable in U.S. Dollars (unless otherwise stated during the payment process), non-cancelable, non-refundable (except as otherwise expressly set forth in these Terms), and not subject toÂ setoff.",
+      "after": "5.2.3. You represent and warrant that you have the legal right to use all payment methods that you provideÂ toÂ us.",
+      "words": [
+        [
+          "=",
+          "5.2.3. You represent and warrant that you have the legal right to use all payment methods that you "
+        ],
+        [
+          "-",
+          "provide"
+        ],
+        [
+          "+",
+          "provideÂ"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "toÂ"
+        ],
+        [
+          "=",
+          " us."
+        ],
+        [
+          "-",
+          " 5.2.4. All fees are stated and solely payable in U.S. Dollars (unless otherwise stated during the payment process), non-cancelable, non-refundable (except as otherwise expressly set forth in these Terms), and not subject toÂ setoff."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "5.2.4. All fees are stated and solely payable in U.S. Dollars (unless otherwise stated during the payment process), non-cancelable, non-refundable (except as otherwise expressly set forth in these Terms), and not subject toÂ setoff.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.2.5. In the event that you fail to pay the full amount owed to us, we may limit your access to the Services, in addition to any other rights or remedies weÂ mayÂ have."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.4. Canceling Subscriptions"
+    },
+    {
+      "kind": "change",
+      "before": "5.4.1. You may cancel your Subscription at any time but please note that such cancellation will only be effective at the end of the then-current Subscription period. Unless required by law, YOU WILL NOT RECEIVE A REFUND OF ANY PORTION OF THE SUBSCRIPTION FEE PAID FOR THE THEN-CURRENT SUBSCRIPTION PERIOD AT THE TIME OF CANCELLATION.",
+      "after": "5.4.1. You may cancel your Subscription at any time but please note that such cancellation will only be effective at the end of the then-current Subscription period. Unless required by law, you will not receive a refund of any portion of the subscription fee paid for the then current subscription period at the time of cancellation.",
+      "words": [
+        [
+          "=",
+          "5.4.1. You may cancel your Subscription at any time but please note that such cancellation will only be effective at the end of the then-current Subscription period. Unless required by law, "
+        ],
+        [
+          "-",
+          "YOU"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "WILL"
+        ],
+        [
+          "+",
+          "will"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "NOT"
+        ],
+        [
+          "+",
+          "not"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "RECEIVE"
+        ],
+        [
+          "+",
+          "receive"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "A"
+        ],
+        [
+          "+",
+          "a"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "REFUND"
+        ],
+        [
+          "+",
+          "refund"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "OF"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "ANY"
+        ],
+        [
+          "+",
+          "any"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "PORTION"
+        ],
+        [
+          "+",
+          "portion"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "OF"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "THE"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "SUBSCRIPTION"
+        ],
+        [
+          "+",
+          "subscription"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "FEE"
+        ],
+        [
+          "+",
+          "fee"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "PAID"
+        ],
+        [
+          "+",
+          "paid"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "FOR"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "THE"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "THEN-CURRENT"
+        ],
+        [
+          "+",
+          "then"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "SUBSCRIPTION"
+        ],
+        [
+          "+",
+          "current"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "PERIOD"
+        ],
+        [
+          "+",
+          "subscription"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "AT"
+        ],
+        [
+          "+",
+          "period"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "THE"
+        ],
+        [
+          "+",
+          "at"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "TIME"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "OF"
+        ],
+        [
+          "+",
+          "time"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "CANCELLATION"
+        ],
+        [
+          "+",
+          "of cancellation"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.4.2. To cancel, you can either (i) email us at support@figma.com and follow any instructions, if any, we provide to you in response to your cancellation request, or (ii) for some kinds of Subscriptions, initiate a cancellation through your Figma account settings within the Services. You will be responsible for all Subscription Fees incurred for the then-current Subscription period. Canceling your Subscription will not terminate your Figma account. See Section 10 (Termination) below for information on terminating your FigmaÂ account."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "7.3. NON-FIGMA RESOURCES . FIGMA DOES NOT WARRANT OR SUPPORT, AND WILL NOT HAVE ANY RESPONSIBILITY OR LIABILITY OF ANY KIND FOR, ANY COMMUNITY RESOURCES OR ANY OTHER APPLICATION(S) OR MATERIAL(S) THAT ARE DEVELOPED BY A PARTY OUTSIDE OF FIGMAâS ORGANIZATION, INCLUDING DESIGN FILES, PLUGINS, WIDGETS, COMPONENT LIBRARIES, AND CODE COMPONENTS (COLLECTIVELY, âNON-FIGMA RESOURCESâ). NON-FIGMA RESOURCES ARE PROVIDED BY THIRD PARTIES (SUCH AS COMMUNITY CREATORS), NOT FIGMA. ANY USE OF NON-FIGMA RESOURCES IS SOLELY BETWEEN YOU AND THE APPLICABLE THIRD-PARTY PROVIDER, AND FIGMA HAS NO RESPONSIBILITY OR LIABILITY FOR SUCH THIRD PARTYâS ACTIONS ORÂ OMISSIONS."
+    },
+    {
+      "kind": "change",
+      "before": "8. Indemnity . You will indemnify and hold harmless Figma and its officers, directors, employees, and agents, from and against any claims, disputes, demands, liabilities, damages, losses, and costs and expenses, including, without limitation, reasonable legal and accounting fees, arising out of or in any way connected with (i) your access to or use of the Services; (ii) your Customer Materials; (iii) your violation of these Terms, or (iv) your use of Community Resources.",
+      "after": "8. Indemnity . You will indemnify and hold harmless Figma and its officers, directors, employees, and agents, from and against any claims, disputes, demands, liabilities, damages, losses, and costs and expenses, including, without limitation, reasonable legal and accounting fees, arising out of or in any way connected with (i) your access to or use of the Services; (ii) your Customer Content; (iii) your violation of these Terms, or (iv) your use of Community Resources.",
+      "words": [
+        [
+          "=",
+          "8. Indemnity . You will indemnify and hold harmless Figma and its officers, directors, employees, and agents, from and against any claims, disputes, demands, liabilities, damages, losses, and costs and expenses, including, without limitation, reasonable legal and accounting fees, arising out of or in any way connected with (i) your access to or use of the Services; (ii) your Customer "
+        ],
+        [
+          "-",
+          "Materials"
+        ],
+        [
+          "+",
+          "Content"
+        ],
+        [
+          "=",
+          "; (iii) your violation of these Terms, or (iv) your use of Community Resources."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "9. Limitations ofÂ Liability."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "10.2. You may cease use of the Services at any time. If you are paying for a Subscription, you may terminate your Subscription through the process in Section 5.4. You may also cancel your Figma account at any time by sending an email to support@figma.com ."
+    },
+    {
+      "kind": "change",
+      "before": "10.3. Upon any termination, discontinuation, or cancellation of Services or your Figma account, the following provisions of these Terms will survive: Service Terms, Charges and Payment (to the extent you owe any fees at the time of termination); Confidentiality; provisions related to permissions to access Customer Materials (to the extent applicable); Warranties and Disclaimers; Indemnity; Limitations of Liability; Termination; and the Miscellaneous provisions under Section 11. Furthermore, we may remove or delete your Customer Materials within a reasonable period of time after the termination or cancellation of Services or your FigmaÂ account.",
+      "after": "10.3. Upon any termination, discontinuation, or cancellation of Services or your Figma account, the following provisions of these Terms will survive: Service Terms, Charges and Payment (to the extent you owe any fees at the time of termination); Confidentiality; provisions related to Usage Data and Customer Content; Warranties and Disclaimers; Indemnity; Limitations of Liability; Termination; and the Miscellaneous provisions under Section 11. Furthermore, we may remove or delete your Customer Content within a reasonable period of time after the termination or cancellation of Services or your FigmaÂ account.",
+      "words": [
+        [
+          "=",
+          "10.3. Upon any termination, discontinuation, or cancellation of Services or your Figma account, the following provisions of these Terms will survive: Service Terms, Charges and Payment (to the extent you owe any fees at the time of termination); Confidentiality; provisions related to "
+        ],
+        [
+          "-",
+          "permissions"
+        ],
+        [
+          "+",
+          "Usage"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "Data"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "access"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " Customer "
+        ],
+        [
+          "-",
+          "Materials (to the extent applicable)"
+        ],
+        [
+          "+",
+          "Content"
+        ],
+        [
+          "=",
+          "; Warranties and Disclaimers; Indemnity; Limitations of Liability; Termination; and the Miscellaneous provisions under Section 11. Furthermore, we may remove or delete your Customer "
+        ],
+        [
+          "-",
+          "Materials"
+        ],
+        [
+          "+",
+          "Content"
+        ],
+        [
+          "=",
+          " within a reasonable period of time after the termination or cancellation of Services or your FigmaÂ account."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11. Miscellaneous."
+    },
+    {
+      "kind": "same",
+      "text": "11.1. Development Resources. Figmaâs Developer Terms (available at www.figma.com/developer-terms/ ) apply to any use by you of Figmaâs Application Programming Interfaces (APIs), Software Development Kits (SDKs), and related documentation."
+    },
+    {
+      "kind": "add",
+      "after": "11.2. Figma AI Terms. The Figma AI Terms available at figma.com/legal/ai-terms/ outline additional terms and conditions that apply to your Customer Content, Figma artificial intelligence features, and how to control your AI-related settings. The Figma AI Terms form a part ofÂ theseÂ Terms.",
+      "ai_terms": [
+        "AI",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "11.2. Accessing Apps . The terms set forth on Exhibit A apply to any App accessed through or downloaded from any app store or distribution platform (like the Apple App Store or Google Play) where the App may now or in the future be made available (each an \"App Provider\"). For the avoidance of doubt, Apps do not include any Non-Figma Resources such as Community Resources.",
+      "after": "11.3. Accessing Apps . The terms set forth on Exhibit A apply to any App accessed through or downloaded from any app store or distribution platform (like the Apple App Store or Google Play) where the App may now or in the future be made available (each an \"App Provider\"). For the avoidance of doubt, Apps do not include any Non-Figma Resources such as Community Resources.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "2"
+        ],
+        [
+          "+",
+          "3"
+        ],
+        [
+          "=",
+          ". Accessing Apps . The terms set forth on Exhibit A apply to any App accessed through or downloaded from any app store or distribution platform (like the Apple App Store or Google Play) where the App may now or in the future be made available (each an \"App Provider\"). For the avoidance of doubt, Apps do not include any Non-Figma Resources such as Community Resources."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.3 . Privacy Policy. Our Privacy Policy ( www.figma.com/privacy ) governs how we collect, use and disclose information from theÂ Services.",
+      "after": "11.4 . Privacy Policy. Our Privacy Policy ( www.figma.com/privacy ) governs how we collect, use and disclose information from theÂ Services.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "3"
+        ],
+        [
+          "+",
+          "4"
+        ],
+        [
+          "=",
+          " . Privacy Policy. Our Privacy Policy ( www.figma.com/privacy ) governs how we collect, use and disclose information from theÂ Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.4. Copyright and IP Policy. Figma respects copyright law and expects its users to do the same. Figmaâs Copyright and IP Policy applies to you and is available at www.figma.com/copyright-and-ip-policy .",
+      "after": "11.5. Copyright and IP Policy. Figma respects copyright law and expects its users to do the same. Figmaâs Copyright and IP Policy applies to you and is available at www.figma.com/copyright-and-ip-policy .",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "4"
+        ],
+        [
+          "+",
+          "5"
+        ],
+        [
+          "=",
+          ". Copyright and IP Policy. Figma respects copyright law and expects its users to do the same. Figmaâs Copyright and IP Policy applies to you and is available at www.figma.com/copyright-and-ip-policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.5. Trademark Guidelines. Figmaâs Trademark Guidelines apply to any use by you of Figmaâs Marks. If you or your Authorized Users use Figmaâs Marks, you will comply with, and will ensure your Authorized Users comply with, Figmaâs Trademark Guidelines, available at www.figma.com/using-the-figma-brand/ . 11.6. Community Reviews and Comments. Should you write any reviews or provide any public comments on Figma Community, you grant Figma a non-exclusive, royalty free, worldwide (except to the extent prohibited by applicable law), transferable license to use that content for any use reasonably related to Figma Community, and to permit others toÂ doÂ so.",
+      "after": "11.6. Trademark Guidelines. Figmaâs Trademark Guidelines apply to any use by you of Figmaâs Marks. If you or your Authorized Users use Figmaâs Marks, you will comply with, and will ensure your Authorized Users comply with, Figmaâs Trademark Guidelines, available at www.figma.com/using-the-figma-brand/ .",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "5"
+        ],
+        [
+          "+",
+          "6"
+        ],
+        [
+          "=",
+          ". Trademark Guidelines. Figmaâs Trademark Guidelines apply to any use by you of Figmaâs Marks. If you or your Authorized Users use Figmaâs Marks, you will comply with, and will ensure your Authorized Users comply with, Figmaâs Trademark Guidelines, available at www.figma.com/using-the-figma-brand/ ."
+        ],
+        [
+          "-",
+          " 11.6. Community Reviews and Comments. Should you write any reviews or provide any public comments on Figma Community, you grant Figma a non-exclusive, royalty free, worldwide (except to the extent prohibited by applicable law), transferable license to use that content for any use reasonably related to Figma Community, and to permit others toÂ doÂ so."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "11.7. Community Reviews and Comments. Should you write any reviews or provide any public comments on Figma Community, you grant Figma a non-exclusive, royalty free, worldwide (except to the extent prohibited by applicable law), transferable license to use that content for any use reasonably related to Figma Community, and to permit others toÂ doÂ so.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.7. Force Majeure. Figma will not be liable for, or be considered to be in breach of or default under these Terms on account of, any delay or failure to perform as required by these Terms as a result of any cause or condition beyond its reasonable control, so long as it uses commercially reasonable efforts to avoid or remove those causes of non-performance.Â If Figma believes in good faith that it is legally prohibited from providing you or your Authorized Users with the Services, we may freeze your account and/or cancel your subscription at Figmaâs sole discretion.",
+      "after": "11.8. Force Majeure. Figma will not be liable for, or be considered to be in breach of or default under these Terms on account of, any delay or failure to perform as required by these Terms as a result of any cause or condition beyond its reasonable control, so long as it uses commercially reasonable efforts to avoid or remove those causes of non-performance.Â If Figma believes in good faith that it is legally prohibited from providing you or your Authorized Users with the Services, we may freeze your account and/or cancel your subscription at Figmaâs sole discretion.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "7"
+        ],
+        [
+          "+",
+          "8"
+        ],
+        [
+          "=",
+          ". Force Majeure. Figma will not be liable for, or be considered to be in breach of or default under these Terms on account of, any delay or failure to perform as required by these Terms as a result of any cause or condition beyond its reasonable control, so long as it uses commercially reasonable efforts to avoid or remove those causes of non-performance.Â If Figma believes in good faith that it is legally prohibited from providing you or your Authorized Users with the Services, we may freeze your account and/or cancel your subscription at Figmaâs sole discretion."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.7. Notices. Any notices or other communications provided by Figma under these Terms, including those regarding modifications to these Terms, will be given by Figma: (i) via e-mail; or (ii) by posting to the Site. For notices made by e-mail, the date of receipt will be deemed the date on which such notice isÂ transmitted.",
+      "after": "11.9. Notices. Any notices or other communications provided by Figma under these Terms, including those regarding modifications to these Terms, will be given by Figma: (i) via e-mail; or (ii) by posting to the Site. For notices made by e-mail, the date of receipt will be deemed the date on which such notice isÂ transmitted.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "7"
+        ],
+        [
+          "+",
+          "9"
+        ],
+        [
+          "=",
+          ". Notices. Any notices or other communications provided by Figma under these Terms, including those regarding modifications to these Terms, will be given by Figma: (i) via e-mail; or (ii) by posting to the Site. For notices made by e-mail, the date of receipt will be deemed the date on which such notice isÂ transmitted."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.8. Severability. The invalidity or unenforceability of any provision of these Terms will not affect the validity or enforceability of any other provision hereof and it is the intent and agreement of the parties that these Terms will be deemed amended by modifying such provision to the extent necessary to render it valid, legal, and enforceable while preserving its intent or, if such modification is not possible, by substituting another provision that is legal and enforceable and that achieves the sameÂ objective.",
+      "after": "11.10. Severability. The invalidity or unenforceability of any provision of these Terms will not affect the validity or enforceability of any other provision hereof and it is the intent and agreement of the parties that these Terms will be deemed amended by modifying such provision to the extent necessary to render it valid, legal, and enforceable while preserving its intent or, if such modification is not possible, by substituting another provision that is legal and enforceable and that achieves the sameÂ objective.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "8"
+        ],
+        [
+          "+",
+          "10"
+        ],
+        [
+          "=",
+          ". Severability. The invalidity or unenforceability of any provision of these Terms will not affect the validity or enforceability of any other provision hereof and it is the intent and agreement of the parties that these Terms will be deemed amended by modifying such provision to the extent necessary to render it valid, legal, and enforceable while preserving its intent or, if such modification is not possible, by substituting another provision that is legal and enforceable and that achieves the sameÂ objective."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.9. Groups. Certain features of the Services may allow you to participate in teams, groups or organizations (each a â Group â). In those situations, the administrator, owner, or equivalent of the Group (â Admin â) is responsible for the compliance of these Terms by each other member of the Group, payment of the Subscription Fee (if applicable), and all matters related to the Group. For clarity, each member of the Group is still responsible for their own compliance with theseÂ Terms.",
+      "after": "11.11. Groups. Certain features of the Services may allow you to participate in teams, groups or organizations (each a â Group â). In those situations, the administrator, owner, or equivalent of the Group (â Admin â) is responsible for the compliance of these Terms by each other member of the Group, payment of the Subscription Fee (if applicable), and all matters related to the Group. For clarity, each member of the Group is still responsible for their own compliance with theseÂ Terms.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "9"
+        ],
+        [
+          "+",
+          "11"
+        ],
+        [
+          "=",
+          ". Groups. Certain features of the Services may allow you to participate in teams, groups or organizations (each a â Group â). In those situations, the administrator, owner, or equivalent of the Group (â Admin â) is responsible for the compliance of these Terms by each other member of the Group, payment of the Subscription Fee (if applicable), and all matters related to the Group. For clarity, each member of the Group is still responsible for their own compliance with theseÂ Terms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.10. Assignment. These Terms (and your access to any of the Services) are not assignable or transferable by you without our prior written consent. Any purported assignment in violation of this section is nullÂ andÂ void.",
+      "after": "11.12. Assignment. These Terms (and your access to any of the Services) are not assignable or transferable by you without our prior written consent. Any purported assignment in violation of this section is nullÂ andÂ void.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "10"
+        ],
+        [
+          "+",
+          "12"
+        ],
+        [
+          "=",
+          ". Assignment. These Terms (and your access to any of the Services) are not assignable or transferable by you without our prior written consent. Any purported assignment in violation of this section is nullÂ andÂ void."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.11. Service Providers. For the avoidance of doubt, Figma may engage third parties as service providers to the Services (for example, as of the date of these Terms, Figma hosts the Services on Amazon WebÂ Services).",
+      "after": "11.13. Service Providers. For the avoidance of doubt, Figma may engage third parties as service providers to the Services (for example, as of the date of these Terms, Figma hosts the Services on Amazon WebÂ Services).",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "11"
+        ],
+        [
+          "+",
+          "13"
+        ],
+        [
+          "=",
+          ". Service Providers. For the avoidance of doubt, Figma may engage third parties as service providers to the Services (for example, as of the date of these Terms, Figma hosts the Services on Amazon WebÂ Services)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.12. No Partnership. No agency, partnership, joint venture, or employment is created as a result of these Terms, and neither party has any authority of any kind to bind the other party in any respect whatsoever.",
+      "after": "11.14. No Partnership. No agency, partnership, joint venture, or employment is created as a result of these Terms, and neither party has any authority of any kind to bind the other party in any respect whatsoever.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "12"
+        ],
+        [
+          "+",
+          "14"
+        ],
+        [
+          "=",
+          ". No Partnership. No agency, partnership, joint venture, or employment is created as a result of these Terms, and neither party has any authority of any kind to bind the other party in any respect whatsoever."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.13. Governing Law. These Terms will be governed by the laws of the State of California without regard to its conflict of laws provisions. The United Nations Convention on Contracts for the International Sale of Goods is specifically disclaimed.",
+      "after": "11.15. Governing Law. These Terms will be governed by the laws of the State of California without regard to its conflict of laws provisions. The United Nations Convention on Contracts for the International Sale of Goods is specifically disclaimed.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "13"
+        ],
+        [
+          "+",
+          "15"
+        ],
+        [
+          "=",
+          ". Governing Law. These Terms will be governed by the laws of the State of California without regard to its conflict of laws provisions. The United Nations Convention on Contracts for the International Sale of Goods is specifically disclaimed."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.14. Dispute Resolution forÂ Individuals",
+      "after": "11.16. Dispute Resolution forÂ Individuals",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "14"
+        ],
+        [
+          "+",
+          "16"
+        ],
+        [
+          "=",
+          ". Dispute Resolution forÂ Individuals"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You and we both agree to resolve disputes related to your use of the Services or these Terms (each, a â Claim â) in binding arbitration instead of court, except that either party may bring suit in court to enjoin the infringement or other misuse of intellectual property rights."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The sole jurisdiction and venue for any Claims that are not handled by arbitration will be the state and U.S. federal courts located in San Francisco, California, and both parties consent to the jurisdiction of such courts. BY ENTERING INTO THESE TERMS, YOU AND FIGMA ARE EACH WAIVING THE RIGHT TO TRIALÂ BYÂ JURY."
+    },
+    {
+      "kind": "change",
+      "before": "This Section 11.14 only applies to Claims between us and individuals, and is governed by The Federal Arbitration Act.",
+      "after": "This Section 11.16 only applies to Claims between us and individuals, and is governed by The Federal Arbitration Act.",
+      "words": [
+        [
+          "=",
+          "This Section 11."
+        ],
+        [
+          "-",
+          "14"
+        ],
+        [
+          "+",
+          "16"
+        ],
+        [
+          "=",
+          " only applies to Claims between us and individuals, and is governed by The Federal Arbitration Act."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.15. Dispute Resolution for Entities. If you are accessing and using the Services on behalf of a company or other legal entity, any claim, cause of action, or dispute between the company or other legal entity and Figma arising out of or relating to these Terms or the Services will be resolved exclusively accordingly to the process set forth in Section 11.14, except that, to the extent legally permitted, (1) each party will be responsible for their own filing, administrative, arbitrative and similar fees, (2) the losing party will pay the prevailing party for all costs and attorneyâs fees and (3) the AAA Commercial Arbitration Rules will apply to any arbitration betweenÂ us.",
+      "after": "11.17. Dispute Resolution for Entities. If you are accessing and using the Services on behalf of a company or other legal entity, any claim, cause of action, or dispute between the company or other legal entity and Figma arising out of or relating to these Terms or the Services will be resolved exclusively accordingly to the process set forth in Section 11.14, except that, to the extent legally permitted, (1) each party will be responsible for their own filing, administrative, arbitrative and similar fees, (2) the losing party will pay the prevailing party for all costs and attorneyâs fees and (3) the AAA Commercial Arbitration Rules will apply to any arbitration betweenÂ us.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "15"
+        ],
+        [
+          "+",
+          "17"
+        ],
+        [
+          "=",
+          ". Dispute Resolution for Entities. If you are accessing and using the Services on behalf of a company or other legal entity, any claim, cause of action, or dispute between the company or other legal entity and Figma arising out of or relating to these Terms or the Services will be resolved exclusively accordingly to the process set forth in Section 11.14, except that, to the extent legally permitted, (1) each party will be responsible for their own filing, administrative, arbitrative and similar fees, (2) the losing party will pay the prevailing party for all costs and attorneyâs fees and (3) the AAA Commercial Arbitration Rules will apply to any arbitration betweenÂ us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.16. Interpretation. Whenever the words âincluding,â âinclude,â âincludesâ or \"such as\" are used herein, they will be deemed to be followed by the phrase âwithout limitation.â",
+      "after": "11.18. Interpretation. Whenever the words âincluding,â âinclude,â âincludesâ or \"such as\" are used herein, they will be deemed to be followed by the phrase âwithout limitation.â",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "16"
+        ],
+        [
+          "+",
+          "18"
+        ],
+        [
+          "=",
+          ". Interpretation. Whenever the words âincluding,â âinclude,â âincludesâ or \"such as\" are used herein, they will be deemed to be followed by the phrase âwithout limitation.â"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.17. Beta Features and Free Trials. Product features clearly identified as Alpha or Beta features as well as any features, products, or services provided on a free trial basis (collectively â Early Access Features â) made available by Figma are provided to you for testing and evaluation purposes only. Figma does not make any commitment to provide Alpha or Beta features in any future versions of the Services. Figma may immediately and without notice remove Alpha or Beta features for any reason without liability to you. Any features, products, or services provided on a free trial basis will be free of charge until the earlier of (a) the end of the evaluation period set forth by Figma, or (b) the start date of any purchased subscriptions you order for the feature, product, or service being evaluated under the trial, or (c) termination by Figma in its sole discretion. You are not obligated to use Early Access Features.",
+      "after": "11.19. Beta Features and Free Trials. Product features clearly identified as Alpha or Beta features as well as any features, products, or services provided on a free trial basis (collectively â Early Access Features â) made available by Figma are provided to you for testing and evaluation purposes only. Figma does not make any commitment to provide Alpha or Beta features in any future versions of the Services. Figma may immediately and without notice remove Alpha or Beta features for any reason without liability to you. Any features, products, or services provided on a free trial basis will be free of charge until the earlier of (a) the end of the evaluation period set forth by Figma, or (b) the start date of any purchased subscriptions you order for the feature, product, or service being evaluated under the trial, or (c) termination by Figma in its sole discretion. You are not obligated to use Early Access Features.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "17"
+        ],
+        [
+          "+",
+          "19"
+        ],
+        [
+          "=",
+          ". Beta Features and Free Trials. Product features clearly identified as Alpha or Beta features as well as any features, products, or services provided on a free trial basis (collectively â Early Access Features â) made available by Figma are provided to you for testing and evaluation purposes only. Figma does not make any commitment to provide Alpha or Beta features in any future versions of the Services. Figma may immediately and without notice remove Alpha or Beta features for any reason without liability to you. Any features, products, or services provided on a free trial basis will be free of charge until the earlier of (a) the end of the evaluation period set forth by Figma, or (b) the start date of any purchased subscriptions you order for the feature, product, or service being evaluated under the trial, or (c) termination by Figma in its sole discretion. You are not obligated to use Early Access Features."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "NOTWITHSTANDING ANYTHING TO THE CONTRARY IN THE TERMS, ALL EARLY ACCESS FEATURES ARE PROVIDED \"AS IS\" WITHOUT WARRANTY OF ANY KIND AND WITHOUT ANY PERFORMANCE OBLIGATIONS. ANY DATA CUSTOMER ENTERS INTO THE FIGMA PLATFORM DURING A FREE TRIAL MAY BE PERMANENTLY LOST UNLESS CUSTOMER PURCHASES A SUBSCRIPTION TO THE FIGMA PLATFORM TRIALED, PURCHASES A SUBSCRIPTION TO THE FIGMA PLATFORM THAT IS AN UPGRADE TO THE SUBSCRIPTION TRIALED, OR EXPORTS SUCH DATA, BEFORE THE END OF THE TRIALÂ PERIOD."
+    },
+    {
+      "kind": "change",
+      "before": "11.18. Government Use . If you are a U.S. government or other U.S. governmental entity (or your use of the Services is for the U.S. government or another U.S. governmental entity), the following termsÂ apply:",
+      "after": "11.20. Government Use . If you are a U.S. government or other U.S. governmental entity (or your use of the Services is for the U.S. government or another U.S. governmental entity), the following termsÂ apply:",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "18"
+        ],
+        [
+          "+",
+          "20"
+        ],
+        [
+          "=",
+          ". Government Use . If you are a U.S. government or other U.S. governmental entity (or your use of the Services is for the U.S. government or another U.S. governmental entity), the following termsÂ apply:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "a. Use By or For the U.S. Government . The Services and related documentation are âcommercial computer software,â (as defined at 48 C.F.R. Â§Â§ 2.101 and 252.227-7014(a)(1), and as the term is used in 48 C.F.R. Â§Â§ 12.212 and 227.7202, as applicable), and any associated services are âcommercial servicesâ as defined in 48 C.F.R. Â§2.101.Â The Services and related documentation are provided to U.S. Government and other governmental entities, for use by you or on your behalf, subject to these Terms and with only those rights to use, modify, reproduce, release, perform, display, or disclose commercial computer software, commercial computer software documentation, and technical data furnished in connection with the Services as provided in these Terms, except that, for U.S. Department of Defense agencies and end users, technical data customarily provided to the public is furnished in accordance with 48 C.F.R. Â§ 252.227-7015. If a U.S. Government agency or end user has a need for rights not conveyed under these Terms, it must negotiate with Figma to determine if there are acceptable terms for transferring such rights, and a mutually acceptable addendum to these Terms will be required in any applicable contract orÂ agreement."
+    },
+    {
+      "kind": "same",
+      "text": "b. Waived Terms . The sections in these Terms titled âGoverning Law,â âDispute Resolution,â âIndemnity,â and any other terms inconsistent with federal or other applicable U.S. law are hereby waived to the limited extent they are inconsistent with federal law or other applicable law pertaining to another governmental entity.Â If and to the extent any provision or term herein is so prohibited, such provision will be deemed modified only to the extent reasonably necessary to conform to applicable law but to give maximum effect to the provision or terms asÂ written."
+    },
+    {
+      "kind": "change",
+      "before": "11.19. Entire Terms . These Terms supersedes all other agreements between the parties relating to its subject matter. The parties expressly agree that any different or additional terms set forth in any purchase order, vendor portal, code of conduct, or other similar documentation provided by you will not apply between the parties even if signed, acknowledged or accepted by Figma, unless Figma specifically references this clause and waives itsÂ rights.",
+      "after": "11.21. Entire Terms . These Terms supersedes all other agreements between the parties relating to its subject matter. The parties expressly agree that any different or additional terms set forth in any purchase order, vendor portal, code of conduct, or other similar documentation provided by you will not apply between the parties even if signed, acknowledged or accepted by Figma, unless Figma specifically references this clause and waives itsÂ rights.",
+      "words": [
+        [
+          "=",
+          "11."
+        ],
+        [
+          "-",
+          "19"
+        ],
+        [
+          "+",
+          "21"
+        ],
+        [
+          "=",
+          ". Entire Terms . These Terms supersedes all other agreements between the parties relating to its subject matter. The parties expressly agree that any different or additional terms set forth in any purchase order, vendor portal, code of conduct, or other similar documentation provided by you will not apply between the parties even if signed, acknowledged or accepted by Figma, unless Figma specifically references this clause and waives itsÂ rights."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Exhibit A - AppÂ Terms"
+    }
+  ]
+}

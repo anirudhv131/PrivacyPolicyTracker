@@ -1,0 +1,1740 @@
+{
+  "id": "a-20231101-wordpress-com--tos",
+  "app_id": "wordpress-com",
+  "app_name": "WordPress.com",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://wordpress.com/tos/",
+  "detected_at": "2023-11-01T04:26:08Z",
+  "previous_check": "2023-10-01",
+  "wayback_url": "https://web.archive.org/web/20231101042608/https://wordpress.com/tos/",
+  "previous_wayback_url": "https://web.archive.org/web/20231001031136/https://wordpress.com/tos/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "artificial intelligence"
+  ],
+  "summary": "7 paragraphs added, 36 paragraphs edited, 1 paragraph removed. Changed wording mentions “artificial intelligence”.",
+  "excerpt": "i. Artificial Intelligence",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 7,
+    "removed": 1,
+    "edited": 36
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Terms of Service"
+    },
+    {
+      "kind": "change",
+      "before": "These Terms govern your access to and use of the products and services we provide through or for WordPress.com , WooCommerce.com , WooCommerce Shipping & Tax , WooPay , Jetpack.com , VaultPress.com , Happy.Tools , Jetpack CRM , MailPoet , WPScan.com , and WordPress.com Courses (collectively, \"Services\"). Please note that WooCommerce-related products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer.",
+      "after": "These Terms govern your access to and use of the products and services we provide through or for WordPress.com , Woo.com , WooPay , Jetpack.com , Gravatar.com , VaultPress.com , Happy.Tools , Jetpack CRM , MailPoet , WPScan.com , and WordPress.com Courses (such products and services, collectively, \"Services\"). Please note that Woo-related products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer.",
+      "words": [
+        [
+          "=",
+          "These Terms govern your access to and use of the products and services we provide through or for WordPress.com , "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          ".com"
+        ],
+        [
+          "-",
+          " , WooCommerce Shipping & Tax"
+        ],
+        [
+          "=",
+          " , WooPay , Jetpack"
+        ],
+        [
+          "+",
+          ".com , Gravatar"
+        ],
+        [
+          "=",
+          ".com , VaultPress.com , Happy.Tools , Jetpack CRM , MailPoet , WPScan.com , and WordPress.com Courses ("
+        ],
+        [
+          "+",
+          "such products and services, "
+        ],
+        [
+          "=",
+          "collectively, \"Services\"). Please note that "
+        ],
+        [
+          "-",
+          "WooCommerce-related"
+        ],
+        [
+          "+",
+          "Woo-related"
+        ],
+        [
+          "=",
+          " products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "These Terms also govern visitors' access to and use of any websites that use our Services, like the websites that our users create on WordPress.com. Please note though that the operators of those websites may also have their own separate terms of use."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Please see below to determine which entity your Agreement is with, which depends on where you reside and which Services you use. We use the term \"Designated Countries\" to refer to Australia, Canada, Japan, Mexico, New Zealand, Russia, and all countries located in Europe."
+    },
+    {
+      "kind": "change",
+      "before": "All Automattic Services (except WooCommerce)",
+      "after": "Automattic Services (except Woo)",
+      "words": [
+        [
+          "-",
+          "All "
+        ],
+        [
+          "=",
+          "Automattic Services (except "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          ")"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you reside outside of the Designated Countries: Automattic Inc."
+    },
+    {
+      "kind": "same",
+      "text": "If you reside in the Designated Countries: Aut O'Mattic A8C Ireland Ltd."
+    },
+    {
+      "kind": "change",
+      "before": "WooCommerce Services",
+      "after": "Woo Services",
+      "words": [
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          " Services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "WooCommerce Services includes WooCommerce, WooCommerce Payments, WooCommerce Shipping, MailPoet, and any products or services purchased from WooCommerce.com.",
+      "after": "Woo services includes WooCommerce, WooPayments, Woo Shipping, Woo Tax, MailPoet, and other products or services available at Woo.com. (Please note that for the use of Third-Party Services - as defined below - additional terms may govern).",
+      "words": [
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          " includes WooCommerce, "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          " Shipping"
+        ],
+        [
+          "+",
+          ", Woo Tax"
+        ],
+        [
+          "=",
+          ", MailPoet, and "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "other"
+        ],
+        [
+          "=",
+          " products or services "
+        ],
+        [
+          "-",
+          "purchased"
+        ],
+        [
+          "+",
+          "available"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "at"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          ".com."
+        ],
+        [
+          "+",
+          " (Please note that for the use of Third-Party Services - as defined below - additional terms may govern)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you reside outside of the Designated Countries: WooCommerce, Inc."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "a. Automattic Fees"
+    },
+    {
+      "kind": "change",
+      "before": "Fees for Paid Services. Some of our Services are offered for a fee, like certain WordPress.com plans or WooCommerce themes or extensions (collectively, \"Paid Services\"). This section applies to any purchases of Paid Services.",
+      "after": "Fees for Paid Services. Some of our Services are offered for a fee, like certain WordPress.com plans or Woo themes or extensions (collectively, \"Paid Services\"). This section applies to any purchases of Paid Services.",
+      "words": [
+        [
+          "=",
+          "Fees for Paid Services. Some of our Services are offered for a fee, like certain WordPress.com plans or "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          " themes or extensions (collectively, \"Paid Services\"). This section applies to any purchases of Paid Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "By using a Paid Service, you agree to pay the specified fees. Depending on the Paid Service, there may be different kinds of fees, like some that are one-time, recurring, revenue-based, or based on an advertising campaign budget that you set . For recurring fees (AKA subscriptions), your subscription begins on your purchase date, and we'll bill or charge you in the automatically-renewing interval (such as monthly, annually, or biennially) you select, on a pre-pay basis until you cancel, which you can do at any time by contacting the relevant support team. For revenue-based fees - such as fees for the Payments feature - you pay us a percentage of the revenue your website generates. Revenue-based fees are ongoing."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Automatic Renewal. By enrolling in a subscription, you authorize us to automatically charge the then-applicable fees and Taxes for each subsequent subscription period until the subscription is canceled. If you received a discount, used a coupon code, or subscribed during a free trial or promotion, your subscription will automatically renew for the full price of the subscription at the end of the discount period. This means that unless you cancel a subscription, it'll automatically renew and we'll charge your payment method(s). You must cancel at least one month before the scheduled end date of any annual subscription and at least 24 hours before the end of any shorter subscription period. The date for the automatic renewal is based on the date of the original purchase and cannot be changed. If you've purchased access to multiple services, you may have multiple renewal dates."
+    },
+    {
+      "kind": "change",
+      "before": "You can view your renewal date(s), cancel, or manage subscriptions in your settings (for example, WordPress.com's Manage Purchases page or WooCommerce's My Subscriptions page ) or by contacting the support team.",
+      "after": "You can view your renewal date(s), cancel, or manage subscriptions in your settings (for example, WordPress.com's Manage Purchases page or Woo's My Subscriptions page ) or by contacting the support team.",
+      "words": [
+        [
+          "=",
+          "You can view your renewal date(s), cancel, or manage subscriptions in your settings (for example, WordPress.com's Manage Purchases page or "
+        ],
+        [
+          "-",
+          "WooCommerce's"
+        ],
+        [
+          "+",
+          "Woo's"
+        ],
+        [
+          "=",
+          " My Subscriptions page ) or by contacting the support team."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Fees and Changes. We may change our fees at any time in accordance with these Terms and requirements under applicable law. This means that we may change our fees going forward, start charging fees for Services that were previously free, or remove or update features or functionality that were previously included in the fees. If you don't agree with the changes, you must cancel your Paid Service."
+    },
+    {
+      "kind": "same",
+      "text": "Refunds. We may have a refund policy for some of our Paid Services, and we'll also provide refunds if required by law. In all other cases, there are no refunds and all payments are final."
+    },
+    {
+      "kind": "change",
+      "before": "We also have a \"no-show policy\" for some Paid Services that require your participation (for example, our Quick Start sessions ). This means that if you don't show up for, don't participate in, or are late for a scheduled session, you'll still be charged for the Paid Service and won't be entitled to a refund.",
+      "after": "We may have a \"no-show policy\" for some Paid Services that require your participation. This means that if you don't show up for, don't participate in, or are late for a scheduled session, you'll still be charged for the Paid Service and won't be entitled to a refund.",
+      "words": [
+        [
+          "=",
+          "We "
+        ],
+        [
+          "-",
+          "also"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " have a \"no-show policy\" for some Paid Services that require your participation"
+        ],
+        [
+          "-",
+          " (for example, our Quick Start sessions )"
+        ],
+        [
+          "=",
+          ". This means that if you don't show up for, don't participate in, or are late for a scheduled session, you'll still be charged for the Paid Service and won't be entitled to a refund."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "European Users: You have the right to withdraw from the transaction within fourteen (14) days from the date of the purchase without giving any reason as long as your purchase was not of a customized nature, the service has not been fully performed, or subject to other limitations as permitted by law. For digital content, you agree that any purchase of digital content will be made available to you immediately and as a result you waive any right of withdrawal to such content."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Fees Paid to Websites or Website Owners. Website owners can sell items (goods, content, services, etc.), offer subscriptions for their websites at specific price points and intervals, or simply collect payments. We're not involved in a website's subscription details or store operations (including the quality, timing, pricing, or legality of what may or may not be included in exchange for payment, or any goods or services purchased). If you buy items or subscriptions from a website, you're making the purchase directly from the website owner, and they're solely responsible for the items sold. Please contact the website owner if you have any questions or complaints."
+    },
+    {
+      "kind": "change",
+      "before": "Automatic Renewal. Any recurring payments you make to a website owner (like a website subscription ) are automatically renewed. This means that unless you or the website owner cancels your website subscription before the end of the subscription period, it'll automatically renew and your payment method will be charged. For example, if you select an annually renewing website subscription, you'll be automatically charged once each year until the subscription is canceled. You can view the renewal dates or cancel your website subscriptions on your Other Site Payments page .",
+      "after": "Automatic Renewal. Any recurring payments you make to a WordPress.com website owner (like a website subscription ) are automatically renewed. This means that unless you or the website owner cancels your website subscription before the end of the subscription period, it'll automatically renew and your payment method will be charged. For example, if you select an annually renewing website subscription, you'll be automatically charged once each year until the subscription is canceled. You can view the renewal dates or cancel your website subscriptions on your Purchases page .",
+      "words": [
+        [
+          "=",
+          "Automatic Renewal. Any recurring payments you make to a"
+        ],
+        [
+          "+",
+          " WordPress.com"
+        ],
+        [
+          "=",
+          " website owner (like a website subscription ) are automatically renewed. This means that unless you or the website owner cancels your website subscription before the end of the subscription period, it'll automatically renew and your payment method will be charged. For example, if you select an annually renewing website subscription, you'll be automatically charged once each year until the subscription is canceled. You can view the renewal dates or cancel your website subscriptions on your "
+        ],
+        [
+          "-",
+          "Other Site Payments"
+        ],
+        [
+          "+",
+          "Purchases"
+        ],
+        [
+          "=",
+          " page ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Refunds. We're not responsible for refunding fees paid to a website owner because those transactions are between website owners and their users. If you'd like to request a refund, please contact the website owner. If you have a complaint regarding a website owner, you can contact us ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Will be in strict accordance with the Agreement;"
+    },
+    {
+      "kind": "change",
+      "before": "Will comply with all applicable laws and regulations (including, without limitation, all applicable laws regarding online conduct and acceptable content, privacy, data protection, the transmission of technical data exported from the United States or the country in which you reside, the use or provision of financial services, notification and consumer protection, unfair competition, and false advertising);",
+      "after": "Will comply with all applicable laws and regulations (including, without limitation, all applicable laws regarding online conduct and acceptable content, licensing, privacy, data protection, the transmission of technical data exported from the United States or the country in which you reside, the use or provision of financial services, notification and consumer protection, unfair competition, and false advertising);",
+      "words": [
+        [
+          "=",
+          "Will comply with all applicable laws and regulations (including, without limitation, all applicable laws regarding online conduct and acceptable content"
+        ],
+        [
+          "+",
+          ", licensing"
+        ],
+        [
+          "=",
+          ", privacy, data protection, the transmission of technical data exported from the United States or the country in which you reside, the use or provision of financial services, notification and consumer protection, unfair competition, and false advertising);"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Will not be for any unlawful purposes, to publish illegal content, or in furtherance of illegal activities;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Web Traffic. We may use a third-party service to measure WordPress.com's audience and usage. By having your website on WordPress.com, you agree to assign the traffic for your website to Automattic, and you authorize us to sign a Traffic Assignment Letter on your behalf. This means that your website's traffic may be included under Automattic, your website may not receive credit for traffic in the respective reports, and you must not assign your website's traffic to any other party. If we require additional documentation to verify ownership of your website or domain name, you agree to make reasonable efforts to provide it."
+    },
+    {
+      "kind": "change",
+      "before": "Prohibited Uses. Your Content and conduct must not violate the WordPress.com User Guidelines or the VideoPress Service Guidelines if you use our Services to upload videos. Y ou must comply with our advertising policy if you use our advertising features, like Blaze.",
+      "after": "Prohibited Uses. Your Content and conduct must not violate the WordPress.com User Guidelines, or the VideoPress Service Guidelines if you use our Services to upload videos.",
+      "words": [
+        [
+          "=",
+          "Prohibited Uses. Your Content and conduct must not violate the WordPress.com User Guidelines"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or the VideoPress Service Guidelines if you use our Services to upload videos."
+        ],
+        [
+          "-",
+          " Y ou must comply with our advertising policy if you use our advertising features, like Blaze."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "HTTPS. We offer free HTTPS on all WordPress.com websites by default, including those using custom domains, via Let's Encrypt . By signing up and using a custom domain on WordPress.com, you authorize us to represent that you have the power and authority to act on the domain name registrant's behalf (by requesting the necessary certificates, for example) for the sole purpose of providing HTTPS on your website."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If we provide you with a refund for your purchase of Built By WordPress.com Express, you may not use the website or its layout, web design, content, or other development we have provided to you, and we reserve the right to delete or revert the website to its previous state."
+    },
+    {
+      "kind": "change",
+      "before": "b. WooCommerce",
+      "after": "b. Woo",
+      "words": [
+        [
+          "=",
+          "b. "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "WooCommerce is an open source, customizable ecommerce platform. The Services we offer at WooCommerce.com give you the power to sell your products and services in whatever way your business needs.",
+      "after": "Woo is an open source, customizable ecommerce platform. The Services we offer at Woo.com give you the power to sell your products and services in whatever way your business needs.",
+      "words": [
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          " is an open source, customizable ecommerce platform. The Services we offer at "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          ".com give you the power to sell your products and services in whatever way your business needs."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your use of certain Services offered via WooCommerce.com or WooCommerce Shipping & Tax , like those related to tax calculation, payment, and shipping, may require Jetpack to function. If you enable those features, the Jetpack-specific terms also apply.",
+      "after": "Your use of certain Services offered via Woo, like those related to tax calculation, payment, and shipping, may require a Jetpack connection to function. If you enable those features, the Jetpack-specific terms also apply.",
+      "words": [
+        [
+          "=",
+          "Your use of certain Services offered via "
+        ],
+        [
+          "-",
+          "WooCommerce.com or WooCommerce Shipping & Tax "
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          ", like those related to tax calculation, payment, and shipping, may require "
+        ],
+        [
+          "+",
+          "a "
+        ],
+        [
+          "=",
+          "Jetpack"
+        ],
+        [
+          "+",
+          " connection"
+        ],
+        [
+          "=",
+          " to function. If you enable those features, the Jetpack-specific terms also apply."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Extensions. The software in the extensions available in the Woo Marketplace is licensed under GPL. Extensions may have their own requirements (like requiring a connection to their servers in order to provide their services) and terms that apply.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Compatibility, access, updates, and support. When you purchase Paid Services for WooCommerce, you'll receive access to any necessary downloads along with updates and support for those Paid Services for a period of one year, starting on the date of your purchase. Once your year is up, you'll need to renew your subscription if you'd like continued access to updates or support, or if you need to download any files again. Please see our Support Policy for more information.",
+      "after": "Compatibility, access, updates, and support. When you purchase Paid Services from Woo.com, you'll receive access to any necessary downloads along with updates and support ( as described in our Support Policy ) for those Paid Services for a period of one year, starting on the date of your purchase. Once your year is up, you'll need to renew your subscription if you'd like continued access to updates or support, or if you need to download any files again.When you purchase Woo Paid Services as part of a Jetpack subscription or bundle, you'll have access to them as long as you have an active Jetpack plan.",
+      "words": [
+        [
+          "=",
+          "Compatibility, access, updates, and support. When you purchase Paid Services "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "from"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo.com"
+        ],
+        [
+          "=",
+          ", you'll receive access to any necessary downloads along with updates and support"
+        ],
+        [
+          "+",
+          " ( as described in our Support Policy )"
+        ],
+        [
+          "=",
+          " for those Paid Services for a period of one year, starting on the date of your purchase. Once your year is up, you'll need to renew your subscription if you'd like continued access to updates or support, or if you need to download any files again."
+        ],
+        [
+          "+",
+          "When"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Please"
+        ],
+        [
+          "+",
+          "you"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "see"
+        ],
+        [
+          "+",
+          "purchase"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Support"
+        ],
+        [
+          "+",
+          "Paid"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Policy"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "as"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "more"
+        ],
+        [
+          "+",
+          "part"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "of a Jetpack subscription or bundle, you'll have access to them as long as you have an active Jetpack plan"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please note that extensions and themes are purchased and handled separately, and may function independently. While many work well in tandem, that may not always be the case."
+    },
+    {
+      "kind": "same",
+      "text": "c. WooPay"
+    },
+    {
+      "kind": "change",
+      "before": "WooPay is a service that facilitates faster checkouts on sites using WooCommerce, by enabling you to save certain of your information to make purchases on those sites.",
+      "after": "WooPay is a service that facilitates faster checkouts on sites using Woo, by enabling you to save some of your information, such as shipping and payment information, for future purchase s.",
+      "words": [
+        [
+          "=",
+          "WooPay is a service that facilitates faster checkouts on sites using "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          ", by enabling you to save "
+        ],
+        [
+          "-",
+          "certain"
+        ],
+        [
+          "+",
+          "some"
+        ],
+        [
+          "=",
+          " of your information"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "such"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "make"
+        ],
+        [
+          "+",
+          "as"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "purchases"
+        ],
+        [
+          "+",
+          "shipping"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "those"
+        ],
+        [
+          "+",
+          "payment"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "sites"
+        ],
+        [
+          "+",
+          "information, for future purchase s"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Sites using WooCommerce may offer you the ability to use WooPay. If you elect to use WooPay, your payment method information will be saved for use on any site that has integrated WooPay. To take advantage of WooPay for future purchases, you must use the same web browser that you used to sign up for WooPay and must not have cleared your cookies (otherwise you may be required to re-enroll). You agree to follow any other steps we require to help verify your identity as part of the enrollment or purchase process, including via email or SMS text message confirmations. Enrolling in WooPay will create a WordPress.com account for you if you don't already have one. WooPay is designed to allow you to save certain information, such as shipping and payment information, for future purchases. You must keep your WooPay information accurate and up-to-date. You can update your WooPay information by accessing your WooPay Dashboard using the email and phone number you signed up with. You should only use WooPay on a device that you own or control and it is your responsibility to prevent others from accessing your device's web browser to help prevent unauthorized purchases through WooPay.",
+      "after": "Sites using WooCommerce may offer you the ability to use WooPay. If you elect to use WooPay, your payment method information will be saved for use on any site that has integrated WooPay. To take advantage of WooPay for future purchases, you must use the same web browser that you used to sign up for WooPay and must not have cleared your cookies or you must select the option to checkout with WooPay . You agree to follow any other steps we require to help verify your identity as part of the enrollment or purchase process, including via email or SMS text message confirmations. Enrolling in WooPay will create a WooPay account for you if you don't already have one. You must keep your WooPay information accurate and up-to-date. You can update your WooPay information by accessing your WooPay Dashboard using the email and phone number you signed up with. You should only use WooPay on a device that you own or control and it is your responsibility to prevent others from accessing your device's web browser to help prevent unauthorized purchases through WooPay.",
+      "words": [
+        [
+          "=",
+          "Sites using WooCommerce may offer you the ability to use WooPay. If you elect to use WooPay, your payment method information will be saved for use on any site that has integrated WooPay. To take advantage of WooPay for future purchases, you must use the same web browser that you used to sign up for WooPay and must not have cleared your cookies "
+        ],
+        [
+          "-",
+          "(otherwise"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " you "
+        ],
+        [
+          "-",
+          "may"
+        ],
+        [
+          "+",
+          "must"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "be"
+        ],
+        [
+          "+",
+          "select"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "required"
+        ],
+        [
+          "+",
+          "the option"
+        ],
+        [
+          "=",
+          " to "
+        ],
+        [
+          "-",
+          "re-enroll)"
+        ],
+        [
+          "+",
+          "checkout with WooPay "
+        ],
+        [
+          "=",
+          ". You agree to follow any other steps we require to help verify your identity as part of the enrollment or purchase process, including via email or SMS text message confirmations. Enrolling in WooPay will create a "
+        ],
+        [
+          "-",
+          "WordPress.com"
+        ],
+        [
+          "+",
+          "WooPay"
+        ],
+        [
+          "=",
+          " account for you if you don't already have one"
+        ],
+        [
+          "-",
+          ". WooPay is designed to allow you to save certain information, such as shipping and payment information, for future purchases"
+        ],
+        [
+          "=",
+          ". You must keep your WooPay information accurate and up-to-date. You can update your WooPay information by accessing your WooPay Dashboard using the email and phone number you signed up with. You should only use WooPay on a device that you own or control and it is your responsibility to prevent others from accessing your device's web browser to help prevent unauthorized purchases through WooPay."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Even when your saved WooPay information is used for a transaction, the transaction remains only between you and the merchant. Requesting the deletion of your WooPay information will not cancel any transactions you have already made or terminate any subscriptions you have already enrolled in. To cancel a transaction or terminate a subscription, you must contact the merchant directly."
+    },
+    {
+      "kind": "same",
+      "text": "d. Jetpack"
+    },
+    {
+      "kind": "change",
+      "before": "Jetpack supercharges your site by connecting to our infrastructure via various Jetpack plugins developed by Automattic (like Jetpack, Jetpack Boost, and Jetpack Search). To take advantage of the valuable features of Jetpack, your website is synced with our servers, as described on our What Data Does Jetpack Sync? support page . Any content you publish on a self-hosted website connected to Jetpack (\"Jetpack Content\") remains under your ownership and control.",
+      "after": "Jetpack supercharges your site by connecting to our infrastructure, either via a Jetpack connection or via various Jetpack plugins developed by Automattic (like Jetpack, Jetpack Boost, and Jetpack Search). To take advantage of the valuable features of Jetpack, your website is synced with our servers, as described on our What Data Does Jetpack Sync? support page . Any content you publish on a self-hosted website connected to Jetpack (\"Jetpack Content\") remains under your ownership and control.",
+      "words": [
+        [
+          "=",
+          "Jetpack supercharges your site by connecting to our infrastructure"
+        ],
+        [
+          "+",
+          ", either via a Jetpack connection or"
+        ],
+        [
+          "=",
+          " via various Jetpack plugins developed by Automattic (like Jetpack, Jetpack Boost, and Jetpack Search). To take advantage of the valuable features of Jetpack, your website is synced with our servers, as described on our What Data Does Jetpack Sync? support page . Any content you publish on a self-hosted website connected to Jetpack (\"Jetpack Content\") remains under your ownership and control."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Features and Enhanced Distribution. Jetpack includes various features, some of which are on by default when you activate Jetpack, and others that you need to enable manually. You can see your active features and choose which to activate or deactivate on your dashboard."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You grant us a worldwide, royalty-free, transferable, sub-licensable, non-exclusive license to use, reproduce, modify, distribute, adapt, publicly display, publish, copy, and store Jetpack Content for the purpose of providing and improving our products and Services and promoting your websites. This license also allows us to make any publicly-posted Content available to select third parties (through Firehose , for example) so that these third parties can analyze and distribute (but not publicly display) the Content through their services."
+    },
+    {
+      "kind": "change",
+      "before": "Prohibited Uses. Your website and Jetpack Content must comply with Jetpack's Service Guidelines , and you must comply with our advertising policy if you use our advertising features, like Blaze.",
+      "after": "Prohibited Uses. Your website and Jetpack Content must comply with Jetpack's Service Guidelines .",
+      "words": [
+        [
+          "=",
+          "Prohibited Uses. Your website and Jetpack Content must comply with Jetpack's Service Guidelines "
+        ],
+        [
+          "-",
+          ", and you must comply with our advertising policy if you use our advertising features, like Blaze"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "e. Jetpack CRM"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You also grant us a worldwide, royalty-free, transferable, sub-licensable, and non-exclusive license to use, reproduce, modify, distribute, adapt, and store your VaultPress Content for the purpose of operating and improving our products and Services."
+    },
+    {
+      "kind": "add",
+      "after": "g. Blaze",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Blaze enables you to advertise on some of the millions of pages across WordPress.com, Tumblr, and sites enrolled in WordAds . If you use Blaze (which may be available through our other Services), you must comply with our advertising policy .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "g. Ecommerce Services",
+      "after": "h. Ecommerce Services",
+      "words": [
+        [
+          "-",
+          "g"
+        ],
+        [
+          "+",
+          "h"
+        ],
+        [
+          "=",
+          ". Ecommerce Services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We offer Services and certain features via WooCommerce , WooCommerce Shipping & Tax , WordPress.com , and Jetpack that enable you to sell items (goods, content, services, etc.), receive payments on your website, or otherwise earn money, like WooCommerce Payments , WooPay , the Payments feature , and the Pay with PayPal block (collectively, \"Ecommerce Services\").",
+      "after": "We offer Services via Woo , WordPress.com , and Jetpack that enable you to sell items (goods, content, services, etc.), receive payments on your website, or otherwise earn money, like WooPayments , WooPay , and the Payments feature (collectively, \"Ecommerce Services\").",
+      "words": [
+        [
+          "=",
+          "We offer Services "
+        ],
+        [
+          "-",
+          "and certain features "
+        ],
+        [
+          "=",
+          "via "
+        ],
+        [
+          "-",
+          "WooCommerce , WooCommerce Shipping & Tax"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          " , WordPress.com , and Jetpack that enable you to sell items (goods, content, services, etc.), receive payments on your website, or otherwise earn money, like "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          " , WooPay , "
+        ],
+        [
+          "+",
+          "and "
+        ],
+        [
+          "=",
+          "the Payments feature"
+        ],
+        [
+          "-",
+          " , and the Pay with PayPal block"
+        ],
+        [
+          "=",
+          " (collectively, \"Ecommerce Services\")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you use Ecommerce Services, the terms in this subsection apply, along with the terms for any underlying Service that you use."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you're using Ecommerce Services, you must observe all Store Guidelines and, if hosted on WordPress.com, the User Guidelines as well."
+    },
+    {
+      "kind": "change",
+      "before": "If you're using Ecommerce Services to sell CBD and other hemp-derived products via WooCommerce, you must follow the WooCommerce Guidelines for CBD and Other Hemp-Derived Products .",
+      "after": "If you're using Ecommerce Services to sell CBD and other hemp-derived products using Woo, you must follow the Woo Guidelines for CBD and Other Hemp-Derived Products .",
+      "words": [
+        [
+          "=",
+          "If you're using Ecommerce Services to sell CBD and other hemp-derived products "
+        ],
+        [
+          "-",
+          "via"
+        ],
+        [
+          "+",
+          "using"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          ", you must follow the "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          " Guidelines for CBD and Other Hemp-Derived Products ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We may terminate your access to our Services or force refunds (where possible) to your subscribers and customers without notice to you if we determine (in our sole discretion) that your use violates the Agreement, or if a payment processor or regulatory authority requires it."
+    },
+    {
+      "kind": "change",
+      "before": "Fees and Negative Balances. In some cases, you pay us fees relating to the Ecommerce Services you use. For example, the fee for the Payments feature is a percentage (which depends on your plan) of the revenue your website generates through the Payment feature, and when you use the feature, you authorize Stripe to direct payment of that percentage to us. As another example, if you use WooCommerce Payments, there are transaction fees and dispute fees . Please note that we have no obligation to reimburse or refund these revenue-based fees when you issue refunds to your subscribers or customers.",
+      "after": "Fees and Negative Balances. In some cases, you pay us fees relating to the Ecommerce Services you use. For example, the fee for the Payments feature is a percentage (which depends on your plan) of the revenue your website generates through the Payment feature, and when you use the feature, you authorize Stripe to direct payment of that percentage to us. As another example, if you use WooPayments, there are transaction fees and dispute fees . Please note that we have no obligation to reimburse or refund these revenue-based fees when you issue refunds to your subscribers or customers.",
+      "words": [
+        [
+          "=",
+          "Fees and Negative Balances. In some cases, you pay us fees relating to the Ecommerce Services you use. For example, the fee for the Payments feature is a percentage (which depends on your plan) of the revenue your website generates through the Payment feature, and when you use the feature, you authorize Stripe to direct payment of that percentage to us. As another example, if you use "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          ", there are transaction fees and dispute fees . Please note that we have no obligation to reimburse or refund these revenue-based fees when you issue refunds to your subscribers or customers."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you have a negative account balance (for example because of fraud, chargebacks, or other operational issues) or we're obligated to pay or collect any fees relating to your ecommerce activities or your use of Ecommerce Services, you're responsible for those losses and fees, and we may collect payment for those losses and fees."
+    },
+    {
+      "kind": "change",
+      "before": "Tax Calculations. While some Ecommerce Services allow you to include sales taxes in transactions - for example, tax calculations may be provided by TaxJar - you shouldn't rely solely on these features. We work to keep our documents and tools up-to-date, but tax laws change rapidly; and we can't guarantee that tax calculations you receive through or in connection with our Services are complete and accurate. Tax laws also differ from jurisdiction to jurisdiction and may be interpreted differently by different authorities. We recommend consulting with a tax professional for your specific tax situation to assess the tax rates you should charge.",
+      "after": "Tax Calculations. While some Ecommerce Services allow you to include sales taxes in transactions - for example, tax calculations may be provided by Taxamo - you shouldn't rely solely on these features. We work to keep our documents and tools up-to-date, but tax laws change rapidly; and we can't guarantee that tax calculations you receive through or in connection with our Services are complete and accurate. Tax laws also differ from jurisdiction to jurisdiction and may be interpreted differently by different authorities. We recommend consulting with a tax professional for your specific tax situation to assess the tax rates you should charge.",
+      "words": [
+        [
+          "=",
+          "Tax Calculations. While some Ecommerce Services allow you to include sales taxes in transactions - for example, tax calculations may be provided by "
+        ],
+        [
+          "-",
+          "TaxJar"
+        ],
+        [
+          "+",
+          "Taxamo"
+        ],
+        [
+          "=",
+          " - you shouldn't rely solely on these features. We work to keep our documents and tools up-to-date, but tax laws change rapidly; and we can't guarantee that tax calculations you receive through or in connection with our Services are complete and accurate. Tax laws also differ from jurisdiction to jurisdiction and may be interpreted differently by different authorities. We recommend consulting with a tax professional for your specific tax situation to assess the tax rates you should charge."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If we're obligated to pay or collect Taxes on your ecommerce activities or your use of Ecommerce Services, you're responsible for these Taxes, and we may collect payment for them from you."
+    },
+    {
+      "kind": "change",
+      "before": "Third-Party Services. You may decide to use third-party services, like Stripe or PayPal to collect payment, TaxJar to calculate Taxes, or EasyPost to manage shipping. Please note that WooCommerce Payments is powered by Stripe. If you use WooCommerce Payments or any third-party services, some of your - and your customers' - data may be submitted directly to or passed to the respective third party, and the respective third party's terms of service, privacy policy, and other policies may apply. For example, Payments requires a Stripe account to manage payments, and when you use Stripe, you agree to their terms and policies . Please note that third-party services may also charge you fees to use or access their services, as Stripe does for Payments .",
+      "after": "Third-Party Services. You may decide to use third-party services, like Stripe or PayPal to collect payment or EasyPost to manage shipping. Please note that WooPayments is powered by Stripe. If you use WooPayments or any third-party services, some of your - and your customers' - data may be submitted directly to or passed to the respective third party, and the respective third party's terms of service, privacy policy, and other policies may apply. For example, Payments requires a Stripe account to manage payments, and when you use Stripe, you agree to their terms and policies . Please note that third-party services may also charge you fees to use or access their services, as Stripe does for Payments .",
+      "words": [
+        [
+          "=",
+          "Third-Party Services. You may decide to use third-party services, like Stripe or PayPal to collect payment"
+        ],
+        [
+          "-",
+          ", TaxJar to calculate Taxes,"
+        ],
+        [
+          "=",
+          " or EasyPost to manage shipping. Please note that "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          " is powered by Stripe. If you use "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          " or any third-party services, some of your - and your customers' - data may be submitted directly to or passed to the respective third party, and the respective third party's terms of service, privacy policy, and other policies may apply. For example, Payments requires a Stripe account to manage payments, and when you use Stripe, you agree to their terms and policies . Please note that third-party services may also charge you fees to use or access their services, as Stripe does for Payments ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We're not involved in these relationships, but may facilitate transactions or communication. For example, we may, on your behalf, receive notices or forms relating to your Stripe account."
+    },
+    {
+      "kind": "change",
+      "before": "Some of these third party services (like TaxJar, if you use Store ) may be enabled by default, but you can disable them before launching your store if you don't want to use them.",
+      "after": "Some of these third party services may be enabled by default, but you can disable them before launching your store if you don't want to use them.",
+      "words": [
+        [
+          "=",
+          "Some of these third party services"
+        ],
+        [
+          "-",
+          " (like TaxJar, if you use Store )"
+        ],
+        [
+          "=",
+          " may be enabled by default, but you can disable them before launching your store if you don't want to use them."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "More on WooCommerce Payments Specifically. As part of WooCommerce Payments, we may use certain third parties to fulfill our obligations to you, including integrating with payment processing third parties. You may be subject to the terms and conditions of those third parties, and using WooCommerce Payments means you agree to comply with those terms and conditions. In particular, you cannot use WooCommerce Payments to enable any person (including you) to benefit from restricted businesses or activities . If we use another third party to fulfill these services, you authorize us to share your payment method information with an alternative third-party payment processor that is or will be integrated into WooCommerce Payments.",
+      "after": "More on WooPayments Specifically. As part of WooPayments, we may use certain third parties to fulfill our obligations to you, including integrating with payment processing third parties. You may be subject to the terms and conditions of those third parties, and using WooPayments means you agree to comply with those terms and conditions. In particular, you cannot use WooPayments to enable any person (including you) to benefit from restricted businesses or activities . If we use another third party to fulfill these services, you authorize us to share your payment method information with an alternative third-party payment processor that is or will be integrated into WooPayments.",
+      "words": [
+        [
+          "=",
+          "More on "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          " Specifically. As part of "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          ", we may use certain third parties to fulfill our obligations to you, including integrating with payment processing third parties. You may be subject to the terms and conditions of those third parties, and using "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          " means you agree to comply with those terms and conditions. In particular, you cannot use "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          " to enable any person (including you) to benefit from restricted businesses or activities . If we use another third party to fulfill these services, you authorize us to share your payment method information with an alternative third-party payment processor that is or will be integrated into "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may refuse, condition, or suspend any transaction or account (including your use of WooCommerce Payments) if we believe you have violated the Agreement or that your activities or transactions expose you, us, or others to unacceptable risks, as determined by us in our sole discretion.",
+      "after": "We may refuse, condition, or suspend any transaction or account (including your use of WooPayments) if we believe you have violated the Agreement or that your activities or transactions expose you, us, or others to unacceptable risks, as determined by us in our sole discretion.",
+      "words": [
+        [
+          "=",
+          "We may refuse, condition, or suspend any transaction or account (including your use of "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          ") if we believe you have violated the Agreement or that your activities or transactions expose you, us, or others to unacceptable risks, as determined by us in our sole discretion."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You authorize us to share data relating to WooCommerce Payments with the applicable payment processing third party for their use in accordance with their privacy policy. Please refer to our privacy policy for details on how we otherwise collect, use, and disclose data made available to us as part of WooCommerce Payments.",
+      "after": "You authorize us to share data relating to WooPayments with the applicable payment processing third party for their use in accordance with their privacy policy. Please refer to our privacy policy for details on how we otherwise collect, use, and disclose data made available to us as part of WooPayments.",
+      "words": [
+        [
+          "=",
+          "You authorize us to share data relating to "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          " with the applicable payment processing third party for their use in accordance with their privacy policy. Please refer to our privacy policy for details on how we otherwise collect, use, and disclose data made available to us as part of "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may also offer you the ability to process certain transactions in-person through an in-person payments feature. As part of this feature, you may purchase or we may provide you with a point-of-sale (POS) terminal. These POS terminals are manufactured by third parties and are provided \"as-is\" and \"with all faults.\" Neither we or the third-party manufacturer offers you any warranty on these products.",
+      "after": "We may also offer you the ability to process certain transactions in-person through an in-person payments feature. As part of this feature, you may purchase or we may provide you with a point-of-sale (POS) terminal. These POS terminals are manufactured by third parties and are provided \"as-is\" and \"with all faults.\" Neither we nor the third-party manufacturer offers you any warranty on these products.",
+      "words": [
+        [
+          "=",
+          "We may also offer you the ability to process certain transactions in-person through an in-person payments feature. As part of this feature, you may purchase or we may provide you with a point-of-sale (POS) terminal. These POS terminals are manufactured by third parties and are provided \"as-is\" and \"with all faults.\" Neither we "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "nor"
+        ],
+        [
+          "=",
+          " the third-party manufacturer offers you any warranty on these products."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you receive a POS terminal, you agree to: (a) use it for your own lawful commercial purposes only, and not for any personal, family, or household use; (b) the Stripe Terminal Services Terms and Stripe Terminal Purchase Terms as applicable; (c) comply with all applicable international and national laws and regulations, including applicable customs or export control laws or regulations; (d) use it only within the country that we shipped it to, except that you may use a terminal that was shipped to the European Economic Area in another country in the European Economic Area, if that country is supported ; and (e) if you obtain equipment, software, or accessories branded by Verifone and shipped to you to an address in the United Kingdom or European Economic Area, you agree to comply with the Verifone Minimum Terms , as applicable."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Unless a refund is required by law, there are no refunds for POS terminals and all transactions are final."
+    },
+    {
+      "kind": "change",
+      "before": "More on WooPay Specifically. When you use WooCommerce Payments, WooPay may be available as a checkout option on your checkout page unless you remove it from your checkout options through your administrative controls. WooPay may not be available in all languages or jurisdictions, and we make no representation that WooPay is available for use in all locations or for all products or services. The use of saved WooPay information for a transaction does not change your obligations relating to the transaction, and we make no representations or warranties that the saved WooPay information is accurate or that the WooPay user is authorized to use any payment information they saved with WooPay. You acknowledge and agree that we are not and do not become a party to the transaction between you and your customer as a result of the use of WooPay and that we will not be responsible for any aspect of the products or services that you sell. By enabling WooPay on your site, you acknowledge that we may collect and process information about you, your customers, and your orders pursuant to our privacy policy . You will comply with any additional terms and conditions required by any third-party services associated with your use of WooPay.",
+      "after": "More on WooPay Specifically. When you use WooPayments, WooPay may be available as a checkout option on your checkout page unless you remove it from your checkout options through your administrative controls. WooPay may not be available in all languages or jurisdictions, and we make no representation that WooPay is available for use in all locations or for all products or services. The use of saved WooPay information for a transaction does not change your obligations relating to the transaction, and we make no representations or warranties that the saved WooPay information is accurate or that the WooPay user is authorized to use any payment information they saved with WooPay. You acknowledge and agree that we are not and do not become a party to the transaction between you and your customer as a result of the use of WooPay and that we will not be responsible for any aspect of the products or services that you sell. By enabling WooPay on your site:",
+      "words": [
+        [
+          "=",
+          "More on WooPay Specifically. When you use "
+        ],
+        [
+          "-",
+          "WooCommerce Payments"
+        ],
+        [
+          "+",
+          "WooPayments"
+        ],
+        [
+          "=",
+          ", WooPay may be available as a checkout option on your checkout page unless you remove it from your checkout options through your administrative controls. WooPay may not be available in all languages or jurisdictions, and we make no representation that WooPay is available for use in all locations or for all products or services. The use of saved WooPay information for a transaction does not change your obligations relating to the transaction, and we make no representations or warranties that the saved WooPay information is accurate or that the WooPay user is authorized to use any payment information they saved with WooPay. You acknowledge and agree that we are not and do not become a party to the transaction between you and your customer as a result of the use of WooPay and that we will not be responsible for any aspect of the products or services that you sell. By enabling WooPay on your site"
+        ],
+        [
+          "-",
+          ", you acknowledge that we may collect and process information about you, your customers, and your orders pursuant to our privacy policy . You will comply with any additional terms and conditions required by any third-party services associated with your use of WooPay."
+        ],
+        [
+          "+",
+          ":"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You acknowledge that we may collect and process information about you, your customers, and your orders pursuant to our privacy policy ;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You are bound to Google's Terms of Service (because WooPay uses Google's Places API for a smoother checkout for your customers);",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You will comply with any additional terms and conditions required by any third-party services associated with your use of WooPay.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "More on Shipping Services Specifically. Our shipping Services allow you to check shipping rates or buy shipping labels from certain mailing services, like UPS , USPS , DHL , and Canada Post . We're only an intermediary between you and these third parties; we aren't involved in any way with your product or its shipment. We also don't guarantee that the results you obtain from the use of these services (like rates, labels, or delivery timeframes) will be accurate or reliable."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You may not transfer or sell postage and/or shipping labels to a third party."
+    },
+    {
+      "kind": "change",
+      "before": "h. Artificial Intelligence",
+      "after": "i. Artificial Intelligence",
+      "words": [
+        [
+          "-",
+          "h"
+        ],
+        [
+          "+",
+          "i"
+        ],
+        [
+          "=",
+          ". Artificial Intelligence"
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We may offer features that incorporate artificial intelligence (AI), like blocks or plugins that enable you to use AI to generate content or images for your website or store."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "10. Intellectual Property"
+    },
+    {
+      "kind": "change",
+      "before": "The Agreement doesn't transfer any Automattic or third-party intellectual property to you, and all right, title, and interest in and to such property remains (as between Automattic and you) solely with Automattic. Automattic, WordPress, WordPress.com, WooCommerce, Jetpack, VaultPress, Happy Tools, Jetpack CRM, MailPoet, and all other trademarks, service marks, graphics, and logos used in connection with our websites or Services are trademarks or registered trademarks of Automattic (or Automattic's licensors). Other trademarks, service marks, graphics, and logos used in connection with our Services may be the trademarks of other third parties. Using our Services doesn't grant you any right or license to reproduce or otherwise use any Automattic or third-party trademarks.",
+      "after": "The Agreement doesn't transfer any Automattic or third-party intellectual property to you, and all right, title, and interest in and to such property remains (as between Automattic and you) solely with Automattic. Automattic, WordPress, WordPress.com, Woo, Jetpack, VaultPress, Happy Tools, Jetpack CRM, MailPoet, and all other trademarks, service marks, graphics, and logos used in connection with our websites or Services are trademarks or registered trademarks of Automattic (or Automattic's licensors). Other trademarks, service marks, graphics, and logos used in connection with our Services may be the trademarks of other third parties. Using our Services doesn't grant you any right or license to reproduce or otherwise use any Automattic or third-party trademarks.",
+      "words": [
+        [
+          "=",
+          "The Agreement doesn't transfer any Automattic or third-party intellectual property to you, and all right, title, and interest in and to such property remains (as between Automattic and you) solely with Automattic. Automattic, WordPress, WordPress.com, "
+        ],
+        [
+          "-",
+          "WooCommerce"
+        ],
+        [
+          "+",
+          "Woo"
+        ],
+        [
+          "=",
+          ", Jetpack, VaultPress, Happy Tools, Jetpack CRM, MailPoet, and all other trademarks, service marks, graphics, and logos used in connection with our websites or Services are trademarks or registered trademarks of Automattic (or Automattic's licensors). Other trademarks, service marks, graphics, and logos used in connection with our Services may be the trademarks of other third parties. Using our Services doesn't grant you any right or license to reproduce or otherwise use any Automattic or third-party trademarks."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11. Third-Party Services"
+    },
+    {
+      "kind": "same",
+      "text": "While using the Services, you may enable, use, or purchase services, products, software, embeds, or applications (like themes, extensions, plugins, blocks, or point-of-sale terminals) provided or manufactured by a third party or yourself (\"Third-Party Services\")."
+    },
+    {
+      "kind": "change",
+      "before": "If you use any Third-Party Services, you understand that:",
+      "after": "If you use any Third-Party Services, you understand and agree that:",
+      "words": [
+        [
+          "=",
+          "If you use any Third-Party Services, you understand "
+        ],
+        [
+          "+",
+          "and agree "
+        ],
+        [
+          "=",
+          "that:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Third-Party Services aren't vetted, endorsed, or controlled by Automattic."
+    },
+    {
+      "kind": "change",
+      "before": "Any use of a Third-Party Service is at your own risk, and we won't be responsible or liable to anyone for Third-Party Services.",
+      "after": "Any use of a Third-Party Service is at your own risk, and we won't be responsible or liable to you or anyone else for Third-Party Services.",
+      "words": [
+        [
+          "=",
+          "Any use of a Third-Party Service is at your own risk, and we won't be responsible or liable to "
+        ],
+        [
+          "+",
+          "you or "
+        ],
+        [
+          "=",
+          "anyone"
+        ],
+        [
+          "+",
+          " else"
+        ],
+        [
+          "=",
+          " for Third-Party Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Even if you purchase a third-party extension through a marketplace we operate, any services related to that extension are subject to and governed by the terms and policies of the third party (\"Third Party\").",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your use is solely between you and the respective third party (\"Third Party\") and is governed by the Third Party's terms and policies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Some Third-Party Services may request or require access to your data - or to your visitors' or customers' data - through things like pixels or cookies. If you use the Third-Party Service or grant them access, the data will be handled in accordance with the Third Party's privacy policy and practices, which you should carefully review before you use any Third-Party Services. Third-Party Services may not work appropriately with our Services and we may not be able to provide support for issues caused by any Third-Party Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "12. Changes"
+    },
+    {
+      "kind": "change",
+      "before": "We may modify the Terms from time to time, for example, to reflect changes to our Services (e.g., adding new features or benefits to our Services or retiring certain features of certain Services) or for legal, regulatory, or security reasons. If we do this, we'll provide notice of the changes, such as by posting the amended Terms and updating the \"Last Updated\" date or, if the changes, in our sole discretion, are material, we may notify you through our Services or other communications. Any changes will apply on a going-forward basis, and, unless we say otherwise, the amended Terms will be effective immediately. By continuing to use our Services after we've notified you, you agree to be bound by the new Terms. You have the right to object to any changes at any time by ceasing your use of our Services and may cancel any subscription you have.",
+      "after": "We may modify the Terms from time to time, for example, to reflect changes to our Services (e.g., adding new features or benefits to our Services or retiring certain features of certain Services) or for legal, regulatory, or security reasons. If we do this, we'll provide notice of the changes, such as by posting the amended Terms and updating the \"Last Updated\" date or, if the changes, in our sole discretion, are material, we may notify you through our Services or other communications. Any changes will apply on a going-forward basis, and, unless we say otherwise, the amended Terms will be effective immediately. By continuing to use our Services after we've notified you, you agree to be bound by the new Terms. You have the right to object to any changes at any time by ceasing your use of our Services and canceling any subscription you have.",
+      "words": [
+        [
+          "=",
+          "We may modify the Terms from time to time, for example, to reflect changes to our Services (e.g., adding new features or benefits to our Services or retiring certain features of certain Services) or for legal, regulatory, or security reasons. If we do this, we'll provide notice of the changes, such as by posting the amended Terms and updating the \"Last Updated\" date or, if the changes, in our sole discretion, are material, we may notify you through our Services or other communications. Any changes will apply on a going-forward basis, and, unless we say otherwise, the amended Terms will be effective immediately. By continuing to use our Services after we've notified you, you agree to be bound by the new Terms. You have the right to object to any changes at any time by ceasing your use of our Services and "
+        ],
+        [
+          "-",
+          "may cancel"
+        ],
+        [
+          "+",
+          "canceling"
+        ],
+        [
+          "=",
+          " any subscription you have."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "13. Termination"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "17. Indemnification"
+    },
+    {
+      "kind": "change",
+      "before": "You agree to indemnify and hold harmless Automattic, its contractors, and its licensors, and their respective directors, officers, employees, and agents from and against any and all losses, liabilities, demands, damages, costs, claims, and expenses, including attorneys' fees, arising out of or related to your use of our Services, including but not limited to your violation of the Agreement or any agreement with a provider of third-party services used in connection with the Services, Content that you post, and any ecommerce activities conducted through your or another user's website.",
+      "after": "You agree to indemnify and hold harmless Automattic, its contractors, and its licensors, and their respective directors, officers, employees, and agents from and against any and all losses, liabilities, demands, damages, costs, claims, and expenses, including attorneys' fees, arising out of or related to your use of our Services, including but not limited to your violation of the Agreement or any agreement with a provider of third-party services used in connection with the Services or applicable law , Content that you post, and any ecommerce activities conducted through your or another user's website.",
+      "words": [
+        [
+          "=",
+          "You agree to indemnify and hold harmless Automattic, its contractors, and its licensors, and their respective directors, officers, employees, and agents from and against any and all losses, liabilities, demands, damages, costs, claims, and expenses, including attorneys' fees, arising out of or related to your use of our Services, including but not limited to your violation of the Agreement or any agreement with a provider of third-party services used in connection with the Services"
+        ],
+        [
+          "+",
+          " or applicable law "
+        ],
+        [
+          "=",
+          ", Content that you post, and any ecommerce activities conducted through your or another user's website."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "18. US Economic Sanctions"
+    }
+  ]
+}

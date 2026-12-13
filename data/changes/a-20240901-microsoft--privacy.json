@@ -1,0 +1,617 @@
+{
+  "id": "a-20240901-microsoft--privacy",
+  "app_id": "microsoft",
+  "app_name": "Microsoft account",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://privacy.microsoft.com/en-us/privacystatement",
+  "detected_at": "2024-09-01T03:03:33Z",
+  "previous_check": "2024-08-01",
+  "wayback_url": "https://web.archive.org/web/20240901030333/https://privacy.microsoft.com/en-us/privacystatement",
+  "previous_wayback_url": "https://web.archive.org/web/20240801010742/https://privacy.microsoft.com/en-us/privacystatement",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "de-identified data",
+    "improve our services",
+    "model training",
+    "models"
+  ],
+  "summary": "7 paragraphs added, 7 paragraphs edited. Changed wording mentions “AI”, “de-identified data”, “improve our services”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models. Learn more here .",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 7,
+    "removed": 0,
+    "edited": 7
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial intelligence or AI), we manually review some of the output produced by the automated methods against the underlying data."
+    },
+    {
+      "kind": "add",
+      "after": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models. Learn more here .",
+      "ai_terms": [
+        "AI",
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Microsoft uses the data we collect to provide you rich, interactive experiences. In particular, we use data to:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Our processing of personal data for these purposes includes both automated and manual (human) methods of processing. Our automated methods often are related to and supported by our manual methods. For example, to build, train, and improve the accuracy of our automated methods of processing (including artificial intelligence or AI), we manually review some of the output produced by the automated methods against the underlying data."
+    },
+    {
+      "kind": "add",
+      "after": "As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models. Learn more here .",
+      "ai_terms": [
+        "AI",
+        "improve our services",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Purposes and legal bases for processing",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "When we process personal data about you, we do so with your consent and/or as required to provide the products you use, operate our business, meet our contractual and legal obligations, protect the security of our systems and our customers, or fulfill other legitimate interests of Microsoft as described in this section and in the Reasons we share personal data section of this privacy statement. When we transfer personal data from the European Economic Area, we do so based on a variety of legal mechanisms, as described in the Where we store and process personal data section of this privacy statement.",
+      "after": "When we process personal data about you, we do so with your consent and/or as required to provide the products you use, operate our business, meet our contractual and legal obligations, protect the security and safety of our systems and our customers, or fulfill other legitimate interests of Microsoft or third parties as described in this section and in the Reasons we share personal data section of this privacy statement. Our bases for processing your personal data may vary depending on how and across what products and services we process your data.",
+      "words": [
+        [
+          "=",
+          "When we process personal data about you, we do so with your consent and/or as required to provide the products you use, operate our business, meet our contractual and legal obligations, protect the security "
+        ],
+        [
+          "+",
+          "and safety "
+        ],
+        [
+          "=",
+          "of our systems and our customers, or fulfill other legitimate interests of Microsoft"
+        ],
+        [
+          "+",
+          " or third parties"
+        ],
+        [
+          "=",
+          " as described in this section and in the Reasons we share personal data section of this privacy statement. "
+        ],
+        [
+          "-",
+          "When"
+        ],
+        [
+          "+",
+          "Our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "we"
+        ],
+        [
+          "+",
+          "bases"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "transfer"
+        ],
+        [
+          "+",
+          "for processing your"
+        ],
+        [
+          "=",
+          " personal data "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "vary"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "European"
+        ],
+        [
+          "+",
+          "depending"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Economic"
+        ],
+        [
+          "+",
+          "on"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Area,"
+        ],
+        [
+          "+",
+          "how and across what products and services"
+        ],
+        [
+          "=",
+          " we "
+        ],
+        [
+          "-",
+          "do so based on a variety of legal mechanisms, as described in the Where we store and "
+        ],
+        [
+          "=",
+          "process "
+        ],
+        [
+          "-",
+          "personal"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " data"
+        ],
+        [
+          "-",
+          " section of this privacy statement"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When we process personal data based on our or a third partyâs legitimate interests, we consider and balance those interests against your rights and freedoms, and we will only process your personal data where the legitimate interests we have in processing are not outweighed by your interests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "When we transfer personal data from the European Economic Area, we do so based on a variety of legal mechanisms, as described in the Where we store and process personal data section of this privacy statement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "More on the purposes of processing:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Product activation . We use dataâsuch as device and application type, location, and unique device, application, network, and subscription identifiersâto activate products that require activation."
+    },
+    {
+      "kind": "change",
+      "before": "Product development . We use data to develop new products. For example, we use data, often de-identified, to better understand our customersâ computing and productivity needs which can shape the development of new products.",
+      "after": "Product development . We use data to develop new products. For example, we use data, often de-identified, to better understand our customersâ computing and productivity needs, and to train and fine-tune AI models, which can shape the development of new products.",
+      "words": [
+        [
+          "=",
+          "Product development . We use data to develop new products. For example, we use data, often de-identified, to better understand our customersâ computing and productivity needs"
+        ],
+        [
+          "+",
+          ", and to train and fine-tune AI models,"
+        ],
+        [
+          "=",
+          " which can shape the development of new products."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "de-identified data",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Customer support . We use data to troubleshoot and diagnose product problems, repair customersâ devices, and provide other customer care and support services, including to help us provide, improve, and secure the quality of our products, services, and training, and to investigate security incidents. Call recording data may also be used to authenticate or identify you based on your voice to enable Microsoft to provide support services and investigate security incidents."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Protecting rights and property . We use data to detect and prevent fraud, resolve disputes, enforce agreements, and protect our property. For example, we use data to confirm the validity of software licenses to reduce piracy. We may use automated processes to detect and prevent activities that violate our rights and the rights of others, such as fraud."
+    },
+    {
+      "kind": "change",
+      "before": "Legal compliance . We process data to comply with law. For example, we use the age of our customers to assist us in meeting our obligations to protect childrenâs privacy. We also process contact information and credentials to help customers exercise their data protection rights.",
+      "after": "Legal compliance . We process data to comply with applicable laws. For example, we use the age of our customers to assist us in meeting our obligations to protect childrenâs privacy. We also process contact information and credentials to help customers exercise their data protection rights.",
+      "words": [
+        [
+          "=",
+          "Legal compliance . We process data to comply with "
+        ],
+        [
+          "-",
+          "law"
+        ],
+        [
+          "+",
+          "applicable laws"
+        ],
+        [
+          "=",
+          ". For example, we use the age of our customers to assist us in meeting our obligations to protect childrenâs privacy. We also process contact information and credentials to help customers exercise their data protection rights."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Research. With appropriate technical and organizational measures to safeguard individualsâ rights and freedoms, we use data to conduct research, including advanced machine learning and artificial intelligence capabilities for the benefit of the public interest and scientific purposes."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you are a U.S. resident, we process your personal data in accordance with applicable U.S. state data privacy laws, including the California Consumer Privacy Act (CCPA). This section of our privacy statement contains information required by the CCPA and other U.S. state data privacy laws and supplements our privacy statement."
+    },
+    {
+      "kind": "change",
+      "before": "Please note that recent changes to the CCPA and other state data privacy laws are set to take effect in 2023; however, the rules implementing some of these laws have not yet been finalized. We are continuously working to better comply with these laws, and we will update our processes and disclosures as these implementing rules are finalized.",
+      "after": "Please note that rules implementing some of these laws have not yet been finalized. We will update our processes, disclosures, and this notice as these implementing rules are finalized, and as otherwise necessary.",
+      "words": [
+        [
+          "=",
+          "Please note that"
+        ],
+        [
+          "-",
+          " recent changes to the CCPA and other state data privacy laws are set to take effect in 2023; however, the"
+        ],
+        [
+          "=",
+          " rules implementing some of these laws have not yet been finalized. We "
+        ],
+        [
+          "-",
+          "are continuously working to better comply with these laws, and we "
+        ],
+        [
+          "=",
+          "will update our processes"
+        ],
+        [
+          "+",
+          ", disclosures,"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "disclosures"
+        ],
+        [
+          "+",
+          "this notice"
+        ],
+        [
+          "=",
+          " as these implementing rules are finalized"
+        ],
+        [
+          "+",
+          ", and as otherwise necessary"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please also see our U.S. State Data Privacy Laws Notice and our Consumer Health Data Privacy Policy for additional information about the data we collect, process, share and disclose, and your rights under applicable U.S. state data privacy laws."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Please see the Advertising section for more information about our advertising practices, and our U.S. State Data Privacy Laws Notice for more information on âsharingâ for personalized advertising purposes under applicable U.S. state laws."
+    },
+    {
+      "kind": "change",
+      "before": "Rights . You have the right to request that we (i) disclose what personal data we collect, use, disclose, share, and sell, (ii) delete your personal data, (iii) correct your personal data, (iv) restrict the use and disclosure of your sensitive data, and (v) opt-out of âsharingâ your personal data with third parties for personalized advertising purposes on third party sites. You may make these requests yourself or through an authorized agent. If you use an authorized agent, we provide your agent with detailed guidance on how to exercise your privacy rights. Please see our U.S. State Data Privacy Laws Notice for additional information on how to exercise these rights. Please also see our Washington State Consumer Health Data Privacy Policy for information on the rights available under Washington law.",
+      "after": "Rights . You have the right to (i) know what personal data we collect, use, disclose, âshareâ, and sell, (ii) delete your personal data, (iii) correct your personal data, (iv) restrict the use and disclosure of your sensitive data, (v) receive a copy of your personal data, and (vi) opt-out of âsharingâ your personal data with third parties for personalized advertising purposes on third party sites. You may make these requests yourself or through an authorized agent. If you use an authorized agent, we provide your agent with detailed guidance on how to exercise your privacy rights. Please see our U.S. State Data Privacy Laws Notice for additional information on how to exercise these rights.",
+      "words": [
+        [
+          "=",
+          "Rights . You have the right to "
+        ],
+        [
+          "-",
+          "request that we "
+        ],
+        [
+          "=",
+          "(i) "
+        ],
+        [
+          "-",
+          "disclose"
+        ],
+        [
+          "+",
+          "know"
+        ],
+        [
+          "=",
+          " what personal data we collect, use, disclose, "
+        ],
+        [
+          "-",
+          "share"
+        ],
+        [
+          "+",
+          "âshareâ"
+        ],
+        [
+          "=",
+          ", and sell, (ii) delete your personal data, (iii) correct your personal data, (iv) restrict the use and disclosure of your sensitive data, "
+        ],
+        [
+          "+",
+          "(v) receive a copy of your personal data, "
+        ],
+        [
+          "=",
+          "and ("
+        ],
+        [
+          "-",
+          "v"
+        ],
+        [
+          "+",
+          "vi"
+        ],
+        [
+          "=",
+          ") opt-out of âsharingâ your personal data with third parties for personalized advertising purposes on third party sites. You may make these requests yourself or through an authorized agent. If you use an authorized agent, we provide your agent with detailed guidance on how to exercise your privacy rights. Please see our U.S. State Data Privacy Laws Notice for additional information on how to exercise these rights."
+        ],
+        [
+          "-",
+          " Please also see our Washington State Consumer Health Data Privacy Policy for information on the rights available under Washington law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You may have additional rights related to your consumer health data as defined by applicable state consumer health privacy laws. Please see our Consumer Health Data Privacy Policy for information on the rights available under Washington Stateâs My Health My Data Act (MHMDA) and other applicable U.S. consumer health privacy laws.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you have a Microsoft account, you can exercise your rights through the Microsoft privacy dashboard , which requires you to log in to your Microsoft account. If you have an additional request or questions after using the dashboard, you may contact Microsoft at the address in the How to contact us section, use our web form , or call our US toll free number +1 (844) 931 2038. If you do not have an account, you may exercise your rights by contacting us as described above. We may ask for additional information, such as your country of residence, email address, and phone number to validate your request before honoring the request.",
+      "after": "If you have a Microsoft account, you can exercise your rights through the Microsoft privacy dashboard , which requires you to log in to your Microsoft account. If you have an additional request or questions after using the dashboard, you may contact Microsoft at the address in the How to contact us section, use our web form , or call our US toll free number +1 (844) 931 2038. If you do not have an account, you may exercise your rights by contacting us as described above. To further protect your personal data, we may ask for additional information, such as your country of residence, email address, and phone number to validate your identity and request before honoring the request.",
+      "words": [
+        [
+          "=",
+          "If you have a Microsoft account, you can exercise your rights through the Microsoft privacy dashboard , which requires you to log in to your Microsoft account. If you have an additional request or questions after using the dashboard, you may contact Microsoft at the address in the How to contact us section, use our web form , or call our US toll free number +1 (844) 931 2038. If you do not have an account, you may exercise your rights by contacting us as described above. "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "To further protect your personal data, we"
+        ],
+        [
+          "=",
+          " may ask for additional information, such as your country of residence, email address, and phone number to validate your "
+        ],
+        [
+          "+",
+          "identity and "
+        ],
+        [
+          "=",
+          "request before honoring the request."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You may indicate your choice to opt-out of the sharing of your personal data with third parties for personalized advertising on third party sites by visiting our sharing opt-out page. You can also control the personalized advertising you see on Microsoft properties by visiting our opt-out page."
+    },
+    {
+      "kind": "same",
+      "text": "We do not use or disclose your sensitive data for purposes other than those listed below, without your consent, or as permitted or required under applicable laws. So, we do not offer an ability to limit the use of sensitive data."
+    },
+    {
+      "kind": "add",
+      "after": "If you have made a request to Microsoft to know, delete, correct, or receive your personal information and believe your request was denied by Microsoft, you can exercise your right to appeal the results of your request by contacting our privacy support team via our web form. If your appeal is unsuccessful and depending upon the state where you live, you may have the right to raise a concern or lodge a complaint with your state attorney general.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You have a right not to receive discriminatory treatment if you exercise your privacy rights. We will not discriminate against you if you exercise your privacy rights."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Parties that control collection of personal data . In certain situations, we may allow a third party to control the collection of your personal data. For example, third party applications or extensions that run on Windows or Edge browser may collect personal data based on their own practices."
+    },
+    {
+      "kind": "change",
+      "before": "Microsoft allows advertising companies to collect information about your interactions with our websites in order to deliver personalized ads on Microsoftâs behalf. These companies include: Meta, LinkedIn, Google, and Adobe.",
+      "after": "Microsoft allows advertising companies to collect information about your interactions with our websites in order to deliver personalized ads on Microsoftâs behalf. You can view our third party ad partners on the U.S. State Data Privacy Laws Notice , and opt-out of data sharing with third parties at our opt-out page .",
+      "words": [
+        [
+          "=",
+          "Microsoft allows advertising companies to collect information about your interactions with our websites in order to deliver personalized ads on Microsoftâs behalf. "
+        ],
+        [
+          "-",
+          "These"
+        ],
+        [
+          "+",
+          "You"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "companies"
+        ],
+        [
+          "+",
+          "can"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "include:"
+        ],
+        [
+          "+",
+          "view"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Meta,"
+        ],
+        [
+          "+",
+          "our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "LinkedIn,"
+        ],
+        [
+          "+",
+          "third"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Google"
+        ],
+        [
+          "+",
+          "party ad partners on the U.S. State Data Privacy Laws Notice "
+        ],
+        [
+          "=",
+          ", and "
+        ],
+        [
+          "-",
+          "Adobe"
+        ],
+        [
+          "+",
+          "opt-out of data sharing with third parties at our opt-out page "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Advertising allows us to provide, support, and improve some of our products. Microsoft does not use what you say in email, human-to-human chat, video calls or voice mail, or your documents, photos, or other personal files to target ads to you. We use other data, detailed below, for advertising on our Microsoft properties and on third-party properties. For example:"
+    }
+  ]
+}

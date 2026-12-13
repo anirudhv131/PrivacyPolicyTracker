@@ -1,0 +1,139 @@
+{
+  "id": "a-20250501-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2025-05-01T15:49:55Z",
+  "previous_check": "2025-04-01",
+  "wayback_url": "https://web.archive.org/web/20250501154955/https://support.google.com/gemini/answer/13594961",
+  "previous_wayback_url": "https://web.archive.org/web/20250401015843/https://support.google.com/gemini/answer/13594961",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "machine learning",
+    "model training"
+  ],
+  "summary": "1 paragraph edited, 6 paragraphs removed. Changed wording mentions “machine learning”, “model training”.",
+  "excerpt": "At this time, we don't use the actual images you upload or their pixels to train our generative machine-learning technologies, unless they're included in feedback. Content is reviewed and used to help keep Gemini safe. If you submit feedback on a Gemini App response , the last image uploaded in the same…",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 6,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "How does Google use my uploaded files?"
+    },
+    {
+      "kind": "remove",
+      "before": "How do I review and control my generated images?",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "How does Google work with my generated images?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What happens with my data that Gemini shares with connected apps?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How we limit use of your actual images"
+    },
+    {
+      "kind": "change",
+      "before": "At this time, we don't use the actual images you upload or their pixels to improve our generative machine-learning technologies, unless they're included in feedback. If you submit feedback on a Gemini App response , the last image uploaded in the same conversation before that response is included as part of your feedback, unless you opt out. Google uses this data like all other feedback you provide. Learn more about how Google uses your feedback .",
+      "after": "At this time, we don't use the actual images you upload or their pixels to train our generative machine-learning technologies, unless they're included in feedback. Content is reviewed and used to help keep Gemini safe. If you submit feedback on a Gemini App response , the last image uploaded in the same conversation (including an edited version) before that response is included as part of your feedback, unless you opt out. Google uses this data like all other feedback you provide. Learn more about how Google uses your feedback .",
+      "words": [
+        [
+          "=",
+          "At this time, we don't use the actual images you upload or their pixels to "
+        ],
+        [
+          "-",
+          "improve"
+        ],
+        [
+          "+",
+          "train"
+        ],
+        [
+          "=",
+          " our generative machine-learning technologies, unless they're included in feedback"
+        ],
+        [
+          "+",
+          ". Content is reviewed and used to help keep Gemini safe"
+        ],
+        [
+          "=",
+          ". If you submit feedback on a Gemini App response , the last image uploaded in the same conversation"
+        ],
+        [
+          "+",
+          " (including an edited version)"
+        ],
+        [
+          "=",
+          " before that response is included as part of your feedback, unless you opt out. Google uses this data like all other feedback you provide. Learn more about how Google uses your feedback ."
+        ]
+      ],
+      "ai_terms": [
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "As we provide new features and improve our services, we will be transparent if we use your images differently."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "As we provide new features and improve our services, we will be transparent if we use your uploaded files differently."
+    },
+    {
+      "kind": "remove",
+      "before": "Generated images",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can review your generated images in your pinned chats, recent chats, and Gemini Apps Activity. You can delete your prompts, which also deletes any images generated in those prompt responses, in your Gemini Apps Activity .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Google uses this data, consistent with our Gemini Apps Privacy Notice , to provide, improve, and develop Google products and services and machine learning technologies.",
+      "ai_terms": [
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "When you submit feedback on responses from Gemini Apps , Google uses this data like all other feedback you provide. Learn more about how Google uses your feedback .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Connected apps in Gemini"
+    }
+  ]
+}

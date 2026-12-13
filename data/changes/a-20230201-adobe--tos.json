@@ -1,0 +1,69 @@
+{
+  "id": "a-20230201-adobe--tos",
+  "app_id": "adobe",
+  "app_name": "Adobe Creative Cloud",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.adobe.com/legal/terms.html",
+  "detected_at": "2023-02-01T01:04:22Z",
+  "previous_check": "2023-01-01",
+  "wayback_url": "https://web.archive.org/web/20230201010422/https://www.adobe.com/legal/terms.html",
+  "previous_wayback_url": "https://web.archive.org/web/20230101000029/https://www.adobe.com/legal/terms.html",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "ML",
+    "algorithm",
+    "artificial intelligence",
+    "machine learning",
+    "model training"
+  ],
+  "summary": "1 paragraph edited. Changed wording mentions “AI”, “ML”, “algorithm”, “artificial intelligence”, “machine learning”.",
+  "excerpt": "17. No Modifications, Reverse Engineering, Artificial Intelligence/Machine Learning (AI/ML). Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you may not (and will not allow third parties to) (A) modify, port,…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "16.2 Availability. Our webpages may be accessible worldwide, but this does not mean all Services and Software are available in your country or that user-generated content available via the Services and Software is legal or available in your country. Access to certain Services (or certain Service features) or Software in certain countries may be blocked by us or foreign governments. It is your responsibility to make sure your use of the Services and Software is legal or available where you use them. Services and Software are not available in all languages."
+    },
+    {
+      "kind": "change",
+      "before": "17. 17. No Modifications, Reverse Engineering, Artificial Intelligence/Machine Learning (AI/ML). Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you may not (and will not allow third parties to) (A) modify, port, adapt, or translate any portion of the Services or Software; (B) reverse engineer (including but not limited to monitoring or tracking the inputs and outputs flowing through a system or an application in order to recreate that system), decompile, disassemble, or otherwise attempt to discover, within any Service or Software, the source code, data representations or underlying algorithms, processes, methods, and any other portion of such Service or Software; or (C) use, or allow third parties to use, the Services or Software (or any content, data, output, or other information received or derived from the Services or Software) to directly or indirectly create, train, test, or otherwise improve any machine learning algorithms or artificial intelligence systems contained within the Services or Software, including any architectures, models, or weights (which is considered Adobe's confidential and proprietary information). If the laws of your jurisdiction give you the right to decompile the Services or Software to obtain information necessary to render the licensed portions of the Services or Software interoperable with other software, you must first request such information from us. We may, in our discretion, either provide such information to you or impose reasonable conditions, including a reasonable fee, on your decompilation of the Services or Software to ensure that our and our licensors' and suppliers' proprietary rights in the Services and Software are protected.",
+      "after": "17. No Modifications, Reverse Engineering, Artificial Intelligence/Machine Learning (AI/ML). Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you may not (and will not allow third parties to) (A) modify, port, adapt, or translate any portion of the Services or Software; (B) reverse engineer (including but not limited to monitoring or tracking the inputs and outputs flowing through a system or an application in order to recreate that system), decompile, disassemble, or otherwise attempt to discover, within any Service or Software, the source code, data representations or underlying algorithms, processes, methods, and any other portion of such Service or Software; or (C) use, or allow third parties to use, the Services or Software (or any content, data, output, or other information received or derived from the Services or Software) to directly or indirectly create, train, test, or otherwise improve any machine learning algorithms or artificial intelligence systems contained within the Services or Software, including any architectures, models, or weights (which is considered Adobe's confidential and proprietary information). If the laws of your jurisdiction give you the right to decompile the Services or Software to obtain information necessary to render the licensed portions of the Services or Software interoperable with other software, you must first request such information from us. We may, in our discretion, either provide such information to you or impose reasonable conditions, including a reasonable fee, on your decompilation of the Services or Software to ensure that our and our licensors' and suppliers' proprietary rights in the Services and Software are protected.",
+      "words": [
+        [
+          "-",
+          "17. "
+        ],
+        [
+          "=",
+          "17. No Modifications, Reverse Engineering, Artificial Intelligence/Machine Learning (AI/ML). Certain elements of the Services and Software constitute our (or our licensors') confidential information. Except as expressly permitted in the Terms, you may not (and will not allow third parties to) (A) modify, port, adapt, or translate any portion of the Services or Software; (B) reverse engineer (including but not limited to monitoring or tracking the inputs and outputs flowing through a system or an application in order to recreate that system), decompile, disassemble, or otherwise attempt to discover, within any Service or Software, the source code, data representations or underlying algorithms, processes, methods, and any other portion of such Service or Software; or (C) use, or allow third parties to use, the Services or Software (or any content, data, output, or other information received or derived from the Services or Software) to directly or indirectly create, train, test, or otherwise improve any machine learning algorithms or artificial intelligence systems contained within the Services or Software, including any architectures, models, or weights (which is considered Adobe's confidential and proprietary information). If the laws of your jurisdiction give you the right to decompile the Services or Software to obtain information necessary to render the licensed portions of the Services or Software interoperable with other software, you must first request such information from us. We may, in our discretion, either provide such information to you or impose reasonable conditions, including a reasonable fee, on your decompilation of the Services or Software to ensure that our and our licensors' and suppliers' proprietary rights in the Services and Software are protected."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "ML",
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "18. Miscellaneous."
+    }
+  ]
+}

@@ -1,0 +1,3737 @@
+{
+  "id": "a-20240203-docusign--privacy",
+  "app_id": "docusign",
+  "app_name": "DocuSign",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.docusign.com/privacy",
+  "detected_at": "2024-02-03T06:36:42Z",
+  "previous_check": "2024-01-01",
+  "wayback_url": "https://web.archive.org/web/20240203063642/https://www.docusign.com/privacy",
+  "previous_wayback_url": "https://web.archive.org/web/20240101234930/https://www.docusign.com/privacy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "de-identified data",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "289 paragraphs added, 45 paragraphs edited, 90 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “de-identified data”, “machine learning”, “model training”. It appears to cover training on user content.",
+  "excerpt": "Building, training and maintaining our artificial intelligence models through machine learning that power certain of our Services using de-identified Customer Data (with customer consent)",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 289,
+    "removed": 90,
+    "edited": 45
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Purpose"
+    },
+    {
+      "kind": "change",
+      "before": "At DocuSign, privacy is a priority. The purpose of this document is to set out how DocuSign, Inc. and its affiliates (\"us,\" \"our,\" or \"we\") collect, use, store, or otherwise process personal information about customers and other individuals (collectively \"you\") who access or use our websites, including docusign.com and docusign.net, our mobile applications, our web client or professional client, and/or any of our other websites, products, or services that link to this Privacy Notice (the \"Services\"). By using our Services, you understand that we will collect and use your personal information as described in this Privacy Notice.",
+      "after": "At DocuSign, protecting privacy is a key priority. The purpose of this document is to set out how DocuSign, Inc. and its affiliates (\"us,\" \"our,\" or \"we\") collect, use, store, or otherwise process personal information about customers and other individuals (collectively \"you\") who access or use our websites, including docusign.com and docusign.net, our mobile applications, our web client or professional client, and/or any of our other websites, products, or services that link to this Privacy Notice (the \"Services\"). By using our Services, you understand that we will collect and use your personal information as described in this Privacy Notice.",
+      "words": [
+        [
+          "=",
+          "At DocuSign,"
+        ],
+        [
+          "+",
+          " protecting"
+        ],
+        [
+          "=",
+          " privacy is a"
+        ],
+        [
+          "+",
+          " key"
+        ],
+        [
+          "=",
+          " priority. The purpose of this document is to set out how DocuSign, Inc. and its affiliates (\"us,\" \"our,\" or \"we\") collect, use, store, or otherwise process personal information about customers and other individuals (collectively \"you\") who access or use our websites, including docusign.com and docusign.net, our mobile applications, our web client or professional client, and/or any of our other websites, products, or services that link to this Privacy Notice (the \"Services\"). By using our Services, you understand that we will collect and use your personal information as described in this Privacy Notice."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "In some cases, we may process your personal information pursuant to an agreement with a third party organization. In those cases, the terms of that agreement may govern how we process your personal information. If you believe a third party organization has asked us to process your personal information on their behalf, please consult with them in the first instance as they will be responsible for how we process your information. This Privacy Notice (\"Notice\") does not apply to any third-party websites and apps that you may use, including those to which we link in our Services. You should review the terms and policies for third-party websites and apps before clicking on any links.",
+      "after": "In some cases, we may process your personal information pursuant to an agreement with a third-party organization. In those cases, the terms of that agreement may govern how we process your personal information. If you believe a third-party organization has asked us to process your personal information on their behalf, please consult with them in the first instance, as they will be responsible for how we process your information. This Privacy Notice (\"Notice\") does not apply to any third-party websites and apps that you may use, including those to which we link in our Services. You should review the terms and policies for third-party websites and apps before clicking on any links.",
+      "words": [
+        [
+          "=",
+          "In some cases, we may process your personal information pursuant to an agreement with a "
+        ],
+        [
+          "-",
+          "third party"
+        ],
+        [
+          "+",
+          "third-party"
+        ],
+        [
+          "=",
+          " organization. In those cases, the terms of that agreement may govern how we process your personal information. If you believe a "
+        ],
+        [
+          "-",
+          "third party"
+        ],
+        [
+          "+",
+          "third-party"
+        ],
+        [
+          "=",
+          " organization has asked us to process your personal information on their behalf, please consult with them in the first instance"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " as they will be responsible for how we process your information. This Privacy Notice (\"Notice\") does not apply to any third-party websites and apps that you may use, including those to which we link in our Services. You should review the terms and policies for third-party websites and apps before clicking on any links."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "DocuSign's core product and Services help users create, complete, and show the validity of digital or electronic transactions, such as electronically signing a contract for mobile phone services or placing a digital signature on a loan application. As part of our Services, users want us to collect and record information that helps the parties prove the validity of the transactions, such as the names of the persons who are involved in the transactions and the devices those persons use."
+    },
+    {
+      "kind": "change",
+      "before": "We recommend that you read this Notice in full to ensure you are fully informed about the manner in which we collect, use, store, or otherwise process your personal information as well as your privacy rights. However, if you want to skip to a particular section of this Notice, please refer to the table of contents below.",
+      "after": "We recommend that you read this Notice in full to ensure you are fully informed about the way we collect, use, store, or otherwise process your personal information as well as your privacy rights. However, if you want to skip to a particular section of this Notice, please refer to the table of contents below.",
+      "words": [
+        [
+          "=",
+          "We recommend that you read this Notice in full to ensure you are fully informed about the "
+        ],
+        [
+          "-",
+          "manner in which"
+        ],
+        [
+          "+",
+          "way"
+        ],
+        [
+          "=",
+          " we collect, use, store, or otherwise process your personal information as well as your privacy rights. However, if you want to skip to a particular section of this Notice, please refer to the table of contents below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Collection of Personal Information"
+    },
+    {
+      "kind": "change",
+      "before": "Use of Personal Information",
+      "after": "Use of Personal Information and Lawful Base for Processing",
+      "words": [
+        [
+          "=",
+          "Use of Personal Information"
+        ],
+        [
+          "+",
+          " and Lawful Base for Processing"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Personal Information Sharing",
+      "after": "Disclosure of Personal Information",
+      "words": [
+        [
+          "+",
+          "Disclosure of "
+        ],
+        [
+          "=",
+          "Personal Information"
+        ],
+        [
+          "-",
+          " Sharing"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Retention of Personal Information"
+    },
+    {
+      "kind": "same",
+      "text": "Your Choices"
+    },
+    {
+      "kind": "add",
+      "after": "Your Privacy Rights and Choices",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Children's Privacy"
+    },
+    {
+      "kind": "change",
+      "before": "Information for California Residents",
+      "after": "Notice to California Residents",
+      "words": [
+        [
+          "-",
+          "Information"
+        ],
+        [
+          "+",
+          "Notice"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " California Residents"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Privacy Rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How We Protect Your Personal Information"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "1. Collection of Personal Information"
+    },
+    {
+      "kind": "change",
+      "before": "You have choices about whether you visit our websites, install our apps, or provide personal information to us. However, if you do not provide us with certain personal information, you may not be able to use some parts of our Services. For example, if you do not adopt an electronic signature, then you will not be able to sign certain electronic documents on our Service. For choices and rights you may have, please see Sections 5 and 8 of this Notice.",
+      "after": "You have choices about whether you visit our websites, install our apps, or provide personal information to us. However, if you do not provide us with certain personal information, you may not be able to use some functionalities of our Services. For example, if you do not adopt an electronic signature, then you will not be able to sign certain electronic documents on our Service. For choices and rights you may have, please see Sections 5 and 8 of this Notice.",
+      "words": [
+        [
+          "=",
+          "You have choices about whether you visit our websites, install our apps, or provide personal information to us. However, if you do not provide us with certain personal information, you may not be able to use some "
+        ],
+        [
+          "-",
+          "parts"
+        ],
+        [
+          "+",
+          "functionalities"
+        ],
+        [
+          "=",
+          " of our Services. For example, if you do not adopt an electronic signature, then you will not be able to sign certain electronic documents on our Service. For choices and rights you may have, please see Sections 5 and 8 of this Notice."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Personal Information We Collect from You. You provide us with personal information about yourself when you:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Examples of the categories of personal information you may provide are:"
+    },
+    {
+      "kind": "change",
+      "before": "Identifiers and contact information . This includes your name, email address, mailing address, phone number, or electronic signature.",
+      "after": "Identifiers and Contact Information . This includes your name, email address, mailing address, phone number, or electronic signature.",
+      "words": [
+        [
+          "=",
+          "Identifiers and "
+        ],
+        [
+          "-",
+          "contact"
+        ],
+        [
+          "+",
+          "Contact"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "Information"
+        ],
+        [
+          "=",
+          " . This includes your name, email address, mailing address, phone number, or electronic signature."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Commercial information. This includes billing and payment information (e.g., credit card number, expiration date, visual cryptogram), products or services purchased.",
+      "after": "Commercial Information. This includes billing and payment information (e.g., credit card number, expiration date, visual cryptogram), and products or services purchased.",
+      "words": [
+        [
+          "=",
+          "Commercial "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "Information"
+        ],
+        [
+          "=",
+          ". This includes billing and payment information (e.g., credit card number, expiration date, visual cryptogram), "
+        ],
+        [
+          "+",
+          "and "
+        ],
+        [
+          "=",
+          "products or services purchased."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your Account Data. This includes your login information (email and password) and user profile information (contact details, including your name, email address, and photo (if uploaded)).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Geolocation. This includes physical location.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Contact and Image Data. When you grant us permission, contact information (e.g., name, email address) and image data of the contact (if uploaded) on your device that can be used to save as profile image for your account.",
+      "after": "Other Contacts Data. When you grant us permission, information about your authorized contacts (e.g., name, email address) and an image of the contact (if uploaded) on your device that can be used to save as their profile image on your account.",
+      "words": [
+        [
+          "-",
+          "Contact"
+        ],
+        [
+          "+",
+          "Other"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and Image"
+        ],
+        [
+          "+",
+          "Contacts"
+        ],
+        [
+          "=",
+          " Data. When you grant us permission, "
+        ],
+        [
+          "-",
+          "contact"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "about your authorized contacts"
+        ],
+        [
+          "=",
+          " (e.g., name, email address) and "
+        ],
+        [
+          "+",
+          "an "
+        ],
+        [
+          "=",
+          "image"
+        ],
+        [
+          "-",
+          " data"
+        ],
+        [
+          "=",
+          " of the contact (if uploaded) on your device that can be used to save as "
+        ],
+        [
+          "+",
+          "their "
+        ],
+        [
+          "=",
+          "profile image "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "on"
+        ],
+        [
+          "=",
+          " your account."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customer Service and Communications Information. This includes questions and other messages or feedback you address to us directly through online forms, by email or via our feedback surveys or customer support channels. If you use any of our chat features we may use to communicate with you, we may collect personal information you voluntarily provide during your interactions, such as your name, email address, contact details, or any other information you choose to share and retain a transcript of your chats for the purposes set forth in this Notice.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Personal Information We Collect Automatically. We may automatically collect personal information from you and your devices when you use our Services, including when you visit our websites or apps without logging in. For choices you may have on what information we automatically collect, please see Section ­­5 of this Privacy Notice."
+    },
+    {
+      "kind": "remove",
+      "before": "The categories of personal information we may automatically collect includes:",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Device, Usage Information, and Transactional Data. We collect personal information about how you use our Services and the devices (e.g., computers, mobile phones, tablets) you use to access our Services. This may include, but is not limited to, the following:",
+      "after": "We collect personal information about how you use our Services and the devices (e.g., computers, mobile phones, tablets) you use to access our Services. This may include, but is not limited to, the following:",
+      "words": [
+        [
+          "-",
+          "Device, Usage Information, and Transactional Data. "
+        ],
+        [
+          "=",
+          "We collect personal information about how you use our Services and the devices (e.g., computers, mobile phones, tablets) you use to access our Services. This may include, but is not limited to, the following:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "IP address.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Precise geolocation information that you allow our apps to access (usually from your mobile device).",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Unique device identifiers and device attributes, such as operating system and browser type.",
+      "after": "Device Data . This includes IP address, unique device identifiers, and device attributes, such as operating system and browser type.",
+      "words": [
+        [
+          "-",
+          "Unique"
+        ],
+        [
+          "+",
+          "Device Data . This includes IP address, unique"
+        ],
+        [
+          "=",
+          " device identifiers"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and device attributes, such as operating system and browser type."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Usage data, such as web log data, referring and exit pages and URLs, platform type, number of clicks, domain names, landing pages, pages and content viewed and the order of those pages, the amount of time spent on particular pages, the date(s) and time(s) you used our Services, the frequency of your use of our Services, error logs, and other related information.",
+      "after": "Usage Data. This includes web log data, referring and exit pages and URLs, platform type, number of clicks, domain names, landing pages, pages and content viewed and the order of those pages, the amount of time spent on particular pages, the date(s) and time(s) you used our Services, the frequency of your use of our Services, error logs, and other related information.",
+      "words": [
+        [
+          "=",
+          "Usage "
+        ],
+        [
+          "-",
+          "data,"
+        ],
+        [
+          "+",
+          "Data."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "such"
+        ],
+        [
+          "+",
+          "This"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "as"
+        ],
+        [
+          "+",
+          "includes"
+        ],
+        [
+          "=",
+          " web log data, referring and exit pages and URLs, platform type, number of clicks, domain names, landing pages, pages and content viewed and the order of those pages, the amount of time spent on particular pages, the date(s) and time(s) you used our Services, the frequency of your use of our Services, error logs, and other related information."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Transactional data, including contact list data such as names, email addresses, IP addresses, and authentication methods of parties to a transaction, subject line, history of actions that individuals take in connection with a transaction (e.g., review, sign, enable features), personal information about those individuals or their devices, such as name, email address, device contacts you authorize to obtain personal information from parties to a transaction, and photo image (if available) that is used to save as a profile image for the account.",
+      "after": "Transactional Data. This includes IP addresses and authentication methods of parties to a transaction, subject line, history of actions that individuals take in connection with a transaction (e.g., review, sign, enable features), and information about those parties' devices.",
+      "words": [
+        [
+          "=",
+          "Transactional "
+        ],
+        [
+          "-",
+          "data,"
+        ],
+        [
+          "+",
+          "Data."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "This"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "contact list data such as names, email addresses,"
+        ],
+        [
+          "+",
+          "includes"
+        ],
+        [
+          "=",
+          " IP addresses"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " and authentication methods of parties to a transaction, subject line, history of actions that individuals take in connection with a transaction (e.g., review, sign, enable features), "
+        ],
+        [
+          "-",
+          "personal"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " information about those "
+        ],
+        [
+          "-",
+          "individuals or their"
+        ],
+        [
+          "+",
+          "parties'"
+        ],
+        [
+          "=",
+          " devices"
+        ],
+        [
+          "-",
+          ", such as name, email address, device contacts you authorize to obtain personal information from parties to a transaction, and photo image (if available) that is used to save as a profile image for the account"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Marketing and Advertising Data. This includes your interests based on your use of our Services and other websites and online services, preferences in relation to receiving marketing materials from us, communication preferences, and your preferences for particular products and services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Cookies and Related Technologies . We use cookies, which are text files containing small amounts of information that are downloaded on your device, or related technologies, such as web beacons, local shared objects and tracking pixels, to collect and/or store information. For additional information about cookies and related technologies, including details of how to opt out, please read our Cookies Notice ( https://www.docusign.com/company/cookie-policy ).",
+      "after": "Some of the information we collect automatically is captured using cookies, which are text files containing small amounts of information that are downloaded on your device or related technologies, such as web beacons, local shared objects, and tracking pixels, to collect and/or store information. For additional information about cookies and related technologies, including details of how to opt-out, please read our Cookies Notice ( https://www.docusign.com/company/cookie-policy ) and \"Your Privacy Rights and Choices\" below.",
+      "words": [
+        [
+          "-",
+          "Cookies"
+        ],
+        [
+          "+",
+          "Some"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "of"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Related"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Technologies"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          "we"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "We"
+        ],
+        [
+          "+",
+          "collect"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "automatically is captured using"
+        ],
+        [
+          "=",
+          " cookies, which are text files containing small amounts of information that are downloaded on your device"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " or related technologies, such as web beacons, local shared objects"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and tracking pixels, to collect and/or store information. For additional information about cookies and related technologies, including details of how to "
+        ],
+        [
+          "-",
+          "opt out"
+        ],
+        [
+          "+",
+          "opt-out"
+        ],
+        [
+          "=",
+          ", please read our Cookies Notice ( https://www.docusign.com/company/cookie-policy )"
+        ],
+        [
+          "+",
+          " and \"Your Privacy Rights and Choices\" below"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Information We Collect from Other Sources. Subject to applicable law, we may collect personal information about you from others, such as:",
+      "after": "Personal Information We Collect from Other Sources. Subject to applicable law, we may collect personal information about you from others, such as:",
+      "words": [
+        [
+          "+",
+          "Personal "
+        ],
+        [
+          "=",
+          "Information We Collect from Other Sources. Subject to applicable law, we may collect personal information about you from others, such as:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Third-Party Sources. Examples of third-party sources include marketers, partners, researchers, affiliates (like companies under common ownership or control of DocuSign), service providers, and others where they are legally allowed to share your personal information with us. For example, if you register for our Services on another website, the website may provide your personal information to us.",
+      "after": "Third-Party Sources. Examples of third-party sources include marketers, partners, researchers, affiliates (companies under common ownership or control of DocuSign), service providers, and others where they are legally allowed to share your personal information with us. For example, if you register for our Services on another website, the website may provide your personal information to us.",
+      "words": [
+        [
+          "=",
+          "Third-Party Sources. Examples of third-party sources include marketers, partners, researchers, affiliates ("
+        ],
+        [
+          "-",
+          "like "
+        ],
+        [
+          "=",
+          "companies under common ownership or control of DocuSign), service providers, and others where they are legally allowed to share your personal information with us. For example, if you register for our Services on another website, the website may provide your personal information to us."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Other Customers. Other customers may give us your personal information. For example, if a customer wants you to sign an electronic document in our Services, he or she will give us your email address and name."
+    },
+    {
+      "kind": "same",
+      "text": "Combining Personal Information from Different Sources. We may combine the personal information we receive from other sources with personal information we collect from you (or your device) and use it as described in this Notice."
+    },
+    {
+      "kind": "change",
+      "before": "Personal Information We Collect & Process on Behalf of Customers. When our business customers use certain Services, we generally process and store limited personal information on their behalf as a data processor. For example, in the context of DocuSign eSignature, when a customer uploads contracts or other documents for review or signature, we act as a data processor and process the documents on the customer's behalf and in accordance with their instructions. In those instances, the customer is the data controller and is responsible for most aspects of the processing of the personal information. If you have any questions or concerns about how personal information is processed in these cases, including how to exercise your rights as a data subject, you should contact the customer (either your employer or the individual or entity requesting your signature). If we receive any rights requests concerning instances where we act as data processor, we will forward your query on to the relevant customer.",
+      "after": "Personal Information We Collect & Process on Behalf of Customers. When our business customers use certain Services, we generally process and store limited personal information on their behalf as a data processor. For example, in the context of DocuSign eSignature, when a customer uploads contracts or other documents for review or signature, we act as a data processor and process the documents on the customer's behalf and in accordance with their instructions. In those instances, the customer is the data controller and is responsible for most aspects of the processing of the personal information. For certain products such as DocuSign's Contract Lifecycle Management (CLM) and Identity products, we may act as a processor and as a controller in certain circumstances (e.g., retention of transactional data to comply with DocuSign's legal obligations). If you have any questions or concerns about how personal information is processed in these cases, including how to exercise your rights as a data subject, you should contact the customer (either your employer or the individual or entity requesting your signature). If we receive any rights requests concerning instances where we act as a data processor, we will forward your query on to the relevant customer.",
+      "words": [
+        [
+          "=",
+          "Personal Information We Collect & Process on Behalf of Customers. When our business customers use certain Services, we generally process and store limited personal information on their behalf as a data processor. For example, in the context of DocuSign eSignature, when a customer uploads contracts or other documents for review or signature, we act as a data processor and process the documents on the customer's behalf and in accordance with their instructions. In those instances, the customer is the data controller and is responsible for most aspects of the processing of the personal information. "
+        ],
+        [
+          "+",
+          "For certain products such as DocuSign's Contract Lifecycle Management (CLM) and Identity products, we may act as a processor and as a controller in certain circumstances (e.g., retention of transactional data to comply with DocuSign's legal obligations). "
+        ],
+        [
+          "=",
+          "If you have any questions or concerns about how personal information is processed in these cases, including how to exercise your rights as a data subject, you should contact the customer (either your employer or the individual or entity requesting your signature). If we receive any rights requests concerning instances where we act as "
+        ],
+        [
+          "+",
+          "a "
+        ],
+        [
+          "=",
+          "data processor, we will forward your query on to the relevant customer."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "2. Use of Personal Information",
+      "after": "2. Use of Personal Information and Lawful Bases for Processing",
+      "words": [
+        [
+          "=",
+          "2. Use of Personal Information"
+        ],
+        [
+          "+",
+          " and Lawful Bases for Processing"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "In general, and subject to applicable law, including consent (as required), we may use your personal information to provide, fix, and improve our Services, develop new Services, and market our companies and their products and Services. Examples of how we use the personal information we process include, but are not limited to, the following:",
+      "after": "In general, and subject to applicable law, we will use your personal information to provide, maintain, and improve our Services, develop new Services, and market our DocuSign products and Services. Please see the section below entitled \"Further Information on the Personal Information We Process and Our Purposes,\" which provides more specific information on these purposes, examples of the types of information processed for these purposes, and the lawful bases (i.e., legal grounds) on which we rely to process it.",
+      "words": [
+        [
+          "=",
+          "In general, and subject to applicable law, "
+        ],
+        [
+          "-",
+          "including consent (as required), "
+        ],
+        [
+          "=",
+          "we "
+        ],
+        [
+          "-",
+          "may"
+        ],
+        [
+          "+",
+          "will"
+        ],
+        [
+          "=",
+          " use your personal information to provide, "
+        ],
+        [
+          "-",
+          "fix"
+        ],
+        [
+          "+",
+          "maintain"
+        ],
+        [
+          "=",
+          ", and improve our Services, develop new Services, and market our "
+        ],
+        [
+          "-",
+          "companies and their"
+        ],
+        [
+          "+",
+          "DocuSign"
+        ],
+        [
+          "=",
+          " products and Services. "
+        ],
+        [
+          "-",
+          "Examples"
+        ],
+        [
+          "+",
+          "Please see the section below entitled \"Further Information on the Personal Information We Process and Our Purposes,\" which provides more specific information on these purposes, examples"
+        ],
+        [
+          "=",
+          " of "
+        ],
+        [
+          "-",
+          "how"
+        ],
+        [
+          "+",
+          "the types of information processed for these purposes, and the lawful bases (i.e., legal grounds) on which"
+        ],
+        [
+          "=",
+          " we "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "rely"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the personal information we"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " process "
+        ],
+        [
+          "-",
+          "include, but are not limited to, the following:"
+        ],
+        [
+          "+",
+          "it."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Lawful Basis for Processing Your Personal Information . If applicable data protection law requires a lawful basis for processing, and where DocuSign acts as a data controller, our lawful basis for collecting and using the personal information described in this Notice will depend on the type of personal information concerned and the specific context in which we collect or use it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We normally collect or use personal information only where we need the personal information to perform a contract with you or where the processing is in our legitimate interests and not overridden by your data protection interests or fundamental rights and freedoms. In some cases, we may have a legal obligation to collect or retain personal information or may need the personal information to protect your vital interests or those of another person. In certain circumstances, we may ask for your consent (separately from any contract between us) before we collect, use, or disclose your personal data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If we process sensitive personal information about you, as well as ensuring that one of the lawful bases referenced above applies, we will make sure that one or more of the grounds for processing sensitive personal information applies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Note that in situations where DocuSign acts as a processor, it is our customer who determines the appropriate legal basis associated with processing activities, and queries about the applicable lawful basis should be directed to them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Further Information on the Personal Information We Process and Our Purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "The table below provides more specific information on our purposes, the types of information that may be processed, and the legal bases on which we process it. The examples provided in the table cannot, of course, be exhaustive.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Depending on the jurisdiction in which you live, there may be other applicable lawful bases for processing your personal information that are not listed here. If you have questions about our lawful bases or need further information, please contact us using the contact details provided in Section 11 of this Notice.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Purpose",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Examples of personal information that may be processed",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Lawful basis for processing",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Provide you with and collect payment for the products and Services and products you request.",
+      "after": "Provide you with and collect payment for the products and Services you request",
+      "words": [
+        [
+          "=",
+          "Provide you with and collect payment for the products and Services "
+        ],
+        [
+          "-",
+          "and products "
+        ],
+        [
+          "=",
+          "you request"
+        ],
+        [
+          "-",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Commercial Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contact and Image Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customer Service and Communications Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contract",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (in the case of processing of Location Data)",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Create your account and manage your relationship with us (e.g., communicating with you, providing you with requested information).",
+      "after": "Create your account and manage your relationship with us (e.g., communicating with you, providing you with requested information)",
+      "words": [
+        [
+          "=",
+          "Create your account and manage your relationship with us (e.g., communicating with you, providing you with requested information)"
+        ],
+        [
+          "-",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contact and Image Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customer Service and Communications Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contract",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to operate, provide and improve the Services; or to communicate with you, where our communications are not necessary to perform or enter into a contract with you).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (in the case of processing Location Data)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Send you records of our relationship, including for purchases or other events.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Market features, products, or special events using email or phone or send you marketing communications about third party products and services we think may be of interest to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Record details about transactions involving electronic documents (e.g., who initiated, viewed, or signed the documents; signers' IP addresses; timestamps).",
+      "after": "Record details about transactions involving electronic documents (e.g., who initiated, viewed, or signed the documents; signers' IP addresses; timestamps)",
+      "words": [
+        [
+          "=",
+          "Record details about transactions involving electronic documents (e.g., who initiated, viewed, or signed the documents; signers' IP addresses; timestamps)"
+        ],
+        [
+          "-",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contact and Image Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contract",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to operate, provide and improve the Services)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Gather and record data associated with the use of a digital certificate or digital signature",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information (specifically, your electronic signature)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contract",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legal obligation",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Maintain and improve the security of the Services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to operate, provide and improve the Services; to detect or prevent illegal activities; and to manage the security of our IT infrastructure and the Services, and the safety and security of our employees, customers and vendors).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Troubleshoot the Services, including answering support questions, customer education and training, and resolving disputes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customer Service and Communications Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to operate, provide and improve the Services; and to communicate with you).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Prevent, investigate, and respond to fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Contract",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to operate, provide and improve the Services; to detect or prevent illegal activities; and/or to manage the security of our IT infrastructure and the Services, and the security of our employees, customers, and vendors).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analyze, improve, and enhance the Services and research and develop new features and products",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customer Service and Communications Information (more specifically, any product feedback you provide via surveys)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (where required by applicable law)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to operate, provide and improve the Services; and use insights to research and develop new products and services).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Building, training and maintaining our artificial intelligence models through machine learning that power certain of our Services using de-identified Customer Data (with customer consent)",
+      "ai_terms": [
+        "artificial intelligence",
+        "de-identified data",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Customer Data (as defined in DocuSign Master Services Agreement or DocuSign Sites & Services Terms and Conditions (as applicable))",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (where required under applicable law)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (in the case of processing Location Data)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Choose and deliver content and tailored advertising, support the marketing and advertising of our Services and measure the effectiveness of our campaigns",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Usage Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Marketing and Advertising Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (where required under applicable law)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to improve our business; to promote our products and services; and to use the insights to improve or develop our marketing activities).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Send you information about new features, products, or special events by email or phone or send you marketing communications about third-party products and services we think may be of interest to you",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Marketing and Advertising Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent (where required under applicable law)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to improve our business; to promote our products and services; and to develop marketing activities)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Run surveys sweepstakes, contests, and refer-a-friend programs",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Contact Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customer Service and Communications Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to drive customer engagement; to promote our products and services; and to collect user feedback)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Comply with legal and regulatory obligations to which we are subject",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers and Contact Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Account Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Commercial Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transactional Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Location Data",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customer Service and Communications Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legal obligation",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Protect our legal rights, for example to establish, exercise, or defend our rights in legal claims",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Any information relevant or potentially relevant to a dispute or legal proceeding affecting us.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Legitimate interests (to protect our business interests)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other Uses. We may aggregate the personal information we collect, or insights generated or derived from the use of our Services, or remove pieces of personal information (\"de-identify\") to limit or prevent identification of any particular user or device to help with goals like marketing, research and product development (including training our artificial intelligence models that power certain of our Services). Where such information has been aggregated and anonymized so that it is no longer considered personal information under applicable data protection law, this Notice does not apply.",
+      "ai_terms": [
+        "artificial intelligence",
+        "de-identified data",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "AI Model Training. AI models must be trained in order to perform accurately. Through training, an AI model learns to recognize patterns and make predictions. DocuSign has implemented role-based access controls and technical and organizational security measures to help minimize the privacy impact to individuals when we train our AI models. We intentionally design our systems with functionality to avoid training models using personal information that customers may enter into our Services (except when we have consent from a customer to do so). DocuSign is committed to developing our Services that involve AI technology in accordance with our AI Innovation Principles.",
+      "ai_terms": [
+        "AI",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "3. Disclosures of Personal Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Subject to applicable law, including to the extent applicable law requires us to obtain consent, we may disclose personal information as follows:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Service Providers. We disclose your personal information to service providers we use to support our Services. These companies provide services like intelligent search technology, intelligent analytics, advertising, authentication systems, bill collection, fraud detection, and customer support. We have contracts with our service providers with applicable privacy and data protection language and controls that require the safeguarding and lawful and proper use of your personal information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Affiliates. We may disclose your personal information to other companies under common ownership or control with DocuSign. These companies use your personal information as described in this Notice.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Joint Marketing Partners. We may provide your personal information to sponsors of events, webinars, or sweepstakes for which you register, or other parties with whom we may engage in joint marketing activities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Advertising and Marketing Partners. We may allow third-party advertising and marketing technologies and parties that support our advertising and marketing efforts (e.g., ad networks, ad measurement services, advertising analytics providers, remarketing providers, etc.) on our marketing websites that use cookies and similar technologies to deliver relevant and targeted content and advertising to you on the marketing websites and other websites you visit and applications you use.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public or Government Authorities. We may disclose your personal information to comply with our legal obligations, regulations, or contracts, or to respond to a court order, administrative, or judicial process, such as a subpoena, government audit, or search warrant where we are legally compelled to do so. We also may disclose your information when there are threats to the physical safety of any person, violations of DocuSign policies or other agreements, or to protect the legal rights of third parties, including our employees, users, or the public.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Corporate Transactions. Your personal information may be disclosed or transferred to relevant third parties in the event of, or as part of the due diligence for, any proposed or actual reorganization, sale, merger, consolidation, joint venture, assignment, transfer, or other disposition of all or part of our business, assets, or stock (including in connection with any bankruptcy or similar proceeding). If a corporate transaction occurs, we will provide notification of any changes to the control of your information, as well as choices you may have.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consent. We may disclose your personal information in other ways if you have asked us to do so or have given consent. For example, with your consent, we post user testimonials that may identify you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your personal information may also be disclosed as described below:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other DocuSign users. When you allow others to access, use, or edit content in your account, we provide that content to them. For example, if you send an envelope to others for review or signature, we make the contents of the envelope available to them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Payment Processors . When you make a payment to another user within our Services, we disclose your payment method details to the third-party payment processor selected by you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Public Information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "User-Generated Content. When you comment on our blogs or in our community forums, this information may also be read, collected, and used by others.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Profile Information . When you create a DocuSign profile, other DocuSign users can view your profile information. If you would like to make this information private, please visit your account settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Your Employer or Organization. When you create an account or user role with an email address assigned to you as an employee, contractor, or member of an organization (e.g., yourname@youremployer.com or yourname@nonprofit.org), that organization (if it is a DocuSign customer with certain features) can find your account and take certain actions that may affect your account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "4. Retention of Personal Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We keep your personal information for no longer than necessary for the purposes for which it is processed. The length of time for which we retain personal information depends on the purposes for which we collected and use it and/or as required to comply with applicable laws as set out in our data retention policy and information handling standards. Generally, this means we retain your personal information to comply with any retention compliance obligations or statutory requirements or for purposes of performing a contract with you. Where there are technical limitations that prevent deletion or anonymization, we safeguard personal information and limit active use of it through implementing appropriate organizational technical and security measures.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "5. Your Choices",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "This section describes many of the actions you can take to change or limit the collection, use, storage, or other processing of your personal information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Profile. You are not required to fill out a profile. If you do, you can access and review this personal information. If any personal information is inaccurate or incomplete, you can make changes in your account settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Marketing Messages . You can opt out of email marketing messages we send you by clicking on the \"unsubscribe\" link in the email message or unsubscribe here ( https://pref.docusign.com/preference-center ). Please note that we may send you one message to confirm that you want to opt-out. If you are a registered user of our Services, or if you have engaged in transactions with us, we may continue to send transactional or relationship messages (e.g., signing notifications or account notifications) after you opt out of marketing messages. If you would like your phone number added to our internal Do-Not-Call list to opt out of telemarketing messages, please contact us via the DocuSign Privacy Request Portal . Please include your first name, last name, company, and phone number. You can also let us know at any time, including during a telemarketing call, that you do not want to be called again for telemarketing purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Cookies and Other Related Technology. You can decline cookies through your browser settings or via the DocuSign Cookie Preference Center and other methods detailed in our Cookie Notice ( https://www.docusign.com/company/cookie-policy ). However, if you decline cookies, you may not be able to use some parts of our Services. Please note we do not recognize or respond to browser-initiated Do Not Track signals.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Device and Usage Information. If you do not want us to see your device location, you can turn off location sharing on your device, change your device privacy settings, or decline to share location on your browser.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Closing Your Account. If you wish to close your account, please log in to your account and edit your plan. For more information, click here: https://support.docusign.com/en/articles/How-do-I-cancel-or-downgrade-my-account .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Complaints . We are committed to resolving valid complaints about your privacy and our collection, use, storage, or other processing of your personal information. For questions or complaints regarding our data use practices or this Notice, please contact us via the DocuSign Privacy Request Portal .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "6. Your Privacy Rights and Choices",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Rights Regarding Your Personal Information. You may have certain rights related to your personal information, subject to local data protection laws, as described in more detail below. To exercise any of these rights, please contact us via the DocuSign Privacy Request Portal . If you are a California resident, you can find more information about your rights with respect to your personal information in Section 8 (\"Notice to California Residents\") below.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can access and review personal information associated with your account at any time by clicking here: https://support.docusign.com/en/guides/ndse-user-guide-manage-your-identity .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You also can request the following information: how we collect and use your personal information and why; the categories of personal information involved; the categories of recipients of your personal information; how we received your personal information and its source; our business purpose for using your personal information; and how long we use or store your personal information or the manner in which we determine relevant retention periods.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You have a right to correct inaccurate personal information about you, and you should notify us immediately if you believe the personal information we hold about you is inaccurate, incomplete, or out-of-date.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In certain situations, you can ask that we erase or stop using your personal information, object to or restrict the use of your personal information, or export your personal information to another controller.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Where we rely on your consent to process your personal information, you have the right to decline consent and/or, if provided, to withdraw consent at any time. This will not affect the lawfulness of processing prior to the withdrawal of your consent. At any time, you can request that we stop using your personal information for direct marketing purposes. See Section 5 (\"Your Choices\") of this Notice for more information on your choices.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you are unsatisfied with our response to your complaint , you have a right to raise questions or complaints with your local data protection authority at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Depending on applicable law, you may have the right to appeal our decision to deny your request, if applicable. If we deny your request, we will provide you with information on how to appeal the decision, if applicable, in our communications with you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you make a request to exercise the rights referenced above, we will require you to provide certain information for identity verification purposes. If you have an account with us, we may verify you through your login of your account. If you do not have an account with us, we may require you to provide additional information from which we can confirm your identity. You may authorize an agent to make a request to us on your behalf and we will verify the identity of your agent or authorized legal representative by either seeking confirmation from you or documents that establish the agent's authorization to act on your behalf.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Certain personal information may be exempt from such requests under applicable law. We need certain types of personal information so that we can provide the product and Services to you. If you ask us to delete it, you may no longer be able to access or use our product and Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you wish to exercise these rights, please contact us via the DocuSign Privacy Request Portal .",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Right to Opt-Out of Sales of Personal Information and Processing of Personal Information for Targeted Advertising Purposes. Depending on your jurisdiction, you may also have the right to opt out of \"sales\" of your information and \"processing of your information for targeted advertising purposes.\"",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "As explained in Section 3 (\"Disclosure of Your Personal Information\") above, we sometimes disclose information to third-party partners that help us market our products and services to you across platforms. This disclosure of information may be considered a \"sale\" or \"processing of your personal information for targeted advertising purposes\" under applicable laws.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you would like to opt out of such \"sales\" or \"processing\" for targeted advertising purposes, please visit our DocuSign Privacy Request Portal , scroll down to \"Manage Consent Preferences,\" and turn off the toggle labeled \"targeting cookies.\" Depending on your jurisdiction, you may be permitted to designate an authorized agent to submit such requests on your behalf. Please note that we do not knowingly sell the personal information of minors under 16 years of age without legally-required affirmative authorization.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Please note that if you have a legally-recognized browser-based opt-out preference signal turned on via your device browser, we recognize such preference in accordance with applicable law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Transfers to the U.S. and Third Countries. Subject to applicable law, we may transfer your personal information outside of your jurisdiction, including for further processing. DocuSign has adopted Binding Corporate Rules to facilitate the transfer of personal information from the European Economic Area and/or United Kingdom (\"EEA\") to DocuSign outside of the EEA. Transfers outside the DocuSign group are only made to organizations that agree to adhere to the standards in our Binding Corporate Rules or use another valid alternative (such as EU Standard Contractual Clauses) under data protection law. You may view our Binding Corporate Rules at https://www.docusign.com/trust/privacy/bcrp-privacy-code and https://www.docusign.com/trust/privacy/bcrc-csb-code and our Law Enforcement Guidelines at https://www.docusign.com/legal/law-enforcement.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "7. Children's Privacy",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Our Services are not designed for and are not marketed to people under the age of 18 or such other age designated by applicable law (\"minors\"). We do not knowingly collect or ask for personal information from minors. We do not knowingly allow minors to use our Services. If you are a minor, please do not use our Services or send us your personal information. We delete personal information that we learn is collected from a minor without verified parental consent. Please contact us via the DocuSign Privacy Request Portal if you believe we might have personal information from or about a minor that should be removed from our system.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "8. Notice to California Residents",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "In addition to the other information and rights described in this Privacy Notice, California residents are also entitled to certain additional information and have certain additional rights under the California Consumer Privacy Act (\"CCPA\") with respect to their personal information. If you are a resident of California (a \"Consumer\" as defined by the CCPA), this section of the Privacy Notice applies to you. If you are not a Consumer, this section does not apply to you and you should not rely on it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "A. Information We Collect and How We Use and Disclose It",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Below is a summary of the categories of personal information - including sensitive personal information - that we have collected in the past 12 months leading up to the effective date of this Notice, as well as the purposes for which we use the information and the categories of third parties to whom we disclose or \"sell/share\" the information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Categories of Personal Information Collected",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Purpose of Use",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Categories of Third Parties to Which Information is Disclosed for Business Purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Categories of Third Parties to Which Information is Sold/Shared",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Identifiers (e.g., name, email address, physical address, phone number, electronic signature, device identifiers)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide and collect payments for the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communicate with you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Market our or third parties' features, products, or special events that may be of interest to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Run sweepstakes, contests, and refer-a-friend programs."
+    },
+    {
+      "kind": "change",
+      "before": "Choose and deliver content and tailored advertising, and support the marketing and advertising of our Services.",
+      "after": "Choose and deliver tailored content and advertising.",
+      "words": [
+        [
+          "=",
+          "Choose and deliver "
+        ],
+        [
+          "+",
+          "tailored "
+        ],
+        [
+          "=",
+          "content and "
+        ],
+        [
+          "-",
+          "tailored "
+        ],
+        [
+          "=",
+          "advertising"
+        ],
+        [
+          "-",
+          ", and support the marketing and advertising of our Services"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Create and review data about our users and how they use our Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Test changes in our Services and develop new features and products.",
+      "after": "Analyze and improve the Services and develop new features and products.",
+      "words": [
+        [
+          "-",
+          "Test"
+        ],
+        [
+          "+",
+          "Analyze"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "changes"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "improve"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " Services and develop new features and products."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Fix problems you may have with our Services, including answering support questions, customer education and training, and resolving disputes.",
+      "after": "Troubleshoot the Services, including answering support questions and resolving disputes.",
+      "words": [
+        [
+          "-",
+          "Fix"
+        ],
+        [
+          "+",
+          "Troubleshoot"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "problems you may have with our"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " Services, including answering support questions"
+        ],
+        [
+          "-",
+          ", customer education and training,"
+        ],
+        [
+          "=",
+          " and resolving disputes."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Manage the Services platform, including support systems and security."
+    },
+    {
+      "kind": "change",
+      "before": "Prevent, investigate and respond to fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior.",
+      "after": "Prevent, investigate, and respond to: fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior.",
+      "words": [
+        [
+          "=",
+          "Prevent, investigate"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and respond to"
+        ],
+        [
+          "+",
+          ":"
+        ],
+        [
+          "=",
+          " fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Comply with legal obligations."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Establish, exercise, or defend our rights in legal claims."
+    },
+    {
+      "kind": "add",
+      "after": "Service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Payment processors",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Affiliates",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for legal and security purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for sales or transfer of business or assets",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Others with your consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Advertising and marketing partners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Commercial information, including financial or payment information and transaction information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide and collect payments for the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analyze and improve the Services and develop new features and products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Troubleshoot the Services, including answering support questions and resolving disputes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Manage the Services platform, including support systems and security.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Prevent, investigate, and respond to: fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Comply with legal obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meet legal retention periods.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Establish, exercise, or defend our rights in legal claims.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Payment processors",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Affiliates",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for legal and security purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for sales or transfer of business or assets",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Other parties to the transaction (transaction history information only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "N/A - we do not sell/share this information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Customer service information (e.g., questions and other messages you address to us directly through online forms, by email, over the phone, or by post)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Communicate with you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analyze and improve the Services and develop new features and products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Troubleshoot the Services, including answering support questions and resolving disputes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Prevent, investigate, and respond to: fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Comply with legal obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meet legal retention periods. Establish, exercise, or defend our rights in legal claims.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Affiliates",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for legal and security purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for sales or transfer of business or assets",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Others with your consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "N/A - we do not sell/share this information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Internet or other electronic network activity information (e.g., IP address, device identifiers, and device attributes, cookie IDs, data about how you interact with the Services)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Market our or third parties' features, products, or special events that may be of interest to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Choose and deliver tailored content and advertising.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analyze and improve the Services and develop new features and products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Troubleshoot the Services, including answering support questions and resolving disputes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Manage the Services platform including support systems and security.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Prevent, investigate, and respond to: fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Comply with legal obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meet legal retention periods.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Establish, exercise, or defend our rights in legal claims.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Affiliates",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for legal and security purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for sales or transfer of business or assets",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Others with your consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Advertising and marketing partners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Geolocation data , including your approximate location based on IP address or wifi triangulation or precise GPS location with your consent and consistent with your device settings",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Market our or third parties' features, products, or special events that may be of interest to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Choose and deliver tailored content and advertising.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analyze and improve the Services and develop new features and products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Troubleshoot the Services, including answering support questions and resolving disputes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Manage the Services platform including support systems and security.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Prevent, investigate, and respond to: fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Comply with legal obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meet legal retention periods.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Establish, exercise, or defend our rights in legal claims.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Affiliates",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for legal and security purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for sales or transfer of business or assets",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Others with your consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Advertising and marketing partners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Information about others, such as if you submit information about other parties to a transaction or for a refer-a-friend program",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Market our or third parties' features, products, or special events that may be of interest to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Other Uses. We may combine the personal information we collect (\"aggregate\") or remove pieces of personal information (\"de-identify\") to limit or prevent identification of any particular user or device to help with goals like research and marketing. Once such information has been aggregated and anonymized so that it is no longer considered personal information under applicable data protection law, this Notice does not apply.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Lawful Basis for Processing Your Personal Information . If European data protection law applies and where DocuSign acts as a data controller, our lawful basis for collecting and using the personal information described in this Notice will depend on the type of personal information concerned and the specific context in which we collect or use it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We normally collect or use personal information only where we have your consent to do so, where we need the personal information to perform a contract with you, or where the processing is in our legitimate interests and not overridden by your data protection interests or fundamental rights and freedoms. In some cases, we may have a legal obligation to collect or retain personal information or may need the personal information to protect your vital interests or those of another person. For example, when we:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Use personal information to create and manage an account, we do so in order to provide you with relevant Services and perform our contract with you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Gather and record data associated with use of a digital certificate or digital signature, we do so to comply with regulations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Use names and email addresses for email marketing purposes, we do so with your consent (which you can withdraw at any time) or, where permitted under applicable law, on the basis of our legitimate interests.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Gather usage data and analyze it to improve our Services or ensure the security of our websites, we do so based on our legitimate interest in safeguarding and improving our Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you have questions about or need further information concerning the lawful basis on which we collect and use your personal information, please contact us using the contact details provided in Section ­­11 of this Notice. Note that in situations where DocuSign acts as a processor, it is our customer who determines the appropriate legal basis associated with processing activities, and queries about the applicable lawful basis should be directed to them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "3. Personal Information Sharing",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Subject to applicable law, including consent (as required), we may share personal information as follows:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We share personal information as follows:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Service Providers. We share your personal information with service providers we use to support our Services. These companies provide services like intelligent search technology, intelligent analytics, advertising, authentication systems, bill collection, fraud detection, and customer support. We have contracts with our service providers that address the safeguarding and proper use of your personal information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Affiliates. We may share your personal information with other companies under common ownership or control with DocuSign. These companies use your personal information as described in this Notice.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Marketing Partners. We may share your personal information with sponsors of events, webinars, or sweepstakes for which you register, or other parties with whom we may engage in joint marketing activities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Public or Government Authorities. We may share your personal information to comply with our legal obligations, regulations, or contracts, or to respond to a court order, administrative, or judicial process, such as a subpoena, government audit, or search warrant where we are legally compelled to do so. We also may share your information when there are threats to the physical safety of any person, violations of DocuSign policies or other agreements, or to protect the legal rights of third parties, including our employees, users, or the public.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Corporate Transactions. Your personal information may be disclosed or transferred to relevant third parties in the event of, or as part of the due diligence for, any proposed or actual reorganization, sale, merger, consolidation, joint venture, assignment, transfer, or other disposition of all or part of our business, assets, or stock (including in connection with any bankruptcy or similar proceeding). If a corporate transaction occurs, we will provide notification of any changes to the control of your information, as well as choices you may have.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consent. We may share your personal information in other ways if you have asked us to do so or have given consent. For example, with your consent, we post user testimonials that may identify you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your personal information may also be shared as described below:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Other DocuSign users. When you allow others to access, use, or edit content in your account, we share that content with them. For example, if you send an envelope to others for review or signature, we make the contents of the envelope available to them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Third Parties . When you make a payment to another user within our Services, we share your payment method details with the third-party payment processor selected by you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Public Information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "User-Generated Content. When you comment on our blogs or in our community forums, this information may also be read, collected, and used by others.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Profile Information . When you create a DocuSign profile, other DocuSign users can view your profile information. If you would like to make this information private, please visit your account settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Your Employer or Organization. When you create an account or user role with an email address assigned to you as an employee, contractor or member of an organization (e.g., yourname@youremployer.com or yourname@nonprofit.org), that organization (if it is a DocuSign customer with certain features) can find your account and take certain actions that may affect your account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "4. Retention of Personal Information",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "We keep your personal information for no longer than necessary for the purposes for which it is processed. The length of time for which we retain personal information depends on the purposes for which we collected and use it and/or as required to comply with applicable laws as set out in our data retention policy and information handling standards. Generally, this means we retain your personal information to comply with any retention or statutory limitations or for purposes of performing a contract with you. Where there are technical limitations that prevent deletion or anonymization, we safeguard personal information and limit active use of it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "5. Your Choices",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "This section describes many of the actions you can take to change or limit the collection, use, storage, or other processing of your personal information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Profile. You are not required to fill out a profile. If you do, you can access and review this personal information. If any personal information is inaccurate or incomplete, you can make changes in your account settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Marketing Messages . You can opt out of email marketing messages we send you by clicking on the \"unsubscribe\" link in the email message or unsubscribe here ( https://pref.docusign.com/preference-center ). Please note that we may send you one message to confirm you want to opt out. If you are a registered user of our Services, or if you have engaged in transactions with us, we may continue to send transactional or relationship messages (e.g., signing notifications or account notifications) after you opt out of marketing messages. If you would like your phone number added to our internal Do-Not-Call list to opt out of telemarketing messages, please contact us via the Privacy Request Portal . Please include your first name, last name, company, and phone number. You can also let us know at any time, including during a telemarketing call, that you do not want to be called again for telemarketing purposes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Cookies and Other Related Technology. You can decline cookies through your browser settings or via the DocuSign Cookie Preference Center and other methods detailed in our Cookie Notice ( https://www.docusign.com/company/cookie-policy ). However, if you decline cookies, you may not be able to use some parts of our Services. Please note we do not recognize or respond to browser-initiated Do Not Track signals.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Device and Usage Information. If you do not want us to see your device location, you can turn off location sharing on your device, change your device privacy settings, or decline to share location on your browser.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Closing Your Account. If you wish to close your account, please log in to your account and edit your plan. For more information, click here: https://support.docusign.com/en/articles/How-do-I-cancel-or-downgrade-my-account .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Complaints . We are committed to resolving valid complaints about your privacy and our collection, use, storage, or other processing of your personal information. For questions or complaints regarding our data use practices or this Notice, please contact us via the Privacy Request Portal .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "6. Children's Privacy",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Our Services are not designed for and are not marketed to people under the age of 18 or such other age designated by applicable law (\"minors\"). We do not knowingly collect or ask for personal information from minors. We do not knowingly allow minors to use our Services. If you are a minor, please do not use our Services or send us your personal information. We delete personal information that we learn is collected from a minor without verified parental consent. Please contact us via the Privacy Request Portal if you believe we might have personal information from or about a minor that should be removed from our system.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "7. Information for California Residents",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In addition to the other information and rights described in this Privacy Notice, California residents are also entitled to certain additional information and have certain additional rights under the California Consumer Privacy Act (\"CCPA\") with respect to their personal information. If you are a resident of California (a \"Consumer\" as defined by the CCPA), this section of the Privacy Notice applies to you. If you are not a Consumer, this section does not apply to you and you should not rely on it.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "A. Information We Collect and How We Use It",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Below is a summary of our collection and use of \"personal information\" (as defined by the CCPA) about Consumers in connection with our Services. For additional details, please consult the other sections of this Privacy Notice.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Categories of Personal Information we may collect and use for our commercial and business purposes:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Contact and account registration information. When you register for an account or contact us you may provide your name, email address, physical address, phone number, account username and password, electronic signature, and other related information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Financial or payment information . We collect information about payment methods that you provide, billing information, and information about the products or services you purchase.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Transaction information. When you use the Services to conduct a transaction, we may collect names and email addresses of parties to a transaction, subject line, history of actions that individuals take on a transaction (e.g., review, sign, enable features) and personal information about those individuals or their devices, such as name, email address, IP address, and authentication methods.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Customer service information . We collect information about your customer service communications with us, including, for example, questions and other messages you address to us directly through online forms, by email, over the phone, or by post.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Information about your web browser, mobile device, or internet connection. When you access our Services online, we may automatically collect IP address, device identifiers and device attributes, including cookie IDs, mobile advertising IDs, and other similar unique identifiers, data about how you interact with the Services online (usage data), location information (e.g., city, state, country, and ZIP code associated with your IP address or derived through Wi-Fi triangulation) and, with your permission in accordance with your mobile device settings, precise geolocation information from GPS-based functionality on your mobile device.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Commercial and Business purposes for which we use the personal information we collect:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Provide you with and collect payment for the products and Services you request.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Create your account and manage your relationship with us (e.g., communicating with you, providing you with requested information).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Send you records of our relationship, including for purchases or other events.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Market features, products, or special events using email or phone or send you marketing communications about third party products and services we think may be of interest to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Record details about transactions involving electronic documents, (e.g., who initiated, viewed, or signed the documents; signers' IP addresses; timestamps).",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Run sweepstakes, contests, and refer-a-friend programs."
+    },
+    {
+      "kind": "remove",
+      "before": "Choose and deliver content and tailored advertising, and support the marketing and advertising of our Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Create and review data about our users and how they use our Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Test changes in our Services and develop new features and products.",
+      "after": "Analyze and improve the Services and develop new features and products.",
+      "words": [
+        [
+          "-",
+          "Test"
+        ],
+        [
+          "+",
+          "Analyze"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "changes"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "improve"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "our"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " Services and develop new features and products."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Fix problems you may have with our Services, including answering support questions and resolving disputes.",
+      "after": "Troubleshoot the Services, including answering support questions and resolving disputes.",
+      "words": [
+        [
+          "-",
+          "Fix"
+        ],
+        [
+          "+",
+          "Troubleshoot"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "problems you may have with our"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " Services, including answering support questions and resolving disputes."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Manage the Services platform including support systems and security."
+    },
+    {
+      "kind": "add",
+      "after": "Prevent, investigate, and respond to: fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Comply with legal obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meet legal retention periods.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Establish, exercise, or defend our rights in legal claims.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Affiliates",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for legal and security purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for sales or transfer of business or assets",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Others with your consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "N/A - we do not sell/share this information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Inferences drawn from the above information",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Market our or third parties' features, products, or special events that may be of interest to you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Choose and deliver tailored content and advertising.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Analyze and improve the Services and develop new features and products.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Troubleshoot the Services, including answering support questions and resolving disputes.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Manage the Services platform including support systems and security.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Prevent, investigate, and respond to: fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Comply with legal obligations.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Meet legal retention periods.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Establish, exercise, or defend our rights in legal claims.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Affiliates",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for legal and security purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for sales or transfer of business or assets",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Others with your consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Advertising and marketing partners",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Sensitive personal information , including username/password and credit card or financial account number",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide the services",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Manage the Services platform, including support systems and security.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Prevent, investigate and respond to: fraud, unauthorized access to or use of our Services, breaches of terms and policies, or other wrongful behavior."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Establish, exercise, or defend our rights in legal claims."
+    },
+    {
+      "kind": "add",
+      "after": "Service providers",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Payment processors (credit card and financial account number only)",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for legal and security purposes",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Entities for sales or transfer of business or assets",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Others with your consent",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "N/A - we do not sell or share this information",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "B. The Right to Opt Out of Sales of Personal Information",
+      "after": "B. The Right to Opt-Out of Sales/Sharing of Personal Information",
+      "words": [
+        [
+          "=",
+          "B. The Right to "
+        ],
+        [
+          "-",
+          "Opt Out"
+        ],
+        [
+          "+",
+          "Opt-Out"
+        ],
+        [
+          "=",
+          " of Sales"
+        ],
+        [
+          "+",
+          "/Sharing"
+        ],
+        [
+          "=",
+          " of Personal Information"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consumers have the right to opt out of \"sales\" of their personal information or \"sharing\" of their personal information for cross-context behavioral advertising purposes under the CCPA. As explained in our Privacy Notice above, we may allow third-party advertising and marketing technologies and parties that support our advertising and marketing efforts (e.g., ad networks, ad measurement services, advertising analytics providers, remarketing providers, etc.) on our Services that use cookies and similar technologies to deliver relevant and targeted content and advertising to you on the Services and other websites you visit and applications you use. This type of information collection and disclosure can be considered to be a \"sale\" or \"sharing\" for cross-context behavioral advertising purposes under the CCPA.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Please note that we do not knowingly sell the personal information of minors under 16 years of age without legally-required affirmative authorization.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you would like to exercise your right to opt-out under the CCPA, please click here . Alternatively, if you have a legally-recognized browser-based opt-out preference signal turned on via your device browser, we recognize such preference in accordance with applicable law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "C. Information Rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Consumers have other rights with respect to their Personal Information under the CCPA. This includes the right to request that we:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide you the categories of personal information we have collected or disclosed about you in the last 12 months; the categories of sources of such information; the business or commercial purpose for collecting or selling your personal information; and the categories of third parties with whom we shared personal information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Provide access to and/or a copy of specific pieces of information we hold about you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Delete certain information we have about you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Correct inaccurate personal information we have about you.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You may have the right to receive information about the financial incentives that we offer to you (if any). You have the right not to be discriminated against for exercising your CCPA rights. We will not deny, charge different prices for, or provide a different level of quality of goods or services with respect to Consumers who choose to exercise their CCPA rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consumers have the right to opt out of \"sales\" of their personal information under the CCPA. According to the CCPA, and subject to certain exceptions, a business \"sells\" personal information when it sells, rents, releases, discloses, disseminates, makes available, transfers, or otherwise communicates orally, in writing, or by electronic or other means, a consumer's personal information to another business or a third party for monetary or other valuable consideration.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "As explained further in Section 3 of this Privacy Notice, we share personal information with other companies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Consumers may submit requests to opt out of such sharing using the following methods:",
+      "after": "Consumers may submit requests to access, delete, or correct their personal information using any of the following methods:",
+      "words": [
+        [
+          "=",
+          "Consumers may submit requests to "
+        ],
+        [
+          "-",
+          "opt"
+        ],
+        [
+          "+",
+          "access,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "out"
+        ],
+        [
+          "+",
+          "delete, or correct their personal information using any"
+        ],
+        [
+          "=",
+          " of"
+        ],
+        [
+          "-",
+          " such sharing using"
+        ],
+        [
+          "=",
+          " the following methods:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Adjust your cookie settings and select the option to opt out of respective cookie activities.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Click the link to \"unsubscribe\" at the bottom of any DocuSign marketing communication.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Update your email/marketing preferences at the following link: https://pref.docusign.com/preference-center .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "C. The Right to Access",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consumers have the right to request certain details about the personal information we have collected about them (generally, within the past 12 months). This includes the right to request:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The specific pieces of personal information and the categories of personal information that we have collected about them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "What categories of personal information we sold or disclosed for business purposes and the categories of third parties to whom we sold or disclosed that information for a business purpose.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "The categories of sources from which we collected personal information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "D. The Right to Deletion",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consumers have the right to request that we delete the personal information we have collected from them. In certain circumstances, however, the CCPA allows us to retain information for particular purposes (for example, if we need to retain the information to meet our legal obligations, and for certain other limited reasons set forth by the CCPA).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "E. How to Exercise Access and Deletion Rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consumers may submit requests for access to or deletion of their personal information using any of the following methods:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can access and review personal information associated with your account at any time by clicking here ( https://support.docusign.com/en/guides/ndse-user-guide-manage-your-identity )."
+    },
+    {
+      "kind": "change",
+      "before": "You may contact us via the Privacy Request Portal or by mail as outlined in Section 11.",
+      "after": "You may contact us via the DocuSign Privacy Request Portal or by mail as outlined in Section 11 .",
+      "words": [
+        [
+          "=",
+          "You may contact us via the"
+        ],
+        [
+          "+",
+          " DocuSign"
+        ],
+        [
+          "=",
+          " Privacy Request Portal or by mail as outlined in Section 11"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For security purposes, we will attempt to verify your identity prior to fulfilling your request. If you have an account with us, we may verify your identity through your login to your account. If you do not have an account with us, we may need to respond to your request or otherwise contact you to request additional information from you to verify your identity (including, but not limited to your name, email address, or telephone number)."
+    },
+    {
+      "kind": "change",
+      "before": "If we are able to verify your identity, we will respond to your request to the extent we are able to and as required by law. If we cannot verify your identity, we may request additional information from you or we may deny your request. If we are unable to fulfill your request(s) in their entirety, we will provide further information to you about the reasons that we could not comply with your request.",
+      "after": "If we can verify your identity, we will respond to your request to the extent we are able to and as required by law. If we cannot verify your identity, we may request additional information from you or we may deny your request. If we are unable to fulfill your request in its entirety, we will provide further information to you about the reasons that we could not comply with your request.",
+      "words": [
+        [
+          "=",
+          "If we "
+        ],
+        [
+          "-",
+          "are able to"
+        ],
+        [
+          "+",
+          "can"
+        ],
+        [
+          "=",
+          " verify your identity, we will respond to your request to the extent we are able to and as required by law. If we cannot verify your identity, we may request additional information from you or we may deny your request. If we are unable to fulfill your request"
+        ],
+        [
+          "-",
+          "(s)"
+        ],
+        [
+          "=",
+          " in "
+        ],
+        [
+          "-",
+          "their"
+        ],
+        [
+          "+",
+          "its"
+        ],
+        [
+          "=",
+          " entirety, we will provide further information to you about the reasons that we could not comply with your request."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Certain personal information may be exempt from such requests under applicable law. In addition, we need certain types of personal information so that we can provide the product and Services to you. If you ask us to delete it, you may no longer be able to access or use our product and Services."
+    },
+    {
+      "kind": "remove",
+      "before": "F. The Right to Nondiscrimination",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Consumers have the right not to be discriminated against for exercising their CCPA rights. We will not deny, charge different prices for, or provide a different level of quality of goods or services with respect to Consumers who choose to exercise their CCPA rights.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "G. Authorized Agents",
+      "after": "D. Authorized Agents",
+      "words": [
+        [
+          "-",
+          "G"
+        ],
+        [
+          "+",
+          "D"
+        ],
+        [
+          "=",
+          ". Authorized Agents"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Consumers may designate an agent to make CCPA requests on their behalf. For Consumers who do so, we will take steps to verify both the identity of the consumer seeking to exercise their rights as described above, and to verify that the consumer's agent has been authorized by them to make a request on their behalf by requesting a signed written authorization or a copy of a power of attorney."
+    },
+    {
+      "kind": "change",
+      "before": "H. \"Shine the Light\"",
+      "after": "E. \"Shine the Light\"",
+      "words": [
+        [
+          "-",
+          "H"
+        ],
+        [
+          "+",
+          "E"
+        ],
+        [
+          "=",
+          ". \"Shine the Light\""
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "California residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information shared. We provide this list at no cost. If you are a California resident and would like to request this information, please contact us via the Privacy Request Portal .",
+      "after": "California residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information shared. We provide this list at no cost. If you are a California resident and would like to request this information, please contact us via the DocuSign Privacy Request Portal .",
+      "words": [
+        [
+          "=",
+          "California residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information shared. We provide this list at no cost. If you are a California resident and would like to request this information, please contact us via the "
+        ],
+        [
+          "+",
+          "DocuSign "
+        ],
+        [
+          "=",
+          "Privacy Request Portal ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "8. Your Privacy Rights",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You may have certain rights related to your personal information, subject to local data protection laws, as described in more detail below. To exercise any of these rights, please contact us via the Privacy Request Portal .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You can access and review personal information associated with your account at any time by clicking here: https://support.docusign.com/en/guides/ndse-user-guide-manage-your-identity .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You also can request the following information: how we collect and use your personal information and why; the categories of personal information involved; the categories of recipients of your personal information; how we received your personal information and its source; our business purpose for using your personal information; and how long we use or store your personal information or the manner in which we determine relevant retention periods.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "You have a right to correct inaccurate personal information about you, and you should notify us immediately if you believe the personal information we hold about you is inaccurate, incomplete, or out-of-date.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "In certain situations, you can ask that we erase or stop using your personal information, object to or restrict the use of your personal information, or export your personal information to another controller.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Where we rely on your consent to process your personal information, you have the right to decline consent and/or, if provided, to withdraw consent at any time. This will not affect the lawfulness of processing prior to the withdrawal of your consent. At any time, you can request that we stop using your personal information for direct marketing purposes. See Section 5 (Your Choices) of this Notice for more information on your choices.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you are unsatisfied with our response to your complaint , you have a right to raise questions or complaints with your local data protection authority at any time.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you make a request to exercise the rights referenced above, we will require you to provide certain information for identity verification purposes. If you have an account with us, we may verify you through your login of your account. If you do not have an account with us, we may require you to provide additional information from which we can confirm your identity. You may authorize an agent to make a request to us on your behalf and we will verify the identity of your agent or authorized legal representative by either seeking confirmation from you or documents that establish the agent's authorization to act on your behalf.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Certain personal information may be exempt from such requests under applicable law. We need certain types of personal information so that we can provide the product and Services to you. If you ask us to delete it, you may no longer be able to access or use our product and Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you wish to exercise these rights, please contact us via the Privacy Request Portal .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Transfers to the U.S. and Third Countries. Subject to applicable law, we may transfer your personal information outside of your jurisdiction, including for further processing. DocuSign has adopted Binding Corporate Rules to facilitate the transfer of personal information from the European Economic Area and/or United Kingdom (\"EEA\") to DocuSign outside of the EEA. Transfers outside the DocuSign group are only made to organizations that agree to adhere to the standards in our Binding Corporate Rules or use another valid alternative under data protection law. You may view our Binding Corporate Rules at https://www.docusign.com/trust/privacy/bcrp-privacy-code and https://www.docusign.com/trust/privacy/bcrc-csb-code",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "9. How We Protect Your Personal Information"
+    },
+    {
+      "kind": "change",
+      "before": "We have implemented appropriate technical, physical and organizational measures to protect your personal information from misuse or accidental, unlawful, or unauthorized destruction, loss, alteration, disclosure, acquisition, or access as well as all other forms of unlawful processing. To achieve this, we have developed and implemented an Information Security Management System and other sub-policies and guidelines relating to the protection of your personal information. For example, our staff is permitted to access customer personal information only to the extent necessary to fulfill the applicable business purpose(s) and to perform their job, subject to confidentiality obligations.",
+      "after": "We have implemented appropriate technical, physical, and organizational measures to protect your personal information from misuse or accidental, unlawful, or unauthorized destruction, loss, alteration, disclosure, acquisition, or access, as well as all other forms of unlawful processing. To achieve this, we have developed and implemented an Information Security Management System and other sub-policies and guidelines relating to the protection of your personal information. For example, our staff is permitted to access customer personal information only to the extent necessary to fulfill the applicable business purpose(s) and to perform their job, subject to confidentiality obligations.",
+      "words": [
+        [
+          "=",
+          "We have implemented appropriate technical, physical"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and organizational measures to protect your personal information from misuse or accidental, unlawful, or unauthorized destruction, loss, alteration, disclosure, acquisition, or access"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " as well as all other forms of unlawful processing. To achieve this, we have developed and implemented an Information Security Management System and other sub-policies and guidelines relating to the protection of your personal information. For example, our staff is permitted to access customer personal information only to the extent necessary to fulfill the applicable business purpose(s) and to perform their job, subject to confidentiality obligations."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "10. Changes to This Privacy Notice"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For questions or complaints regarding our use of your personal information or this Notice, please contact us at privacy@docusign.com or by sending a letter to DocuSign Inc., Attention: Privacy Team, 221 Main Street, Suite 1550, San Francisco, CA 94105."
+    },
+    {
+      "kind": "change",
+      "before": "If you are a visitor from the EEA, please contact Docusign International (EMEA) Ltd at privacy@docusign.com or by sending a letter to DocuSign International (EMEA) Ltd, Attention: Privacy Team, 5 Hanover Quay, Ground Floor, Dublin 2, Republic of Ireland.",
+      "after": "If you are a visitor from the EEA, please contact Docusign International (EMEA) Ltd. at privacy@docusign.com or by sending a letter to DocuSign International (EMEA) Ltd, Attention: Privacy Team, 5 Hanover Quay, Ground Floor, Dublin 2, Republic of Ireland.",
+      "words": [
+        [
+          "=",
+          "If you are a visitor from the EEA, please contact Docusign International (EMEA) Ltd"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " at privacy@docusign.com or by sending a letter to DocuSign International (EMEA) Ltd, Attention: Privacy Team, 5 Hanover Quay, Ground Floor, Dublin 2, Republic of Ireland."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "12. Supplemental Privacy Disclosures for Customers and/or Users in Certain Countries"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Transfers and Disclosures to the U.S. and Third Countries. We may transfer or disclose your personal information to recipients in the following countries: Australia, Brazil, Canada, Germany, United States, France, United Kingdom, Mexico, Singapore, Ireland, Egypt, Israel, India, Japan, Costa Rica, Norway, Philippines, Sweden, Spain, Uruguay, and Georgia."
+    },
+    {
+      "kind": "change",
+      "before": "How We Protect Your Personal Information. Your personal information is likely to be stored on IT infrastructure located within Australia, United States, European Union and/or Canada.",
+      "after": "How We Protect Your Personal Information. Your personal information is likely to be stored on IT infrastructure located within Australia, United States, European Union, and/or Canada.",
+      "words": [
+        [
+          "=",
+          "How We Protect Your Personal Information. Your personal information is likely to be stored on IT infrastructure located within Australia, United States, European Union"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " and/or Canada."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How to Contact Us. To submit a complaint regarding our compliance with Australian law, please contact us at one of the addresses listed above. We will take reasonable steps to investigate the complaint and respond to you within a reasonable timeframe."
+    },
+    {
+      "kind": "same",
+      "text": "Brazil"
+    },
+    {
+      "kind": "change",
+      "before": "Purpose. For customers or users located in Brazil, the controller is DocuSign Brasil Soluções Em Tecnologia Ltda located at Tower Bridge Corporate, 02o Andar Conj. 21, Avenida Jornalista Roberto Marinho, 85, São Paulo, Brazil, Reg no. 35.218.051.742.",
+      "after": "Purpose. For customers or users located in Brazil, the controller is DocuSign Brasil Soluções Em Tecnologia Ltda, located at Tower Bridge Corporate, 02o Andar Conj. 21, Avenida Jornalista Roberto Marinho, 85, São Paulo, Brazil, Reg no. 35.218.051.742.",
+      "words": [
+        [
+          "=",
+          "Purpose. For customers or users located in Brazil, the controller is DocuSign Brasil Soluções Em Tecnologia Ltda"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " located at Tower Bridge Corporate, 02o Andar Conj. 21, Avenida Jornalista Roberto Marinho, 85, São Paulo, Brazil, Reg no. 35.218.051.742."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your Privacy Rights. In addition to the rights listed above, customers and users located in Brazil have the right to:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Request the revision of decisions made solely on the basis of automated processing of your personal information whenever they affect your interests;"
+    },
+    {
+      "kind": "change",
+      "before": "Obtain information about the entities with which we share your personal information; and",
+      "after": "Obtain information about the entities to which we disclose your personal information; and",
+      "words": [
+        [
+          "=",
+          "Obtain information about the entities "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " which we "
+        ],
+        [
+          "-",
+          "share"
+        ],
+        [
+          "+",
+          "disclose"
+        ],
+        [
+          "=",
+          " your personal information; and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Brazilian residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information shared. We provide this list at no cost. We will provide this information within 15 (fifteen) days from the date of your request, respecting our commercial and industrial secrecy. If you are a Brazilian resident and would like to request this information, please contact us via the Privacy Request Portal ).",
+      "after": "Brazilian residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information disclosed. We provide this list at no cost. We will provide this information within 15 (fifteen) days from the date of your request, respecting our commercial and industrial secrecy. If you are a Brazilian resident and would like to request this information, please contact us via the DocuSign Privacy Request Portal ).",
+      "words": [
+        [
+          "=",
+          "Brazilian residents may ask for a list of third parties that have received your personal information for direct marketing purposes during the previous calendar year. This list also contains the types of personal information "
+        ],
+        [
+          "-",
+          "shared"
+        ],
+        [
+          "+",
+          "disclosed"
+        ],
+        [
+          "=",
+          ". We provide this list at no cost. We will provide this information within 15 (fifteen) days from the date of your request, respecting our commercial and industrial secrecy. If you are a Brazilian resident and would like to request this information, please contact us via the "
+        ],
+        [
+          "+",
+          "DocuSign "
+        ],
+        [
+          "=",
+          "Privacy Request Portal )."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canada"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You have the right to object, on legitimate grounds, to the processing of your personal information, except where we are obliged to process such personal information in compliance with our legal obligations or where we cannot satisfy this request, based on a prohibition from a statutory provision."
+    },
+    {
+      "kind": "change",
+      "before": "Under specific conditions, you have the right to give instructions on how you would like us to store, delete or share your personal information after your death. Please contact us for more information about this.",
+      "after": "Under specific conditions, you have the right to give instructions on how you would like us to store, delete, or disclose your personal information after your death. Please contact us for more information about this.",
+      "words": [
+        [
+          "=",
+          "Under specific conditions, you have the right to give instructions on how you would like us to store, delete"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "share"
+        ],
+        [
+          "+",
+          "disclose"
+        ],
+        [
+          "=",
+          " your personal information after your death. Please contact us for more information about this."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you are unsatisfied with our response to a complaint, you have a right to raise questions or complaints with the French supervisory authority (Commission Nationale de l'Informatique et des Libertés - \"CNIL\") at any time. You can contact this authority by sending a letter to the CNIL at 3 Place de Fontenoy, 75007 Paris, France, or by phone at +33 1 53 73 22 22."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Collection of Personal Information. You are not legally required by law to provide us with the personal information described in Section 1 ."
+    },
+    {
+      "kind": "change",
+      "before": "Transfers to the U.S. and Third Countries. We may transfer your personal information outside of your jurisdiction for further processing. If you are resident in a jurisdiction where transfer of personal information related to you to another jurisdiction requires your consent, then you provide us your express and unambiguous consent to such transfer.",
+      "after": "Transfers to the U.S. and Third Countries. We may transfer your personal information outside of your jurisdiction for further processing. If you are a resident in a jurisdiction where transfer of personal information related to you to another jurisdiction requires your consent, then you provide us your express and unambiguous consent to such transfer.",
+      "words": [
+        [
+          "=",
+          "Transfers to the U.S. and Third Countries. We may transfer your personal information outside of your jurisdiction for further processing. If you are"
+        ],
+        [
+          "+",
+          " a"
+        ],
+        [
+          "=",
+          " resident in a jurisdiction where transfer of personal information related to you to another jurisdiction requires your consent, then you provide us your express and unambiguous consent to such transfer."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Philippines"
+    },
+    {
+      "kind": "change",
+      "before": "How to Contact Us. For questions or complaints regarding our processing of your personal information or this Notice, you may contact Doug Luftman (Chief Privacy Officer) by sending an email to privacy@docusign.com , by phone at +1 877 720 2040, or by sending a letter to DocuSign, Inc., Attention: Chief Privacy Officer, Legal Department, 221 Main Street, Suite 1550, San Francisco, CA 94105..",
+      "after": "How to Contact Us. For questions or complaints regarding our processing of your personal information or this Notice, you may contact Cindy Rosser (Chief Privacy Officer) by sending an email to privacy@docusign.com , by phone at +1 877 720 2040, or by sending a letter to DocuSign, Inc., Attention: Chief Privacy Officer, Legal Department, 221 Main Street, Suite 1550, San Francisco, CA 94105.",
+      "words": [
+        [
+          "=",
+          "How to Contact Us. For questions or complaints regarding our processing of your personal information or this Notice, you may contact "
+        ],
+        [
+          "-",
+          "Doug"
+        ],
+        [
+          "+",
+          "Cindy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Luftman"
+        ],
+        [
+          "+",
+          "Rosser"
+        ],
+        [
+          "=",
+          " (Chief Privacy Officer) by sending an email to privacy@docusign.com , by phone at +1 877 720 2040, or by sending a letter to DocuSign, Inc., Attention: Chief Privacy Officer, Legal Department, 221 Main Street, Suite 1550, San Francisco, CA 94105."
+        ],
+        [
+          "-",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

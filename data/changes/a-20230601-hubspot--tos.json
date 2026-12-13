@@ -1,0 +1,824 @@
+{
+  "id": "a-20230601-hubspot--tos",
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://legal.hubspot.com/terms-of-service",
+  "detected_at": "2023-06-01T03:58:29Z",
+  "previous_check": "2023-05-01",
+  "wayback_url": "https://web.archive.org/web/20230601035829/https://legal.hubspot.com/terms-of-service",
+  "previous_wayback_url": "https://web.archive.org/web/20230501220844/https://legal.hubspot.com/terms-of-service",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "de-identified data",
+    "machine learning"
+  ],
+  "summary": "10 paragraphs added, 22 paragraphs edited. Changed wording mentions “de-identified data”, “machine learning”. It appears to cover training on user content.",
+  "excerpt": "5.3.2 Machine Learning.",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 10,
+    "removed": 0,
+    "edited": 22
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Our Customer Terms of Service is a contract that governs our customers' use of the HubSpot services. It consists of the following documents:"
+    },
+    {
+      "kind": "change",
+      "before": "General Terms : These contain the core legal and commercial terms that apply to your use of our products and services. Any references to Master Terms means these General Terms.",
+      "after": "General Terms : These contain the core legal and commercial terms that apply to your use of our products and services. Any references to Master Terms means these General Terms .",
+      "words": [
+        [
+          "=",
+          "General Terms : These contain the core legal and commercial terms that apply to your use of our products and services. Any references to Master Terms means these General Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Product Specific Terms : These include any additional terms that apply to your use of each of our product offerings, our consulting and other services, and third-party services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We've aimed to keep these documents as readable as possible, but in some cases for legal reasons, some of the language is necessarily \"legalese\". By using the Subscription Service or receiving the Consulting Services, you are agreeing to these terms."
+    },
+    {
+      "kind": "change",
+      "before": "We update these terms from time to time. If you have an active HubSpot subscription, we will let you know when we update the terms via in-app notification or by email (if you subscribe to receive email updates). You can find archived versions of the General Terms, Product Specific Terms , Jurisdiction Specific Terms and DPA in our archives at https://legal.hubspot.com/legal-stuff/archive .",
+      "after": "We update these terms from time to time. If you have an active HubSpot subscription, we will let you know when we update the terms via in-app notification or by email (if you subscribe to receive email updates). You can find archived versions of the General Terms , Product Specific Terms , Jurisdiction Specific Terms and DPA in our archives at https://legal.hubspot.com/legal-stuff/archive .",
+      "words": [
+        [
+          "=",
+          "We update these terms from time to time. If you have an active HubSpot subscription, we will let you know when we update the terms via in-app notification or by email (if you subscribe to receive email updates). You can find archived versions of the General Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", Product Specific Terms , Jurisdiction Specific Terms and DPA in our archives at https://legal.hubspot.com/legal-stuff/archive ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "General Terms"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "1. DEFINITIONS"
+    },
+    {
+      "kind": "change",
+      "before": "\"Add-Ons\" means additional product enhancements (including limit increases and other add-ons) that are made available for purchase and are listed in the 'Add-Ons and Technical Limits' section of our Products and Services Catalog.",
+      "after": "\"Add-Ons\" means additional product enhancements (including Limit increases and other add-ons) that are made available for purchase and are listed in the 'Add-Ons & Limit Increases' and the 'Technical Limits and Definitions' sections of our Products and Services Catalog.",
+      "words": [
+        [
+          "=",
+          "\"Add-Ons\" means additional product enhancements (including "
+        ],
+        [
+          "-",
+          "limit"
+        ],
+        [
+          "+",
+          "Limit"
+        ],
+        [
+          "=",
+          " increases and other add-ons) that are made available for purchase and are listed in the 'Add-Ons "
+        ],
+        [
+          "+",
+          "& Limit Increases' "
+        ],
+        [
+          "=",
+          "and "
+        ],
+        [
+          "-",
+          "Technical"
+        ],
+        [
+          "+",
+          "the"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Limits'"
+        ],
+        [
+          "+",
+          "'Technical"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "section"
+        ],
+        [
+          "+",
+          "Limits and Definitions' sections"
+        ],
+        [
+          "=",
+          " of our Products and Services Catalog."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Affiliate\" means any entity which directly or indirectly controls, is controlled by, or is under common control with a party to this Agreement. For purposes of this definition, control means direct or indirect ownership or control of more than 50% of the voting interests of the subject entity."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "\"Contact\" means a single individual (other than a User) whose Contact Information is stored by you in the Subscription Service."
+    },
+    {
+      "kind": "change",
+      "before": "\"Contact Information\" means the name, email address, phone number, online user name(s), telephone number, and similar information submitted by visitors to your landing pages on the Subscription Service or uploaded by you to the Subscription Service.",
+      "after": "\"Contact Information\" means the name, email address, phone number, online user name(s), and similar information submitted by visitors to your landing pages on the Subscription Service or uploaded by you to the Subscription Service.",
+      "words": [
+        [
+          "=",
+          "\"Contact Information\" means the name, email address, phone number, online user name(s)"
+        ],
+        [
+          "-",
+          ", telephone number"
+        ],
+        [
+          "=",
+          ", and similar information submitted by visitors to your landing pages on the Subscription Service or uploaded by you to the Subscription Service."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Consulting Services\" means the professional services provided to you by us, which may include training services, installation, integration or other consulting services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "\"Order\" or \"Order Form\" means the HubSpot-approved form or online subscription process by which you agree to subscribe to the Subscription Service and purchase Consulting Services."
+    },
+    {
+      "kind": "change",
+      "before": "\"Personal Data\" means any information relating to an identified or identifiable individual where (i) such information is contained within Customer Data and (ii) is protected as personal data or personally identifiable information under applicable Data Protection Laws (as defined in the DPA ).",
+      "after": "\"Personal Data\" means any information relating to an identified or identifiable individual where (i) such information is contained within Customer Data and (ii) is protected as personal data, personal information, or personally identifiable information under applicable Data Protection Laws (as defined in the DPA ).",
+      "words": [
+        [
+          "=",
+          "\"Personal Data\" means any information relating to an identified or identifiable individual where (i) such information is contained within Customer Data and (ii) is protected as personal data"
+        ],
+        [
+          "+",
+          ", personal information,"
+        ],
+        [
+          "=",
+          " or personally identifiable information under applicable Data Protection Laws (as defined in the DPA )."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Product and Services Catalog\" means HubSpot's Product and Services Catalog available at http://legal.hubspot.com/hubspot-product-and-services-catalog , as updated by us from time-to-time."
+    },
+    {
+      "kind": "change",
+      "before": "\"Product Specific Terms\" means the additional product-related terms that apply to your use of HubSpot products, our consulting services and Third-Party Products. These terms form part of the Agreement and can be found at http://legal.hubspot.com/product-specific-terms .",
+      "after": "\"Product Specific Terms\" means the additional product-related terms that apply to your use of HubSpot products, our Consulting Services and Third-Party Products. These terms form part of the Agreement and can be found at http://legal.hubspot.com/product-specific-terms .",
+      "words": [
+        [
+          "=",
+          "\"Product Specific Terms\" means the additional product-related terms that apply to your use of HubSpot products, our "
+        ],
+        [
+          "-",
+          "consulting"
+        ],
+        [
+          "+",
+          "Consulting"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "Services"
+        ],
+        [
+          "=",
+          " and Third-Party Products. These terms form part of the Agreement and can be found at http://legal.hubspot.com/product-specific-terms ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "\"Sensitive Information\" means credit or debit card numbers; financial account numbers or wire instructions; government issued identification numbers (such as Social Security numbers, passport numbers), biometric information, personal health information (or other information protected under any applicable health data protection laws), personal information of children protected under any child data protection laws, and any other information or combinations of information that falls within the definition of \"special categories of data\" under GDPR (as defined in the DPA ) or any other applicable law relating to privacy and data protection."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "During the Subscription Term, we will provide your Users access to use the Subscription Service as described in this Agreement and the applicable Order. We may provide your Users access to use our Free Services at any time by activating them in your HubSpot account. We might provide some or all elements of the Subscription Service through third party service providers."
+    },
+    {
+      "kind": "change",
+      "before": "You must ensure that all access, use and receipt by your Users is subject to and in compliance with this Agreement. You may provide access and use of the Subscription Service to your Affiliate's Users or allow them to receive the Consulting Services purchased under this Order; provided that, all such access, use and receipt by your Affiliate's Users is subject to and in compliance with the Agreement and you will at all times remain liable for your Affiliates' compliance with the Agreement.",
+      "after": "You must ensure that all access, use and receipt by your Users is subject to and in compliance with this Agreement. You may provide access and use of the Subscription Service to your Affiliate's Users or allow them to receive the Consulting Services purchased under an Order; provided that, all such access, use and receipt by your Affiliate's Users is subject to and in compliance with the Agreement and you will at all times remain liable for your Affiliates' compliance with the Agreement.",
+      "words": [
+        [
+          "=",
+          "You must ensure that all access, use and receipt by your Users is subject to and in compliance with this Agreement. You may provide access and use of the Subscription Service to your Affiliate's Users or allow them to receive the Consulting Services purchased under "
+        ],
+        [
+          "-",
+          "this"
+        ],
+        [
+          "+",
+          "an"
+        ],
+        [
+          "=",
+          " Order; provided that, all such access, use and receipt by your Affiliate's Users is subject to and in compliance with the Agreement and you will at all times remain liable for your Affiliates' compliance with the Agreement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "2.2 Additional Features. You may subscribe to additional features of the Subscription Service by placing an additional Order or activating the additional features from within your HubSpot account (if this option is made available by us.). This Agreement will apply to all additional Order(s) and all additional features that you activate from within your HubSpot account."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "2.12 Free Trial. If you register for a free trial, we will make the applicable Subscription Service available to you on a trial basis free of charge until the earlier of (a) the end of the free trial period (if not terminated earlier) or (b) the start date of your paid subscription. Unless you purchase a subscription to the applicable Subscription Service before the end of the free trial, all of your data in the Subscription Service may be permanently deleted at the end of the trial, and we will not recover it. If we include additional terms and conditions on the trial registration web page, those will apply as well."
+    },
+    {
+      "kind": "change",
+      "before": "2.13 Legacy Products. If you have a legacy HubSpot product, some of the features and limits that apply to that product may be different than those that appear in these General Terms, Product Specific Terms and/or the Product and Services Catalog . If you have legacy HubSpot products, we may choose to move you to our then-current products at any time. If you determine that you are using a legacy product and would like to upgrade to a current-version, you must execute a new Order.",
+      "after": "2.13 Legacy Products. If you have a legacy HubSpot product, some of the features and limits that apply to that product may be different than those that appear in these General Terms , Product Specific Terms and/or the Product and Services Catalog . If you have legacy HubSpot products, we may choose to move you to our then-current products at any time. If you determine that you are using a legacy product and would like to upgrade to a current-version, you must execute a new Order.",
+      "words": [
+        [
+          "=",
+          "2.13 Legacy Products. If you have a legacy HubSpot product, some of the features and limits that apply to that product may be different than those that appear in these General Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", Product Specific Terms and/or the Product and Services Catalog . If you have legacy HubSpot products, we may choose to move you to our then-current products at any time. If you determine that you are using a legacy product and would like to upgrade to a current-version, you must execute a new Order."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. FEES"
+    },
+    {
+      "kind": "change",
+      "before": "3.1 Subscription Fees. The Subscription Fee will remain fixed during the initial term of your subscription unless (i) you exceed your Maximum Contacts, Email Send Limit, User or other applicable limits (see the 'Limits' section above), (ii) you upgrade products or base packages, (iii) you subscribe to additional features or products, including additional Contacts, or (iv) otherwise agreed to in your Order. We may also choose to decrease your fees upon written notice to you. You can find all the information about how your fees may be otherwise adjusted in Product Specific Terms .",
+      "after": "3.1 Subscription Fees. The Subscription Fee will remain fixed during the initial term of your subscription unless (i) you exceed your Maximum Contacts or other applicable limits (see the 'Limits' section above), (ii) you upgrade products or base packages, (iii) you subscribe to additional features or products, including additional Contacts, or (iv) otherwise agreed to in your Order. We may also choose to decrease your fees upon written notice to you. You can find all the information about how your fees may be otherwise adjusted in Product Specific Terms .",
+      "words": [
+        [
+          "=",
+          "3.1 Subscription Fees. The Subscription Fee will remain fixed during the initial term of your subscription unless (i) you exceed your Maximum Contacts"
+        ],
+        [
+          "-",
+          ", Email Send Limit, User"
+        ],
+        [
+          "=",
+          " or other applicable limits (see the 'Limits' section above), (ii) you upgrade products or base packages, (iii) you subscribe to additional features or products, including additional Contacts, or (iv) otherwise agreed to in your Order. We may also choose to decrease your fees upon written notice to you. You can find all the information about how your fees may be otherwise adjusted in Product Specific Terms ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.2 Fee Adjustments at Renewal. Upon renewal, we may increase your fees up to our then-current list price set out in our Product and Services Catalog . If this increase applies to you, we will notify you at least thirty (30) days in advance of your renewal and the increased fees will apply at the start of the next renewal term. If you do not agree to this increase, either party can choose to terminate your subscription at the end of your then-current term by giving the notice required in the 'Notice of Non-Renewal' section below."
+    },
+    {
+      "kind": "same",
+      "text": "3.3 Payment of Fees. If you are paying by credit card, you authorize us to charge your Authorized Payment Method for all fees payable during the Subscription Term. You further authorize us to use a third party to process payments, and consent to the disclosure of your payment information to such third party."
+    },
+    {
+      "kind": "add",
+      "after": "In the event of a failed attempt to charge your Authorized Payment Method (for example, if your Authorized Payment Method has expired or is no longer valid), we reserve the right, and you authorize us, to retry billing your Authorized Payment Method. If you update your Authorized Payment Method to remedy a change in validity or expiration date, we will automatically resume billing; we may also receive updates on your Authorized Payment Method through our payment service providers and automatically resume billing. We may suspend your access in accordance with the 'Suspension' section or terminate your account in accordance with the 'Termination for Cause' section if we remain unable to successfully charge a valid Authorized Payment Method.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.4 Payment against invoice. If you are paying by invoice, we will invoice you no more than forty-five (45) days before the beginning of the Subscription Term and each subsequent Billing Period, and other times during the Subscription Term when fees are payable. All amounts invoiced are due and payable within thirty (30) days from the date of the invoice, unless otherwise specified in the Order Form."
+    },
+    {
+      "kind": "add",
+      "after": "3.5 Payment Information. You will keep your business information up to date, including your company name, address, and primary contact. You will also keep your Authorized Payment Method and billing information up to date for the payment of incurred and recurring fees, including your tax information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "3.5 Payment Information. You will keep your Authorized Payment Method, contact information, billing information up to date for the payment of incurred and recurring fees, as applicable . Changes may be made on your Billing Page within your HubSpot account. You authorize HubSpot to continue to charge your Authorized Payment Method for applicable fees during your Subscription Term and until any and all outstanding Fees have been paid in full. All payment obligations are non-cancelable and all amounts paid are non-refundable, except as specifically provided for in this Agreement. All fees are due and payable in advance throughout the Subscription Term. If you are a HubSpot Solutions Partner that purchases on behalf of a client, you agree to be responsible for the Order Form and to guarantee payment of all fees .",
+      "after": "Changes may be made on your Billing Page within your HubSpot account. You authorize HubSpot to continue to charge your Authorized Payment Method for applicable fees during your Subscription Term and until any and all outstanding Fees have been paid in full. All payment obligations are non-cancelable and all amounts paid are non-refundable, except as specifically provided for in this Agreement. All fees are due and payable in advance throughout the Subscription Term. If you are a HubSpot Solutions Partner that purchases on behalf of a client, you agree to be responsible for the Order Form and to guarantee payment of all fees.",
+      "words": [
+        [
+          "-",
+          "3.5 Payment Information. You will keep your Authorized Payment Method, contact information, billing information up to date for the payment of incurred and recurring fees, as applicable . "
+        ],
+        [
+          "=",
+          "Changes may be made on your Billing Page within your HubSpot account. You authorize HubSpot to continue to charge your Authorized Payment Method for applicable fees during your Subscription Term and until any and all outstanding Fees have been paid in full. All payment obligations are non-cancelable and all amounts paid are non-refundable, except as specifically provided for in this Agreement. All fees are due and payable in advance throughout the Subscription Term. If you are a HubSpot Solutions Partner that purchases on behalf of a client, you agree to be responsible for the Order Form and to guarantee payment of all fees"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3.6 Sales Tax. All fees are exclusive of taxes, which we will charge as applicable. You agree to pay any taxes applicable to your use of the Subscription Service and performance of Consulting Services. You will have no liability for any taxes based upon our gross revenues or net income. If you are located in the European Union, all fees are exclusive of any VAT and you represent that you are registered for VAT purposes in your member state. At our request, you will provide us with the VAT registration number under which you are registered in your member state. If you do not provide us with a VAT registration number prior to your transaction being processed, we will not issue refunds or credits for any VAT that was charged. If you are subject to GST, all fees are exclusive of GST. If you are located in Canada, all fees are exclusive of GST, PST and HST."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "5.3 Data Practices and Machine Learning."
+    },
+    {
+      "kind": "add",
+      "after": "5.3.1 Usage Data.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "5.3.1 Usage Data. We may collect information about you and your Users when you interact with the Subscription Service as permitted by the Agreement.",
+      "after": "We may collect information about you and your Users when you interact with the Subscription Service as permitted by the Agreement.",
+      "words": [
+        [
+          "-",
+          "5.3.1 Usage Data. "
+        ],
+        [
+          "=",
+          "We may collect information about you and your Users when you interact with the Subscription Service as permitted by the Agreement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "5.3.2 Machine Learning.",
+      "ai_terms": [
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "5.3.2 Machine Learning. We may, as permitted by this Agreement, use Customer Data in an anonymized manner for machine learning to support certain product features and functionality within the Subscription Service.",
+      "after": "We may, as permitted by this Agreement, use Customer Data in an anonymized manner for machine learning to support certain product features and functionality within the Subscription Service. You may opt-out of having your Customer Data used for machine learning purposes by emailing privacy@hubspot.com .",
+      "words": [
+        [
+          "-",
+          "5.3.2 Machine Learning. "
+        ],
+        [
+          "=",
+          "We may, as permitted by this Agreement, use Customer Data in an anonymized manner for machine learning to support certain product features and functionality within the Subscription Service."
+        ],
+        [
+          "+",
+          " You may opt-out of having your Customer Data used for machine learning purposes by emailing privacy@hubspot.com ."
+        ]
+      ],
+      "ai_terms": [
+        "de-identified data",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "5.3.3 Privacy Policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "5.3.3 Privacy Policy. For more information on these practices, please see our Privacy Policy.",
+      "after": "For more information on these practices, please see our Privacy Policy .",
+      "words": [
+        [
+          "-",
+          "5.3.3 Privacy Policy. "
+        ],
+        [
+          "=",
+          "For more information on these practices, please see our Privacy Policy"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "5.4 Protection of Customer Data. The terms of the DPA are hereby incorporated by reference and will apply to the extent any Customer Data includes Personal Data. The DPA sets out how we will process Personal Data on your behalf in connection with the Subscription Services provided to you under this Agreement. We will maintain commercially appropriate administrative, physical, and technical safeguards to protect Personal Data as described in the DPA, including our security measures in Annex 2 of our DPA.",
+      "after": "5.4 Protection of Customer Data. The terms of the DPA are hereby incorporated by reference and will apply to the extent any Customer Data includes Personal Data. The DPA sets out how we will process Personal Data on your behalf in connection with the Subscription Services provided to you under this Agreement. We will maintain commercially appropriate administrative, physical, and technical safeguards to protect Personal Data as described in the DPA, including our Security Measures in Annex 2 of our DPA.",
+      "words": [
+        [
+          "=",
+          "5.4 Protection of Customer Data. The terms of the DPA are hereby incorporated by reference and will apply to the extent any Customer Data includes Personal Data. The DPA sets out how we will process Personal Data on your behalf in connection with the Subscription Services provided to you under this Agreement. We will maintain commercially appropriate administrative, physical, and technical safeguards to protect Personal Data as described in the DPA, including our "
+        ],
+        [
+          "-",
+          "security"
+        ],
+        [
+          "+",
+          "Security"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "measures"
+        ],
+        [
+          "+",
+          "Measures"
+        ],
+        [
+          "=",
+          " in Annex 2 of our DPA."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.5 Regional Data Hosting. We will store your Customer Data in a specific location or geographical region (e.g. North America or Europe) as part of your subscription subject to the terms of this Agreement and our Regional Data Hosting Policy ."
+    },
+    {
+      "kind": "change",
+      "before": "5.6 Customer Data Transfers. We and our Affiliates may transfer Customer Data (including Personal Data) to the United States in connection with the Subscription Service. To the extent we process Personal Data from the European Economic Area, the United Kingdom and/or Switzerland or Personal Data that is subject to the protection of European Data Protection Laws (as defined in the DPA ) our Swiss-U.S. Privacy Shield and/or the Standard Contractual Clauses will apply, as set out in our DPA. For more information on the Swiss-U.S. Privacy Shield Framework, see our Privacy Policy. Although HubSpot Inc. no longer relies on the Privacy Shield as a legal basis for transfers of Personal Data, HubSpot Inc. will process European Data in compliance with the Privacy Shield Principles for as long as HubSpot, Inc. is Privacy Shield certified.",
+      "after": "5.6 Customer Data Transfers. We and our Affiliates may transfer Customer Data (including Personal Data) to the United States in connection with the Subscription Service. To the extent we process Personal Data from the European Economic Area, the United Kingdom and/or Switzerland or Personal Data that is subject to the protection of European Data Protection Laws (as defined in the DPA ) our Swiss-U.S. Privacy Shield and/or the Standard Contractual Clauses will apply, as set out in our DPA. For more information on the Swiss-U.S. Privacy Shield Framework, see our Privacy Policy . Although HubSpot Inc. no longer relies on the Privacy Shield as a legal basis for transfers of Personal Data, HubSpot Inc. will process European Data in compliance with the Privacy Shield Principles for as long as HubSpot, Inc. is Privacy Shield certified.",
+      "words": [
+        [
+          "=",
+          "5.6 Customer Data Transfers. We and our Affiliates may transfer Customer Data (including Personal Data) to the United States in connection with the Subscription Service. To the extent we process Personal Data from the European Economic Area, the United Kingdom and/or Switzerland or Personal Data that is subject to the protection of European Data Protection Laws (as defined in the DPA ) our Swiss-U.S. Privacy Shield and/or the Standard Contractual Clauses will apply, as set out in our DPA. For more information on the Swiss-U.S. Privacy Shield Framework, see our Privacy Policy"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". Although HubSpot Inc. no longer relies on the Privacy Shield as a legal basis for transfers of Personal Data, HubSpot Inc. will process European Data in compliance with the Privacy Shield Principles for as long as HubSpot, Inc. is Privacy Shield certified."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "5.7 Retention, Deletion and Retrieval of Customer Data. For information regarding the retention and deletion of Customer Data, please see the 'HubSpot Obligations' section of our DPA . You can learn more about your right to retrieve Customer Data from your HubSpot account in the 'Retrieval of Customer Data' sections as specified in our Product Specific Terms ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "9. INDEMNIFICATION"
+    },
+    {
+      "kind": "change",
+      "before": "You will indemnify, defend and hold us and our Affiliates harmless, at your expense, against any third-party claim, suit, action, or proceeding (each, an \"Action\") brought against us (and our officers, directors, employees, agents, service providers, licensors, and affiliates) by a third party not affiliated with us or our Affiliates to the extent that such Action is based upon or arises out of",
+      "after": "You will indemnify, defend and hold us and our Affiliates harmless, at your expense, against any third-party claim, suit, action, or proceeding (each, an \"Action\") brought against us (and our officers, directors, employees, agents, service providers, licensors, and Affiliates) by a third party not affiliated with us or our Affiliates to the extent that such Action is based upon or arises out of",
+      "words": [
+        [
+          "=",
+          "You will indemnify, defend and hold us and our Affiliates harmless, at your expense, against any third-party claim, suit, action, or proceeding (each, an \"Action\") brought against us (and our officers, directors, employees, agents, service providers, licensors, and "
+        ],
+        [
+          "-",
+          "affiliates"
+        ],
+        [
+          "+",
+          "Affiliates"
+        ],
+        [
+          "=",
+          ") by a third party not affiliated with us or our Affiliates to the extent that such Action is based upon or arises out of"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(a) unauthorized or illegal use of the Subscription Service by you or your Affiliates,"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "11.3 Actions Permitted. Except for actions for nonpayment or breach of a party's proprietary rights, no action, regardless of form, arising out of or relating to this Agreement may be brought by either party more than one (1) year after the cause of action has accrued."
+    },
+    {
+      "kind": "add",
+      "after": "11.4 Relationship of the Parties. You and we agree that no joint venture, partnership, employment, or agency relationship exists between us.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11.5 Compliance with Laws. We will comply with all U.S. state and federal laws (where applicable) in our provision of the Subscription Service, the Consulting Services and our processing of Customer Data. We reserve the right at all times to disclose any information as necessary to satisfy any law, regulation, legal process or governmental request."
+    },
+    {
+      "kind": "change",
+      "before": "We will comply with our Code of Business Conduct and Ethics (a/k/a our Code of Use Good Judgment) which can be found on our Investor Relations page on hubspot.com . You will comply with all applicable laws in your use of the Subscription Service and Consulting Services, including any applicable export laws.",
+      "after": "We will comply with our Code of Business Conduct and Ethics (a/k/a our Code of Use Good Judgment) which can be found on our Investor Relations page on hubspot.com ; the Code of Use Good Judgment is incorporated into this Agreement, but any other linked materials available on our Investor Relations Page are for information only and not incorporated into these terms. You will comply with all applicable laws in your use of the Subscription Service and Consulting Services, including any applicable export laws.",
+      "words": [
+        [
+          "=",
+          "We will comply with our Code of Business Conduct and Ethics (a/k/a our Code of Use Good Judgment) which can be found on our Investor Relations page on hubspot.com "
+        ],
+        [
+          "+",
+          "; the Code of Use Good Judgment is incorporated into this Agreement, but any other linked materials available on our Investor Relations Page are for information only and not incorporated into these terms"
+        ],
+        [
+          "=",
+          ". You will comply with all applicable laws in your use of the Subscription Service and Consulting Services, including any applicable export laws."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You must comply with all applicable laws related to the recording of phone calls and ensure all proper consent to record is obtained prior to making any such recording. You will comply with the sanctions programs administered by the Office of Foreign Assets Control (OFAC) of the U.S. Department of the Treasury in your use and receipt of the Subscription Service and Consulting Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To you: your address as provided in our HubSpot Subscription account information for you. We may give electronic notices by general notice via the Subscription Service and may give electronic notices specific to you by email to your e-mail address(es) on record in our account information for you or through the notifications center of the Subscription Service. We may give notice to you by telephone calls to the telephone numbers on record in our account information for you. You must keep all of your account information current."
+    },
+    {
+      "kind": "change",
+      "before": "11.8 Entire Agreement. This Agreement (including each Order), along with our Privacy Policy at https://legal.hubspot.com/privacy-policy) is the entire agreement between us for the Subscription Service and Consulting Services and supersedes all other proposals and agreements, whether electronic, oral or written, between us. We object to and reject any additional or different terms proposed by you, including those contained in your purchase order, acceptance or website. Our obligations are not contingent on the delivery of any future functionality or features of the Subscription Service or dependent on any oral or written comments made by us regarding future functionality or features of the Subscription Service. We might make versions of this Agreement available in languages other than English. If we do, the English version of this Agreement will govern our relationship and the translated version is provided for convenience only and will not be interpreted to modify the English version of this Agreement.",
+      "after": "11.8 Entire Agreement. This Agreement (including each Order), along with our Privacy Policy is the entire agreement between us for the Subscription Service and Consulting Services and supersedes all other proposals and agreements, whether electronic, oral or written, between us. We object to and reject any additional or different terms proposed by you, including those contained in your purchase order, acceptance, supplier portal, or website. Our obligations are not contingent on the delivery of any future functionality or features of the Subscription Service or dependent on any oral or written comments made by us regarding future functionality or features of the Subscription Service. We might make versions of this Agreement available in languages other than English. If we do, the English version of this Agreement will govern our relationship and the translated version is provided for convenience only and will not be interpreted to modify the English version of this Agreement.",
+      "words": [
+        [
+          "=",
+          "11.8 Entire Agreement. This Agreement (including each Order), along with our Privacy Policy"
+        ],
+        [
+          "-",
+          " at https://legal.hubspot.com/privacy-policy)"
+        ],
+        [
+          "=",
+          " is the entire agreement between us for the Subscription Service and Consulting Services and supersedes all other proposals and agreements, whether electronic, oral or written, between us. We object to and reject any additional or different terms proposed by you, including those contained in your purchase order, acceptance"
+        ],
+        [
+          "+",
+          ", supplier portal,"
+        ],
+        [
+          "=",
+          " or website. Our obligations are not contingent on the delivery of any future functionality or features of the Subscription Service or dependent on any oral or written comments made by us regarding future functionality or features of the Subscription Service. We might make versions of this Agreement available in languages other than English. If we do, the English version of this Agreement will govern our relationship and the translated version is provided for convenience only and will not be interpreted to modify the English version of this Agreement."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "11.9 Assignment. You will not assign or transfer this Agreement without our prior written consent, except that you may assign this Agreement to a successor by reason of merger, reorganization, sale of all or substantially all of your assets, change of control or operation of law, provided such successor is not a competitor of ours. We may assign this Agreement to any HubSpot affiliate or in the event of merger, reorganization, sale of all or substantially all of our assets, change of control or operation of law.",
+      "after": "11.9 Assignment. You will not assign or transfer this Agreement without our prior written consent, except that you may assign this Agreement to a successor by reason of merger, reorganization, sale of all or substantially all of your assets, change of control or operation of law, provided such successor is not a competitor of ours. We may assign this Agreement to any HubSpot Affiliate or in the event of merger, reorganization, sale of all or substantially all of our assets, change of control or operation of law.",
+      "words": [
+        [
+          "=",
+          "11.9 Assignment. You will not assign or transfer this Agreement without our prior written consent, except that you may assign this Agreement to a successor by reason of merger, reorganization, sale of all or substantially all of your assets, change of control or operation of law, provided such successor is not a competitor of ours. We may assign this Agreement to any HubSpot "
+        ],
+        [
+          "-",
+          "affiliate"
+        ],
+        [
+          "+",
+          "Affiliate"
+        ],
+        [
+          "=",
+          " or in the event of merger, reorganization, sale of all or substantially all of our assets, change of control or operation of law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11.10 No Third Party Beneficiaries. Nothing in this Agreement, express or implied, is intended to or will confer upon any third party person or entity any right, benefit or remedy of any nature whatsoever under or by reason of this Agreement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "ADDITIONAL COVERAGE TERMS"
+    },
+    {
+      "kind": "change",
+      "before": "If your Total Committed Subscription Value exceeds thirty-five thousand U.S. dollars (USD$35,000), then these Additional Coverage Terms apply. If, at any point during your Subscription Term, your Total Committed Subscription Value is below this amount, then these terms will not apply. We may update or change these terms in the same way as we can update or change our Agreement, as we describe in the 'Amendment; No Waiver' section of the General Terms.",
+      "after": "If your Total Committed Subscription Value exceeds thirty-five thousand U.S. dollars (USD$35,000), then these Additional Coverage Terms apply. If, at any point during your Subscription Term, your Total Committed Subscription Value is below this amount, then these terms will not apply. We may update or change these terms in the same way as we can update or change our Agreement, as we describe in the 'Amendment; No Waiver' section of the General Terms .",
+      "words": [
+        [
+          "=",
+          "If your Total Committed Subscription Value exceeds thirty-five thousand U.S. dollars (USD$35,000), then these Additional Coverage Terms apply. If, at any point during your Subscription Term, your Total Committed Subscription Value is below this amount, then these terms will not apply. We may update or change these terms in the same way as we can update or change our Agreement, as we describe in the 'Amendment; No Waiver' section of the General Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "1. HubSpot Indemnification",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We will indemnify, defend and hold you harmless, at our expense, against any Action brought against you (and your officers, directors, employees, agents, service providers, licensors, and Affiliates) by a third party not affiliated with you to the extent that such Action is based upon or arises out of (1) an allegation that the Subscription Service infringes a valid patent in a member state of the Patent Cooperation Treaty, registered trademark, or registered copyright (\"IP Indemnification\"), or (2) our breach of our confidentiality obligations or our use of Customer Data in violation of this Agreement (\"Confidentiality and Data Misuse Indemnification\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "U.S. GOVERNMENT CUSTOMER ADDITIONAL TERMS"
+    },
+    {
+      "kind": "change",
+      "before": "If you are a U.S. local, state or federal government entity, including public institutions of higher education, that uses the HubSpot products or services (a \"Government Customer\"), then these HubSpot Government Customer Additional Terms apply. We may update or change these terms in the same way as we can our Agreement as we describe in the 'Amendment; No Waiver' section of our General Terms.",
+      "after": "If you are a U.S. local, state or federal government entity, including public institutions of higher education, that uses the HubSpot products or services (a \"Government Customer\"), then these HubSpot Government Customer Additional Terms apply. We may update or change these terms in the same way as we can our Agreement as we describe in the 'Amendment; No Waiver' section of our General Terms .",
+      "words": [
+        [
+          "=",
+          "If you are a U.S. local, state or federal government entity, including public institutions of higher education, that uses the HubSpot products or services (a \"Government Customer\"), then these HubSpot Government Customer Additional Terms apply. We may update or change these terms in the same way as we can our Agreement as we describe in the 'Amendment; No Waiver' section of our General Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "These terms apply to the extent required by applicable law."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Government Customer may only use the Subscription Service and Consulting Services for a governmental-related purpose. These terms will not apply in the event the Subscription Service and/or Consulting Services are used for any private, personal, or non-governmental-related purpose."
+    },
+    {
+      "kind": "add",
+      "after": "2. Indemnification",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Government Customer's obligations in the 'Indemnification' section of the General Terms will only apply to the extent permitted by applicable law."
+    },
+    {
+      "kind": "add",
+      "after": "3. Limitation of Liability",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "The 'Limitation of Liability' sub-section in the 'Disclaimers; Limitations of Liability' section of the General Terms applies to the extent permitted by applicable law. The following sentence is also added to the end of the 'Limitation of Liability' sub-section in the 'Disclaimers; Limitations of Liability' section of the General Terms, or to the amended 'Limitation of Liability' section in the HubSpot Additional Coverage Terms in Appendix 1 to the General Terms, if applicable: \"ALSO PROVIDED HOWEVER, THIS LIMITATION WILL NOT APPLY TO EITHER PARTIES' LIABILITY ARISING FROM ITS NEGLIGENCE THAT RESULTS IN BODILY INJURY, DEATH, OR DAMAGE TO TANGIBLE PROPERTY.\"",
+      "after": "The 'Limitation of Liability' sub-section in the 'Disclaimers; Limitations of Liability' section of the General Terms applies to the extent permitted by applicable law. The following sentence is also added to the end of the 'Limitation of Liability' sub-section in the 'Disclaimers; Limitations of Liability' section of the General Terms , or to the amended 'Limitation of Liability' section in the HubSpot Additional Coverage Terms in Appendix 1 to the General Terms , if applicable: \"ALSO PROVIDED HOWEVER, THIS LIMITATION WILL NOT APPLY TO EITHER PARTIES' LIABILITY ARISING FROM ITS NEGLIGENCE THAT RESULTS IN BODILY INJURY, DEATH, OR DAMAGE TO TANGIBLE PROPERTY.\"",
+      "words": [
+        [
+          "=",
+          "The 'Limitation of Liability' sub-section in the 'Disclaimers; Limitations of Liability' section of the General Terms applies to the extent permitted by applicable law. The following sentence is also added to the end of the 'Limitation of Liability' sub-section in the 'Disclaimers; Limitations of Liability' section of the General Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", or to the amended 'Limitation of Liability' section in the HubSpot Additional Coverage Terms in Appendix 1 to the General Terms"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ", if applicable: \"ALSO PROVIDED HOWEVER, THIS LIMITATION WILL NOT APPLY TO EITHER PARTIES' LIABILITY ARISING FROM ITS NEGLIGENCE THAT RESULTS IN BODILY INJURY, DEATH, OR DAMAGE TO TANGIBLE PROPERTY.\""
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "4. Contracting Entity and Applicable Law",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The 'Contracting Entity and Applicable Law' section of the Jurisdiction Specific Terms is revised to read as follows:"
+    }
+  ]
+}

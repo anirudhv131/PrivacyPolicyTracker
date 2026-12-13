@@ -1,0 +1,962 @@
+{
+  "id": "a-20240301-canva--privacy",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "detected_at": "2024-03-01T16:13:01Z",
+  "previous_check": "2024-02-01",
+  "wayback_url": "https://web.archive.org/web/20240301161301/https://www.canva.com/policies/privacy-policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20240201053455/https://www.canva.com/policies/privacy-policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "removes a promise about AI training",
+  "ai_terms": [
+    "AI",
+    "algorithm",
+    "improve our services",
+    "machine learning",
+    "model training"
+  ],
+  "summary": "14 paragraphs added, 14 paragraphs edited, 8 paragraphs removed. Changed wording mentions “AI”, “algorithm”, “improve our services”, “machine learning”, “model training”. A sentence that limited AI training appears to have been removed or weakened.",
+  "excerpt": "We will directly collect or generate certain information about your use of the Service (such as user activity data, analytics event data, and clickstream data) for data analytics and machine learning, and to help us measure traffic and usage trends for the Service. We may also use third party analytics tools that…",
+  "mentions_opt_out": false,
+  "removed_promise": true,
+  "stats": {
+    "added": 14,
+    "removed": 8,
+    "edited": 14
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    },
+    {
+      "kind": "change",
+      "before": "This Privacy Policy was last updated on November 14, 2023. See previous versions of the Privacy Policy in our Policy Archives. (opens in a new tab or window)",
+      "after": "This Privacy Policy was last updated on February 15, 2024. See previous versions of the Privacy Policy in our Policy Archives (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "This Privacy Policy was last updated on "
+        ],
+        [
+          "-",
+          "November"
+        ],
+        [
+          "+",
+          "February"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "14"
+        ],
+        [
+          "+",
+          "15"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "2023"
+        ],
+        [
+          "+",
+          "2024"
+        ],
+        [
+          "=",
+          ". See previous versions of the Privacy Policy in our Policy Archives"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          " (opens in a new tab or window)"
+        ],
+        [
+          "+",
+          " ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The highlighted text is aimed to give a plain English summary of our Privacy Policy. Please ensure you read the main text, as the plain English summary is just a summary and doesn't capture all of the terms."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may ask for certain information when you register for a Canva account or correspond with us (such as a username, your first and last names, birthdate, phone number, profession, physical and e-mail address)."
+    },
+    {
+      "kind": "change",
+      "before": "We also collect any messages you send us through the Service (such as user feedback, search queries and prompts), and may collect information you provide in User Content you post to the Service (such as text and photos you upload to use in your designs). We use this information to operate, maintain, and provide the features and functionality of the Service to you, to correspond with you, and to address any issues you raise about the Service.",
+      "after": "We also collect any messages you send us through the Service (such as user feedback, search queries and prompts), and may collect information you provide in User Content you post to the Service (such as text and photos you upload to use in your designs). We use this information to operate, maintain, improve and provide the features and functionality of the Service to you, to correspond with you, and to address any issues you raise about the Service.",
+      "words": [
+        [
+          "=",
+          "We also collect any messages you send us through the Service (such as user feedback, search queries and prompts), and may collect information you provide in User Content you post to the Service (such as text and photos you upload to use in your designs). We use this information to operate, maintain, "
+        ],
+        [
+          "+",
+          "improve "
+        ],
+        [
+          "=",
+          "and provide the features and functionality of the Service to you, to correspond with you, and to address any issues you raise about the Service."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you don't provide your personal information to us, you may not be able to access or use our Service or your experience of using our Service may not be as enjoyable."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may also receive information about you and your engagement with our advertisements from our ad servers, ad networks and social media platforms. This may include the websites you visited before coming to Canva so that we can determine advertising effectiveness and pay our referral partners."
+    },
+    {
+      "kind": "change",
+      "before": "If you prefer not to have your information used for this purpose, you can opt out at any time by emailing us at privacy@canva.com (opens in a new tab or window) .",
+      "after": "If you prefer not to have your information used for this purpose, you can opt out at any time by emailing us at privacy@canva.com.",
+      "words": [
+        [
+          "=",
+          "If you prefer not to have your information used for this purpose, you can opt out at any time by emailing us at privacy@canva.com"
+        ],
+        [
+          "-",
+          " (opens in a new tab or window) "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Canva for Education: Please note that references to utilizing third-party information for offers and advertising in this Section 1(c) do not apply to students using Canva for Education. We do not serve advertising to students using Canva for Education."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "(d) Information we collect from you automatically"
+    },
+    {
+      "kind": "change",
+      "before": "We will directly collect or generate certain information about your use of the Service (such as user activity data, analytics event data, and clickstream data) for data analytics and machine learning, and to help us measure traffic and usage trends for the Service. We may also use third party analytics tools that automatically collect information sent by your browser or mobile device, including the pages you visit and other information that assists us in improving the Service. For more information please see the paragraphs below on cookies information, log file information, clear gifs, device identifiers, and location data.",
+      "after": "We will directly collect or generate certain information about your use of the Service (such as user activity data, analytics event data, and clickstream data) for data analytics and machine learning, and to help us measure traffic and usage trends for the Service. We may also use third party analytics tools that automatically collect information sent by your browser or mobile device, including the pages you visit and other information , that assists us in improving the Service. For more information, please see the paragraphs below on cookies information, log file information, clear gifs, device identifiers, and location data.",
+      "words": [
+        [
+          "=",
+          "We will directly collect or generate certain information about your use of the Service (such as user activity data, analytics event data, and clickstream data) for data analytics and machine learning, and to help us measure traffic and usage trends for the Service. We may also use third party analytics tools that automatically collect information sent by your browser or mobile device, including the pages you visit and other information "
+        ],
+        [
+          "+",
+          ", "
+        ],
+        [
+          "=",
+          "that assists us in improving the Service. For more information"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " please see the paragraphs below on cookies information, log file information, clear gifs, device identifiers, and location data."
+        ]
+      ],
+      "ai_terms": [
+        "improve our services",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Summary: We collect and generate certain info about how you use our Service automatically. This helps us to provide and improve the Service for you."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For data analytics: We use information about you to help us improve the Canva Service and our users' experience, including by monitoring aggregate metrics such as total number of visitors, traffic, and demographic patterns."
+    },
+    {
+      "kind": "change",
+      "before": "For analytics and machine learning: We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI in the privacy settings page under your account settings (opens in a new tab or window) . These activities include, but are not limited to:",
+      "after": "For Service improvement (including analytics and machine learning) : We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy settings page under your account settings (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "For"
+        ],
+        [
+          "+",
+          " Service improvement (including"
+        ],
+        [
+          "=",
+          " analytics and machine learning"
+        ],
+        [
+          "+",
+          ") "
+        ],
+        [
+          "=",
+          ": We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI "
+        ],
+        [
+          "+",
+          "to improve our Service "
+        ],
+        [
+          "=",
+          "in the privacy settings page under your account settings (opens in a new tab or window) ."
+        ],
+        [
+          "-",
+          " These activities include, but are not limited to:"
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "algorithm",
+        "improve our services",
+        "machine learning",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "These activities include, but are not limited to:",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "labeling and detecting components in images (e.g., background, eyes) in order to enhance photo editing tools such as background removal, blemish and red eye correction and erasure of components;",
+      "after": "labeling and detecting components in images (e.g., background, eyes) in order to provide and enhance photo editing tools such as background removal, blemish and red eye correction and erasure of components;",
+      "words": [
+        [
+          "=",
+          "labeling and detecting components in images (e.g., background, eyes) in order to"
+        ],
+        [
+          "+",
+          " provide and"
+        ],
+        [
+          "=",
+          " enhance photo editing tools such as background removal, blemish and red eye correction and erasure of components;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "labeling raw individual data (e.g., \"man with dog\");"
+    },
+    {
+      "kind": "remove",
+      "before": "detecting content prohibited by our Acceptable Use Policy (opens in a new tab or window) for moderation and security purposes (e.g., pornographic or copyright protected material);",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "translating audio soundtracks;"
+    },
+    {
+      "kind": "change",
+      "before": "predicting the most relevant subscription or product offerings for a user to tailor communications and advertising;",
+      "after": "predicting the most relevant subscription or product offerings for a user to tailor communications and advertising; and",
+      "words": [
+        [
+          "=",
+          "predicting the most relevant subscription or product offerings for a user to tailor communications and advertising;"
+        ],
+        [
+          "+",
+          " and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "search terms and corresponding search results interaction data to build an algorithm to deliver the most relevant design result.",
+      "after": "search terms and corresponding search interaction data to deliver the most relevant design result.",
+      "words": [
+        [
+          "=",
+          "search terms and corresponding search "
+        ],
+        [
+          "-",
+          "results "
+        ],
+        [
+          "=",
+          "interaction data"
+        ],
+        [
+          "-",
+          " to build an algorithm"
+        ],
+        [
+          "=",
+          " to deliver the most relevant design result."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Customizing the Service for you: We use and combine the information you provide us and information about you that we collect automatically and receive from other sources (including information we receive on and off our Service) and combine it with information about the behavior of other users to make sure that your use of the Service is customized to your needs. For example, to recommend templates, ingredients and fonts that are likely to be useful to you in a design, we may use information derived from your prior behavior on our Service, the use of these elements by other people working on similar designs and other inferred information."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "To promote and drive engagement with the Canva Service: We use your contact information to get in touch with you about taking part in our surveys or about features and offers relating to the Service that we think you would be interested in. We also use information we collect about you to make sure that you get the most relevant offers and promotions based on your use of the Service, and your preferences. You can opt-out of these communications as described below."
+    },
+    {
+      "kind": "remove",
+      "before": "To improve the Service: We analyze information about your use of the Service and your content to better understand how users are engaging with our Service and measure the effectiveness of the Service so we can make improvements and develop our services for users.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For advertising purposes: We use information about you, including cookies information and other information we (and our third-party partners) collect from you automatically about your use of the Service, to serve, personalize and measure the effectiveness of advertising on the Service and third-party sites and platforms. This includes showing you advertising we think you might find interesting as well as displaying advertising to potential new users that have similar interests. Please note that we do not serve advertising to students using Canva for Education. For more details about how we use your information for advertising purposes, please see Section 4 \"Advertising\"."
+    },
+    {
+      "kind": "same",
+      "text": "Customer happiness: We use information about you, information that we collect or and from within your account, information that you provide to our customer happiness team, and information about your interactions with the Service to resolve technical issues you experience with the Service, and to ensure that we can repair and improve the Service for all Canva users."
+    },
+    {
+      "kind": "change",
+      "before": "For security measures: We use information about you and from within your account to monitor activity that we think is suspicious or potentially fraudulent, and to identify violations of this Privacy Policy or our Terms of Use (opens in a new tab or window) .",
+      "after": "For safety, security, fraud and abuse measures: We may use information about you, your activity, content, media uploads and related data in your account to prevent, detect, investigate and address safety, security, fraud and abuse risks, and to develop our algorithms and models to identify violations of this Privacy Policy, our Terms of Use (opens in a new tab or window) or our Acceptable Use Policy (opens in a new tab or window) (e.g., detecting content such as pornographic or copyright protected material).",
+      "words": [
+        [
+          "=",
+          "For "
+        ],
+        [
+          "+",
+          "safety, "
+        ],
+        [
+          "=",
+          "security"
+        ],
+        [
+          "+",
+          ", fraud and abuse"
+        ],
+        [
+          "=",
+          " measures: We"
+        ],
+        [
+          "+",
+          " may"
+        ],
+        [
+          "=",
+          " use information about you"
+        ],
+        [
+          "+",
+          ", your activity, content, media uploads"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "from"
+        ],
+        [
+          "+",
+          "related"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "within"
+        ],
+        [
+          "+",
+          "data in"
+        ],
+        [
+          "=",
+          " your account to "
+        ],
+        [
+          "-",
+          "monitor"
+        ],
+        [
+          "+",
+          "prevent,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "activity"
+        ],
+        [
+          "+",
+          "detect,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "that"
+        ],
+        [
+          "+",
+          "investigate"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "we"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "think"
+        ],
+        [
+          "+",
+          "address"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "is"
+        ],
+        [
+          "+",
+          "safety,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "suspicious"
+        ],
+        [
+          "+",
+          "security,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "fraud"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "potentially"
+        ],
+        [
+          "+",
+          "and"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "fraudulent"
+        ],
+        [
+          "+",
+          "abuse risks"
+        ],
+        [
+          "=",
+          ", and"
+        ],
+        [
+          "+",
+          " to develop our algorithms and models"
+        ],
+        [
+          "=",
+          " to identify violations of this Privacy Policy"
+        ],
+        [
+          "-",
+          " or"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " our Terms of Use (opens in a new tab or window) "
+        ],
+        [
+          "+",
+          "or our Acceptable Use Policy (opens in a new tab or window) (e"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "+",
+          "g., detecting content such as pornographic or copyright protected material)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For matters that you have specifically consented to: From time to time Canva may seek your consent to use your information for a particular purpose. Where you consent to our doing so, we will use it for that purpose. Where you no longer want us to use your information for that purpose you may withdraw your consent to this use."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "(a) How we share your information"
+    },
+    {
+      "kind": "change",
+      "before": "We share your information with third-party service providers for the purpose of providing the Service to you, to facilitate Canva's legitimate interests or if you consent. These service providers are vetted by us, and will only be provided with access to your information as is reasonably necessary for the purpose that Canva has engaged the service provider. We require that such third parties comply with applicable laws, and have security, privacy and data retention policies consistent with our policies.",
+      "after": "We share your information with third-party service providers for the purpose of providing the Service to you, to facilitate Canva's legitimate interests or if you consent. These service providers are vetted by us, and will only be provided with access to your information as is reasonably necessary for the purpose that Canva has engaged the service provider. We require that such third parties comply with applicable laws, and have security, privacy and data retention policies consistent with our policies to the extent necessary for them to perform a business or technology support function for us.",
+      "words": [
+        [
+          "=",
+          "We share your information with third-party service providers for the purpose of providing the Service to you, to facilitate Canva's legitimate interests or if you consent. These service providers are vetted by us, and will only be provided with access to your information as is reasonably necessary for the purpose that Canva has engaged the service provider. We require that such third parties comply with applicable laws, and have security, privacy and data retention policies consistent with our policies"
+        ],
+        [
+          "+",
+          " to the extent necessary for them to perform a business or technology support function for us"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Some of the third parties with whom Canva may share your personal information are service providers who assist Canva with functions such as:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Summary: If we sell our business, any of the info which we've acquired about you may be part of the sale."
+    },
+    {
+      "kind": "add",
+      "after": "(d) Your employer or other organization associated with your email address",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you sign up for the Service using an email address associated with your employer or another organization (\"Admin Entity\"), this Canva account will be an \"Administered Account\" and Canva may:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "share your name, email address, and basic account activity information with the Admin Entity; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "transfer control of the Administered Account to the Admin Entity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If your Administered Account is transferred, the Admin Entity's admin will be able to access, transfer and control your Administered Account and all content and designs associated with it, as well as:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "make changes to the Administered Account and billing settings and privacy preferences;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "make changes to the folder permissions; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "delete the Administered Account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If your Admin Entity has requested control of your Administered Account, Canva will provide you with notice and the opportunity to transfer your content and designs to a personal Canva account (subject to you providing us with a valid email address) before the Administered Account is transferred to your Admin Entity.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Summary: Where you use a work or managed email to set up an account, we might share information about the account with your employer or organization associated with the email address they manage and we might transfer control of the account to them.",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "(d) Your employer",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "If you access Canva with an email address issued to you by your employer (either a business, non-profit or educational institution), and your employer has established an account with Canva (or is considering doing so), you acknowledge that Canva may share your name, email, and basic account information with your employer. If you do not use Canva in connection with your employment and do not wish for this information to be shared with your employer you can opt out at any time by emailing us at privacy@canva.com (opens in a new tab or window) .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Summary: We might share limited information with your employer.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(e) Sharing with other third parties"
+    },
+    {
+      "kind": "same",
+      "text": "Canva will also share your information with third parties in certain circumstances, such as where you consent to our sharing it with a third party for a particular purpose."
+    },
+    {
+      "kind": "change",
+      "before": "You or your account administrator may also choose to work with third-party products integrated into Canva or third-party applications (listed here (opens in a new tab or window) ) from within Canva so that you can incorporate elements into your designs (e.g., YouTube, an application that uses the YouTube API Services and users agree to be bound by the YouTube Terms of Service (opens in a new tab or window) and Google Privacy Policy (opens in a new tab or window) , and Google Drive), enhance your media (e.g., with duotone and shadows) or supercharge your workflow (e.g., with LinkedIn or Slack). For example, you may install a third-party document sharing app in order to store, share and edit content through our Service. Using third party-products or integrating with third party applications could involve importing data from that third party to Canva and/or exporting data from Canva to that third party. If this requires connecting your Canva account to your account on the third party application, you will be asked for permission.",
+      "after": "You or your account administrator may also choose to work with third-party products integrated into Canva or third-party applications (listed here (opens in a new tab or window) ) from within Canva so that you can incorporate elements into your designs (e.g., YouTube, an application that uses the YouTube API Services and users agree to be bound by the YouTube Terms of Service (opens in a new tab or window) and Google Privacy Policy (opens in a new tab or window) , and Google Drive), enhance your media (e.g., with duotone and shadows) or supercharge your workflow (e.g., with LinkedIn or Slack). For example, you may install a third-party document sharing app in order to store, share and edit content through our Service. Using third party-products or integrating with third party applications could involve importing data from that third party to Canva and/or exporting data from Canva to that third party. If this requires connecting your Canva account to your account on the third party application, you will be asked for permission. For the YouTube application, you can revoke Canva's YouTube application's access to your data via the Google security settings page at https://security.google.com/settings/security/permissions (opens in a new tab or window) .",
+      "words": [
+        [
+          "=",
+          "You or your account administrator may also choose to work with third-party products integrated into Canva or third-party applications (listed here (opens in a new tab or window) ) from within Canva so that you can incorporate elements into your designs (e.g., YouTube, an application that uses the YouTube API Services and users agree to be bound by the YouTube Terms of Service (opens in a new tab or window) and Google Privacy Policy (opens in a new tab or window) , and Google Drive), enhance your media (e.g., with duotone and shadows) or supercharge your workflow (e.g., with LinkedIn or Slack). For example, you may install a third-party document sharing app in order to store, share and edit content through our Service. Using third party-products or integrating with third party applications could involve importing data from that third party to Canva and/or exporting data from Canva to that third party. If this requires connecting your Canva account to your account on the third party application, you will be asked for permission."
+        ],
+        [
+          "+",
+          " For the YouTube application, you can revoke Canva's YouTube application's access to your data via the Google security settings page at https://security.google.com/settings/security/permissions (opens in a new tab or window) ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "These third-party products and apps are not controlled by us, and this privacy policy does not cover how third-party apps use your information. You should review the terms and conditions of any third party apps before connecting them to the Service. If you object to information about you being shared with these third parties, do not use the product or install the app. For the YouTube application, you can revoke Canva's YouTube application's access to your data via the Google security settings page at https://security.google.com/settings/security/permissions (opens in a new tab or window) .",
+      "after": "These third-party products and apps are not controlled by us, and this privacy policy does not cover how third-party apps use your information. You should review the terms and conditions of any third party apps before connecting them to the Service. If you object to information about you being shared with these third parties, do not use the product or install the app.",
+      "words": [
+        [
+          "=",
+          "These third-party products and apps are not controlled by us, and this privacy policy does not cover how third-party apps use your information. You should review the terms and conditions of any third party apps before connecting them to the Service. If you object to information about you being shared with these third parties, do not use the product or install the app."
+        ],
+        [
+          "-",
+          " For the YouTube application, you can revoke Canva's YouTube application's access to your data via the Google security settings page at https://security.google.com/settings/security/permissions (opens in a new tab or window) ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Summary: We may share your data where you use third-party products or have integrated your use of Canva with third-party applications that are not controlled by us."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We provide choices about how we process your account information:"
+    },
+    {
+      "kind": "remove",
+      "before": "You can correct, download or delete the data in your account in Your Account settings;",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can request access, correction or deletion of the data Canva holds on you by contacting privacy@canva.com (opens in a new tab or window) ; and",
+      "after": "You can manage the privacy preferences available to you by visiting the privacy settings (opens in a new tab or window) page and updating your preferences at any time;",
+      "words": [
+        [
+          "=",
+          "You can "
+        ],
+        [
+          "-",
+          "request access, correction or deletion of"
+        ],
+        [
+          "+",
+          "manage"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Canva"
+        ],
+        [
+          "+",
+          "preferences"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "holds"
+        ],
+        [
+          "+",
+          "available"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " you by "
+        ],
+        [
+          "-",
+          "contacting"
+        ],
+        [
+          "+",
+          "visiting the"
+        ],
+        [
+          "=",
+          " privacy"
+        ],
+        [
+          "-",
+          "@canva.com"
+        ],
+        [
+          "+",
+          " settings"
+        ],
+        [
+          "=",
+          " (opens in a new tab or window) "
+        ],
+        [
+          "-",
+          ";"
+        ],
+        [
+          "+",
+          "page"
+        ],
+        [
+          "=",
+          " and"
+        ],
+        [
+          "+",
+          " updating your preferences at any time;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can request access, correction or deletion of the data Canva holds on you by contacting privacy@canva.com; and",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can opt out of receiving marketing messages in the \"Message Preferences\" section of Your Account settings here (opens in a new tab or window) or by clicking on the \"unsubscribe link\" provided in such communications. However, you may not opt out of Service-related communications (e.g., account verification, purchase and billing confirmations and reminders, changes/updates to features of the Service, technical and security notices)."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "12. Additional information for users in the United States"
+    },
+    {
+      "kind": "change",
+      "before": "This section of the policy applies to Canva users that are located in the United States. In certain U.S. states, Canva users have additional rights afforded to them under applicable state privacy laws, including the California Consumer Privacy Act as amended by the California Privacy Rights Act, the Virginia Consumer Data Protection Act, the Colorado Privacy Act, and the Connecticut Data Privacy Act.",
+      "after": "This section of the policy applies to Canva users that are located in the United States. In certain U.S. states, Canva users have additional rights afforded to them under applicable state privacy laws, including the California Consumer Privacy Act as amended by the California Privacy Rights Act, the Colorado Privacy Act, the Connecticut Data Privacy Act, the Utah Consumer Privacy Act and the Virginia Consumer Data Protection Act.",
+      "words": [
+        [
+          "=",
+          "This section of the policy applies to Canva users that are located in the United States. In certain U.S. states, Canva users have additional rights afforded to them under applicable state privacy laws, including the California Consumer Privacy Act as amended by the California Privacy Rights Act, the "
+        ],
+        [
+          "-",
+          "Virginia Consumer Data Protection Act, the "
+        ],
+        [
+          "=",
+          "Colorado Privacy Act,"
+        ],
+        [
+          "-",
+          " and"
+        ],
+        [
+          "=",
+          " the Connecticut Data Privacy Act"
+        ],
+        [
+          "+",
+          ", the Utah Consumer Privacy Act and the Virginia Consumer Data Protection Act"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "(a) Categories of personal information collected by Canva"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Data Processing Addendum"
+    },
+    {
+      "kind": "add",
+      "after": "Canva for Teams Subscription Service Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Acceptable Use Policy"
+    },
+    {
+      "kind": "remove",
+      "before": "Canva for Teams Subscription Service Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Contributor Agreement"
+    },
+    {
+      "kind": "same",
+      "text": "AI Product Terms"
+    },
+    {
+      "kind": "add",
+      "after": "Canva's Content License Agreement",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Terms of Use"
+    },
+    {
+      "kind": "remove",
+      "before": "Canva's Content License Agreement",
+      "ai_terms": []
+    }
+  ]
+}

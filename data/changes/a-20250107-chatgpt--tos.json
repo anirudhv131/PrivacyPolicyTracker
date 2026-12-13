@@ -1,0 +1,558 @@
+{
+  "id": "a-20250107-chatgpt--tos",
+  "app_id": "chatgpt",
+  "app_name": "ChatGPT",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://openai.com/policies/terms-of-use/",
+  "detected_at": "2025-01-07T11:59:12Z",
+  "previous_check": "2024-10-01",
+  "wayback_url": "https://web.archive.org/web/20250107115912/https://openai.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20241001195420/https://openai.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph added, 18 paragraphs edited. Changed wording mentions “AI”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity. For more information about OpenAI, please visit https://openai.com/about ⁠ .",
+  "mentions_opt_out": true,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 18
+  },
+  "blocks": [
+    {
+      "kind": "add",
+      "after": "Published: December 11, 2024",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Terms of use",
+      "after": "Terms of Use",
+      "words": [
+        [
+          "=",
+          "Terms of "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "Use"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Thank you for using OpenAI!"
+    },
+    {
+      "kind": "change",
+      "before": "These Terms of Use apply to your use of ChatGPT, DALL·E, and OpenAI's other services for individuals, along with any associated software applications and websites (all together, \"Services\"). These Terms form an agreement between you and OpenAI, L.L.C., a Delaware company, and they include our Service Terms and important provisions for resolving disputes through arbitration. By using our Services, you agree to these Terms.",
+      "after": "These Terms of Use apply to your use of ChatGPT, DALL·E, and OpenAI's other services for individuals, along with any associated software applications and websites (all together, \"Services\"). These Terms form an agreement between you and OpenAI, L.L.C., a Delaware company, and they include our Service Terms ⁠ and important provisions for resolving disputes through arbitration. By using our Services, you agree to these Terms.",
+      "words": [
+        [
+          "=",
+          "These Terms of Use apply to your use of ChatGPT, DALL·E, and OpenAI's other services for individuals, along with any associated software applications and websites (all together, \"Services\"). These Terms form an agreement between you and OpenAI, L.L.C., a Delaware company, and they include our Service Terms "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "and important provisions for resolving disputes through arbitration. By using our Services, you agree to these Terms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these terms .",
+      "after": "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these terms ⁠ .",
+      "words": [
+        [
+          "=",
+          "If you reside in the European Economic Area, Switzerland, or the UK, your use of the Services is governed by these terms "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Our Business Terms govern use of ChatGPT Enterprise, our APIs, and our other services for businesses and developers.",
+      "after": "Our Business Terms ⁠ govern use of ChatGPT Enterprise, our APIs, and our other services for businesses and developers.",
+      "words": [
+        [
+          "=",
+          "Our Business Terms"
+        ],
+        [
+          "+",
+          " ⁠"
+        ],
+        [
+          "=",
+          " govern use of ChatGPT Enterprise, our APIs, and our other services for businesses and developers."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Our Privacy Policy explains how we collect and use personal information. Although it does not form part of these Terms, it is an important document that you should read.",
+      "after": "Our Privacy Policy ⁠ explains how we collect and use personal information. Although it does not form part of these Terms, it is an important document that you should read.",
+      "words": [
+        [
+          "=",
+          "Our Privacy Policy"
+        ],
+        [
+          "+",
+          " ⁠"
+        ],
+        [
+          "=",
+          " explains how we collect and use personal information. Although it does not form part of these Terms, it is an important document that you should read."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Who we are"
+    },
+    {
+      "kind": "change",
+      "before": "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity. For more information about OpenAI, please visit https://openai.com/about .",
+      "after": "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity. For more information about OpenAI, please visit https://openai.com/about ⁠ .",
+      "words": [
+        [
+          "=",
+          "OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity. For more information about OpenAI, please visit https://openai.com/about "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Registration and access"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Using our Services"
+    },
+    {
+      "kind": "change",
+      "before": "What you can do . Subject to your compliance with these Terms, you may access and use our Services. In using our Services, you must comply with all applicable laws as well as our Sharing & Publication Policy , Usage Policies , and any other documentation, guidelines, or policies we make available to you.",
+      "after": "What you can do . Subject to your compliance with these Terms, you may access and use our Services. In using our Services, you must comply with all applicable laws as well as our Sharing & Publication Policy ⁠ , Usage Policies ⁠ , and any other documentation, guidelines, or policies we make available to you.",
+      "words": [
+        [
+          "=",
+          "What you can do . Subject to your compliance with these Terms, you may access and use our Services. In using our Services, you must comply with all applicable laws as well as our Sharing & Publication Policy "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          ", Usage Policies"
+        ],
+        [
+          "+",
+          " ⁠"
+        ],
+        [
+          "=",
+          " , and any other documentation, guidelines, or policies we make available to you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What you cannot do . You may not use our Services for any illegal, harmful, or abusive activity. For example, you may not:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Similarity of content. Due to the nature of our Services and artificial intelligence generally, output may not be unique and other users may receive similar output from our Services. Our assignment above does not extend to other users' output or any Third Party Output."
+    },
+    {
+      "kind": "change",
+      "before": "Our use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe.",
+      "after": "Our use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. If you're using ChatGPT through Apple's integrations, see this Help Center article ⁠ (opens in a new window) for how we handle your Content.",
+      "words": [
+        [
+          "=",
+          "Our use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe."
+        ],
+        [
+          "+",
+          " If you're using ChatGPT through Apple's integrations, see this Help Center article ⁠ (opens in a new window) for how we handle your Content."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this Help Center article (opens in a new window) . Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+      "after": "Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this Help Center article ⁠ (opens in a new window) . Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+      "words": [
+        [
+          "=",
+          "Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this Help Center article "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "(opens in a new window) . Please note that in some cases this may limit the ability of our Services to better address your specific use case."
+        ]
+      ],
+      "ai_terms": [
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Accuracy. Artificial intelligence and machine learning are rapidly evolving fields of study. We are constantly working to improve our Services to make them more accurate, reliable, safe, and beneficial. Given the probabilistic nature of machine learning, use of our Services may, in some situations, result in Output that does not accurately reflect real people, places, or facts."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Our IP rights"
+    },
+    {
+      "kind": "change",
+      "before": "We and our affiliates own all rights, title, and interest in and to the Services. You may only use our name and logo in accordance with our Brand Guidelines .",
+      "after": "We and our affiliates own all rights, title, and interest in and to the Services. You may only use our name and logo in accordance with our Brand Guidelines ⁠ .",
+      "words": [
+        [
+          "=",
+          "We and our affiliates own all rights, title, and interest in and to the Services. You may only use our name and logo in accordance with our Brand Guidelines "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Paid accounts"
+    },
+    {
+      "kind": "same",
+      "text": "Billing. If you purchase any Services, you will provide complete and accurate billing information, including a valid payment method. For paid subscriptions, we will automatically charge your payment method on each agreed-upon periodic renewal until you cancel. You're responsible for all applicable taxes, and we'll charge tax when required. If your payment cannot be completed, we may downgrade your account or suspend your access to our Services until payment is received."
+    },
+    {
+      "kind": "change",
+      "before": "Service credits. You can pay for some Services in advance by purchasing service credits. All service credits are subject to our Service Credit Terms .",
+      "after": "Service credits. You can pay for some Services in advance by purchasing service credits. All service credits are subject to our Service Credit Terms ⁠ .",
+      "words": [
+        [
+          "=",
+          "Service credits. You can pay for some Services in advance by purchasing service credits. All service credits are subject to our Service Credit Terms "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Cancellation. You can cancel (opens in a new window) your paid subscription at any time. Payments are non-refundable, except where required by law. These Terms do not override any mandatory local laws regarding your cancellation rights.",
+      "after": "Cancellation. You can cancel ⁠ (opens in a new window) your paid subscription at any time. Payments are non-refundable, except where required by law. These Terms do not override any mandatory local laws regarding your cancellation rights.",
+      "words": [
+        [
+          "=",
+          "Cancellation. You can cancel"
+        ],
+        [
+          "+",
+          " ⁠"
+        ],
+        [
+          "=",
+          " (opens in a new window) your paid subscription at any time. Payments are non-refundable, except where required by law. These Terms do not override any mandatory local laws regarding your cancellation rights."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Changes. We may change our prices from time to time. If we increase our subscription prices, we will give you at least 30 days' notice and any price increase will take effect on your next renewal so that you can cancel if you do not agree to the price increase."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Termination. You are free to stop using our Services at any time. We reserve the right to suspend or terminate your access to our Services or delete your account if we determine:"
+    },
+    {
+      "kind": "change",
+      "before": "You breached these Terms or our Usage Policies .",
+      "after": "You breached these Terms or our Usage Policies ⁠ .",
+      "words": [
+        [
+          "=",
+          "You breached these Terms or our Usage Policies "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We must do so to comply with the law."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We also may terminate your account if it has been inactive for over a year and you do not have a paid account. If we do, we will provide you with advance notice."
+    },
+    {
+      "kind": "change",
+      "before": "Appeals. If you believe we have suspended or terminated your account in error, you can file an appeal with us by contacting our Support team (opens in a new window) .",
+      "after": "Appeals. If you believe we have suspended or terminated your account in error, you can file an appeal with us by contacting our Support team ⁠ (opens in a new window) .",
+      "words": [
+        [
+          "=",
+          "Appeals. If you believe we have suspended or terminated your account in error, you can file an appeal with us by contacting our Support team "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "(opens in a new window) ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Discontinuation of Services"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "YOU AND OPENAI AGREE TO THE FOLLOWING MANDATORY ARBITRATION AND CLASS ACTION WAIVER PROVISIONS:"
+    },
+    {
+      "kind": "change",
+      "before": "MANDATORY ARBITRATION. You and OpenAI agree to resolve any claims arising out of or relating to these Terms or our Services, regardless of when the claim arose, even if it was before these Terms existed (a \"Dispute\"), through final and binding arbitration. You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form (opens in a new window) . If you opt out of an update, the last set of agreed upon arbitration terms will apply.",
+      "after": "MANDATORY ARBITRATION. You and OpenAI agree to resolve any claims arising out of or relating to these Terms or our Services, regardless of when the claim arose, even if it was before these Terms existed (a \"Dispute\"), through final and binding arbitration. You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form ⁠ (opens in a new window) . If you opt out of an update, the last set of agreed upon arbitration terms will apply.",
+      "words": [
+        [
+          "=",
+          "MANDATORY ARBITRATION. You and OpenAI agree to resolve any claims arising out of or relating to these Terms or our Services, regardless of when the claim arose, even if it was before these Terms existed (a \"Dispute\"), through final and binding arbitration. You may opt out of arbitration within 30 days of account creation or of any updates to these arbitration terms within 30 days after the update has taken effect by filling out this form "
+        ],
+        [
+          "+",
+          "⁠ "
+        ],
+        [
+          "=",
+          "(opens in a new window) . If you opt out of an update, the last set of agreed upon arbitration terms will apply."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Informal dispute resolution. We would like to understand and try to address your concerns prior to formal legal action. Before either of us files a claim against the other, we both agree to try to resolve the Dispute informally. You agree to do so by sending us notice through this form (opens in a new window) . We will do so by sending you notice to the email address associated with your account. If we are unable to resolve a Dispute within 60 days, either of us has the right to initiate arbitration. We also both agree to attend an individual settlement conference if either party requests one during this time. Any statute of limitations will be tolled during this informal resolution process.",
+      "after": "Informal dispute resolution. We would like to understand and try to address your concerns prior to formal legal action. Before either of us files a claim against the other, we both agree to try to resolve the Dispute informally. You agree to do so by sending us notice through this form ⁠ (opens in a new window) . We will do so by sending you notice to the email address associated with your account. If we are unable to resolve a Dispute within 60 days, either of us has the right to initiate arbitration. We also both agree to attend an individual settlement conference if either party requests one during this time. Any statute of limitations will be tolled during this informal resolution process.",
+      "words": [
+        [
+          "=",
+          "Informal dispute resolution. We would like to understand and try to address your concerns prior to formal legal action. Before either of us files a claim against the other, we both agree to try to resolve the Dispute informally. You agree to do so by sending us notice through this form"
+        ],
+        [
+          "+",
+          " ⁠"
+        ],
+        [
+          "=",
+          " (opens in a new window) . We will do so by sending you notice to the email address associated with your account. If we are unable to resolve a Dispute within 60 days, either of us has the right to initiate arbitration. We also both agree to attend an individual settlement conference if either party requests one during this time. Any statute of limitations will be tolled during this informal resolution process."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Arbitration forum. If we are unable to resolve the Dispute, either of us may commence arbitration with National Arbitration and Mediation (\"NAM\") under its Comprehensive Dispute Resolution Rules and Procedures and/or Supplemental Rules for Mass Arbitration Filings, as applicable (available here (opens in a new window) ). OpenAI will not seek attorneys' fees and costs in arbitration unless the arbitrator determines that your claim is frivolous. The activities described in these Terms involve interstate commerce and the Federal Arbitration Act will govern the interpretation and enforcement of these arbitration terms and any arbitration.",
+      "after": "Arbitration forum. If we are unable to resolve the Dispute, either of us may commence arbitration with National Arbitration and Mediation (\"NAM\") under its Comprehensive Dispute Resolution Rules and Procedures and/or Supplemental Rules for Mass Arbitration Filings, as applicable (available here ⁠ (opens in a new window) ). OpenAI will not seek attorneys' fees and costs in arbitration unless the arbitrator determines that your claim is frivolous. The activities described in these Terms involve interstate commerce and the Federal Arbitration Act will govern the interpretation and enforcement of these arbitration terms and any arbitration.",
+      "words": [
+        [
+          "=",
+          "Arbitration forum. If we are unable to resolve the Dispute, either of us may commence arbitration with National Arbitration and Mediation (\"NAM\") under its Comprehensive Dispute Resolution Rules and Procedures and/or Supplemental Rules for Mass Arbitration Filings, as applicable (available here"
+        ],
+        [
+          "+",
+          " ⁠"
+        ],
+        [
+          "=",
+          " (opens in a new window) ). OpenAI will not seek attorneys' fees and costs in arbitration unless the arbitrator determines that your claim is frivolous. The activities described in these Terms involve interstate commerce and the Federal Arbitration Act will govern the interpretation and enforcement of these arbitration terms and any arbitration."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Arbitration procedures. The arbitration will be conducted by videoconference if possible, but if the arbitrator determines a hearing should be conducted in person, the location will be mutually agreed upon, in the county where you reside, or as determined by the arbitrator, unless the batch arbitration process applies. The arbitration will be conducted by a sole arbitrator. The arbitrator will be either a retired judge or an attorney licensed to practice law in the state of California. The arbitrator will have exclusive authority to resolve any Dispute, except the state or federal courts of San Francisco, California have the authority to determine any Dispute about enforceability, validity of the class action waiver, or requests for public injunctive relief, as set out below. Any settlement offer amounts will not be disclosed to the arbitrator by either party until after the arbitrator determines the final award, if any. The arbitrator has the authority to grant motions dispositive of all or part of any Dispute."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you believe that your intellectual property rights have been infringed, please send notice to the address below or fill out this form . We may delete or disable content that we believe violates these Terms or is alleged to be infringing and will terminate accounts of repeat infringers where appropriate."
+    },
+    {
+      "kind": "change",
+      "before": "OpenAI, L.L.C. 3180 18th St. San Francisco, California 94110 Attn: General Counsel / Copyright Agent",
+      "after": "OpenAI, L.L.C. 1455 3rd Street San Francisco, CA 94158 Attn: General Counsel / Copyright Agent",
+      "words": [
+        [
+          "=",
+          "OpenAI, L.L.C. "
+        ],
+        [
+          "-",
+          "3180"
+        ],
+        [
+          "+",
+          "1455"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "18th"
+        ],
+        [
+          "+",
+          "3rd"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "St."
+        ],
+        [
+          "+",
+          "Street"
+        ],
+        [
+          "=",
+          " San Francisco, "
+        ],
+        [
+          "-",
+          "California"
+        ],
+        [
+          "+",
+          "CA"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "94110"
+        ],
+        [
+          "+",
+          "94158"
+        ],
+        [
+          "=",
+          " Attn: General Counsel / Copyright Agent"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Written claims concerning copyright infringement must include the following information:"
+    }
+  ]
+}

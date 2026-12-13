@@ -1,0 +1,151 @@
+{
+  "id": "a-20230301-canva--tos",
+  "app_id": "canva",
+  "app_name": "Canva",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.canva.com/policies/terms-of-use/",
+  "detected_at": "2023-03-01T03:22:59Z",
+  "previous_check": "2023-02-04",
+  "wayback_url": "https://web.archive.org/web/20230301032259/https://www.canva.com/policies/terms-of-use/",
+  "previous_wayback_url": "https://web.archive.org/web/20230204145129/https://www.canva.com/policies/terms-of-use/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "machine learning"
+  ],
+  "summary": "1 paragraph added, 4 paragraphs edited. Changed wording mentions “machine learning”.",
+  "excerpt": "e. Restrictions on Use of the Service. You shall not yourself or through any third party (i) rent, lease, sell, distribute, offer in a service bureau, sublicense, or otherwise make available the Service or the Licensed Content to any third party (except as permitted under these Terms); (ii) copy, replicate,…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 4
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "We believe in Being a Force for Good in the world and that means we don't tolerate Canva being used in inappropriate ways."
+    },
+    {
+      "kind": "change",
+      "before": "e. Restrictions on Use of the Service. You shall not yourself or through any third party (i) rent, lease, sell, distribute, offer in a service bureau, sublicense, or otherwise make available the Service or the Licensed Content to any third party (except as permitted under these Terms); (ii) copy, replicate, decompile, reverse-engineer, attempt to derive the source code of, modify, or create derivative works of the Service, or any part thereof; (iii) access the Service for purposes of performance benchmarking; (iv) access the Service for purposes of building or marketing a competitive product; (v) use the Service to store or transmit a virus or malicious code; (vi) use a virtual private network (VPN) to circumvent geographic-based pricing or content access; (vii) use the Service to transmit unsolicited emails or engage in spamming; or (viii) bypass the measures we may use to prevent or restrict access to the Service, including without limitation features that prevent or restrict use or copying of any content or enforce limitations on use of the Service or the Licensed Content.",
+      "after": "e. Restrictions on Use of the Service. You shall not yourself or through any third party (i) rent, lease, sell, distribute, offer in a service bureau, sublicense, or otherwise make available the Service or the Licensed Content to any third party (except as permitted under these Terms); (ii) copy, replicate, decompile, reverse-engineer, attempt to derive the source code of, modify, or create derivative works of the Service, or any part thereof; (iii) access the Service for purposes of performance benchmarking; (iv) access the Service for purposes of building or marketing a competitive product; (v) use the Service to store or transmit a virus or malicious code; (vi) use a virtual private network (VPN) to circumvent geographic-based pricing or content access; (vii) use the Service to transmit unsolicited emails or engage in spamming; (viii) use any form of data mining, extraction, or scraping on the Service and/or the contents available therein for machine learning or other purposes; or (ix) bypass the measures we may use to prevent or restrict access to the Service, including without limitation features that prevent or restrict use or copying of any content or enforce limitations on use of the Service or the Licensed Content.",
+      "words": [
+        [
+          "=",
+          "e. Restrictions on Use of the Service. You shall not yourself or through any third party (i) rent, lease, sell, distribute, offer in a service bureau, sublicense, or otherwise make available the Service or the Licensed Content to any third party (except as permitted under these Terms); (ii) copy, replicate, decompile, reverse-engineer, attempt to derive the source code of, modify, or create derivative works of the Service, or any part thereof; (iii) access the Service for purposes of performance benchmarking; (iv) access the Service for purposes of building or marketing a competitive product; (v) use the Service to store or transmit a virus or malicious code; (vi) use a virtual private network (VPN) to circumvent geographic-based pricing or content access; (vii) use the Service to transmit unsolicited emails or engage in spamming; "
+        ],
+        [
+          "+",
+          "(viii) use any form of data mining, extraction, or scraping on the Service and/or the contents available therein for machine learning or other purposes; "
+        ],
+        [
+          "=",
+          "or ("
+        ],
+        [
+          "-",
+          "viii"
+        ],
+        [
+          "+",
+          "ix"
+        ],
+        [
+          "=",
+          ") bypass the measures we may use to prevent or restrict access to the Service, including without limitation features that prevent or restrict use or copying of any content or enforce limitations on use of the Service or the Licensed Content."
+        ]
+      ],
+      "ai_terms": [
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We work hard to make Canva available to everyone, so we can't allow you to bring harm to Canva or the platform."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "k. DMCA . We respect the intellectual property rights of artists and content owners. We will respond to notices of alleged copyright infringement that comply with the Digital Millennium Copyright Act of 1998 (\"DMCA\"). For more information please read our Intellectual Property Policy ."
+    },
+    {
+      "kind": "add",
+      "after": "l. EU Monthly Active Users. In accordance with requirements under the EU Digital Services Act, the average number of EU monthly active users between August 2022 to January 2023 on Canva was 12,544,762.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "l. Changes to these Terms . We may modify these Terms (and any policies or agreements referenced in these Terms) at any time. We will post the most current version of these Terms on Canva.com. We will provide you with reasonable advance notice of any change to the Terms that, in our sole determination, materially adversely affect your rights or your use of the Service. We may provide you this notice via the Service and/or by email to the email address associated with your account. By continuing to use the Service after any revised Terms become effective, you agree to be bound by the new Terms.",
+      "after": "m. Changes to these Terms . We may modify these Terms (and any policies or agreements referenced in these Terms) at any time. We will post the most current version of these Terms on Canva.com. We will provide you with reasonable advance notice of any change to the Terms that, in our sole determination, materially adversely affect your rights or your use of the Service. We may provide you this notice via the Service and/or by email to the email address associated with your account. By continuing to use the Service after any revised Terms become effective, you agree to be bound by the new Terms.",
+      "words": [
+        [
+          "-",
+          "l"
+        ],
+        [
+          "+",
+          "m"
+        ],
+        [
+          "=",
+          ". Changes to these Terms . We may modify these Terms (and any policies or agreements referenced in these Terms) at any time. We will post the most current version of these Terms on Canva.com. We will provide you with reasonable advance notice of any change to the Terms that, in our sole determination, materially adversely affect your rights or your use of the Service. We may provide you this notice via the Service and/or by email to the email address associated with your account. By continuing to use the Service after any revised Terms become effective, you agree to be bound by the new Terms."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "m. Changes to the Service . Canva may add, change or remove features or functionality to the Service; modify or introduce limitations to storage or other features; or discontinue the Service altogether at any time. If you are on a paid subscription and Canva discontinues the Service you are using during your subscription, Canva will migrate or make available to you a substantially similar service provided by Canva (if available) and if it's unable to do so, Canva will provide you a pro-rata refund of fees prepaid for the remaining period of your subscription.",
+      "after": "n. Changes to the Service . Canva may add, change or remove features or functionality to the Service; modify or introduce limitations to storage or other features; or discontinue the Service altogether at any time. If you are on a paid subscription and Canva discontinues the Service you are using during your subscription, Canva will migrate or make available to you a substantially similar service provided by Canva (if available) and if it's unable to do so, Canva will provide you a pro-rata refund of fees prepaid for the remaining period of your subscription.",
+      "words": [
+        [
+          "-",
+          "m"
+        ],
+        [
+          "+",
+          "n"
+        ],
+        [
+          "=",
+          ". Changes to the Service . Canva may add, change or remove features or functionality to the Service; modify or introduce limitations to storage or other features; or discontinue the Service altogether at any time. If you are on a paid subscription and Canva discontinues the Service you are using during your subscription, Canva will migrate or make available to you a substantially similar service provided by Canva (if available) and if it's unable to do so, Canva will provide you a pro-rata refund of fees prepaid for the remaining period of your subscription."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "n. Entire Agreement . These Terms and the terms and policies referenced herein constitute the entire agreement between you and Canva with respect to the Service. These Terms supersede any prior representations, agreements, or understandings between you and Canva, whether written or oral, with respect to the Service including previous versions of the Terms. All terms, conditions or provisions on a purchase order shall be of no force and effect notwithstanding any acceptance of such purchase order. The English version of these Terms will control.",
+      "after": "o. Entire Agreement . These Terms and the terms and policies referenced herein constitute the entire agreement between you and Canva with respect to the Service. These Terms supersede any prior representations, agreements, or understandings between you and Canva, whether written or oral, with respect to the Service including previous versions of the Terms. All terms, conditions or provisions on a purchase order shall be of no force and effect notwithstanding any acceptance of such purchase order. The English version of these Terms will control.",
+      "words": [
+        [
+          "-",
+          "n"
+        ],
+        [
+          "+",
+          "o"
+        ],
+        [
+          "=",
+          ". Entire Agreement . These Terms and the terms and policies referenced herein constitute the entire agreement between you and Canva with respect to the Service. These Terms supersede any prior representations, agreements, or understandings between you and Canva, whether written or oral, with respect to the Service including previous versions of the Terms. All terms, conditions or provisions on a purchase order shall be of no force and effect notwithstanding any acceptance of such purchase order. The English version of these Terms will control."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Other policies"
+    }
+  ]
+}

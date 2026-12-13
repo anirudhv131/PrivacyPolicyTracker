@@ -1,0 +1,99 @@
+{
+  "id": "a-20241004-perplexity--privacy",
+  "app_id": "perplexity",
+  "app_name": "Perplexity",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.perplexity.ai/hub/legal/privacy-policy",
+  "detected_at": "2024-10-04T23:04:41Z",
+  "previous_check": "2024-08-04",
+  "wayback_url": "https://web.archive.org/web/20241004230441/https://www.perplexity.ai/hub/legal/privacy-policy",
+  "previous_wayback_url": "https://web.archive.org/web/20240804094208/https://www.perplexity.ai/hub/legal/privacy-policy",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI"
+  ],
+  "summary": "2 paragraphs edited. Changed wording mentions “AI”.",
+  "excerpt": "This Privacy Notice describes how Perplexity AI, Inc. (âweâ, âus,â âourâ) collects, uses and discloses information about individuals who use our websites (www.perplexity.ai and https://labs.perplexity.ai), applications, services, tools and features, purchase our products or otherwise interact with us…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Perplexity's Privacy Policy"
+    },
+    {
+      "kind": "change",
+      "before": "Last updated: June 4th, 2024.",
+      "after": "Last updated: September 10th, 2024.",
+      "words": [
+        [
+          "=",
+          "Last updated: "
+        ],
+        [
+          "-",
+          "June"
+        ],
+        [
+          "+",
+          "September"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "4th"
+        ],
+        [
+          "+",
+          "10th"
+        ],
+        [
+          "=",
+          ", 2024."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "This Privacy Notice describes how Perplexity AI, Inc. (âweâ, âus,â âourâ) collects, uses and discloses information about individuals who use our websites (www.perplexity.ai and https://labs.perplexity.ai), applications, services, tools and features, purchase our products or otherwise interact with us (collectively, the âServicesâ). For the purposes of this Privacy Notice, âyouâ and âyourâ means you as the user of the Services, whether you are a customer, website visitor, job applicant, representative of a company with whom we do business, or another individual whose information we have collected pursuant to this Privacy Notice. Please note that the Services are designed for users in the United States only and are not intended for users located outside the United States. This Privacy Notice does not cover the use of the Perplexity API Pro or Enterprise. Use of Perplexity API Pro or Enterprise is governed by the Terms and Conditions, including the Data Processing Addendum incorporated into such terms, that you agreed to when signing up for a subscription to those services.",
+      "after": "This Privacy Notice describes how Perplexity AI, Inc. (âweâ, âus,â âourâ) collects, uses and discloses information about individuals who use our websites (www.perplexity.ai and https://labs.perplexity.ai), applications, services, tools and features, purchase our products or otherwise interact with us (collectively, the âServicesâ). For the purposes of this Privacy Notice, âyouâ and âyourâ means you as the user of the Services, whether you are a customer, website visitor, job applicant, representative of a company with whom we do business, or another individual whose information we have collected pursuant to this Privacy Notice. This Privacy Notice does not cover the use of the Perplexity API Pro or Enterprise. Use of Perplexity API Pro or Enterprise is governed by the Terms and Conditions, including the Data Processing Addendum incorporated into such terms, that you agreed to when signing up for a subscription to those services.",
+      "words": [
+        [
+          "=",
+          "This Privacy Notice describes how Perplexity AI, Inc. (âweâ, âus,â âourâ) collects, uses and discloses information about individuals who use our websites (www.perplexity.ai and https://labs.perplexity.ai), applications, services, tools and features, purchase our products or otherwise interact with us (collectively, the âServicesâ). For the purposes of this Privacy Notice, âyouâ and âyourâ means you as the user of the Services, whether you are a customer, website visitor, job applicant, representative of a company with whom we do business, or another individual whose information we have collected pursuant to this Privacy Notice. "
+        ],
+        [
+          "-",
+          "Please note that the Services are designed for users in the United States only and are not intended for users located outside the United States. "
+        ],
+        [
+          "=",
+          "This Privacy Notice does not cover the use of the Perplexity API Pro or Enterprise. Use of Perplexity API Pro or Enterprise is governed by the Terms and Conditions, including the Data Processing Addendum incorporated into such terms, that you agreed to when signing up for a subscription to those services."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Please read this Privacy Notice carefully. By using any of the Services, you agree to the collection, use, and disclosure of your information as described in this Privacy Notice. If you do not agree to this Privacy Notice, please do not use or access the Services."
+    }
+  ]
+}

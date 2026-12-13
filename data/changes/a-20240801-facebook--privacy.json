@@ -1,0 +1,310 @@
+{
+  "id": "a-20240801-facebook--privacy",
+  "app_id": "facebook",
+  "app_name": "Facebook",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.facebook.com/privacy/policy/",
+  "detected_at": "2024-08-01T02:47:16Z",
+  "previous_check": "2023-10-01",
+  "wayback_url": "https://web.archive.org/web/20240801024716/https://www.facebook.com/privacy/policy/",
+  "previous_wayback_url": "https://web.archive.org/web/20231001020713/https://www.facebook.com/privacy/policy/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "artificial intelligence",
+    "machine learning"
+  ],
+  "summary": "3 paragraphs added, 5 paragraphs edited. Changed wording mentions “artificial intelligence”, “machine learning”.",
+  "excerpt": "Understand and enable creation of content like text, audio, images and videos, including through artificial intelligence technology we provide",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 3,
+    "removed": 0,
+    "edited": 5
+  },
+  "blocks": [
+    {
+      "kind": "add",
+      "after": "Privacy Policy",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To promote safety, security and integrity and comply with applicable laws"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information from cookies and similar technologies"
+    },
+    {
+      "kind": "change",
+      "before": "Providing ads on the Meta Products: Our systems automatically process limited categories of information that we've collected and stored to provide you with ads on the Meta Products in accordance with our terms.",
+      "after": "Providing ads on the Meta Products: Our ads system automatically processes information that we've collected and stored associated with you. Our ads system uses this information to understand your interests and your preferences and personalize your ads across the Meta Products. Our ads system prioritizes what ad to show you based on what audience advertisers want to reach. Then we match the ad to people who might be interested. Learn more about how our ads system works",
+      "words": [
+        [
+          "=",
+          "Providing ads on the Meta Products: Our "
+        ],
+        [
+          "-",
+          "systems"
+        ],
+        [
+          "+",
+          "ads system"
+        ],
+        [
+          "=",
+          " automatically "
+        ],
+        [
+          "-",
+          "process limited categories of"
+        ],
+        [
+          "+",
+          "processes"
+        ],
+        [
+          "=",
+          " information that we've collected and stored "
+        ],
+        [
+          "-",
+          "to provide you"
+        ],
+        [
+          "+",
+          "associated"
+        ],
+        [
+          "=",
+          " with "
+        ],
+        [
+          "+",
+          "you. Our "
+        ],
+        [
+          "=",
+          "ads "
+        ],
+        [
+          "-",
+          "on"
+        ],
+        [
+          "+",
+          "system uses this information to understand your interests and your preferences and personalize your ads across"
+        ],
+        [
+          "=",
+          " the Meta Products"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "Our"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "accordance"
+        ],
+        [
+          "+",
+          "ads"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "system prioritizes what ad to show you based on what audience advertisers want to reach. Then we match the ad to people who might be interested. Learn more about how"
+        ],
+        [
+          "=",
+          " our "
+        ],
+        [
+          "-",
+          "terms."
+        ],
+        [
+          "+",
+          "ads system works"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Age"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Provide advertising products,"
+    },
+    {
+      "kind": "change",
+      "before": "Understand and enable creation of content like text, images and videos, and",
+      "after": "Understand and enable creation of content like text, audio, images and videos, including through artificial intelligence technology we provide",
+      "words": [
+        [
+          "=",
+          "Understand and enable creation of content like text, "
+        ],
+        [
+          "+",
+          "audio, "
+        ],
+        [
+          "=",
+          "images and videos, "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "including through artificial intelligence technology we provide"
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Undertake analytics.",
+      "after": "Undertake analytics, and",
+      "words": [
+        [
+          "=",
+          "Undertake analytics"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ", and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Facilitate your purchases and payments on Meta Pay or other Meta checkout experiences.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "See if a product is working correctly,"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "What you're doing on your device, like whether our app is in the foreground or if your mouse is moving (which can help tell humans from bots)"
+    },
+    {
+      "kind": "change",
+      "before": "Identifiers that tell your advice apart from other users'",
+      "after": "Identifiers that tell your device apart from other users'",
+      "words": [
+        [
+          "=",
+          "Identifiers that tell your "
+        ],
+        [
+          "-",
+          "advice"
+        ],
+        [
+          "+",
+          "device"
+        ],
+        [
+          "=",
+          " apart from other users'"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Device signals"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "For example, we analyze information that we have about migration patterns during crises. This helps relief organizations get aid to the right places."
+    },
+    {
+      "kind": "change",
+      "before": "We collect, store, combine, analyze and apply automatic processing techniques like aggregation of information as well as manual (human) review, and share information, as necessary to research and innovate for social good in this way. We do this to do things like create COVID-19 forecasting models.",
+      "after": "We collect, store, combine, analyze and apply automatic processing techniques like aggregation of information as well as manual (human) review, and share information, as necessary to research and innovate for social good in this way.",
+      "words": [
+        [
+          "=",
+          "We collect, store, combine, analyze and apply automatic processing techniques like aggregation of information as well as manual (human) review, and share information, as necessary to research and innovate for social good in this way."
+        ],
+        [
+          "-",
+          " We do this to do things like create COVID-19 forecasting models."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "We support research in areas like artificial intelligence and machine learning.",
+      "ai_terms": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Content you create, like posts, comments or audio"
+    }
+  ]
+}

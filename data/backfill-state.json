@@ -1,0 +1,709 @@
+{
+  "from_year": 2023,
+  "docs": {
+    "google__privacy": {
+      "done": true,
+      "versions": 43,
+      "changes": 18,
+      "finished": "2026-12-12T22:18:03Z"
+    },
+    "google__tos": {
+      "done": true,
+      "versions": 44,
+      "changes": 11,
+      "finished": "2026-12-12T22:23:47Z"
+    },
+    "gemini__ai": {
+      "done": true,
+      "versions": 33,
+      "changes": 23,
+      "finished": "2026-12-12T22:25:41Z"
+    },
+    "youtube__privacy": {
+      "done": true,
+      "versions": 43,
+      "changes": 18,
+      "finished": "2026-12-12T22:25:43Z"
+    },
+    "youtube__tos": {
+      "done": true,
+      "versions": 46,
+      "changes": 0,
+      "finished": "2026-12-12T22:30:14Z"
+    },
+    "facebook__privacy": {
+      "done": true,
+      "versions": 19,
+      "changes": 4,
+      "finished": "2026-12-12T22:34:51Z"
+    },
+    "facebook__tos": {
+      "done": true,
+      "versions": 39,
+      "changes": 4,
+      "finished": "2026-12-12T22:40:39Z"
+    },
+    "instagram__privacy": {
+      "done": true,
+      "versions": 20,
+      "changes": 4,
+      "finished": "2026-12-12T22:44:04Z"
+    },
+    "instagram__tos": {
+      "done": true,
+      "versions": 1,
+      "changes": 0,
+      "finished": "2026-12-12T22:48:13Z"
+    },
+    "whatsapp__privacy": {
+      "done": true,
+      "versions": 39,
+      "changes": 6,
+      "finished": "2026-12-12T22:51:43Z"
+    },
+    "whatsapp__tos": {
+      "done": true,
+      "versions": 43,
+      "changes": 5,
+      "finished": "2026-12-12T22:54:25Z"
+    },
+    "x__privacy": {
+      "done": true,
+      "versions": 32,
+      "changes": 6,
+      "finished": "2026-12-12T22:56:54Z"
+    },
+    "x__tos": {
+      "done": true,
+      "versions": 32,
+      "changes": 5,
+      "finished": "2026-12-12T22:59:05Z"
+    },
+    "tiktok__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 3,
+      "finished": "2026-12-12T23:03:22Z"
+    },
+    "tiktok__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 2,
+      "finished": "2026-12-12T23:07:31Z"
+    },
+    "capcut__privacy": {
+      "done": true,
+      "versions": 13,
+      "changes": 2,
+      "finished": "2026-12-12T23:08:22Z"
+    },
+    "capcut__tos": {
+      "done": true,
+      "versions": 19,
+      "changes": 7,
+      "finished": "2026-12-12T23:09:55Z"
+    },
+    "snapchat__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 4,
+      "finished": "2026-12-12T23:13:47Z"
+    },
+    "snapchat__tos": {
+      "done": true,
+      "versions": 13,
+      "changes": 0,
+      "finished": "2026-12-12T23:15:25Z"
+    },
+    "reddit__privacy": {
+      "done": true,
+      "versions": 47,
+      "changes": 3,
+      "finished": "2026-12-12T23:18:47Z"
+    },
+    "reddit__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 2,
+      "finished": "2026-12-12T23:21:57Z"
+    },
+    "pinterest__privacy": {
+      "done": true,
+      "versions": 47,
+      "changes": 4,
+      "finished": "2026-12-12T23:24:49Z"
+    },
+    "pinterest__tos": {
+      "done": true,
+      "versions": 46,
+      "changes": 0,
+      "finished": "2026-12-12T23:30:46Z"
+    },
+    "discord__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 3,
+      "finished": "2026-12-12T23:34:04Z"
+    },
+    "discord__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 0,
+      "finished": "2026-12-12T23:37:09Z"
+    },
+    "telegram__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 0,
+      "finished": "2026-12-12T23:40:31Z"
+    },
+    "telegram__tos": {
+      "done": true,
+      "versions": 46,
+      "changes": 1,
+      "finished": "2026-12-12T23:43:11Z"
+    },
+    "bluesky__privacy": {
+      "done": true,
+      "versions": 35,
+      "changes": 1,
+      "finished": "2026-12-12T23:45:57Z"
+    },
+    "bluesky__tos": {
+      "done": true,
+      "versions": 35,
+      "changes": 0,
+      "finished": "2026-12-12T23:47:44Z"
+    },
+    "tumblr__privacy": {
+      "done": true,
+      "versions": 46,
+      "changes": 0,
+      "finished": "2026-12-12T23:50:38Z"
+    },
+    "tumblr__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 0,
+      "finished": "2026-12-12T23:53:34Z"
+    },
+    "wordpress-com__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 0,
+      "finished": "2026-12-12T23:57:06Z"
+    },
+    "wordpress-com__tos": {
+      "done": true,
+      "versions": 47,
+      "changes": 7,
+      "finished": "2026-12-13T00:00:31Z"
+    },
+    "medium__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 1,
+      "finished": "2026-12-13T00:04:01Z"
+    },
+    "medium__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 0,
+      "finished": "2026-12-13T00:07:50Z"
+    },
+    "substack__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 1,
+      "finished": "2026-12-13T00:11:54Z"
+    },
+    "substack__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 1,
+      "finished": "2026-12-13T00:17:28Z"
+    },
+    "quora__privacy": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T00:17:28Z"
+    },
+    "quora__tos": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T00:17:31Z"
+    },
+    "deviantart__privacy": {
+      "done": true,
+      "versions": 39,
+      "changes": 0,
+      "finished": "2026-12-13T00:21:43Z"
+    },
+    "deviantart__tos": {
+      "done": true,
+      "versions": 39,
+      "changes": 4,
+      "finished": "2026-12-13T00:25:27Z"
+    },
+    "twitch__privacy": {
+      "done": true,
+      "versions": 27,
+      "changes": 0,
+      "finished": "2026-12-13T00:27:16Z"
+    },
+    "twitch__tos": {
+      "done": true,
+      "versions": 27,
+      "changes": 0,
+      "finished": "2026-12-13T00:28:51Z"
+    },
+    "spotify__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 2,
+      "finished": "2026-12-13T00:32:30Z"
+    },
+    "spotify__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 0,
+      "finished": "2026-12-13T00:35:30Z"
+    },
+    "netflix__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 4,
+      "finished": "2026-12-13T00:38:59Z"
+    },
+    "netflix__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 13,
+      "finished": "2026-12-13T00:42:04Z"
+    },
+    "amazon__privacy": {
+      "done": true,
+      "versions": 46,
+      "changes": 2,
+      "finished": "2026-12-13T00:44:33Z"
+    },
+    "amazon__tos": {
+      "done": true,
+      "versions": 38,
+      "changes": 3,
+      "finished": "2026-12-13T00:46:47Z"
+    },
+    "ring__privacy": {
+      "done": true,
+      "versions": 40,
+      "changes": 1,
+      "finished": "2026-12-13T00:48:58Z"
+    },
+    "ring__tos": {
+      "done": true,
+      "versions": 42,
+      "changes": 0,
+      "finished": "2026-12-13T00:51:12Z"
+    },
+    "apple__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 1,
+      "finished": "2026-12-13T00:54:05Z"
+    },
+    "apple__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 1,
+      "finished": "2026-12-13T00:57:18Z"
+    },
+    "microsoft__privacy": {
+      "done": true,
+      "versions": 22,
+      "changes": 6,
+      "finished": "2026-12-13T00:59:12Z"
+    },
+    "microsoft__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 5,
+      "finished": "2026-12-13T01:03:06Z"
+    },
+    "yahoo__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 0,
+      "finished": "2026-12-13T01:06:21Z"
+    },
+    "yahoo__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 6,
+      "finished": "2026-12-13T01:09:31Z"
+    },
+    "tinder__privacy": {
+      "done": true,
+      "versions": 47,
+      "changes": 6,
+      "finished": "2026-12-13T01:12:03Z"
+    },
+    "tinder__tos": {
+      "done": true,
+      "versions": 36,
+      "changes": 6,
+      "finished": "2026-12-13T01:13:59Z"
+    },
+    "strava__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 2,
+      "finished": "2026-12-13T01:16:35Z"
+    },
+    "strava__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 1,
+      "finished": "2026-12-13T01:24:07Z"
+    },
+    "myq__tos": {
+      "done": true,
+      "versions": 36,
+      "changes": 1,
+      "finished": "2026-12-13T01:26:07Z"
+    },
+    "wetransfer__privacy": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T01:27:04Z"
+    },
+    "wetransfer__tos": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T01:27:45Z"
+    },
+    "dropbox__privacy": {
+      "done": true,
+      "versions": 46,
+      "changes": 1,
+      "finished": "2026-12-13T01:36:32Z"
+    },
+    "dropbox__tos": {
+      "done": true,
+      "versions": 47,
+      "changes": 0,
+      "finished": "2026-12-13T01:45:14Z"
+    },
+    "canva__privacy": {
+      "done": true,
+      "versions": 47,
+      "changes": 14,
+      "finished": "2026-12-13T01:48:22Z"
+    },
+    "canva__tos": {
+      "done": true,
+      "versions": 47,
+      "changes": 19,
+      "finished": "2026-12-13T01:51:32Z"
+    },
+    "grammarly__privacy": {
+      "done": true,
+      "versions": 43,
+      "changes": 4,
+      "finished": "2026-12-13T01:54:08Z"
+    },
+    "grammarly__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 2,
+      "finished": "2026-12-13T01:56:39Z"
+    },
+    "firefox__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 4,
+      "finished": "2026-12-13T01:59:24Z"
+    },
+    "firefox__tos": {
+      "done": true,
+      "versions": 46,
+      "changes": 0,
+      "finished": "2026-12-13T02:01:58Z"
+    },
+    "chatgpt__privacy": {
+      "done": true,
+      "versions": 44,
+      "changes": 13,
+      "finished": "2026-12-13T02:06:19Z"
+    },
+    "chatgpt__tos": {
+      "done": true,
+      "versions": 43,
+      "changes": 10,
+      "finished": "2026-12-13T02:09:27Z"
+    },
+    "claude__privacy": {
+      "done": true,
+      "versions": 35,
+      "changes": 8,
+      "finished": "2026-12-13T02:11:17Z"
+    },
+    "claude__tos": {
+      "done": true,
+      "versions": 35,
+      "changes": 4,
+      "finished": "2026-12-13T02:13:11Z"
+    },
+    "perplexity__privacy": {
+      "done": true,
+      "versions": 27,
+      "changes": 8,
+      "finished": "2026-12-13T02:14:54Z"
+    },
+    "perplexity__tos": {
+      "done": true,
+      "versions": 29,
+      "changes": 9,
+      "finished": "2026-12-13T02:19:07Z"
+    },
+    "character-ai__privacy": {
+      "done": true,
+      "versions": 3,
+      "changes": 1,
+      "finished": "2026-12-13T02:20:29Z"
+    },
+    "character-ai__tos": {
+      "done": true,
+      "versions": 3,
+      "changes": 1,
+      "finished": "2026-12-13T02:22:23Z"
+    },
+    "slack__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 0,
+      "finished": "2026-12-13T02:25:56Z"
+    },
+    "slack__tos": {
+      "done": true,
+      "versions": 3,
+      "changes": 0,
+      "finished": "2026-12-13T02:26:08Z"
+    },
+    "slack__ai": {
+      "done": true,
+      "versions": 35,
+      "changes": 6,
+      "finished": "2026-12-13T02:27:55Z"
+    },
+    "zoom__privacy": {
+      "done": true,
+      "versions": 23,
+      "changes": 2,
+      "finished": "2026-12-13T02:29:08Z"
+    },
+    "zoom__tos": {
+      "done": true,
+      "versions": 30,
+      "changes": 0,
+      "finished": "2026-12-13T02:30:46Z"
+    },
+    "microsoft-365__privacy": {
+      "done": true,
+      "versions": 22,
+      "changes": 6,
+      "finished": "2026-12-13T02:30:47Z"
+    },
+    "microsoft-365__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 5,
+      "finished": "2026-12-13T02:30:49Z"
+    },
+    "microsoft-clarity__tos": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T02:33:15Z"
+    },
+    "linkedin__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 1,
+      "finished": "2026-12-13T02:37:50Z"
+    },
+    "linkedin__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 1,
+      "finished": "2026-12-13T02:41:36Z"
+    },
+    "google-workspace__privacy": {
+      "done": true,
+      "versions": 43,
+      "changes": 18,
+      "finished": "2026-12-13T02:41:38Z"
+    },
+    "notion__privacy": {
+      "done": true,
+      "versions": 28,
+      "changes": 0,
+      "finished": "2026-12-13T02:43:40Z"
+    },
+    "atlassian__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 2,
+      "finished": "2026-12-13T02:46:57Z"
+    },
+    "atlassian__tos": {
+      "done": true,
+      "versions": 16,
+      "changes": 0,
+      "finished": "2026-12-13T02:47:56Z"
+    },
+    "loom__privacy": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T02:47:56Z"
+    },
+    "loom__tos": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T02:47:59Z"
+    },
+    "asana__privacy": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T02:48:02Z"
+    },
+    "asana__tos": {
+      "done": true,
+      "versions": 27,
+      "changes": 1,
+      "finished": "2026-12-13T02:49:40Z"
+    },
+    "monday__privacy": {
+      "done": true,
+      "versions": 47,
+      "changes": 2,
+      "finished": "2026-12-13T02:52:06Z"
+    },
+    "monday__tos": {
+      "done": true,
+      "versions": 45,
+      "changes": 6,
+      "finished": "2026-12-13T02:54:29Z"
+    },
+    "clickup__privacy": {
+      "done": true,
+      "versions": 10,
+      "changes": 0,
+      "finished": "2026-12-13T02:55:01Z"
+    },
+    "clickup__tos": {
+      "done": true,
+      "versions": 46,
+      "changes": 0,
+      "finished": "2026-12-13T02:57:33Z"
+    },
+    "figma__privacy": {
+      "done": true,
+      "versions": 11,
+      "changes": 0,
+      "finished": "2026-12-13T02:58:18Z"
+    },
+    "figma__tos": {
+      "done": true,
+      "versions": 36,
+      "changes": 4,
+      "finished": "2026-12-13T03:00:35Z"
+    },
+    "miro__privacy": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T03:00:35Z"
+    },
+    "miro__tos": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T03:00:38Z"
+    },
+    "adobe__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 3,
+      "finished": "2026-12-13T03:04:50Z"
+    },
+    "adobe__tos": {
+      "done": true,
+      "versions": 45,
+      "changes": 9,
+      "finished": "2026-12-13T03:08:39Z"
+    },
+    "otter__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 3,
+      "finished": "2026-12-13T03:11:12Z"
+    },
+    "otter__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 3,
+      "finished": "2026-12-13T03:13:48Z"
+    },
+    "calendly__privacy": {
+      "done": true,
+      "versions": 35,
+      "changes": 0,
+      "finished": "2026-12-13T03:15:57Z"
+    },
+    "calendly__tos": {
+      "done": true,
+      "versions": 0,
+      "changes": 0,
+      "finished": "2026-12-13T03:15:59Z"
+    },
+    "docusign__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 3,
+      "finished": "2026-12-13T03:18:48Z"
+    },
+    "salesforce__privacy": {
+      "done": true,
+      "versions": 21,
+      "changes": 2,
+      "finished": "2026-12-13T03:23:14Z"
+    },
+    "hubspot__privacy": {
+      "done": true,
+      "versions": 48,
+      "changes": 9,
+      "finished": "2026-12-13T03:27:39Z"
+    },
+    "hubspot__tos": {
+      "done": true,
+      "versions": 48,
+      "changes": 9,
+      "finished": "2026-12-13T03:30:15Z"
+    }
+  },
+  "last_run": {
+    "docs_done": 116,
+    "snapshots": 4250,
+    "changes": 403,
+    "ai_changes": 403,
+    "remaining": 65,
+    "finished": "2026-12-13T03:32:05Z"
+  }
+}

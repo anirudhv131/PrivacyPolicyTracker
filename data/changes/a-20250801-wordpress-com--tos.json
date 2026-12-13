@@ -1,0 +1,190 @@
+{
+  "id": "a-20250801-wordpress-com--tos",
+  "app_id": "wordpress-com",
+  "app_name": "WordPress.com",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://wordpress.com/tos/",
+  "detected_at": "2025-08-01T00:25:02Z",
+  "previous_check": "2025-07-01",
+  "wayback_url": "https://web.archive.org/web/20250801002502/https://wordpress.com/tos/",
+  "previous_wayback_url": "https://web.archive.org/web/20250701121934/https://wordpress.com/tos/",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "artificial intelligence"
+  ],
+  "summary": "2 paragraphs added, 4 paragraphs edited. Changed wording mentions “artificial intelligence”.",
+  "excerpt": "k. Artificial Intelligence",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 4
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Terms of Service"
+    },
+    {
+      "kind": "change",
+      "before": "These Terms govern your access to and use of the software, applications, extensions, and other products and services we provide through or for WordPress.com , WooCommerce.com , WooPay , Jetpack.com , Gravatar.com , VaultPress.com , Happy.Tools , Jetpack CRM , MailPoet , WPScan.com , Studio , WordPress.com Courses , BlazePro.com , and QuickForget.com (our \"Services\"). Please note that Woo-related products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer.",
+      "after": "These Terms govern your access to and use of the software, applications, extensions, and other products and services we provide through or for WordPress.com , WooCommerce.com , WooPay , Jetpack.com , Gravatar.com , VaultPress.com , Happy.Tools , Jetpack CRM , MailPoet , WPScan.com , Studio , WordPress.com Courses , BlazePro.com , QuickForget.com , and Beeper (our \"Services\"). Please note that Woo-related products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer.",
+      "words": [
+        [
+          "=",
+          "These Terms govern your access to and use of the software, applications, extensions, and other products and services we provide through or for WordPress.com , WooCommerce.com , WooPay , Jetpack.com , Gravatar.com , VaultPress.com , Happy.Tools , Jetpack CRM , MailPoet , WPScan.com , Studio , WordPress.com Courses , BlazePro.com , "
+        ],
+        [
+          "-",
+          "and "
+        ],
+        [
+          "=",
+          "QuickForget.com"
+        ],
+        [
+          "+",
+          " , and Beeper"
+        ],
+        [
+          "=",
+          " (our \"Services\"). Please note that Woo-related products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "These Terms also govern visitors' access to and use of any websites that use our Services, like the websites that our users create on WordPress.com. Please note though that the operators of those websites may also have their own separate terms of use."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Don't share or misuse your access credentials. And notify us immediately of any unauthorized uses of your account, store, or website, or of any other breach of security. If we believe your account has been compromised, we may suspend or disable it."
+    },
+    {
+      "kind": "change",
+      "before": "If you'd like to learn about how we handle the data you provide us, please see our Privacy Policy .",
+      "after": "If you'd like to learn about how we handle the information you provide us, please refer to our Privacy Policy .",
+      "words": [
+        [
+          "=",
+          "If you'd like to learn about how we handle the "
+        ],
+        [
+          "-",
+          "data"
+        ],
+        [
+          "+",
+          "information"
+        ],
+        [
+          "=",
+          " you provide us, please "
+        ],
+        [
+          "-",
+          "see"
+        ],
+        [
+          "+",
+          "refer to"
+        ],
+        [
+          "=",
+          " our Privacy Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. Minimum Age Requirements"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Blaze and Blaze Pro enable you to advertise on some of the millions of pages across our Services. For example, Blaze campaigns may be shown on WordPress.com, Tumblr, and sites enrolled in WordAds . If you use Blaze (which may be available through our other Services) or Blaze Pro, you must comply with our advertising policy . Where we invoice you for your campaigns, you will pay all amounts due within thirty (30) days from your receipt of invoice."
+    },
+    {
+      "kind": "add",
+      "after": "i. Beeper",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Beeper is a unified inbox and single app for all major messaging networks. For your use of Beeper, the Beeper Terms of Use also apply. If you'd like to learn about how we handle the information you provide us when you use Beeper, please refer to the Beeper Privacy Policy .",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "i. Ecommerce Services",
+      "after": "j. Ecommerce Services",
+      "words": [
+        [
+          "-",
+          "i"
+        ],
+        [
+          "+",
+          "j"
+        ],
+        [
+          "=",
+          ". Ecommerce Services"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We offer Services via Woo , WordPress.com , and Jetpack that enable you to sell items (goods, content, services, etc.), receive payments on your website, or otherwise earn money, like WooPayments , WooPay , and the Payments feature (collectively, \"Ecommerce Services\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You may not transfer or sell postage and/or shipping labels to a third party."
+    },
+    {
+      "kind": "change",
+      "before": "j. Artificial Intelligence",
+      "after": "k. Artificial Intelligence",
+      "words": [
+        [
+          "-",
+          "j"
+        ],
+        [
+          "+",
+          "k"
+        ],
+        [
+          "=",
+          ". Artificial Intelligence"
+        ]
+      ],
+      "ai_terms": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "We may offer features that incorporate artificial intelligence (AI) that enable you to use AI to help set up or operate your website or store."
+    }
+  ]
+}

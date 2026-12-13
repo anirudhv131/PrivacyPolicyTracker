@@ -1,0 +1,814 @@
+{
+  "id": "a-20261201-yahoo--tos",
+  "app_id": "yahoo",
+  "app_name": "Yahoo",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html",
+  "detected_at": "2026-12-01T17:14:25Z",
+  "previous_check": "2026-11-01",
+  "wayback_url": "https://web.archive.org/web/20261201171425/https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html",
+  "previous_wayback_url": "https://web.archive.org/web/20261101000943/https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html",
+  "archived": true,
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "rewrites AI language",
+  "ai_terms": [
+    "AI",
+    "AI partners",
+    "artificial intelligence",
+    "model training"
+  ],
+  "summary": "9 paragraphs added, 15 paragraphs edited, 4 paragraphs removed. Changed wording mentions “AI”, “AI partners”, “artificial intelligence”, “model training”.",
+  "excerpt": "Content in the Services, License Grant to Yahoo and AI Features",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 9,
+    "removed": 4,
+    "edited": 15
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "We respect the intellectual property of others, and we expect our users to do the same. We may, in appropriate circumstances and at our discretion, disable, terminate, and/or take other appropriate steps relating to the accounts of users who may be infringers. If you believe that your copyright or intellectual property rights have been infringed, please follow the instructions provided here ."
+    },
+    {
+      "kind": "change",
+      "before": "Content in the Services, License Grant to Yahoo and Consent to Use of AI",
+      "after": "Content in the Services, License Grant to Yahoo and AI Features",
+      "words": [
+        [
+          "=",
+          "Content in the Services, License Grant to Yahoo and "
+        ],
+        [
+          "-",
+          "Consent"
+        ],
+        [
+          "+",
+          "AI"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to Use of AI"
+        ],
+        [
+          "+",
+          "Features"
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "change",
+      "before": "Content. Our Services display some content that we did not create and do not own. This content is the sole responsibility of the entity or person that makes it available. We assume no responsibility for the conduct of third parties, including persons or entities with which you communicate using the Services. Many of the Services enable you to submit content. You - not Yahoo - are entirely responsible for any content that you upload, post, email, transmit, or otherwise make available via the Services. We may remove and refuse to display content that violates the Terms or applicable laws or regulations, but that does not mean that we monitor the Services or review or screen any content. By using or accessing the Services you understand and agree that you may be exposed to offensive, indecent, or objectionable content.",
+      "after": "Content. Our Services display some content that we did not create and do not own. This content is the sole responsibility of the entity or person that makes it available. We assume no responsibility for the conduct of third parties, including persons or entities with which you communicate using the Services. Many of the Services enable you to submit content. You - not Yahoo - are entirely responsible for any content that you upload, post, email, transmit, or otherwise make available via the Services. We may remove, restrict or refuse to display content that violates the Terms, our Community Guidelines , or applicable laws or regulations, but that does not mean that we monitor the Services or review or screen any content. By using or accessing the Services, you understand and agree that you may be exposed to offensive, indecent, or objectionable content. Nothing contained in this Section 6(a) shall be construed to limit, override, supersede, or otherwise affect any of the provisions of Section 14.13.o, where applicable.",
+      "words": [
+        [
+          "=",
+          "Content. Our Services display some content that we did not create and do not own. This content is the sole responsibility of the entity or person that makes it available. We assume no responsibility for the conduct of third parties, including persons or entities with which you communicate using the Services. Many of the Services enable you to submit content. You - not Yahoo - are entirely responsible for any content that you upload, post, email, transmit, or otherwise make available via the Services. We may remove"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "restrict or"
+        ],
+        [
+          "=",
+          " refuse to display content that violates the Terms"
+        ],
+        [
+          "+",
+          ", our Community Guidelines ,"
+        ],
+        [
+          "=",
+          " or applicable laws or regulations, but that does not mean that we monitor the Services or review or screen any content. By using or accessing the Services"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " you understand and agree that you may be exposed to offensive, indecent, or objectionable content."
+        ],
+        [
+          "+",
+          " Nothing contained in this Section 6(a) shall be construed to limit, override, supersede, or otherwise affect any of the provisions of Section 14.13.o, where applicable."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "What AI Features are. Some Services include features powered by artificial intelligence to respond to a request from you, or to create, summarize or transform content that is presented to you as AI output (\"AI Features\"). Some AI Features use technology or services we obtain from other companies (\"AI Providers\").",
+      "ai_terms": [
+        "AI",
+        "AI partners",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "AI output. AI Features generate output automatically. Output may be inaccurate, incomplete, out of date, or unsuitable for your purposes, even where it appears authoritative. You should not rely on output from an AI Feature as a substitute for professional advice, including medical, legal, financial or tax advice, and you should verify output before relying on it for anything important. We do not control the output of AI Providers and, to the extent permitted by law, we make no representation or warranty about the accuracy or completeness of that output, or of any site or source it refers to. This Section does not affect any rights you have that cannot be limited or excluded by contract, including your statutory rights as a consumer.",
+      "ai_terms": [
+        "AI",
+        "AI partners"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Using AI Features. AI Features are subject to our Community Guidelines and to Section 2(d) (Member conduct), and to any additional guidelines we provide for a particular AI Feature. You must not use an AI Feature to generate or distribute content that these Terms or our Community Guidelines prohibit, to attempt to extract or reconstruct the underlying models or their training data, or to circumvent any limits or safeguards we apply.",
+      "ai_terms": [
+        "AI",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Availability. AI Features are not available in all Services, countries or regions, and a particular AI Feature may be governed by additional product terms. We may add, change or withdraw AI Features in accordance with Section 7.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "remove",
+      "before": "Use of AI and Third-Party AI Providers. Some of our Services have features and functionality powered by our trusted third-party AI providers (\"AI Providers\"). AI-powered chat service provided by Microsoft Copilot relies on search services from Bing. By utilizing our Services, you consent to sharing data that you provide to us, or that resides within your Yahoo account, including your Yahoo Mail inbox with our AI Providers for the purpose of enhancing features within our Services made available to you. In some instances, use of AI query features may be governed by the AI Provider's terms of service and privacy policy. You understand and agree that content or responses generated by AI may contain inaccuracies and should never be relied upon without independent verification. Yahoo does not control the content or responses provided by AI Providers, and makes no representations or warranties about the accuracy or completeness of such content or responses (or the sites and sources accessed through such content or responses). You also agree not to enter sensitive personal information into any AI powered query.",
+      "ai_terms": [
+        "AI",
+        "AI partners"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "IP Ownership and License Grant. Except as otherwise provided in the specific product terms or guidelines for one of our Services, when you upload, share with or submit content to the Services you retain ownership of any intellectual property rights that you hold in that content and you grant to us a worldwide, royalty-free, non-exclusive, perpetual, irrevocable, transferable, sublicensable license to (a) use, host, store, reproduce, modify, prepare derivative works (such as translations, adaptations, summaries or other changes), communicate, publish, publicly perform, publicly display, and distribute this content in any manner, mode of delivery or media now known or developed in the future; and (b) permit other users to access, reproduce, distribute, publicly display, prepare derivative works of, and publicly perform your content via the Services, as may be permitted by the functionality of those Services (e.g., for users to re-blog, re-post or download your content). In some of the Services, there may be specific terms or settings allowing a different scope of use of the content submitted in those Services. You must have the necessary rights to grant us the license described in this Section 6(c) for any content that you upload, share with or submit to the Services."
+    },
+    {
+      "kind": "add",
+      "after": "Nothing in this license limits your rights under applicable data protection law, including any right you have to require us to delete your personal information, and this license is not, and does not operate as, a basis for processing your personal information.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Modifying and Terminating the Services; Terminating Accounts"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Change in Fees and Billing Method . We may change our fees and billing methods at any time. We will provide you with notice of any price increase at least thirty (30) days in advance. Subject to applicable law, (i) if you disagree with any proposed change, your sole remedy is to cancel your fee-based Service before the price change takes effect and (ii) your continued use of or subscription to the Service after the price change takes effect constitutes your agreement to pay the new price for the Service."
+    },
+    {
+      "kind": "change",
+      "before": "Delinquency . After 30 days from the date of any unpaid charges, your fee-based Service will be deemed delinquent and we may terminate or suspend your account and fee-based Service for nonpayment. You are liable for any fees, including attorney and collection fees, incurred by us in our efforts to collect any remaining balances from you.",
+      "after": "Delinquency . In the event of any unpaid charges, your fee-based Service will be deemed delinquent and we may, at our discretion, terminate or suspend your account and fee-based Service for nonpayment. You are liable for any fees, including attorney and collection fees, incurred by us in our efforts to collect any remaining balances from you.",
+      "words": [
+        [
+          "=",
+          "Delinquency . "
+        ],
+        [
+          "-",
+          "After 30 days from"
+        ],
+        [
+          "+",
+          "In"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "date"
+        ],
+        [
+          "+",
+          "event"
+        ],
+        [
+          "=",
+          " of any unpaid charges, your fee-based Service will be deemed delinquent and we may"
+        ],
+        [
+          "+",
+          ", at our discretion,"
+        ],
+        [
+          "=",
+          " terminate or suspend your account and fee-based Service for nonpayment. You are liable for any fees, including attorney and collection fees, incurred by us in our efforts to collect any remaining balances from you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "90-Day Notice Period . You must notify us about any billing problems or discrepancies within 90 days after they first appear on your billing method statement. If you do not bring them to our attention within 90 days, you agree that you waive your right to dispute such problems or discrepancies."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The Services are provided by the company that offers the Services in your country or region as set out in Section 14.2 (the \"Applicable Yahoo Entity\"), except for the Services set out below in Section 13(b). Not all Services or features may be available in your country or region. Different features may be available in different versions of the Services. Your Service provider may change if you relocate to another country and continue using our Services."
+    },
+    {
+      "kind": "remove",
+      "before": "Engadget (unless otherwise specified in Section 14)",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Yahoo View"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Australia (au) and New Zealand (nz):"
+    },
+    {
+      "kind": "change",
+      "before": "For Yahoo Lifestyle, Yahoo Finance, Yahoo Mail, Yahoo News, Yahoo Search, Yahoo Sports, Yahoo Together, Yahoo TV and Yahoo Weather, the Applicable Yahoo Entity is Yahoo Australia Pty Ltd (Address: Level 3, 223 Liverpool Street, Darlinghurst NSW 2010, Australia) and the following terms apply: (a) The Terms and the relationship between you and Yahoo Australia Pty Ltd will be governed by the laws of the state of New South Wales without regard to its conflict of law provisions, and (b) you and Yahoo Australia Pty Ltd agree to submit to the exclusive jurisdiction of the courts of the state of New South Wales.",
+      "after": "For Yahoo Lifestyle, Yahoo Finance, Yahoo Mail, Yahoo News, Yahoo Search and Yahoo Sports, the Applicable Yahoo Entity is Yahoo Australia Pty Ltd (Address: Level 3, 223 Liverpool Street, Darlinghurst NSW 2010, Australia) and the following terms apply: (a) The Terms and the relationship between you and Yahoo Australia Pty Ltd will be governed by the laws of the state of New South Wales without regard to its conflict of law provisions, and (b) you and Yahoo Australia Pty Ltd agree to submit to the exclusive jurisdiction of the courts of the state of New South Wales.",
+      "words": [
+        [
+          "=",
+          "For Yahoo Lifestyle, Yahoo Finance, Yahoo Mail, Yahoo News, Yahoo Search"
+        ],
+        [
+          "-",
+          ", Yahoo Sports, Yahoo Together, Yahoo TV"
+        ],
+        [
+          "=",
+          " and Yahoo "
+        ],
+        [
+          "-",
+          "Weather"
+        ],
+        [
+          "+",
+          "Sports"
+        ],
+        [
+          "=",
+          ", the Applicable Yahoo Entity is Yahoo Australia Pty Ltd (Address: Level 3, 223 Liverpool Street, Darlinghurst NSW 2010, Australia) and the following terms apply: (a) The Terms and the relationship between you and Yahoo Australia Pty Ltd will be governed by the laws of the state of New South Wales without regard to its conflict of law provisions, and (b) you and Yahoo Australia Pty Ltd agree to submit to the exclusive jurisdiction of the courts of the state of New South Wales."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For other services, the Applicable Yahoo Entity is Yahoo Inc. (Address: 770 Broadway, New York, NY 10003, USA), and for such Services, the terms of Section 14.2 (United States) apply."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Singapore (sg), Indonesia (id), Malaysia (my), Philippines (ph), Thailand (th) or Vietnam (vn):"
+    },
+    {
+      "kind": "change",
+      "before": "For Yahoo Calendar, Yahoo Celebrity, Yahoo Finance, Yahoo Mail, Yahoo News, Yahoo Search, Yahoo Style, Yahoo Travel, Yahoo TV, Yahoo Weather, and Aviate, the Applicable Yahoo Entity is Yahoo! Singapore Digital Marketing Pte. Ltd. (Registered Office Address: 9 Raffles Place #26-01 Republic Plaza Singapore 048619) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Singapore Digital Marketing Pte. Ltd. will be governed by the laws of Singapore without regard to its conflict of law provisions, and (b) you and Yahoo! Singapore Digital Marketing Pte. Ltd. agree to submit to the exclusive jurisdiction of the courts of Singapore.",
+      "after": "For Yahoo Finance, Yahoo Mail, Yahoo News, Yahoo Search and Yahoo Style, the Applicable Yahoo Entity is Yahoo! Singapore Digital Marketing Pte. Ltd. (Registered Office Address: 9 Raffles Place #26-01 Republic Plaza Singapore 048619) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Singapore Digital Marketing Pte. Ltd. will be governed by the laws of Singapore without regard to its conflict of law provisions, and (b) you and Yahoo! Singapore Digital Marketing Pte. Ltd. agree to submit to the exclusive jurisdiction of the courts of Singapore.",
+      "words": [
+        [
+          "=",
+          "For"
+        ],
+        [
+          "-",
+          " Yahoo Calendar, Yahoo Celebrity,"
+        ],
+        [
+          "=",
+          " Yahoo Finance, Yahoo Mail, Yahoo News, Yahoo Search"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " and"
+        ],
+        [
+          "=",
+          " Yahoo Style"
+        ],
+        [
+          "-",
+          ", Yahoo Travel, Yahoo TV, Yahoo Weather, and Aviate"
+        ],
+        [
+          "=",
+          ", the Applicable Yahoo Entity is Yahoo! Singapore Digital Marketing Pte. Ltd. (Registered Office Address: 9 Raffles Place #26-01 Republic Plaza Singapore 048619) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Singapore Digital Marketing Pte. Ltd. will be governed by the laws of Singapore without regard to its conflict of law provisions, and (b) you and Yahoo! Singapore Digital Marketing Pte. Ltd. agree to submit to the exclusive jurisdiction of the courts of Singapore."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "the Applicable Yahoo Entity is the Yahoo Entity that is specified to be the provider in respect of a specific Service, and the Terms and the relationship between you and the Applicable Yahoo Entity will be governed by the laws of the place of incorporation of the Applicable Yahoo Entity; or"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Taiwan (tw):"
+    },
+    {
+      "kind": "change",
+      "before": "For Yahoo Autos, Yahoo Charity, Yahoo Dictionary, Yahoo Esports, Yahoo Finance, Yahoo Games, Yahoo House, Yahoo Mail, Yahoo Money, Yahoo Movies, Yahoo News, Yahoo Search, Yahoo Sports, Yahoo Stock, Yahoo Style, Yahoo Travel, Yahoo TV, Yahoo Weather, and Aviate the Applicable Yahoo Entity is Yahoo! Digital Marketing Co., Ltd. (Address: 15F, No.66 Sanchong Rd, Nangang District, Taipei, 115, Taiwan) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Digital Marketing Co., Ltd. will be governed by the laws of the Republic of China (R.O.C.) without regard to its conflict of law provisions, and (b) you and Yahoo! Digital Marketing Co., Ltd. agree to submit to the exclusive jurisdiction of the Taipei District Court located in Taiwan, R.O.C.",
+      "after": "For Yahoo Autos, Yahoo Charity, Yahoo Dictionary, Yahoo Esports, Yahoo Finance, Yahoo Games, Yahoo House, Yahoo Mail, Yahoo Money, Yahoo Movies, Yahoo News, Yahoo Search, Yahoo Sports, Yahoo Stock, Yahoo Style, Yahoo Travel, Yahoo TV and Yahoo Weather, the Applicable Yahoo Entity is Yahoo! Digital Marketing Co., Ltd. (Address: 15F, No.66 Sanchong Rd, Nangang District, Taipei, 115, Taiwan) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Digital Marketing Co., Ltd. will be governed by the laws of the Republic of China (R.O.C.) without regard to its conflict of law provisions, and (b) you and Yahoo! Digital Marketing Co., Ltd. agree to submit to the exclusive jurisdiction of the Taipei District Court located in Taiwan, R.O.C.",
+      "words": [
+        [
+          "=",
+          "For Yahoo Autos, Yahoo Charity, Yahoo Dictionary, Yahoo Esports, Yahoo Finance, Yahoo Games, Yahoo House, Yahoo Mail, Yahoo Money, Yahoo Movies, Yahoo News, Yahoo Search, Yahoo Sports, Yahoo Stock, Yahoo Style, Yahoo Travel, Yahoo TV"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " and"
+        ],
+        [
+          "=",
+          " Yahoo Weather,"
+        ],
+        [
+          "-",
+          " and Aviate"
+        ],
+        [
+          "=",
+          " the Applicable Yahoo Entity is Yahoo! Digital Marketing Co., Ltd. (Address: 15F, No.66 Sanchong Rd, Nangang District, Taipei, 115, Taiwan) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Digital Marketing Co., Ltd. will be governed by the laws of the Republic of China (R.O.C.) without regard to its conflict of law provisions, and (b) you and Yahoo! Digital Marketing Co., Ltd. agree to submit to the exclusive jurisdiction of the Taipei District Court located in Taiwan, R.O.C."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "For Yahoo Auctions, Yahoo Shopping and Yahoo Used Cars are provided by provided by Yahoo! Taiwan Holdings Limited, Taiwan Branch (Address: 14F, No.66 Sanchong Rd, Nangang District, Taipei, 115, Taiwan) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Taiwan Holdings Limited, Taiwan Branch will be governed by the laws of the Republic of China (R.O.C.) without regard to its conflict of law provisions, and (b) you and Yahoo! Taiwan Holdings Limited, Taiwan Branch agree to submit to the exclusive jurisdiction of the Taipei District Court located in Taiwan, R.O.C.",
+      "after": "Yahoo Auctions and Yahoo Shopping are provided by Yahoo! Taiwan Holdings Limited, Taiwan Branch (Address: 2F., No. 157, Shitan Rd., Neihu Dist., Taipei City, 114, Taiwan) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Taiwan Holdings Limited, Taiwan Branch will be governed by the laws of the Republic of China (R.O.C.) without regard to its conflict of law provisions, and (b) you and Yahoo! Taiwan Holdings Limited, Taiwan Branch agree to submit to the exclusive jurisdiction of the Taipei District Court located in Taiwan, R.O.C.",
+      "words": [
+        [
+          "-",
+          "For "
+        ],
+        [
+          "=",
+          "Yahoo Auctions"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " and"
+        ],
+        [
+          "=",
+          " Yahoo Shopping "
+        ],
+        [
+          "-",
+          "and Yahoo Used Cars "
+        ],
+        [
+          "=",
+          "are"
+        ],
+        [
+          "-",
+          " provided by"
+        ],
+        [
+          "=",
+          " provided by Yahoo! Taiwan Holdings Limited, Taiwan Branch (Address: "
+        ],
+        [
+          "-",
+          "14F"
+        ],
+        [
+          "+",
+          "2F."
+        ],
+        [
+          "=",
+          ", No."
+        ],
+        [
+          "-",
+          "66"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Sanchong"
+        ],
+        [
+          "+",
+          "157, Shitan"
+        ],
+        [
+          "=",
+          " Rd"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "Nangang"
+        ],
+        [
+          "+",
+          "Neihu"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "District"
+        ],
+        [
+          "+",
+          "Dist."
+        ],
+        [
+          "=",
+          ", Taipei"
+        ],
+        [
+          "+",
+          " City"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "115"
+        ],
+        [
+          "+",
+          "114"
+        ],
+        [
+          "=",
+          ", Taiwan) and the following terms apply: (a) the Terms and the relationship between you and Yahoo! Taiwan Holdings Limited, Taiwan Branch will be governed by the laws of the Republic of China (R.O.C.) without regard to its conflict of law provisions, and (b) you and Yahoo! Taiwan Holdings Limited, Taiwan Branch agree to submit to the exclusive jurisdiction of the Taipei District Court located in Taiwan, R.O.C."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The Applicable Yahoo Entity is the Yahoo Entity that is specified to be the provider in respect of a specific Service, and the Terms and the relationship between you and the Applicable Yahoo Entity will be governed by the laws of the place of incorporation of the Applicable Yahoo Entity; or"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "due to unexpected technical or security issues or problems; or"
+    },
+    {
+      "kind": "add",
+      "after": "if your Yahoo Mail mailbox becomes inactive, the mailbox and its contents will be deleted. The deleted contents cannot be restored. Separately, if your Yahoo account remains inactive for an extended period, your account may be deactivated and deleted. For more information about mailbox and account inactivity, including the applicable inactivity periods, please see our Privacy Policy .",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "if your account shows extended periods of inactivity in accordance with our account deletion policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If we permanently suspend or terminate your account, we will notify you in advance and allow you reasonable time to access and save information, files and content associated with your account unless we have reason to believe that continued access to your account will violate applicable legal provisions, requests by law enforcement or other government agencies, or cause damage to us or to third parties. If you are a user residing within the European Union, please also see section 14.13.o.ii below for further detail on our complaints handling system."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Additional terms for 1) Italian users can be found here , 2) German users here , 3) French users here and 4) Austrian users here ."
+    },
+    {
+      "kind": "change",
+      "before": "Use of algorithmic tools to restrict the visibility of search results containing adult content in certain cases, including where users are identified as under 18 years;",
+      "after": "Use of algorithmic tools to restrict the visibility of adult content in certain cases, including where users are identified as under 18 years;",
+      "words": [
+        [
+          "=",
+          "Use of algorithmic tools to restrict the visibility of"
+        ],
+        [
+          "-",
+          " search results containing"
+        ],
+        [
+          "=",
+          " adult content in certain cases, including where users are identified as under 18 years;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Use of algorithmic tools to restrict the visibility of search results containing illegal content;",
+      "after": "Use of algorithmic tools to restrict the visibility of illegal or harmful content;",
+      "words": [
+        [
+          "=",
+          "Use of algorithmic tools to restrict the visibility of "
+        ],
+        [
+          "-",
+          "search"
+        ],
+        [
+          "+",
+          "illegal"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "results"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "containing illegal"
+        ],
+        [
+          "+",
+          "harmful"
+        ],
+        [
+          "=",
+          " content;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Removing web sources from results that contain illegal or harmful content;",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Dereferencing of search results in order to uphold an individual's rights under EU privacy law (known as the 'Right To Be Forgotten');",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Use of algorithmic tools to insert additional content within certain search results, including warning labels and law enforcement contact information, to dissuade a user from engaging with illegal and harmful content;",
+      "after": "Use of algorithmic tools to insert additional content within certain results, including warning labels and law enforcement contact information, to dissuade a user from engaging with illegal and harmful content;",
+      "words": [
+        [
+          "=",
+          "Use of algorithmic tools to insert additional content within certain"
+        ],
+        [
+          "-",
+          " search"
+        ],
+        [
+          "=",
+          " results, including warning labels and law enforcement contact information, to dissuade a user from engaging with illegal and harmful content;"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Use of human review to block the display of certain suggested search terms to 'autocomplete' a user's typed-in query where the suggested search terms would contain prohibited words or phrases in violation of Yahoo's Community Guidelines; and",
+      "after": "Use of human review and automated tools to block the display of certain suggested terms to 'autocomplete' a user's typed-in query or prompt where the suggested terms would contain prohibited words or phrases in violation of Yahoo's Community Guidelines and the Yahoo Search Autocomplete Policy ; and",
+      "words": [
+        [
+          "=",
+          "Use of human review"
+        ],
+        [
+          "+",
+          " and automated tools"
+        ],
+        [
+          "=",
+          " to block the display of certain suggested "
+        ],
+        [
+          "-",
+          "search "
+        ],
+        [
+          "=",
+          "terms to 'autocomplete' a user's typed-in query "
+        ],
+        [
+          "+",
+          "or prompt "
+        ],
+        [
+          "=",
+          "where the suggested"
+        ],
+        [
+          "-",
+          " search"
+        ],
+        [
+          "=",
+          " terms would contain prohibited words or phrases in violation of Yahoo's Community Guidelines"
+        ],
+        [
+          "+",
+          " and the Yahoo Search Autocomplete Policy "
+        ],
+        [
+          "=",
+          "; and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Referring complaints about illegal search content to Microsoft Bing, the search engine that generates Yahoo's general algorithmic and advertising search results.",
+      "after": "Referring complaints about illegal content to Microsoft Bing, which provides Yahoo's general algorithmic and advertising search results.",
+      "words": [
+        [
+          "=",
+          "Referring complaints about illegal"
+        ],
+        [
+          "-",
+          " search"
+        ],
+        [
+          "=",
+          " content to Microsoft Bing, "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "which"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "search engine that generates"
+        ],
+        [
+          "+",
+          "provides"
+        ],
+        [
+          "=",
+          " Yahoo's general algorithmic and advertising search results."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Taking action in response to notices from individuals or entities about user comments on our Services that are illegal or in violation of our Community Guidelines, including using human review to restrict visibility of or remove user comments, and disabling access to the user comments function on our Services for repeated violations; and",
+      "after": "Taking action in response to notices from individuals or entities about user comments on our Services that are illegal or in violation of our Community Guidelines, including using human review to restrict visibility of or remove user comments, and disabling access to the user comments function on our Services for repeated violations;",
+      "words": [
+        [
+          "=",
+          "Taking action in response to notices from individuals or entities about user comments on our Services that are illegal or in violation of our Community Guidelines, including using human review to restrict visibility of or remove user comments, and disabling access to the user comments function on our Services for repeated violations;"
+        ],
+        [
+          "-",
+          " and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Using algorithmic tools to detect, identify and address content contained in user comments on our Services that is illegal or in violation of our Community Guidelines."
+    },
+    {
+      "kind": "change",
+      "before": "Taking action in response to notices from individuals or entities about email content on the Services that is illegal or in violation of our Community Guidelines, including terminating an individual's email account after their account has been used for repeated violations following human review; and",
+      "after": "Taking action in response to notices from individuals or entities about email content on the Services that is illegal or in violation of our Community Guidelines, including terminating an individual's email account after their account has been used for repeated violations following human review;",
+      "words": [
+        [
+          "=",
+          "Taking action in response to notices from individuals or entities about email content on the Services that is illegal or in violation of our Community Guidelines, including terminating an individual's email account after their account has been used for repeated violations following human review;"
+        ],
+        [
+          "-",
+          " and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Taking action in response to credible reports that an email account or accounts are being used in a way that compromises the security of our Services (including email accounts associated with spam, scam advertisements, ransomware and malware), including terminating email accounts following human review.",
+      "after": "Taking action in response to credible reports that an email account or accounts are being used in a way that compromises the security of our Services (including email accounts associated with spam, scam advertisements, ransomware and malware), including terminating email accounts following human review; and",
+      "words": [
+        [
+          "=",
+          "Taking action in response to credible reports that an email account or accounts are being used in a way that compromises the security of our Services (including email accounts associated with spam, scam advertisements, ransomware and malware), including terminating email accounts following human review"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          "; and"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Using a combination of automated scanning and human review to detect, identify and address content containing child sexual abuse material (CSAM) sent via Mail Services, including suspending and terminating an individual's email account.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Taking action in response to EU Member State authorities' orders to remove illegal content."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you are a user residing within the European Union, the most direct way for us to address any query, concern, or complaint you may have under the DSA is by completing our DSA contact form . Alternatively you may send an email to dsaquery[@]yahooinc.com with the following required information: your country of residence; the Yahoo service you are contacting us about; a brief explanation of your query, concern or complaint. These points of contact cannot be used for any matter that is not related to the Digital Services Act."
+    },
+    {
+      "kind": "add",
+      "after": "For the previous version of the Terms of Service, click here .",
+      "ai_terms": []
+    }
+  ]
+}
