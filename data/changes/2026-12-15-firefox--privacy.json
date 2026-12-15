@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-15-firefox--privacy",
+  "app_id": "firefox",
+  "app_name": "Firefox",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.mozilla.org/en-US/privacy/firefox/",
+  "detected_at": "2026-12-15T07:47:54Z",
+  "previous_check": "2026-12-14",
+  "wayback_url": "https://web.archive.org/web/20261215074754/https://www.mozilla.org/en-US/privacy/firefox/",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph added.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "That's why we build Firefox, and all our products, to give you greater control over the information you share online and the information you share with us. In this Privacy Notice, we explain what data we process, how we process it, and for what purposes. Then, we explain how you can exercise choices about how we process your information."
+    },
+    {
+      "kind": "add",
+      "after": "We're updating our Privacy Notice. Click here to see the new version.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "How is your data used?"
+    }
+  ]
+}

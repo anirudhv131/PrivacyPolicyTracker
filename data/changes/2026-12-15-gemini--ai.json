@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-15-gemini--ai",
+  "app_id": "gemini",
+  "app_name": "Gemini",
+  "category": "consumer",
+  "doc_type": "ai",
+  "doc_label": "Gemini Apps Privacy Notice",
+  "url": "https://support.google.com/gemini/answer/13594961",
+  "detected_at": "2026-12-15T07:43:55Z",
+  "previous_check": "2026-12-14",
+  "wayback_url": "https://web.archive.org/web/20261215074355/https://support.google.com/gemini/answer/13594961",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "model training"
+  ],
+  "summary": "9 paragraphs added. Changed wording mentions “AI”, “model training”.",
+  "excerpt": "History and AI training: Proactive updates you receive in Gemini are saved in Gemini History and used per the Gemini Apps Privacy Notice .",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 9,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "What happens to my data when I text with Gemini for tasks?"
+    },
+    {
+      "kind": "add",
+      "after": "What happens to my data when I use proactive help in Gemini?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "What happens when you turn off task mode?"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Please don't enter confidential information that you wouldn't want your mobile carrier to see."
+    },
+    {
+      "kind": "add",
+      "after": "Gemini can offer proactive help-such as morning briefings, timely check-ins, and suggestions-based on your history and Connected Apps data. Proactive help requires your Gemini History setting and Tasks to be on.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Here are more details:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Background proactive check-ins: When proactive help is on, Gemini periodically checks for helpful updates in the background using info from your chats and tasks, what Gemini remembers about you (depending on your settings), and your connected apps (such as Gmail, Calendar, Drive, and other apps you connect).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "History and AI training: Proactive updates you receive in Gemini are saved in Gemini History and used per the Gemini Apps Privacy Notice .",
+      "ai_terms": [
+        "AI",
+        "model training"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Keep in mind",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You can turn proactive help off or manage your preferences anytime in your Gemini settings.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Turning proactive help off stops future proactive updates and clears Gemini's background check-in schedules, but does not turn off marketing or other Google communications, does not stop scheduled actions you created, and does not delete your history or your remote browser and remote computer data (which you can manage separately in Gemini History and your Task settings ).",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Deleting your Gemini history does not turn off future proactive updates (turn off proactive help in Settings to stop them). Turning off Tasks pauses proactive help without deleting your history .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your remote browser data and remote computer data is deleted."
+    }
+  ]
+}
