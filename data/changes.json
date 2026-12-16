@@ -1,6 +1,62 @@
 {
   "changes": [
     {
+      "id": "2026-12-16-cursor--privacy",
+      "app_id": "cursor",
+      "app_name": "Cursor",
+      "category": "workplace",
+      "doc_type": "privacy",
+      "doc_label": "Privacy Policy",
+      "url": "https://cursor.com/privacy",
+      "detected_at": "2026-12-16T20:04:21Z",
+      "previous_check": "2026-12-16",
+      "wayback_url": "https://web.archive.org/web/20261216200421/https://cursor.com/privacy",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": false,
+      "severity": "Info",
+      "direction": "no AI language",
+      "ai_terms": [],
+      "summary": "2 paragraphs edited.",
+      "excerpt": null,
+      "mentions_opt_out": false,
+      "removed_promise": false,
+      "stats": {
+        "added": 0,
+        "removed": 0,
+        "edited": 2
+      }
+    },
+    {
+      "id": "2026-12-16-instagram--tos",
+      "app_id": "instagram",
+      "app_name": "Instagram",
+      "category": "consumer",
+      "doc_type": "tos",
+      "doc_label": "Terms of Service",
+      "url": "https://help.instagram.com/581066165581870",
+      "detected_at": "2026-12-16T19:57:41Z",
+      "previous_check": "2026-12-16",
+      "wayback_url": "https://web.archive.org/web/20261216195741/https://help.instagram.com/581066165581870",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": true,
+      "severity": "Medium",
+      "direction": "adds AI language",
+      "ai_terms": [
+        "AI"
+      ],
+      "summary": "10 paragraphs added, 4 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”.",
+      "excerpt": "Your use of music on the Service is also subject to our Music Guidelines , and your use of our API is subject to our Meta Platform Terms and Developer Policies . If you use certain other features or related services, you will be provided with an opportunity to agree to additional terms that will also become a part…",
+      "mentions_opt_out": false,
+      "removed_promise": false,
+      "stats": {
+        "added": 10,
+        "removed": 1,
+        "edited": 4
+      }
+    },
+    {
       "id": "2026-12-16-chatgpt--privacy",
       "app_id": "chatgpt",
       "app_name": "ChatGPT",

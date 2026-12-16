@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-16-cursor--privacy",
+  "app_id": "cursor",
+  "app_name": "Cursor",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://cursor.com/privacy",
+  "detected_at": "2026-12-16T20:04:21Z",
+  "previous_check": "2026-12-16",
+  "wayback_url": "https://web.archive.org/web/20261216200421/https://cursor.com/privacy",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "2 paragraphs edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Depending on where you live and the laws that apply in your country of residence, you may have certain rights in relation to your personal data. These may include the right to access, delete, correct, or transfer your personal data; to object to or restrict how we process it; or to withdraw your consent where processing is based on consent. You may also have the right to lodge a complaint with your local data protection authority."
+    },
+    {
+      "kind": "change",
+      "before": "To exercise any of these rights, you or your authorized agent may contact us at hi@cursor.com . We may request information to verify your identity before processing your request. If we deny your request, you may appeal by emailing the same address. Anysphere will not discriminate against you for exercising any privacy rights available under applicable law.",
+      "after": "To exercise any of these rights, you or your authorized agent may contact us at privacy@spacexsi.com . We may request information to verify your identity before processing your request. If we deny your request, you may appeal by emailing the same address. Anysphere will not discriminate against you for exercising any privacy rights available under applicable law.",
+      "words": [
+        [
+          "=",
+          "To exercise any of these rights, you or your authorized agent may contact us at "
+        ],
+        [
+          "-",
+          "hi"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          "@"
+        ],
+        [
+          "-",
+          "cursor"
+        ],
+        [
+          "+",
+          "spacexsi"
+        ],
+        [
+          "=",
+          ".com . We may request information to verify your identity before processing your request. If we deny your request, you may appeal by emailing the same address. Anysphere will not discriminate against you for exercising any privacy rights available under applicable law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The rights available to you may include:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "# 9. Contacting us"
+    },
+    {
+      "kind": "change",
+      "before": "We encourage you to contact us at hi@cursor.com if you have any questions about this Privacy Policy.",
+      "after": "We encourage you to contact us at privacy@spacexsi.com if you have any questions about this Privacy Policy.",
+      "words": [
+        [
+          "=",
+          "We encourage you to contact us at "
+        ],
+        [
+          "-",
+          "hi"
+        ],
+        [
+          "+",
+          "privacy"
+        ],
+        [
+          "=",
+          "@"
+        ],
+        [
+          "-",
+          "cursor"
+        ],
+        [
+          "+",
+          "spacexsi"
+        ],
+        [
+          "=",
+          ".com if you have any questions about this Privacy Policy."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}
