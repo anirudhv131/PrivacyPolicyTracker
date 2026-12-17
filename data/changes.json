@@ -1,6 +1,33 @@
 {
   "changes": [
     {
+      "id": "2026-12-17-chatgpt--privacy",
+      "app_id": "chatgpt",
+      "app_name": "ChatGPT",
+      "category": "consumer",
+      "doc_type": "privacy",
+      "doc_label": "Privacy Policy",
+      "url": "https://openai.com/policies/privacy-policy/",
+      "detected_at": "2026-12-17T16:43:33Z",
+      "previous_check": "2026-12-16",
+      "wayback_url": "https://web.archive.org/web/20261217164333/https://openai.com/policies/privacy-policy/",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": false,
+      "severity": "Info",
+      "direction": "no AI language",
+      "ai_terms": [],
+      "summary": "14 paragraphs added.",
+      "excerpt": null,
+      "mentions_opt_out": false,
+      "removed_promise": false,
+      "stats": {
+        "added": 14,
+        "removed": 0,
+        "edited": 0
+      }
+    },
+    {
       "id": "2026-12-16-cursor--privacy",
       "app_id": "cursor",
       "app_name": "Cursor",
