@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-18-nearpod--tos",
+  "app_id": "nearpod",
+  "app_name": "Nearpod",
+  "category": "edtech",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://nearpod.com/terms-conditions",
+  "detected_at": "2026-12-18T16:31:19Z",
+  "previous_check": "2026-12-17",
+  "wayback_url": "https://web.archive.org/web/20261218163119/https://nearpod.com/terms-conditions",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "machine learning",
+    "model training",
+    "models"
+  ],
+  "summary": "1 paragraph edited. Changed wording mentions “AI”, “artificial intelligence”, “machine learning”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "Limited Use: The use of raw or derived user data received from Workspace APIs will adhere to the Google User Data Policy, including the Limited Use requirements. Renaissance does not use Google user data obtained through Google Workspace APIs to develop, improve, or train generalized or non-personalized artificial…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Your data is retained during the term of your License Agreement or applicable contract for Services to provide the services, and we delete data from Renaissance Products and Services according to our Data Deletion and Retention Schedule , or as listed in the table below. You may request deletion of data stored in our Products and Services by submitting a request to [email protected] . You may choose which data elements of Your data and content You share with Renaissance and Google."
+    },
+    {
+      "kind": "change",
+      "before": "Limited Use: The use of raw or derived user data received from Workspace APIs will adhere to the Google User Data Policy, including the Limited Use requirements.",
+      "after": "Limited Use: The use of raw or derived user data received from Workspace APIs will adhere to the Google User Data Policy, including the Limited Use requirements. Renaissance does not use Google user data obtained through Google Workspace APIs to develop, improve, or train generalized or non-personalized artificial intelligence or machine learning models, and does not send Google user data to any AI service.",
+      "words": [
+        [
+          "=",
+          "Limited Use: The use of raw or derived user data received from Workspace APIs will adhere to the Google User Data Policy, including the Limited Use requirements."
+        ],
+        [
+          "+",
+          " Renaissance does not use Google user data obtained through Google Workspace APIs to develop, improve, or train generalized or non-personalized artificial intelligence or machine learning models, and does not send Google user data to any AI service."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "machine learning",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "The potential Google data elements you may opt to share with Renaissance are listed below:"
+    }
+  ]
+}

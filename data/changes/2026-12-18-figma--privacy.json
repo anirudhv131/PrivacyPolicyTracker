@@ -1,0 +1,673 @@
+{
+  "id": "2026-12-18-figma--privacy",
+  "app_id": "figma",
+  "app_name": "Figma",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.figma.com/privacy/",
+  "detected_at": "2026-12-18T16:23:36Z",
+  "previous_check": "2026-12-17",
+  "wayback_url": "https://web.archive.org/web/20261218162336/https://www.figma.com/privacy/",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "artificial intelligence",
+    "large language model",
+    "model training",
+    "models"
+  ],
+  "summary": "17 paragraphs edited. Changed wording mentions “AI”, “artificial intelligence”, “large language model”, “model training”, “models”. It appears to cover training on user content.",
+  "excerpt": "AI. Learn more about how you can manage your AI features and content training here .",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 17
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "1. ABOUT"
+    },
+    {
+      "kind": "change",
+      "before": "Figma, Inc. and its affiliates' (\" Figma ,\" \" we ,\" \" us ,\" and \" our \") goal is to make design accessible to all. This Privacy Policy will help you understand how we collect, use and disclose your personal information and assist you in exercising the privacy rights available to you.",
+      "after": "Figma, Inc. and its affiliates' (\"Figma,\" \"we,\" \"us,\" and \"our\") goal is to make design accessible to all. This Privacy Policy will help you understand how we collect, use and disclose your personal information and assist you in exercising the privacy rights available to you.",
+      "words": [
+        [
+          "=",
+          "Figma, Inc. and its affiliates' (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Figma"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ",\" \""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "we"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ",\" \""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "us"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ",\" and \""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "our"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\") goal is to make design accessible to all. This Privacy Policy will help you understand how we collect, use and disclose your personal information and assist you in exercising the privacy rights available to you."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Capitalized terms not defined in this Privacy Policy have the meanings set forth in our Terms of Service ."
+    },
+    {
+      "kind": "same",
+      "text": "2. SCOPE"
+    },
+    {
+      "kind": "change",
+      "before": "This Privacy Policy applies to personal information processed by us, including on our websites (e.g., figma.com, designsystems.com and any other websites that we own or operate), our mobile applications, our application program interfaces, our design tool services, and our related online and offline offerings (collectively, the \" Services \").",
+      "after": "This Privacy Policy applies to personal information processed by us, including on our websites (e.g., figma.com, designsystems.com and any other websites that we own or operate), our mobile applications, our application program interfaces, our design tool services, and our related online and offline offerings (collectively, the \"Services\").",
+      "words": [
+        [
+          "=",
+          "This Privacy Policy applies to personal information processed by us, including on our websites (e.g., figma.com, designsystems.com and any other websites that we own or operate), our mobile applications, our application program interfaces, our design tool services, and our related online and offline offerings (collectively, the \""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Services"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "This Privacy Policy does not apply to any third-party websites, services or applications, even if they are accessible through our Services. In addition, a separate privacy notice, available upon request if it applies to you, governs processing relating to our current employees and contractors."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Candidate Information. We may post job openings and opportunities on the Services. If you reply to one of these postings or otherwise provide us with your candidacy information, we will collect and process the information you provide to us."
+    },
+    {
+      "kind": "change",
+      "before": "Customer Content . We collect applications and materials that are developed by you on the Services or uploaded to the Services by you or by third parties acting on your behalf. Customer Content may include personal information such as any names you use in your designs or your voice if you use any Figma voice features.",
+      "after": "Customer Content. We collect applications and materials that are developed by you on the Services or uploaded to the Services by you or by third parties acting on your behalf. Customer Content may include personal information such as any names you use in your designs or your voice if you use any Figma voice features.",
+      "words": [
+        [
+          "=",
+          "Customer Content"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We collect applications and materials that are developed by you on the Services or uploaded to the Services by you or by third parties acting on your behalf. Customer Content may include personal information such as any names you use in your designs or your voice if you use any Figma voice features."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Usage Data . We collect and analyze data and other information relating to the access, use, and performance of the Services (\" Usage Data \"). Examples of Usage Data include technical logs, metadata, telemetry data, Technical Data, as defined below, and usage information about Customer Content, such as how many times it is accessed. For clarity, Usage Data excludes Customer Content itself. Usage Data may include personal information such as information about your interactions with other users.",
+      "after": "Usage Data. We collect and analyze data and other information relating to the access, use, and performance of the Services (\"Usage Data\"). Examples of Usage Data include technical logs, metadata, telemetry data, Technical Data, as defined below, and usage information about Customer Content, such as how many times it is accessed. For clarity, Usage Data excludes Customer Content itself. Usage Data may include personal information such as information about your interactions with other users.",
+      "words": [
+        [
+          "=",
+          "Usage Data"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We collect and analyze data and other information relating to the access, use, and performance of the Services (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Usage Data"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\"). Examples of Usage Data include technical logs, metadata, telemetry data, Technical Data, as defined below, and usage information about Customer Content, such as how many times it is accessed. For clarity, Usage Data excludes Customer Content itself. Usage Data may include personal information such as information about your interactions with other users."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Customer Service Information (including Training and Quality Assurance). If you call or otherwise interact with Figma's sales, customer service or support personnel, we collect the information you provide to our representatives. In addition, we may record telephone calls or video conferences between you and our representatives for training or quality assurance purposes."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "With your permission, we may also collect information about your operating system's installed fonts in connection with providing the Services to you."
+    },
+    {
+      "kind": "change",
+      "before": "Cookies, Pixel Tags/Web Beacons, and Analytics Information. We, as well as third parties that may provide content, advertising, or other functionality on or in connection with the Services, may use cookies, pixel tags, local storage, and other technologies (\" Technologies \") to automatically collect information through the Services. Technologies are essentially small data files placed on your device that allow us and our partners to record certain pieces of information whenever you visit or interact with our Services.",
+      "after": "Cookies, Pixel Tags/Web Beacons, and Analytics Information. We, as well as third parties that may provide content, advertising, or other functionality on or in connection with the Services, may use cookies, pixel tags, local storage, and other technologies (\"Technologies\") to automatically collect information through the Services. Technologies are essentially small data files placed on your device that allow us and our partners to record certain pieces of information whenever you visit or interact with our Services.",
+      "words": [
+        [
+          "=",
+          "Cookies, Pixel Tags/Web Beacons, and Analytics Information. We, as well as third parties that may provide content, advertising, or other functionality on or in connection with the Services, may use cookies, pixel tags, local storage, and other technologies (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Technologies"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\") to automatically collect information through the Services. Technologies are essentially small data files placed on your device that allow us and our partners to record certain pieces of information whenever you visit or interact with our Services."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Cookies. Cookies are small text files placed in device browsers to store their preferences. For more information about how to control what data are collected by cookies, see below in the \"Your Choices\" section."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We use your personal information for a variety of business purposes, including: as enumerated below. Each section starts by describing how we use the data, followed by which of your data we may use for such purpose, and ending with the legal basis for such data use."
+    },
+    {
+      "kind": "change",
+      "before": "1. Providing and managing the Services or information requested , such as:",
+      "after": "1. Providing and managing the Services or information requested, such as:",
+      "words": [
+        [
+          "=",
+          "1. Providing and managing the Services or information requested"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ", such as:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "account creation;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "The Public. Content can be made publicly available by you or others collaborating on it, and in such cases any information about you included in such content is also publicly available and can be indexed by search engines. You can check at any time whether particular content is public or private by viewing the content's settings. In addition, in connection with your posting of content on Figma Community, we will publicly disclose your profile picture, name, user handle, and Twitter (or other social networking site) handle (to the extent you have provided us with this information)."
+    },
+    {
+      "kind": "change",
+      "before": "Service Providers . We may disclose personal information we collect about you to our service providers. The categories of service providers to whom we entrust personal information include service providers for: (i) the provision of the Services; (ii) the provision of information, products, and other services you have requested; (iii) marketing and advertising; (iv) payment and transaction processing; (v) customer service activities; and (vi) the provision of IT and related services. Third-party services include, for example, reCAPTCHA and anti-spam services provided by Arkose Labs which are subject to their Privacy Policy , helpdesk support services provided by Zendesk, analytic and experimental services provided by Statsig, subject to Statsig's Privacy Policy , and anti-spam services provided by Akismet subject to Akismet's Privacy Policy . The Figma Store ( https://store.figma.com/ ) and related subdomains are operated by Shopify, and therefore subject to Shopify's privacy policy . Certain cookies and chatbot features may be provided by third parties as well.",
+      "after": "Service Providers. We may disclose personal information we collect about you to our service providers. The categories of service providers to whom we entrust personal information include service providers for: (i) the provision of the Services; (ii) the provision of information, products, and other services you have requested; (iii) marketing and advertising; (iv) payment and transaction processing; (v) customer service activities; and (vi) the provision of IT and related services. Third-party services include, for example, reCAPTCHA and anti-spam services provided by Arkose Labs which are subject to their Privacy Policy , helpdesk support services provided by Zendesk, analytic and experimental services provided by Statsig, subject to Statsig's Privacy Policy , and anti-spam services provided by Akismet subject to Akismet's Privacy Policy . The Figma Store ( https://store.figma.com/ ) and related subdomains are operated by Shopify, and therefore subject to Shopify's privacy policy . Certain cookies and chatbot features may be provided by third parties as well.",
+      "words": [
+        [
+          "=",
+          "Service Providers"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". We may disclose personal information we collect about you to our service providers. The categories of service providers to whom we entrust personal information include service providers for: (i) the provision of the Services; (ii) the provision of information, products, and other services you have requested; (iii) marketing and advertising; (iv) payment and transaction processing; (v) customer service activities; and (vi) the provision of IT and related services. Third-party services include, for example, reCAPTCHA and anti-spam services provided by Arkose Labs which are subject to their Privacy Policy , helpdesk support services provided by Zendesk, analytic and experimental services provided by Statsig, subject to Statsig's Privacy Policy , and anti-spam services provided by Akismet subject to Akismet's Privacy Policy . The Figma Store ( https://store.figma.com/ ) and related subdomains are operated by Shopify, and therefore subject to Shopify's privacy policy . Certain cookies and chatbot features may be provided by third parties as well."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your Organization and Administrator. If you access the Services on behalf of an organization (such as with your organization's domain) or have your account paid for by another party, we will disclose your information to that organization or paying party at its request and give such organization certain rights over your information. For example, your organization may request that we provide extra security controls around your account to protect information about your organization or your organization may request that we link your Figma account with your organization's account to enhance collaboration. If you are the administrator of a team, organization or other account holder within the Services, we may disclose your contact information to current or past Service users related to you, for the purpose of facilitating Service-related requests. Please note that your information may also be subject to your organization's privacy policy, and we are not responsible for the privacy or security practices of our customers."
+    },
+    {
+      "kind": "change",
+      "before": "Community Creators . If you acquire any resources from third-party creators on Figma Community (available at www.figma.com/community ), in connection with the transaction we will disclose your relevant personal information to such creators, including your name and any other information reasonably related to the transaction. Any other information shared between you and the creator (if any) is governed by the creator's privacy policy.",
+      "after": "Community Creators. If you acquire any resources from third-party creators on Figma Community (available at www.figma.com/community ), in connection with the transaction we will disclose your relevant personal information to such creators, including your name and any other information reasonably related to the transaction. Any other information shared between you and the creator (if any) is governed by the creator's privacy policy.",
+      "words": [
+        [
+          "=",
+          "Community Creators"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". If you acquire any resources from third-party creators on Figma Community (available at www.figma.com/community ), in connection with the transaction we will disclose your relevant personal information to such creators, including your name and any other information reasonably related to the transaction. Any other information shared between you and the creator (if any) is governed by the creator's privacy policy."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Third-Party Platforms and Services. We will disclose certain personal information to third-party platforms and/or services if you have expressly consented or requested that we do so. Please note we do not endorse, screen or approve, and are not responsible for, the practices or conduct of such third-party services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "6. INTERNATIONAL DATA TRANSFERS"
+    },
+    {
+      "kind": "change",
+      "before": "The personal information we process may be transferred to, processed and stored in jurisdictions which may have data protection laws that are different from the laws where you are located (and, in some cases, may not be as protective), and may be subject to access requests from governments, courts, or law enforcement in those ‎jurisdictions according to applicable laws. We endeavor to safeguard your personal information in accordance with the requirements of applicable laws.",
+      "after": "The personal information we process may be transferred to, processed and stored in jurisdictions which may have data protection laws that are different from the laws where you are located (and, in some cases, may not be as protective), and may be subject to access requests from governments, courts, or law enforcement in those jurisdictions according to applicable laws. We endeavor to safeguard your personal information in accordance with the requirements of applicable laws.",
+      "words": [
+        [
+          "=",
+          "The personal information we process may be transferred to, processed and stored in jurisdictions which may have data protection laws that are different from the laws where you are located (and, in some cases, may not be as protective), and may be subject to access requests from governments, courts, or law enforcement in those "
+        ],
+        [
+          "-",
+          "‎"
+        ],
+        [
+          "=",
+          "jurisdictions according to applicable laws. We endeavor to safeguard your personal information in accordance with the requirements of applicable laws."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Specifically, all personal information we process is transferred to, processed and stored in the United States, where our headquarters and our main servers are located. Our group affiliates and our third party service providers and partners operate in the geographies identified on https://www.figma.com/sub-processors/. This means that when we collect your personal information, we will process it in any of these countries.",
+      "after": "Specifically, all personal information we process is transferred to, processed and stored in the United States, where our headquarters and our main servers are located. Our group affiliates and our third party service providers and partners operate in the geographies identified on https://www.figma.com/sub-processors/ . This means that when we collect your personal information, we will process it in any of these countries.",
+      "words": [
+        [
+          "=",
+          "Specifically, all personal information we process is transferred to, processed and stored in the United States, where our headquarters and our main servers are located. Our group affiliates and our third party service providers and partners operate in the geographies identified on https://www.figma.com/sub-processors/"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ". This means that when we collect your personal information, we will process it in any of these countries."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Where we transfer your personal information to countries and territories outside of the European Economic Area (\"EEA\"), Switzerland and the UK which have been formally recognized as providing an adequate level of protection for personal information, we rely on the relevant \"adequacy decisions\" and \"adequacy regulations\" from the European Commission, Swiss and UK authorities."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Mobile Devices. We may send you push notifications through our mobile application. You may at any time opt out from receiving these types of communications by changing the settings on your mobile device."
+    },
+    {
+      "kind": "change",
+      "before": "AI . Learn more about how you can manage your AI features and content training here .",
+      "after": "AI. Learn more about how you can manage your AI features and content training here .",
+      "words": [
+        [
+          "=",
+          "AI"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". Learn more about how you can manage your AI features and content training here ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "model training"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Cookies and Interest-Based Advertising. You have the right to decide whether to accept or reject cookies. If you are located in the European Union, you can change your cookie preferences through our cookie consent tool, which you can access at any time by clicking \"Manage cookies\" in the footer of our website (you may need to log out of your Figma account to access the footer). You can also stop or restrict the placement of Technologies on your device or remove them by adjusting your preferences as your browser or device permits. Please note that cookie-based opt-outs are not effective on mobile applications. However, you may opt out of personalized advertisements on some mobile applications by following the instructions for Android and iOS ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "13. SUPPLEMENTAL NOTICE FOR CALIFORNIA RESIDENTS"
+    },
+    {
+      "kind": "change",
+      "before": "This Supplemental Notice for California Residents supplements our Privacy Policy and only applies to our processing of personal information that is subject to the California Consumer Privacy Act of 2018 (as amended from time to time) (\"CCPA\"). The CCPA provides California residents with the right to know what categories of personal information Figma has collected about them,whether Figma disclosed that personal information for a business purpose (e.g., to a service provider), whether Figma \"sold\" that personal information, and whether Figma \"shared\" that personal information for \"cross-context behavioral advertising\" in the preceding 12 months. California residents can find this information above, in the respective sections of this Privacy Policy, and below:",
+      "after": "This Supplemental Notice for California Residents supplements our Privacy Policy and only applies to our processing of personal information that is subject to the California Consumer Privacy Act of 2018 (as amended from time to time) (\"CCPA\"). The CCPA provides California residents with the right to know what categories of personal information Figma has collected about them, whether Figma disclosed that personal information for a business purpose (e.g., to a service provider), whether Figma \"sold\" that personal information, and whether Figma \"shared\" that personal information for \"cross-context behavioral advertising\" in the preceding 12 months. California residents can find this information above, in the respective sections of this Privacy Policy, and below:",
+      "words": [
+        [
+          "=",
+          "This Supplemental Notice for California Residents supplements our Privacy Policy and only applies to our processing of personal information that is subject to the California Consumer Privacy Act of 2018 (as amended from time to time) (\"CCPA\"). The CCPA provides California residents with the right to know what categories of personal information Figma has collected about them,"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "whether Figma disclosed that personal information for a business purpose (e.g., to a service provider), whether Figma \"sold\" that personal information, and whether Figma \"shared\" that personal information for \"cross-context behavioral advertising\" in the preceding 12 months. California residents can find this information above, in the respective sections of this Privacy Policy, and below:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Figma collects the following Categories of Personal Information:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Additional Disclosures for California Residents"
+    },
+    {
+      "kind": "change",
+      "before": "Notice of Right to Opt-Out of \"Sale\" of Personal Information and/or \"Sharing\" for \"Cross-Context Behavioral Advertising\" . California residents have the right to opt out of the \"sale\" of personal information and the \"sharing\" of personal information for \"cross-context behavioral advertising.\" California residents may exercise these rights by clicking on the \"Manage Cookies\" link in the footer of figma.com (users may need to log out of their Figma account to access the footer) and following the instructions on that page.",
+      "after": "Notice of Right to Opt-Out of \"Sale\" of Personal Information and/or \"Sharing\" for \"Cross-Context Behavioral Advertising\". California residents have the right to opt out of the \"sale\" of personal information and the \"sharing\" of personal information for \"cross-context behavioral advertising.\" California residents may exercise these rights by clicking on the \"Manage Cookies\" link in the footer of figma.com (users may need to log out of their Figma account to access the footer) and following the instructions on that page.",
+      "words": [
+        [
+          "=",
+          "Notice of Right to Opt-Out of \"Sale\" of Personal Information and/or \"Sharing\" for \"Cross-Context Behavioral Advertising\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". California residents have the right to opt out of the \"sale\" of personal information and the \"sharing\" of personal information for \"cross-context behavioral advertising.\" California residents may exercise these rights by clicking on the \"Manage Cookies\" link in the footer of figma.com (users may need to log out of their Figma account to access the footer) and following the instructions on that page."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Disclosure Regarding Individuals Under the Age of 16. Figma does not have actual knowledge of any \"sale\" of personal information of minors under 16 years of age. Figma does not have actual knowledge of any \"sharing\" of personal information of minors under 16 years of age for \"cross-context behavioral advertising.\""
+    },
+    {
+      "kind": "change",
+      "before": "Disclosure Regarding Sensitive Personal Information . Figma only uses and discloses \"sensitive personal information\" as defined by the CCPA for the following purposes:",
+      "after": "Disclosure Regarding Sensitive Personal Information. Figma only uses and discloses \"sensitive personal information\" as defined by the CCPA for the following purposes:",
+      "words": [
+        [
+          "=",
+          "Disclosure Regarding Sensitive Personal Information"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". Figma only uses and discloses \"sensitive personal information\" as defined by the CCPA for the following purposes:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To perform the services or provide the goods reasonably expected by an average consumer who requests those goods or services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Exhibit A - Supplemental Privacy Policy for Children"
+    },
+    {
+      "kind": "change",
+      "before": "This Supplemental Privacy Policy for Children governs Figma's collection, use and disclosure of personal information from children (individuals under the age of thirteen in the United States, under 16 in California and the EU, under 18 in Japan, or as otherwise defined by applicable law) who are students of Figma's educational institution customers (each a \" Child \" and collectively \" Children \"). This Supplemental Privacy Policy for Children supplements Figma's Privacy Policy to notify parents, guardians, schools, and/or school districts (each a \" Responsible Parent \") of:",
+      "after": "This Supplemental Privacy Policy for Children governs Figma's collection, use and disclosure of personal information from children (individuals under the age of thirteen in the United States, under 16 in California and the EU, under 18 in Japan, or as otherwise defined by applicable law) who are students of Figma's educational institution customers (each a \"Child\" and collectively \"Children\"). This Supplemental Privacy Policy for Children supplements Figma's Privacy Policy to notify parents, guardians, schools, and/or school districts (each a \"Responsible Parent\") of:",
+      "words": [
+        [
+          "=",
+          "This Supplemental Privacy Policy for Children governs Figma's collection, use and disclosure of personal information from children (individuals under the age of thirteen in the United States, under 16 in California and the EU, under 18 in Japan, or as otherwise defined by applicable law) who are students of Figma's educational institution customers (each a \""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Child"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\" and collectively \""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Children"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\"). This Supplemental Privacy Policy for Children supplements Figma's Privacy Policy to notify parents, guardians, schools, and/or school districts (each a \""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "Responsible Parent"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\") of:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The types of personal information Figma may collect from Children;"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Figma only uses personal information collected from Children to provide the Services. In particular:"
+    },
+    {
+      "kind": "change",
+      "before": "Where artificial intelligence-enabled functionality (\" AI services \") are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor will we permit our service providers to do so) including large language models.",
+      "after": "Where artificial intelligence-enabled functionality (\"AI services\") are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor will we permit our service providers to do so) including large language models.",
+      "words": [
+        [
+          "=",
+          "Where artificial intelligence-enabled functionality (\""
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "AI services"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          "\") are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor will we permit our service providers to do so) including large language models."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence",
+        "large language model",
+        "model training",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Figma does not use Children's personal information for marketing purposes, including to serve targeted or interest-based advertisements to Children or measure advertising effectiveness."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Figma may disclose a Child's personal information:"
+    },
+    {
+      "kind": "change",
+      "before": "To the general public., if link sharing or posting to Figma Community is turned on . Content can be made publicly available by a Child or others collaborating on it, and in such cases any information about a Child included in such content is also publicly available and can be indexed by search engines. A Child can check at any time whether particular content is public or private by viewing the content's settings. In addition, in connection with a Child's posting of content on Figma Community, Figma will publicly disclose the Child's profile picture, name, user handle, and other online handle(s) (to the extent a Child has provided us with this information).",
+      "after": "To the general public, if link sharing or posting to Figma Community is turned on. Content can be made publicly available by a Child or others collaborating on it, and in such cases any information about a Child included in such content is also publicly available and can be indexed by search engines. A Child can check at any time whether particular content is public or private by viewing the content's settings. In addition, in connection with a Child's posting of content on Figma Community, Figma will publicly disclose the Child's profile picture, name, user handle, and other online handle(s) (to the extent a Child has provided us with this information).",
+      "words": [
+        [
+          "=",
+          "To the general public"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "=",
+          ", if link sharing or posting to Figma Community is turned on"
+        ],
+        [
+          "-",
+          " "
+        ],
+        [
+          "=",
+          ". Content can be made publicly available by a Child or others collaborating on it, and in such cases any information about a Child included in such content is also publicly available and can be indexed by search engines. A Child can check at any time whether particular content is public or private by viewing the content's settings. In addition, in connection with a Child's posting of content on Figma Community, Figma will publicly disclose the Child's profile picture, name, user handle, and other online handle(s) (to the extent a Child has provided us with this information)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To other users of the Services that a Child disclose to or interacts with."
+    }
+  ]
+}

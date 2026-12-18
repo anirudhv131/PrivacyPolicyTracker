@@ -35,6 +35,7 @@ What happens when I share a photo or video from a media gallery connected app wi
 What happens with my data that Gemini, Connected Apps, and other services exchange?
 How can I allow Gemini to personalize my experience with my data from Connected Apps?
 How is my data used to make calls & send messages with Connected Apps in Gemini?
+What happens to my data when I use the new Google Messages connected app?
 How does Gemini use my data with the remote browser and remote computer?
 What happens to my data when I text with Gemini for tasks?
 What happens to my data when I use proactive help in Gemini?
@@ -62,7 +63,7 @@ What you say to Gemini Apps (like the prompts you submit or speak, and tasks you
 What you share with Gemini Apps (like files, videos, screens you ask about , photos, imported chats, and page content you share from your browser)
 Transcripts and recordings of your interactions with Gemini Live
 Your feedback
-Instructions you provide, for example, in Gems and Skills as well as Instructions for Gemini ("Saved Info"in some locales)
+Instructions you provide, for example, in Gems and Skills as well as Instructions for Gemini ("Saved Info" in some locales)
 Information we collect as you use Gemini Apps
 Content that Gemini Apps generates (like text, code, audio, images, video, music, public links , citations, chat summaries, and personalized insights)
 Information about steps our technologies take to do tasks for you or respond to your prompts, like model thinking steps, trajectory info, and tool calls
@@ -357,6 +358,18 @@ If you don't want Gemini mobile apps to use your history to make calls or send m
 You can disconnect supported calling and messaging apps at any time in Connected Apps settings. Learn how to manage Connected Apps in Gemini .
 You can use supported calling and messaging apps on your mobile device even with History off.
 Calling and messaging apps are not available on smartwatch when History is off.
+If you're an eligible user and choose to connect Google Messages in Android beta on your Android phone (off by default):
+Your eligible sent and received messages on your Android phone are encrypted on your device and synced to Google's Private AI Compute .
+Gemini can receive data based on your messages from Private AI Compute to help respond to you. Data shared may relate to topics you find sensitive. Unused data remains private to you.
+When you connect Google Messages in Android beta with Gemini
+Private AI Compute & what is shared with Gemini: Private AI Compute stores your synced messages in encrypted cloud storage within protected, hardware-isolated environments, using encryption keys stored on your device. Safeguards within Private AI Compute are designed to ensure Gemini only has access to relevant information to assist you, such as summarized texts or specific messages when you explicitly ask for them. The data shared with Gemini is subject to the Google Privacy Policy and the Gemini Apps Privacy Notice . Unused messages stay encrypted in Private AI Compute, where they can't be seen or accessed by anyone, including Google.
+End-to-end encryption: Connecting Google Messages in Android beta doesn't change how end-to-end encryption works for eligible messages as they travel between your phone and the phone you message. Learn more about how end-to-end encryption in Google Messages provides more security .
+Unused messages in Private AI Compute are not used to train generative AI models or seen by human reviewers. Connecting Google Messages in Android beta doesn't let Google train generative AI models directly on your entire message history.
+Message information that leaves Private AI Compute and is shared with Gemini is saved and handled like your other Gemini history per the Gemini Apps Privacy Notice . This means, depending on your settings, Google uses your chat content, including your messages info that becomes part of it, to train generative AI models.
+Gemini could share messages data with other Google and third-party services you have connected. Data that Gemini shares with other Google services to complete a request is used per the Google Privacy Policy , including for product improvement. Third-party services process data according to their own privacy policies.
+How to control & manage your data
+If you want to remove message details or summaries already shared in past Gemini chats, you can review and delete your history any time in Gemini History . You can also manage or delete information in your memory summary . You can also control whether your chat content is used to train generative AI models .
+When you disconnect Google Messages in Android beta in Gemini, syncing to Private AI Compute and sharing with Gemini stop immediately. Disconnecting Google Messages in Android beta-or deleting or editing a message in the Google Messages app-doesn't delete message information already shared in past Gemini chats. If you delete or edit a message in Google Messages, your experience in Gemini may not be affected until days later. Conversely, deleting your Gemini history doesn't delete your messages in Google Messages.
 Tasks in Gemini
 When you assign a task to Gemini, Gemini may use a remote browser or remote computer to help complete your tasks and execute code. This feature is only available when History is on, and your task history is manageable in Gemini History. Learn more about Tasks in Gemini (formerly known as Spark).
 When you assign Gemini a task using the Gemini app on macOS, Gemini can also interact directly with local files you choose to add to your connected folders. For example, Gemini can edit and organize your local files for you. Learn more about Tasks in Gemini on macOS .
