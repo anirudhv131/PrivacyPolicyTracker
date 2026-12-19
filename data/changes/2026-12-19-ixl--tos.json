@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-19-ixl--tos",
+  "app_id": "ixl",
+  "app_name": "IXL",
+  "category": "edtech",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.ixl.com/termsofservice",
+  "detected_at": "2026-12-19T15:42:31Z",
+  "previous_check": "2026-12-18",
+  "wayback_url": "https://web.archive.org/web/20261219154231/https://www.ixl.com/termsofservice",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "These Terms of Service apply to all visitors, users, and others who access, purchase, or otherwise use the Service (\" you \" or \" Users \"). When the Service is used by an educational agency or institution, including but not limited to a school, school district, school official, teacher or other school or district representative or other provider of educational services (collectively referred to as \" Schools \"), then \"you\" includes teachers and other School personnel and administrators who access the Services on the School's behalf, students who use the Services under the supervision of that School, and parents and legal guardians of those Students. These Terms of Use and any additional terms which make reference to these Terms of Use and are incorporated herein and any other contractual terms (including without limitation contracts with School) are collectively referred to herein as the \" Agreement \"."
+    },
+    {
+      "kind": "change",
+      "before": "IXL School customers may have access to other IXL services, such as Vocabulary.com, through the School license. If you utilize this feature of the School license, you accept and agree to the Vocabulary.com Terms of Service in addition to this Agreement. IXL shall process Student Data in the same manner as described in this Section 5, School Accounts and Student Data, below.",
+      "after": "IXL School customers may have access to other IXL services, such as Vocabulary.com and Glow.com, through the School license. If you utilize this feature of the School license, you accept and agree to the Vocabulary.com Terms of Service and/or to the Glow.com Terms of Service in addition to this Agreement. If you use Vocabulary.com, IXL shall process Student Data in the same manner as described in this Section 5, School Accounts and Student Data, below.",
+      "words": [
+        [
+          "=",
+          "IXL School customers may have access to other IXL services, such as Vocabulary"
+        ],
+        [
+          "+",
+          ".com and Glow"
+        ],
+        [
+          "=",
+          ".com, through the School license. If you utilize this feature of the School license, you accept and agree to the Vocabulary.com Terms of Service "
+        ],
+        [
+          "+",
+          "and/or to the Glow.com Terms of Service "
+        ],
+        [
+          "=",
+          "in addition to this Agreement."
+        ],
+        [
+          "+",
+          " If you use Vocabulary.com,"
+        ],
+        [
+          "=",
+          " IXL shall process Student Data in the same manner as described in this Section 5, School Accounts and Student Data, below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "By accessing or using the Service, or by clicking a button or checking a box marked \"I Agree\" (or something similar), you signify that you have read, understood and agree to be bound by the Agreement, and to the collection, processing and sharing of your information as set forth in our Privacy Policy whether or not you are a registered user of our Service. IXL reserves the right to modify this Agreement so long as it provides notice of these changes to you as described below."
+    }
+  ]
+}
