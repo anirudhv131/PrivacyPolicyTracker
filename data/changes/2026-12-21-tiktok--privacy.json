@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-21-tiktok--privacy",
+  "app_id": "tiktok",
+  "app_name": "TikTok",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
+  "detected_at": "2026-12-21T19:51:41Z",
+  "previous_check": "2026-12-20",
+  "wayback_url": "https://web.archive.org/web/20261221195141/https://www.tiktok.com/legal/page/us/privacy-policy/en",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph added, 1 paragraph edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "The privacy of children is important to us. We provide a separate experience for users under age 13 (âChildâ or âChildrenâ) (as well as users who are 13 years old in Florida) in the United States, in which we collect and process only limited information. Please see our Childrenâs Privacy Policy to learn more."
+    },
+    {
+      "kind": "change",
+      "before": "If we become aware that a Childâs personal information has been collected outside of this separate experience for Children, we will delete this information in accordance with applicable law and terminate the Childâs account. If you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback .",
+      "after": "If we become aware that a Childâs personal information has been collected outside of this separate experience for Children, we will delete this information and terminate the Childâs account, except where retention is necessary for age assurance purposes or otherwise required by applicable law. For example, TikTok may retain limited information collected from the Child solely to develop and use tools that help infer a user's age, or where retention is needed to comply with legal obligations.",
+      "words": [
+        [
+          "=",
+          "If we become aware that a Childâs personal information has been collected outside of this separate experience for Children, we will delete this information "
+        ],
+        [
+          "-",
+          "in accordance with applicable law "
+        ],
+        [
+          "=",
+          "and terminate the Childâs account"
+        ],
+        [
+          "-",
+          "."
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "If"
+        ],
+        [
+          "+",
+          "except"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "where"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "believe there"
+        ],
+        [
+          "+",
+          "retention"
+        ],
+        [
+          "=",
+          " is "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "necessary"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "user"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "age assurance purposes or otherwise required by applicable law. For example, TikTok may retain limited information collected from"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "Services"
+        ],
+        [
+          "+",
+          "Child"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "who"
+        ],
+        [
+          "+",
+          "solely to develop and use tools that help infer a user's age, or where retention"
+        ],
+        [
+          "=",
+          " is "
+        ],
+        [
+          "-",
+          "below"
+        ],
+        [
+          "+",
+          "needed"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "the"
+        ],
+        [
+          "+",
+          "to"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "age"
+        ],
+        [
+          "+",
+          "comply"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "of"
+        ],
+        [
+          "+",
+          "with"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "13"
+        ],
+        [
+          "+",
+          "legal"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "(excluding any users of this separate experience for Children), please contact us at https://www"
+        ],
+        [
+          "+",
+          "obligations"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          "tiktok.com/legal/report/feedback ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "If you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "As a parent or guardian, you can also request to delete the account of your Child or to download their data, by contacting us at https://www.tiktok.com/legal/report/privacy. Depending on your state of residence, you may also have the ability to exercise these rights over your teenâs account, or to exercise other rights in connection with your Child or teen by contacting us at https://www.tiktok.com/legal/report/privacy. We will address these requests in accordance with applicable law."
+    }
+  ]
+}
