@@ -1,9 +1,9 @@
 {
-  "started": "2026-12-21T19:50:59Z",
+  "started": "2026-12-22T17:39:00Z",
   "checked": 181,
-  "unchanged": 138,
-  "changed": 2,
-  "ai_flagged": 1,
+  "unchanged": 142,
+  "changed": 0,
+  "ai_flagged": 0,
   "baseline": 0,
   "problems": [
     {
@@ -29,22 +29,6 @@
       "url": "https://x.com/en/privacy",
       "status": "robots_blocked",
       "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
-    },
-    {
-      "app_id": "snapchat",
-      "app_name": "Snapchat",
-      "doc": "Privacy Policy",
-      "url": "https://values.snap.com/privacy/privacy-policy",
-      "status": "too_short",
-      "detail": "Only 159 characters of text found; the page may need JavaScript or have moved."
-    },
-    {
-      "app_id": "snapchat",
-      "app_name": "Snapchat",
-      "doc": "Terms of Service",
-      "url": "https://snap.com/en-US/terms",
-      "status": "too_short",
-      "detail": "Only 161 characters of text found; the page may need JavaScript or have moved."
     },
     {
       "app_id": "reddit",
@@ -335,5 +319,5 @@
       "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
     }
   ],
-  "finished": "2026-12-21T20:03:50Z"
+  "finished": "2026-12-22T17:51:06Z"
 }
