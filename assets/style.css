@@ -226,6 +226,8 @@ mark, .hl {
 .friction__pips { display: inline-flex; gap: 3px; }
 .friction__pip { width: 10px; height: 14px; border-radius: 2px; border: 1.5px solid var(--ink-3); background: transparent; }
 .friction__pip.is-on { border-color: var(--f-color, var(--ink)); background: var(--f-color, var(--ink)); }
+.friction[data-score="0"] { --f-color: var(--green); }
+.friction[data-score="0"] .friction__label { color: var(--green); font-weight: 600; }
 .friction[data-score="1"] { --f-color: var(--green); }
 .friction[data-score="2"] { --f-color: var(--green); }
 .friction[data-score="3"] { --f-color: var(--amber); }

@@ -21,7 +21,23 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Account setting (Search history)",
+        "url": "https://myactivity.google.com/",
+        "steps": [
+          "Open My Activity in your Google Account.",
+          "Open Search history settings.",
+          "Turn off the setting that lets Google use Search history to improve its AI models."
+        ],
+        "default": "Opted in",
+        "regions": "Rolling out from Dec 2026",
+        "retroactive": "Unknown",
+        "source": "https://support.google.com/websearch/answer/18989250",
+        "notes": "Gemini app chats have their own control (Gemini Apps Activity).",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -77,7 +93,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out for Google's own training",
+        "url": "https://support.google.com/youtube/answer/15509945",
+        "steps": [
+          "There is no setting that stops Google from training its own models on your uploads.",
+          "YouTube Studio has a separate setting for third-party AI companies; it is off unless you turn it on."
+        ],
+        "default": "Opted in (Google); off (third parties)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.google.com/youtube/answer/15509945",
+        "notes": "Creators can only allow or block third-party companies, not Google.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -177,7 +208,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out setting",
+        "url": "https://www.whatsapp.com/legal/privacy-policy",
+        "steps": [
+          "Private chats are end-to-end encrypted and not used.",
+          "Anything you send to Meta AI inside WhatsApp can be used; the only way to avoid it is not to use Meta AI."
+        ],
+        "default": "Opted in (Meta AI chats)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://joindeleteme.com/ai-privacy-settings/whatsapp-ai-training-opt-out-guide/",
+        "notes": "Meta's EU objection form covers Facebook and Instagram, not WhatsApp.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -239,7 +285,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No setting; objection form in some regions",
+        "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
+        "steps": [
+          "There is no in-app toggle for AI training.",
+          "In the EU/UK you can file a 'right to object' request through TikTok's privacy form."
+        ],
+        "default": "Opted in",
+        "regions": "Form mainly EU/UK",
+        "retroactive": "Unknown",
+        "source": "https://surfshark.com/research/chart/social-media-ai-training",
+        "notes": "Surfshark counted 19 separate steps to limit TikTok's AI data use.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -262,7 +323,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.capcut.com/clause/privacy",
+        "steps": [
+          "CapCut's terms grant a broad, perpetual licence to your content.",
+          "There is no setting to keep your edits out of model training."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://verifywise.ai/ai-trust-index/capcut",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -285,7 +361,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out for My AI training",
+        "url": "https://values.snap.com/privacy/privacy-policy",
+        "steps": [
+          "My AI conversations are used to improve Snap's AI models and can't be excluded.",
+          "Separately: Settings > My Selfie > turn off 'See My Selfie in Ads'."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://institute.commonsensemedia.org/risk-assessments/my-ai",
+        "notes": "Removing My AI from the chat feed needs Snapchat+.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -346,7 +437,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 1,
+        "method": "Account setting",
+        "url": "https://www.pinterest.com/settings/privacy",
+        "steps": [
+          "Go to Settings > Privacy and data.",
+          "Turn off 'Use your data to train Pinterest Canvas'."
+        ],
+        "default": "Opted in (adults); off for under-18s",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.pinterest.com/en/article/manage-genai-settings",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -369,7 +475,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Account setting (nearest control)",
+        "url": "https://discord.com/safety/important-policy-updates",
+        "steps": [
+          "Discord says it doesn't let outside AI companies train on your messages.",
+          "To limit Discord's own use: User Settings > Data & Privacy > turn off 'Use data to improve Discord'."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://discord.com/safety/important-policy-updates",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -392,7 +513,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://telegram.org/privacy",
+        "steps": [
+          "Telegram's policy doesn't describe training AI on your chats.",
+          "Its 2026 terms ban third parties from collecting Telegram data for AI."
+        ],
+        "default": "Not used (per policy)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://opentermsarchive.org/en/memos/telegram-prohibits-collecting-data-for-ai-use/",
+        "notes": "Based on the policy text, not an explicit promise.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -415,7 +551,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://bsky.social/about/support/privacy-policy",
+        "steps": [
+          "Bluesky says it does not use your content to train generative AI.",
+          "Posts are public, so other companies may still scrape them."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://techcrunch.com/2024/11/15/unlike-x-bluesky-says-it-wont-train-ai-on-your-posts/",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -514,7 +665,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Account setting (third-party AI)",
+        "url": "https://help.medium.com/hc/en-us/articles/39084471091991-Managing-Your-Third-Party-AI-Settings",
+        "steps": [
+          "Open Settings and find the third-party AI section.",
+          "Pick the option that blocks AI training on your stories."
+        ],
+        "default": "Requests AI companies not to train",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.medium.com/hc/en-us/articles/39084471091991-Managing-Your-Third-Party-AI-Settings",
+        "notes": "Medium's July 2026 privacy policy lets Medium and its vendors analyze content to train its own ML models, with no stated opt-out.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -537,7 +703,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Publication setting",
+        "url": "https://support.substack.com/hc/en-us/articles/20382615953556",
+        "steps": [
+          "Open your publication Settings.",
+          "Turn on 'Block AI training'."
+        ],
+        "default": "Off (AI crawlers allowed)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.substack.com/hc/en-us/articles/20382615953556",
+        "notes": "Works by asking outside crawlers to stay away; it can't force them.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -560,7 +741,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://www.quora.com/settings/privacy",
+        "steps": [
+          "Open Settings > Privacy.",
+          "Turn off 'Allow large language models to be trained on your content'."
+        ],
+        "default": "Varies",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://joindeleteme.com/is-site-safe/is-quora-safe/",
+        "notes": "Quora says it doesn't currently train its own models on answers; the setting covers licensing to others.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -583,7 +779,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in only)",
+        "url": "https://www.deviantart.com/team/journal/A-New-Standard-for-Opting-Out-of-AI-Datasets-934500371",
+        "steps": [
+          "All deviations are flagged 'noai' for third-party datasets by default.",
+          "You'd have to opt in to allow use."
+        ],
+        "default": "Not authorized",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.deviantart.com/team/journal/A-New-Standard-for-Opting-Out-of-AI-Datasets-934500371",
+        "notes": "The 'noai' flag asks outside crawlers to stay away; it can't force them.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -606,7 +817,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://www.twitch.tv/settings/security",
+        "steps": [
+          "Open Settings > Security and Privacy (not the Creator Dashboard).",
+          "Scroll down and turn off 'Training for Generative AI'."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://techcrunch.com/2026/08/12/amazon-will-train-on-twitch-streamers-content-by-default-unless-they-opt-out/",
+        "notes": "Covers your own channel only. Chat you post on someone else's stream follows their setting.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -629,7 +855,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request (object)",
+        "url": "https://www.spotify.com/us/legal/privacy-policy/",
+        "steps": [
+          "Spotify lists 'development and training' of models among its uses, under legitimate interests.",
+          "There is no toggle. You can object through Spotify's privacy contact form, which is most effective under GDPR."
+        ],
+        "default": "Opted in",
+        "regions": "Objection mainly EU/UK",
+        "retroactive": "Unknown",
+        "source": "https://www.spotify.com/legal/gdpr-article-15-information",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -652,7 +893,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://help.netflix.com/legal/privacy",
+        "steps": [
+          "The privacy statement doesn't mention training AI on your viewing data.",
+          "To ask, contact privacy@netflix.com."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.netflix.com/legal/privacy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company. Netflix's terms ban users from using Netflix to train AI.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -675,7 +931,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "App setting (Alexa)",
+        "url": "https://www.amazon.com/alexaprivacysettings",
+        "steps": [
+          "In the Alexa app: More > Alexa Privacy > Manage Your Alexa Data.",
+          "Under Help improve Alexa, turn off 'Use of voice recordings' and the Alexa-to-Alexa messages option."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://proton.me/blog/amazon-ai-training",
+        "notes": "Since March 2025 every Echo request goes to Amazon's cloud; you can't stop that.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -698,7 +969,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (share-only)",
+        "url": "https://ring.com/support/articles/onub5/share-your-feedback-with-ring",
+        "steps": [
+          "Ring uses a video for AI training only when you share it as feedback.",
+          "To withdraw: Control Center > Video and Snapshot Storage > unshare it."
+        ],
+        "default": "Not used unless shared",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://ring.com/support/articles/onub5/share-your-feedback-with-ring",
+        "notes": "Training already done on a shared video can't be undone.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -721,7 +1007,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in)",
+        "url": "https://www.apple.com/legal/privacy/data/en/improve-intelligence/",
+        "steps": [
+          "Apple trains on Siri and Apple Intelligence interactions only if you agree to 'Improve Siri & Apple Intelligence'.",
+          "To check: Settings > Privacy & Security > Analytics & Improvements."
+        ],
+        "default": "Opted out",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.apple.com/en-mt/120320",
+        "notes": "iOS 27 asks when you first enable the new Siri, with 'Agree' shown more prominently than 'Not now'.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -744,7 +1045,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 1,
+        "method": "Account setting (Copilot)",
+        "url": "https://copilot.microsoft.com/",
+        "steps": [
+          "In Copilot: profile icon > Privacy.",
+          "Turn off 'Training on conversation activity' and 'Training on voice conversations'."
+        ],
+        "default": "Opted in",
+        "regions": "Not offered in the EEA (no training there)",
+        "retroactive": "Unknown",
+        "source": "https://support.microsoft.com/en-US/microsoft-copilot/microsoft-copilot-privacy-controls",
+        "notes": "The same setting covers Bing and MSN data used for Copilot training.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -767,7 +1083,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://legal.yahoo.com/us/en/yahoo/privacy/index.html",
+        "steps": [
+          "The privacy policy doesn't say whether content is used to train AI.",
+          "Yahoo's Privacy Dashboard covers ads, not AI training."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://legal.yahoo.com/us/en/yahoo/privacy/index.html",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -790,7 +1121,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://policies.tinder.com/privacy/intl/en",
+        "steps": [
+          "Tinder's terms give it a licence to use your content to 'train, develop... or improve' its services 'including through our use of AI Technology'.",
+          "No opt-out is described."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://policies.tinder.com/terms/intl/en",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -813,7 +1159,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.strava.com/legal/privacy",
+        "steps": [
+          "Strava's privacy policy lists training AI models as a use of your information.",
+          "No setting excludes your activities from training."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.strava.com/legal/privacy",
+        "notes": "Strava bans third-party apps from training AI on Strava data.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -830,7 +1191,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in)",
+        "url": "https://www.myq.com/terms-of-use",
+        "steps": [
+          "Using camera footage to train AI is a separate choice you grant in the app.",
+          "You can withdraw it in the app."
+        ],
+        "default": "Opted out",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://forklog.com/hub/en/matr1x/myq-adds-a-separate-opt-in-for-training-ai-on-home-camera-footage/",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -853,7 +1229,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://wetransfer.com/legal/privacy",
+        "steps": [
+          "WeTransfer says it doesn't use transferred files to train AI.",
+          "It removed the machine-learning clause from its terms in July 2025."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.techradar.com/computing/artificial-intelligence/wetransfer-issues-flurry-of-promises-that-its-not-using-your-data-to-train-ai-models-after-its-new-terms-of-service-aroused-suspicion",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -876,7 +1267,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.dropbox.com/account/ai",
+        "steps": [
+          "Dropbox says your content isn't used to train third-party AI models.",
+          "Optional: Settings > Third-party AI turns off AI features that send files to partners."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.dropbox.com/installs/dropbox-new-experience",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -899,7 +1305,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Account setting (two toggles)",
+        "url": "https://www.canva.com/settings/privacy",
+        "steps": [
+          "Open Settings > Privacy settings.",
+          "Turn off both AI options: one for your content, one for your general usage."
+        ],
+        "default": "Opted in (Free/Pro)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.canva.com/en_in/trust/privacy/",
+        "notes": "Teams, Enterprise and Education accounts are off and locked.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -922,7 +1343,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 1,
+        "method": "Account setting",
+        "url": "https://account.grammarly.com/security/privacy",
+        "steps": [
+          "Go to account.grammarly.com/security/privacy.",
+          "Turn off 'Product Improvement and Training'."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.grammarly.com/hc/en-us/articles/25555503115277",
+        "notes": "Grammarly says it doesn't let third-party LLM providers train on your text.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -945,7 +1381,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://blog.mozilla.org/en/firefox/how-to-use-ai-controls/",
+        "steps": [
+          "Mozilla says it isn't using your data to train AI.",
+          "Optional: Settings > AI Controls > 'Block AI enhancements' hides all AI features."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://techcrunch.com/2025/02/28/mozilla-responds-to-backlash-over-new-terms-saying-its-not-using-peoples-data-for-ai",
+        "notes": "Third-party chatbots you choose to use in the sidebar follow their own rules.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1045,7 +1496,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 1,
+        "method": "Account setting",
+        "url": "https://www.perplexity.ai/settings",
+        "steps": [
+          "Open Account settings > Preferences.",
+          "Turn off 'AI data retention'."
+        ],
+        "default": "Opted in",
+        "regions": "Logged-in users only",
+        "retroactive": "Unknown",
+        "source": "https://perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
+        "notes": "Logged-out use can't be opted out. Opting out doesn't remove data already used.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1068,7 +1534,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No working opt-out",
+        "url": "https://character.ai/privacy",
+        "steps": [
+          "Character.AI's policy lists training its models among the uses of your chats.",
+          "It describes an opt-out for EEA/UK users only, and reviewers couldn't find the setting."
+        ],
+        "default": "Opted in",
+        "regions": "Opt-out claimed for EEA/UK only",
+        "retroactive": "Unknown",
+        "source": "https://joindeleteme.com/ai-privacy-settings/character-ai-privacy-settings-guide/",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1136,7 +1617,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.zoom.com/en/products/ai-assistant/resources/privacy-security/",
+        "steps": [
+          "Zoom says it doesn't use audio, video, chat, screen sharing or attachments to train its or third-party models."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.zoom.com/en/products/ai-assistant/resources/privacy-security/",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1159,7 +1654,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://privacy.microsoft.com/en-us/privacystatement",
+        "steps": [
+          "Copilot in Microsoft 365 apps isn't used for model training, including Personal and Family plans.",
+          "Consumer Copilot (copilot.microsoft.com) has its own setting; see Microsoft Copilot."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://learn.microsoft.com/en-au/answers/questions/5944670/copilot-ai-model-training-my-security-and-privacy",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1176,7 +1686,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 3,
+        "method": "Industry opt-out page (visitors)",
+        "url": "https://optout.aboutads.info/",
+        "steps": [
+          "Clarity's April 2026 terms let Microsoft use non-personal Clarity data to train AI.",
+          "As a visitor, opt out of Clarity through the Digital Advertising Alliance page (select Microsoft), or use Global Privacy Control."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.quebec.ca/en/privacy-policy/privacy-policy-update-notice",
+        "notes": "Site owners have no switch to keep their recordings out of training.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1233,7 +1758,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://support.google.com/a/answer/15706919",
+        "steps": [
+          "Google says Workspace data isn't used to train Gemini or other models outside Workspace without permission."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.google.com/docs/answer/14615114",
+        "notes": "Anonymized signals (like spell-check choices) may improve Workspace features.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1250,7 +1789,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.notion.com/help/notion-ai-security-practices",
+        "steps": [
+          "Notion says neither it nor its AI providers train models on your workspace data by default."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.notion.com/help/notion-ai-security-practices",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1273,7 +1826,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Admin setting (Data contribution)",
+        "url": "https://admin.atlassian.com/",
+        "steps": [
+          "An org admin opens admin.atlassian.com > Security > Data contribution.",
+          "Turn off in-app data and save."
+        ],
+        "default": "Opted in (Free/Standard); off (Premium)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.atlassian.com/trust/ai/data-contribution",
+        "notes": "Since Aug 17, 2026. Free, Standard and Premium can't opt out of 'metadata' contribution; only Enterprise can.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1296,7 +1864,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Admin setting (Atlassian Data contribution)",
+        "url": "https://admin.atlassian.com/",
+        "steps": [
+          "Loom is part of Atlassian; an org admin opens admin.atlassian.com > Security > Data contribution.",
+          "Turn off in-app data and save."
+        ],
+        "default": "Opted in (Free/Standard)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.atlassian.com/trust/ai/data-contribution",
+        "notes": "Metadata contribution can't be turned off below Enterprise.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1319,7 +1902,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://help.asana.com/s/article/asana-ai-faq",
+        "steps": [
+          "Asana says neither it nor its AI partners use customer data to train models."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.asana.com/s/article/asana-ai-faq",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1342,7 +1939,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://monday.com/w/ai",
+        "steps": [
+          "monday.com says it doesn't use your data to train AI models or let others do so.",
+          "Admins can separately email to stop temporary access used to improve monday AI."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://monday.com/w/ai",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1365,7 +1977,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+        "steps": [
+          "ClickUp says its AI isn't trained on your Workspace data.",
+          "A few optional models (ByteDance Seedance, ElevenLabs) don't offer zero retention; admins can block them."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.clickup.com/hc/en-us/articles/15428419095831",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1388,7 +2015,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Admin setting",
+        "url": "https://help.figma.com/hc/en-us/articles/17725942479127",
+        "steps": [
+          "A team admin opens the team > Admin > Settings > AI.",
+          "Turn off 'Content training'."
+        ],
+        "default": "Opted in (Starter/Professional); off (Organization/Enterprise)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.figma.com/hc/en-us/articles/17725942479127",
+        "notes": "Only admins can change it; members can't opt themselves out.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1411,7 +2053,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Admin setting",
+        "url": "https://help.miro.com/hc/articles/22874000865554",
+        "steps": [
+          "A company admin opens Admin Console > Security > Miro AI.",
+          "Turn off AI data collection."
+        ],
+        "default": "Opted in (some plans)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.miro.com/hc/articles/22874000865554",
+        "notes": "Miro says board content itself isn't used to train models; this covers AI interaction data.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1472,7 +2129,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://otter.ai/privacy-policy",
+        "steps": [
+          "Open Otter's privacy settings.",
+          "Turn off use of de-identified recordings for training."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://baa-atlas.vercel.app/ai/otter-ai",
+        "notes": "Guests recorded by someone else's Otter can't opt out. Subject of an ongoing privacy lawsuit.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1495,7 +2167,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://calendly.com/help/ai-at-calendly",
+        "steps": [
+          "Calendly says it doesn't use customer data to train AI and doesn't let AI providers do so."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.calendly.com/hc/en-us/articles/36763109075735-AI-at-Calendly",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1512,7 +2198,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Admin setting (AI Data Controls)",
+        "url": "https://support.docusign.com/",
+        "steps": [
+          "An account admin opens Admin > AI Data Controls.",
+          "Turn the toggle off and save."
+        ],
+        "default": "Opted in if your contract consents",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://docusign.com/blog/ai-powered-future-customer-control",
+        "notes": "If the setting isn't shown, Docusign says it isn't training on that account.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1529,7 +2230,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (third-party LLMs)",
+        "url": "https://www.salesforce.com/products/secure-ai/",
+        "steps": [
+          "Salesforce's Trust Layer has zero data retention: prompts and responses aren't stored or used to train third-party LLMs.",
+          "Salesforce's own model use is set by your company's contract."
+        ],
+        "default": "Not used (third-party LLMs)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.salesforce.com/artificial-intelligence/trusted-ai/",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1552,7 +2268,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Admin setting",
+        "url": "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data",
+        "steps": [
+          "A Super Admin opens Settings > AI > AI model training.",
+          "Turn it off."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://knowledge.hubspot.com/account-management/hubspot-machine-learning-data",
+        "notes": "Third-party AI providers can't train on HubSpot customer data.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1569,7 +2300,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Support request",
+        "url": "https://support.zendesk.com/hc/en-us/articles/5729714731290",
+        "steps": [
+          "Zendesk's own (non-generative) models train on sanitized customer data.",
+          "To opt out, contact Zendesk support and list your subdomains."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.eesel.ai/blog/how-to-explain-ai-data-use-to-customers",
+        "notes": "Generative features use third-party models that aren't trained on your data.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1592,7 +2338,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 1,
+        "method": "Account setting",
+        "url": "https://github.com/settings/copilot/features",
+        "steps": [
+          "Go to github.com/settings/copilot/features.",
+          "Under Privacy, turn off 'Allow GitHub to use my data for AI model training'."
+        ],
+        "default": "Opted in (Free/Pro/Pro+)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://github.blog/news-insights/product-news/updates-to-github-copilot-interaction-data-usage-policy/",
+        "notes": "Since Apr 24, 2026. Copilot Business and Enterprise are excluded.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1615,7 +2376,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 1,
+        "method": "App setting",
+        "url": "https://cursor.com/help/security-and-privacy/privacy",
+        "steps": [
+          "Open Cursor Settings (Ctrl/Cmd + Shift + J) > General.",
+          "Turn on Privacy Mode."
+        ],
+        "default": "Opted in (Free/Pro); off for teams",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://cursor.com/data-use",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1632,7 +2408,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.cisco.com/c/en/us/about/legal/privacy-full.html",
+        "steps": [
+          "Cisco says it won't use meeting content to train Webex Meetings AI models without your authorization."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://trustportal.cisco.com/c/dam/r/ctp/docs/privacydatasheet/collaboration/cisco-webex-meetings-offer-disclosure.pdf",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1655,7 +2445,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://evernote.com/privacy/policy",
+        "steps": [
+          "Evernote's terms say it doesn't train AI on your content."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://evernote.com/legal/terms-of-service",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1678,7 +2482,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Admin setting (Network Intelligence)",
+        "url": "https://www.shopify.com/legal/terms-faq",
+        "steps": [
+          "In Shopify admin settings, turn off Shopify Network Intelligence.",
+          "Shopify Magic doesn't use your store data for other merchants."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.shopify.com/lv/legal/terms-faq",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1701,7 +2520,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Account setting (Data analytics)",
+        "url": "https://mailchimp.com/privacy-rights/",
+        "steps": [
+          "In account settings, find 'Data analytics settings' and opt out.",
+          "Contacts (not account holders) use Mailchimp's request form."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://mailchimp.com/en-gb/privacy-rights/",
+        "notes": "Mailchimp's AI terms also let it use AI inputs and outputs to improve its models; the setting may not cover that.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1724,7 +2558,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "Site setting (AI crawlers)",
+        "url": "https://support.squarespace.com/",
+        "steps": [
+          "Open your site's Settings > Crawlers.",
+          "Turn off 'Artificial Intelligence Crawlers'."
+        ],
+        "default": "Crawlers allowed",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://pupuweb.com/worried-squarespace-use-data-how-stop-prevent-opt-out-ai-training",
+        "notes": "This asks outside AI crawlers to stay away; it can't force them.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1747,7 +2596,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://support.wix.com/en/article/wixs-generative-ai-policy",
+        "steps": [
+          "Wix's Generative AI Policy lists user-generated content as training data, under the licence in its terms.",
+          "No opt-out for Wix's own training is described."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.wix.com/en/article/wixs-generative-ai-policy",
+        "notes": "Wix does let you block outside AI bots from your site.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1770,7 +2634,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://webflow.com/legal/privacy",
+        "steps": [
+          "Webflow's privacy policy doesn't say whether your content is used to train AI.",
+          "Contact Webflow's privacy team to ask or object."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://webflow.com/legal/privacy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1787,7 +2666,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://support.google.com/a/answer/15706919",
+        "steps": [
+          "Google's Workspace for Education commitment: data isn't used to train generative AI outside your domain without permission."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.google.com/a/answer/15706919",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1804,7 +2697,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://support.microsoft.com/en-us/education/copilot/privacy-responsible-ai-study-learn-agent",
+        "steps": [
+          "Microsoft says it doesn't use student content or conversations to train the underlying AI models."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.microsoft.com/en-us/education/copilot/privacy-responsible-ai-study-learn-agent",
+        "notes": "Backed by a 2026 agreement with teachers' unions, with narrow safety exceptions.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1821,7 +2728,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.instructure.com/policies/product-privacy-policy",
+        "steps": [
+          "Instructure says it doesn't use student data to train its AI models."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.instructure.com/index%2Ephp/node/26329",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1838,7 +2759,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://community.d2l.com/brightspace/kb/articles/34731-d2l-lumi-faqs",
+        "steps": [
+          "D2L says customer data isn't used to train the models behind Lumi."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://community.d2l.com/brightspace/kb/articles/34731-d2l-lumi-faqs",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1855,7 +2790,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Ask your school",
+        "url": "https://www.powerschool.com/privacy/",
+        "steps": [
+          "PowerSchool says it 'brings AI to districts' data' but doesn't clearly say whether that data trains its models.",
+          "Parents and students go through their school district."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www1.powerschool.com/solutions/powerschool-ai/",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1910,7 +2860,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://quizlet.com/privacy",
+        "steps": [
+          "Quizlet's privacy policy doesn't clearly say whether study sets or AI chats train its models.",
+          "Contact Quizlet's privacy team to ask or object."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://quizlet.com/privacy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1933,7 +2898,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.khanacademy.org/about/privacy-policy",
+        "steps": [
+          "Khan Academy says teacher and student content isn't used to train the models behind Khanmigo, and its AI providers aren't allowed to train on inputs."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.axios.com/2025/08/14/ai-education-privacy",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1956,7 +2935,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 2,
+        "method": "App setting (audio)",
+        "url": "https://www.duolingo.com/privacy",
+        "steps": [
+          "In the app's Settings, turn off sharing audio for product improvement."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://conductatlas.com/platform/duolingo/duolingo-privacy-policy/",
+        "notes": "Duolingo can still anonymize other data and use it for any purpose, including AI training.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -1979,7 +2972,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.coursera.org/about/privacy",
+        "steps": [
+          "Coursera's privacy notice says it doesn't use your personal information to train or fine-tune generative AI models."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.coursera.org/about/privacy",
+        "notes": "Instructor content follows a separate Instructor GenAI Policy.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2002,7 +3009,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://www.edx.org/edx-privacy-policy",
+        "steps": [
+          "edX's privacy policy doesn't say whether learner content trains AI.",
+          "Contact the privacy team to ask or object."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.edx.org/edx-privacy-policy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2025,7 +3047,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Annual window (instructors)",
+        "url": "https://support.udemy.com/hc/articles/24912247799959",
+        "steps": [
+          "Instructors are in the GenAI Program by default.",
+          "You can only opt out during Udemy's yearly participation period, and you lose AI tools when you do."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.udemy.com/hc/articles/24912247799959",
+        "notes": "Opting out doesn't stop 'core capability' AI uses of your courses.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2048,7 +3085,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.chegg.com/privacypolicy",
+        "steps": [
+          "Chegg's policy says it uses your content and AI chats to train its and third-party models.",
+          "No opt-out is offered. Content from known under-18 users isn't used."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.chegg.com/privacypolicy",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2071,7 +3123,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://www.coursehero.com/privacy/",
+        "steps": [
+          "Uploads come with a perpetual licence and feed Course Hero's ML recommendations.",
+          "The policy doesn't describe an AI-training opt-out; contact Learneo's privacy team."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.coursehero.com/terms-of-use/",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2094,7 +3161,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://trust.kahoot.com/privacy-policy/",
+        "steps": [
+          "Kahoot! says it doesn't use personal data to train or refine LLMs and doesn't let its AI vendors do so."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://trust.kahoot.com/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2117,7 +3198,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.classdojo.com/legal-history/ai-transparency-note",
+        "steps": [
+          "ClassDojo says it doesn't use children's personal information in AI inputs or outputs to train its AI systems."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.classdojo.com/legal-history/ai-transparency-note",
+        "notes": "It may train on de-identified data.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2134,7 +3229,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Ask your school",
+        "url": "https://www.remind.com/privacy-policy",
+        "steps": [
+          "Remind's privacy policy doesn't mention AI training.",
+          "Contact Remind or your school to ask."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.remind.com/privacy-policy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2157,7 +3267,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://nearpod.com/ai",
+        "steps": [
+          "Renaissance says Nearpod's AI doesn't use or collect user data to train the model."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://nearpod.com/ai",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2180,7 +3304,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Ask your school",
+        "url": "https://edpuzzle.com/privacy",
+        "steps": [
+          "Edpuzzle's privacy policy doesn't address AI training.",
+          "Student data is governed by school contracts; ask the school or privacy@edpuzzle.com."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://edpuzzle.com/privacy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2203,7 +3342,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://padlet.com/about/privacy",
+        "steps": [
+          "Padlet's privacy policy says it doesn't use your personal data to train AI."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://padlet.com/about/privacy",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2226,7 +3379,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Ask your school",
+        "url": "https://www.ixl.com/privacypolicy",
+        "steps": [
+          "IXL's privacy policy doesn't address AI training.",
+          "Student data is governed by school contracts; parents go through the school."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://ixl.com/privacypolicy/serviceprivacypolicy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2249,7 +3417,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://www.codecademy.com/policy",
+        "steps": [
+          "Codecademy's privacy policy doesn't say whether your code or chats train AI.",
+          "Contact the privacy team to ask or object."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.codecademy.com/policy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2266,7 +3449,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (off by default)",
+        "url": "https://help.superhuman.com/hc/en-us/articles/46242180015501-Product-Improvement-and-Training-Control",
+        "steps": [
+          "Training is off by default for all Grammarly for Education accounts."
+        ],
+        "default": "Opted out",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.superhuman.com/hc/en-us/articles/46242180015501-Product-Improvement-and-Training-Control",
+        "notes": "Personal Grammarly accounts are opted in; see Grammarly.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2283,7 +3480,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://brainly.com/pages/privacy_policy",
+        "steps": [
+          "Brainly's policy says it doesn't use your personal data to train models."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://verifywise.ai/ai-trust-index/brainly",
+        "notes": "Its content licence is still perpetual.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2300,7 +3511,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://seesaw.com/features/ai-enhanced-instruction",
+        "steps": [
+          "Seesaw says it doesn't use customer data to train models and won't without consent."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.seesaw.me/hc/ko/articles/24403072432269-Seesaw-s-AI-Philosophy",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2317,7 +3542,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.magicschool.ai/privacy-policy",
+        "steps": [
+          "MagicSchool says it doesn't use personal information to train AI models, and bars its AI providers from doing so."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.magicschool.ai/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2334,7 +3573,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Ask your school",
+        "url": "https://www.clever.com/trust/privacy/policy",
+        "steps": [
+          "Clever's privacy policy doesn't address AI training.",
+          "Student data is controlled by the school; ask the school or Clever."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://clever.com/trust/privacy/policy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2351,7 +3605,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.goguardian.com/privacy-and-trust",
+        "steps": [
+          "GoGuardian says it uses student data only under school contracts and doesn't use it to train its AI."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.govtech.com/education/k-12/monitoring-student-searches-raises-questions-about-privacy",
+        "notes": "Based on a company statement to GovTech, not the policy text.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2368,7 +3636,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://www.prodigygame.com/main-en/privacy-policy/",
+        "steps": [
+          "Prodigy's privacy policy doesn't address AI training.",
+          "Contact Prodigy's privacy team or customer service."
+        ],
+        "default": "Not stated",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.prodigygame.com/pages/privacy-policy",
+        "notes": "The policy doesn't say whether your content is used to train AI. The only route is a privacy request to the company.",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2385,7 +3668,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request",
+        "url": "https://www.pearson.com/en-us/legal-information/privacy-policy.html",
+        "steps": [
+          "Pearson says it doesn't use student personal data to train third-party foundation models.",
+          "It doesn't say whether its own models train on your data; ask through its privacy center."
+        ],
+        "default": "Not stated (own models)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://pearson.com/privacy-center/resources/ai-frequently-asked-questions.html",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2402,7 +3700,21 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://help.newsela.com/en/articles/15232793-newsela-writing-data-privacy",
+        "steps": [
+          "Newsela says student work isn't used to train or build its language models."
+        ],
+        "default": "Not used",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://help.newsela.com/en/articles/15232793-newsela-writing-data-privacy",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     },
     {
@@ -2419,7 +3731,22 @@
           "active": true
         }
       ],
-      "optout": null,
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request (object)",
+        "url": "https://www.babbel.com/privacy",
+        "steps": [
+          "Babbel trains its learning AI on your data under 'legitimate interest'; chatbot conversations are excluded.",
+          "There is no toggle; object by contacting Babbel's privacy team (GDPR)."
+        ],
+        "default": "Opted in",
+        "regions": "Objection mainly EU/UK",
+        "retroactive": "Unknown",
+        "source": "https://www.babbel.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-22",
+        "verified": false
+      },
       "verified": false
     }
   ]

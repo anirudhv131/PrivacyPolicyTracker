@@ -56,6 +56,7 @@
   }
 
   const FRICTION = {
+    0: ["No opt-out needed", "The company says it doesn't train AI on your content unless you opt in."],
     1: ["One click", "A clearly labeled toggle in settings."],
     2: ["Buried setting", "A toggle exists but is hard to find or vaguely named."],
     3: ["Form or ticket", "You must fill in a web form or contact support."],
@@ -65,14 +66,15 @@
   function frictionHTML(score, opts) {
     opts = opts || {};
     const n = parseInt(score, 10);
-    if (!n || !FRICTION[n]) {
+    if (isNaN(n) || !FRICTION[n]) {
       return `<span class="friction friction--none"><span class="friction__pips" aria-hidden="true">${"<span class=\"friction__pip\"></span>".repeat(5)}</span><span class="friction__label">Not rated yet</span></span>`;
     }
     let pips = "";
     for (let i = 1; i <= 5; i++) pips += `<span class="friction__pip${i <= n ? " is-on" : ""}"></span>`;
-    const label = opts.short ? `${n}/5` : `${n} – ${FRICTION[n][0]}`;
-    return `<span class="friction" data-score="${n}" title="Opt-out difficulty ${n} of 5: ${esc(FRICTION[n][0])}"><span class="friction__pips" aria-hidden="true">${pips}</span><span class="friction__label"><span class="visually-hidden">Opt-out difficulty </span>${esc(label)}</span></span>`;
+    const label = opts.short ? (n === 0 ? "0" : `${n}/5`) : (n === 0 ? FRICTION[0][0] : `${n} – ${FRICTION[n][0]}`);
+    return `<span class="friction" data-score="${n}" title="${n === 0 ? esc(FRICTION[0][1]) : `Opt-out difficulty ${n} of 5: ${esc(FRICTION[n][0])}`}"><span class="friction__pips" aria-hidden="true">${pips}</span><span class="friction__label"><span class="visually-hidden">Opt-out difficulty </span>${esc(label)}</span></span>`;
   }
+  const isRated = (a) => !!(a && a.optout) && a.optout.friction !== null && a.optout.friction !== undefined && a.optout.friction !== "" && !isNaN(parseInt(a.optout.friction, 10));
   const sevHTML = (sev) => sev ? `<span class="sev sev--${esc(sev)}">${esc(sev)}</span>` : "";
   const CAT = { consumer: "Consumer", workplace: "Workplace", edtech: "EdTech" };
   const DOC = { privacy: "Privacy Policy", tos: "Terms of Service", ai: "AI / data-use policy" };
@@ -88,7 +90,7 @@
     const o = app && app.optout;
     const url = o && safeUrl(o.url);
     if (!url) return "";
-    return `<a class="btn btn--optout" href="${esc(url)}" rel="noopener noreferrer" target="_blank">${esc(label || "Opt out")}</a>`;
+    return `<a class="btn btn--optout" href="${esc(url)}" rel="noopener noreferrer" target="_blank">${esc(label || (parseInt(o.friction, 10) === 0 ? "Read policy" : "Opt out"))}</a>`;
   }
 
   // ------------------------------------------------------------------ layout
@@ -211,7 +213,7 @@
       toggle.addEventListener("change", draw);
       draw();
 
-      const ranked = apps.filter((a) => a.optout && a.optout.friction)
+      const ranked = apps.filter(isRated)
         .sort((a, b) => b.optout.friction - a.optout.friction || a.name.localeCompare(b.name)).slice(0, 6);
       $("#hardest").innerHTML = ranked.length
         ? `<ol class="ranklist">${ranked.map((a) => `<li><a href="app.html?id=${encodeURIComponent(a.id)}">${esc(a.name)}</a>${frictionHTML(a.optout.friction)}</li>`).join("")}</ol>`
@@ -243,11 +245,11 @@
         let list = apps.filter((a) => (cat === "all" || a.category === cat) &&
           (!term || (a.name + " " + a.company).toLowerCase().includes(term)));
         const f = fr.value;
-        if (f === "none") list = list.filter((a) => !(a.optout && a.optout.friction));
-        else if (f) list = list.filter((a) => a.optout && String(a.optout.friction) === f);
+        if (f === "none") list = list.filter((a) => !isRated(a));
+        else if (f) list = list.filter((a) => isRated(a) && String(a.optout.friction) === f);
         const s = sort.value;
         list.sort((a, b) => {
-          if (s === "hardest") return ((b.optout && b.optout.friction) || 0) - ((a.optout && a.optout.friction) || 0) || a.name.localeCompare(b.name);
+          if (s === "hardest") return (isRated(b) ? b.optout.friction : -1) - (isRated(a) ? a.optout.friction : -1) || a.name.localeCompare(b.name);
           if (s === "recent") return (lastChange[b.id] || "").localeCompare(lastChange[a.id] || "") || a.name.localeCompare(b.name);
           return a.name.localeCompare(b.name);
         });
@@ -257,7 +259,7 @@
           ${list.map((a) => `<tr>
             <td class="directory__name"><a href="app.html?id=${encodeURIComponent(a.id)}">${esc(a.name)}</a><span class="directory__company">${esc(a.company)}</span></td>
             <td data-label="Category">${esc(CAT[a.category] || a.category)}</td>
-            <td data-label="Opt-out">${frictionHTML(a.optout && a.optout.friction)}</td>
+            <td data-label="Opt-out">${frictionHTML(isRated(a) ? a.optout.friction : null)}</td>
             <td data-label="Last change">${lastChange[a.id] ? fmtDate(lastChange[a.id]) : '<span class="muted">None detected</span>'}</td>
             <td>${optoutButton(a)}</td></tr>`).join("")}
         </tbody></table>`;
@@ -280,7 +282,7 @@
       ${frictionHTML(o.friction)}
       ${o.method ? `<p style="margin:0.75rem 0 0"><strong>${esc(o.method)}</strong></p>` : ""}
       ${(o.steps || []).length ? `<ol>${o.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}
-      ${url ? `<p>${optoutButton(app, url.startsWith("mailto:") ? "Write the opt-out email" : "Go to the opt-out page")}</p>` : ""}
+      ${url ? `<p>${optoutButton(app, url.startsWith("mailto:") ? "Write the opt-out email" : (parseInt(o.friction, 10) === 0 ? "Read the company's statement" : "Go to the opt-out page"))}</p>` : ""}
       <dl class="facts">
         ${o.default ? `<dt>Default</dt><dd>${esc(o.default)}</dd>` : ""}
         ${o.regions ? `<dt>Available</dt><dd>${esc(o.regions)}</dd>` : ""}
@@ -562,14 +564,14 @@
     try {
       const appsDoc = await load("apps.json");
       const apps = appsDoc.apps || [];
-      $("#rubric").innerHTML = [5, 4, 3, 2, 1].map((n) => `<li>${frictionHTML(n, { short: true })}<span><strong>${esc(FRICTION[n][0])}.</strong> ${esc(FRICTION[n][1])}</span></li>`).join("");
-      const rated = apps.filter((a) => a.optout && a.optout.friction).sort((a, b) => b.optout.friction - a.optout.friction || a.name.localeCompare(b.name));
-      const unrated = apps.filter((a) => !(a.optout && a.optout.friction));
+      $("#rubric").innerHTML = [5, 4, 3, 2, 1, 0].map((n) => `<li>${frictionHTML(n, { short: true })}<span><strong>${esc(FRICTION[n][0])}.</strong> ${esc(FRICTION[n][1])}</span></li>`).join("");
+      const rated = apps.filter(isRated).sort((a, b) => b.optout.friction - a.optout.friction || a.name.localeCompare(b.name));
+      const unrated = apps.filter((a) => !isRated(a));
       out.innerHTML = `<div class="table-scroll"><table class="directory"><thead><tr><th scope="col">App</th><th scope="col">Difficulty</th><th scope="col">How you opt out</th><th scope="col">Default</th></tr></thead><tbody>
         ${rated.map((a) => `<tr><td class="directory__name"><a href="app.html?id=${encodeURIComponent(a.id)}">${esc(a.name)}</a><span class="directory__company">${esc(a.company)}</span></td>
           <td data-label="Difficulty">${frictionHTML(a.optout.friction)}</td><td data-label="How">${esc(a.optout.method || "")}</td><td data-label="Default">${esc(a.optout.default || "")}</td></tr>`).join("")}
         </tbody></table></div>
-        <p class="small muted" style="margin-top:1rem">${unrated.length} more apps haven't been rated yet: ${unrated.slice(0, 40).map((a) => `<a href="app.html?id=${encodeURIComponent(a.id)}">${esc(a.name)}</a>`).join(", ")}${unrated.length > 40 ? ", and others" : ""}.</p>`;
+        ${unrated.length ? `<p class="small muted" style="margin-top:1rem">${unrated.length} more apps haven't been rated yet: ${unrated.slice(0, 40).map((a) => `<a href="app.html?id=${encodeURIComponent(a.id)}">${esc(a.name)}</a>`).join(", ")}${unrated.length > 40 ? ", and others" : ""}.</p>` : ""}`;
     } catch (e) { fail(out, e); }
   };
 
