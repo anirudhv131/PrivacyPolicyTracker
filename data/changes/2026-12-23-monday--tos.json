@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-23-monday--tos",
+  "app_id": "monday",
+  "app_name": "monday.com",
+  "category": "workplace",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://monday.com/l/legal/tos/",
+  "detected_at": "2026-12-23T17:36:17Z",
+  "previous_check": "2026-12-22",
+  "wayback_url": "https://web.archive.org/web/20261223173617/https://monday.com/l/legal/tos/",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "11.3. Termination by Customer . Customer may terminate its Subscription to the Services by canceling the Services and/or deleting the Account, whereby such termination shall not derogate from Customer's obligation to pay applicable Fees except where such termination is made within the Refund Period. In accordance with Section ‎9 above, unless mutually agreed otherwise by Customer and us in a written instrument, the effective date of such termination will take effect at the end of the then-current Subscription Term, and Customer's obligation to pay the Fees throughout the end of such Subscription Term shall remain in full force and effect, and Customer shall not be entitled to a refund for any pre-paid Fees."
+    },
+    {
+      "kind": "change",
+      "before": "11.4. Effect of Termination of Services . Upon termination or expiration of these Terms, Customer's Subscription and all rights granted to you hereunder shall terminate, and we may change the Account's web address. It is Customer's sole liability to export the Customer Data prior to such termination or expiration. In the event that Customer did not delete the Customer Data from the Account, we may continue to store and host it until either Customer or we, at our sole discretion, delete such Customer Data, and during such period, Customer may still be able to make a limited use of the Services in order to export the Customer Data ( \" Read-Only Mode \"), but note that we are not under any obligation to maintain the Read-Only Mode period, hence such period may be terminated by us, at any time, with or without notice to Customer, and subsequently, the Customer Data will be deleted. Customer acknowledges the foregoing and its sole responsibility to export and/or delete the Customer Data prior to the termination or expiration of these Terms, and therefore we shall not have any liability either to Customer, nor to any User or third party, in connection thereto. Unless expressly indicated herein otherwise, the termination or expiration of these Terms shall not relieve Customer from its obligation to pay due Fees.",
+      "after": "11.4. Effect of Termination of Services . Upon termination or expiration of these Terms, Customer's Subscription and all rights granted to you hereunder shall terminate, and we may change the Account's web address. It is Customer's sole liability to export the Customer Data prior to such termination or expiration. In the event that Customer did not delete the Customer Data from the Account, we may continue to store and host it until either Customer or we, at our sole discretion, delete such Customer Data, and during such period, Customer may still be able to make a limited use of the Services in order to export the Customer Data ( \" Read-Only Mode \"), but note that we are not under any obligation to maintain the Read-Only Mode period, hence such period may be terminated by us, at any time, with or without notice to Customer, and subsequently, the Customer Data may be deleted. Customer acknowledges the foregoing and its sole responsibility to export and/or delete the Customer Data prior to the termination or expiration of these Terms, and therefore we shall not have any liability either to Customer, nor to any User or third party, in connection thereto. Unless expressly indicated herein otherwise, the termination or expiration of these Terms shall not relieve Customer from its obligation to pay due Fees.",
+      "words": [
+        [
+          "=",
+          "11.4. Effect of Termination of Services . Upon termination or expiration of these Terms, Customer's Subscription and all rights granted to you hereunder shall terminate, and we may change the Account's web address. It is Customer's sole liability to export the Customer Data prior to such termination or expiration. In the event that Customer did not delete the Customer Data from the Account, we may continue to store and host it until either Customer or we, at our sole discretion, delete such Customer Data, and during such period, Customer may still be able to make a limited use of the Services in order to export the Customer Data ( \" Read-Only Mode \"), but note that we are not under any obligation to maintain the Read-Only Mode period, hence such period may be terminated by us, at any time, with or without notice to Customer, and subsequently, the Customer Data "
+        ],
+        [
+          "-",
+          "will"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " be deleted. Customer acknowledges the foregoing and its sole responsibility to export and/or delete the Customer Data prior to the termination or expiration of these Terms, and therefore we shall not have any liability either to Customer, nor to any User or third party, in connection thereto. Unless expressly indicated herein otherwise, the termination or expiration of these Terms shall not relieve Customer from its obligation to pay due Fees."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11.5. Survival . Section ‎2.6 (Customer Responsibility for Users), ‎3 (Customer Data), ‎6 (Privacy and Security), ‎7 (Third Party Services; Links), ‎8 (Subscription, Fees, Upgrades and Renewal) in respect of unpaid Subscription Fees, ‎10.3 (Governing Terms of Trial Services and Pre-Released Services), ‎11 (Term and Termination; Suspension), ‎12 (Confidentiality), ‎13 (Warranty Disclaimer), ‎14 (Limitations of Liability), ‎16 (Indemnification), ‎21 (Governing Law and Jurisdiction; Class Action Waiver and Arbitration) and ‎22 (General Provisions), and such other sections of these Terms which by their nature are intended to survive, shall survive the termination or expiration of these Terms, and continue to be in force and effect in accordance with their applicable terms."
+    }
+  ]
+}

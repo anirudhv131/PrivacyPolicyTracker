@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-23-shopify--privacy",
+  "app_id": "shopify",
+  "app_name": "Shopify",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.shopify.com/legal/privacy",
+  "detected_at": "2026-12-23T17:31:06Z",
+  "previous_check": "2026-12-22",
+  "wayback_url": "https://web.archive.org/web/20261223173106/https://www.shopify.com/legal/privacy",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "If you are located in the EEA, the UK, the Middle East, South America, or Africa, your Personal Data is received by:"
+    },
+    {
+      "kind": "change",
+      "before": "Shopify International Ltd. Attn: Data Protection Officer c/o Intertrust Ireland 2nd Floor 1-2 Victoria Buildings Haddington Road Dublin 4, D04 XN32 Ireland",
+      "after": "Shopify International Ltd. Attn: Data Protection Officer The Sidings, 4th Floor Grand Canal Quay Dublin D02 E7K8 Ireland",
+      "words": [
+        [
+          "=",
+          "Shopify International Ltd. Attn: Data Protection Officer "
+        ],
+        [
+          "-",
+          "c/o"
+        ],
+        [
+          "+",
+          "The"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Intertrust"
+        ],
+        [
+          "+",
+          "Sidings,"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Ireland 2nd"
+        ],
+        [
+          "+",
+          "4th"
+        ],
+        [
+          "=",
+          " Floor "
+        ],
+        [
+          "-",
+          "1-2"
+        ],
+        [
+          "+",
+          "Grand"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Victoria"
+        ],
+        [
+          "+",
+          "Canal"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Buildings Haddington Road"
+        ],
+        [
+          "+",
+          "Quay"
+        ],
+        [
+          "=",
+          " Dublin "
+        ],
+        [
+          "-",
+          "4,"
+        ],
+        [
+          "+",
+          "D02"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "D04 XN32"
+        ],
+        [
+          "+",
+          "E7K8"
+        ],
+        [
+          "=",
+          " Ireland"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you are located in Asia, Australia, or New Zealand, your Personal Data is received by:"
+    }
+  ]
+}

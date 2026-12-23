@@ -3,7 +3,7 @@
     "app_id": "google",
     "type": "privacy",
     "url": "https://policies.google.com/privacy",
-    "last_checked": "2026-12-22T17:39:00Z",
+    "last_checked": "2026-12-23T17:23:46Z",
     "http_status": 200,
     "final_url": "https://policies.google.com/privacy",
     "status": "ok",
@@ -12,13 +12,13 @@
     "chars": 64538,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "gemini__ai": {
     "app_id": "gemini",
     "type": "ai",
     "url": "https://support.google.com/gemini/answer/13594961",
-    "last_checked": "2026-12-22T17:39:06Z",
+    "last_checked": "2026-12-23T17:23:51Z",
     "http_status": 200,
     "final_url": "https://support.google.com/gemini/answer/13594961",
     "status": "ok",
@@ -27,32 +27,32 @@
     "chars": 62997,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-19"
   },
   "youtube__tos": {
     "app_id": "youtube",
     "type": "tos",
     "url": "https://www.youtube.com/t/terms",
-    "last_checked": "2026-12-22T17:39:11Z",
+    "last_checked": "2026-12-23T17:23:56Z",
     "status": "robots_blocked",
     "detail": "This site's robots.txt asks bots not to fetch this page. Skipped.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "facebook__privacy": {
     "app_id": "facebook",
     "type": "privacy",
     "url": "https://www.facebook.com/privacy/policy/",
-    "last_checked": "2026-12-22T17:39:11Z",
+    "last_checked": "2026-12-23T17:23:56Z",
     "status": "robots_blocked",
     "detail": "This site's robots.txt asks bots not to fetch this page. Skipped.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "instagram__privacy": {
     "app_id": "instagram",
     "type": "privacy",
     "url": "https://privacycenter.instagram.com/policy",
-    "last_checked": "2026-12-22T17:39:11Z",
+    "last_checked": "2026-12-23T17:23:56Z",
     "http_status": 200,
     "final_url": "https://privacycenter.instagram.com/policy",
     "status": "ok",
@@ -61,13 +61,13 @@
     "chars": 22973,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "instagram__tos": {
     "app_id": "instagram",
     "type": "tos",
     "url": "https://help.instagram.com/581066165581870",
-    "last_checked": "2026-12-22T17:39:17Z",
+    "last_checked": "2026-12-23T17:24:03Z",
     "http_status": 200,
     "final_url": "https://help.instagram.com/581066165581870",
     "rendered": true,
@@ -77,14 +77,14 @@
     "chars": 20481,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-16"
   },
   "whatsapp__privacy": {
     "app_id": "whatsapp",
     "type": "privacy",
     "url": "https://www.whatsapp.com/legal/privacy-policy",
-    "last_checked": "2026-12-22T17:39:33Z",
+    "last_checked": "2026-12-23T17:24:19Z",
     "http_status": 200,
     "final_url": "https://www.whatsapp.com/legal/privacy-policy",
     "status": "ok",
@@ -93,22 +93,22 @@
     "chars": 25574,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "x__privacy": {
     "app_id": "x",
     "type": "privacy",
     "url": "https://x.com/en/privacy",
-    "last_checked": "2026-12-22T17:39:38Z",
+    "last_checked": "2026-12-23T17:24:25Z",
     "status": "robots_blocked",
     "detail": "This site's robots.txt asks bots not to fetch this page. Skipped.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "tiktok__privacy": {
     "app_id": "tiktok",
     "type": "privacy",
     "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
-    "last_checked": "2026-12-22T17:39:38Z",
+    "last_checked": "2026-12-23T17:24:25Z",
     "http_status": 200,
     "final_url": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
     "status": "ok",
@@ -117,14 +117,14 @@
     "chars": 27895,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-21"
   },
   "capcut__privacy": {
     "app_id": "capcut",
     "type": "privacy",
     "url": "https://www.capcut.com/clause/privacy",
-    "last_checked": "2026-12-22T17:39:43Z",
+    "last_checked": "2026-12-23T17:24:30Z",
     "http_status": 200,
     "final_url": "https://www.capcut.com/clause/privacy",
     "status": "ok",
@@ -133,13 +133,13 @@
     "chars": 19392,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "snapchat__privacy": {
     "app_id": "snapchat",
     "type": "privacy",
     "url": "https://values.snap.com/privacy/privacy-policy",
-    "last_checked": "2026-12-22T17:39:48Z",
+    "last_checked": "2026-12-23T17:24:35Z",
     "http_status": 200,
     "final_url": "https://values.snap.com/privacy/privacy-policy",
     "status": "ok",
@@ -148,13 +148,13 @@
     "chars": 33682,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "snapchat__tos": {
     "app_id": "snapchat",
     "type": "tos",
     "url": "https://snap.com/en-US/terms",
-    "last_checked": "2026-12-22T17:39:53Z",
+    "last_checked": "2026-12-23T17:24:40Z",
     "http_status": 200,
     "final_url": "https://www.snap.com/terms?lang=en-US",
     "status": "ok",
@@ -163,22 +163,22 @@
     "chars": 103030,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "reddit__privacy": {
     "app_id": "reddit",
     "type": "privacy",
     "url": "https://www.reddit.com/policies/privacy-policy",
-    "last_checked": "2026-12-22T17:39:59Z",
+    "last_checked": "2026-12-23T17:24:46Z",
     "status": "robots_blocked",
     "detail": "This site's robots.txt asks bots not to fetch this page. Skipped.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "reddit__tos": {
     "app_id": "reddit",
     "type": "tos",
     "url": "https://www.redditinc.com/policies/user-agreement",
-    "last_checked": "2026-12-22T17:39:59Z",
+    "last_checked": "2026-12-23T17:24:46Z",
     "http_status": 200,
     "final_url": "https://redditinc.com/policies/user-agreement",
     "status": "ok",
@@ -187,14 +187,14 @@
     "chars": 52273,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-16"
   },
   "pinterest__privacy": {
     "app_id": "pinterest",
     "type": "privacy",
     "url": "https://policy.pinterest.com/en/privacy-policy",
-    "last_checked": "2026-12-22T17:40:04Z",
+    "last_checked": "2026-12-23T17:24:51Z",
     "http_status": 200,
     "final_url": "https://policy.pinterest.com/en/privacy-policy",
     "status": "ok",
@@ -203,13 +203,13 @@
     "chars": 46217,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "discord__privacy": {
     "app_id": "discord",
     "type": "privacy",
     "url": "https://discord.com/privacy",
-    "last_checked": "2026-12-22T17:40:09Z",
+    "last_checked": "2026-12-23T17:24:56Z",
     "http_status": 200,
     "final_url": "https://discord.com/privacy",
     "status": "ok",
@@ -218,13 +218,13 @@
     "chars": 38850,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "telegram__privacy": {
     "app_id": "telegram",
     "type": "privacy",
     "url": "https://telegram.org/privacy",
-    "last_checked": "2026-12-22T17:40:14Z",
+    "last_checked": "2026-12-23T17:25:01Z",
     "http_status": 200,
     "final_url": "https://telegram.org/privacy",
     "status": "ok",
@@ -233,13 +233,13 @@
     "chars": 32251,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "bluesky__privacy": {
     "app_id": "bluesky",
     "type": "privacy",
     "url": "https://bsky.social/about/support/privacy-policy",
-    "last_checked": "2026-12-22T17:40:19Z",
+    "last_checked": "2026-12-23T17:25:06Z",
     "http_status": 200,
     "final_url": "https://bsky.social/about/support/privacy-policy",
     "status": "ok",
@@ -248,13 +248,13 @@
     "chars": 32538,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "tumblr__privacy": {
     "app_id": "tumblr",
     "type": "privacy",
     "url": "https://www.tumblr.com/privacy/en",
-    "last_checked": "2026-12-22T17:40:25Z",
+    "last_checked": "2026-12-23T17:25:12Z",
     "http_status": 200,
     "final_url": "https://www.tumblr.com/privacy/en",
     "status": "ok",
@@ -263,13 +263,13 @@
     "chars": 41197,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "wordpress-com__privacy": {
     "app_id": "wordpress-com",
     "type": "privacy",
     "url": "https://automattic.com/privacy/",
-    "last_checked": "2026-12-22T17:40:30Z",
+    "last_checked": "2026-12-23T17:25:17Z",
     "http_status": 200,
     "final_url": "https://automattic.com/privacy/",
     "status": "ok",
@@ -278,13 +278,13 @@
     "chars": 51735,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "wordpress-com__tos": {
     "app_id": "wordpress-com",
     "type": "tos",
     "url": "https://wordpress.com/tos/",
-    "last_checked": "2026-12-22T17:40:35Z",
+    "last_checked": "2026-12-23T17:25:22Z",
     "http_status": 200,
     "final_url": "https://automattic.com/tos/",
     "status": "ok",
@@ -293,57 +293,57 @@
     "chars": 70004,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "medium__privacy": {
     "app_id": "medium",
     "type": "privacy",
     "url": "https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
-    "last_checked": "2026-12-22T17:40:40Z",
+    "last_checked": "2026-12-23T17:25:27Z",
     "http_status": 403,
     "final_url": "https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "substack__privacy": {
     "app_id": "substack",
     "type": "privacy",
     "url": "https://substack.com/privacy",
-    "last_checked": "2026-12-22T17:40:45Z",
+    "last_checked": "2026-12-23T17:25:32Z",
     "http_status": 403,
     "final_url": "https://substack.com/privacy",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "quora__privacy": {
     "app_id": "quora",
     "type": "privacy",
     "url": "https://www.quora.com/about/privacy",
-    "last_checked": "2026-12-22T17:40:50Z",
+    "last_checked": "2026-12-23T17:25:37Z",
     "http_status": 403,
     "final_url": "https://www.quora.com/about/privacy",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "deviantart__privacy": {
     "app_id": "deviantart",
     "type": "privacy",
     "url": "https://www.deviantart.com/about/policy/privacy/",
-    "last_checked": "2026-12-22T17:40:55Z",
+    "last_checked": "2026-12-23T17:25:42Z",
     "http_status": 403,
     "final_url": "https://www.deviantart.com/about/policy/privacy/",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "twitch__privacy": {
     "app_id": "twitch",
     "type": "privacy",
     "url": "https://www.twitch.tv/p/en/legal/privacy-notice/",
-    "last_checked": "2026-12-22T17:41:00Z",
+    "last_checked": "2026-12-23T17:25:47Z",
     "http_status": 200,
     "final_url": "https://legal.twitch.com/en/legal/privacy-notice/",
     "rendered": true,
@@ -353,13 +353,13 @@
     "chars": 28234,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "spotify__privacy": {
     "app_id": "spotify",
     "type": "privacy",
     "url": "https://www.spotify.com/us/legal/privacy-policy/",
-    "last_checked": "2026-12-22T17:41:11Z",
+    "last_checked": "2026-12-23T17:25:58Z",
     "http_status": 200,
     "final_url": "https://www.spotify.com/us/legal/privacy-policy/",
     "status": "ok",
@@ -368,13 +368,13 @@
     "chars": 39485,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "netflix__privacy": {
     "app_id": "netflix",
     "type": "privacy",
     "url": "https://help.netflix.com/legal/privacy",
-    "last_checked": "2026-12-22T17:41:18Z",
+    "last_checked": "2026-12-23T17:26:07Z",
     "http_status": 200,
     "final_url": "https://help.netflix.com/legal/privacy",
     "status": "ok",
@@ -383,24 +383,24 @@
     "chars": 69393,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "amazon__privacy": {
     "app_id": "amazon",
     "type": "privacy",
     "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
-    "last_checked": "2026-12-22T17:41:23Z",
+    "last_checked": "2026-12-23T17:26:12Z",
     "http_status": 503,
     "final_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
     "status": "http_error",
     "detail": "The page returned HTTP 503. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "ring__privacy": {
     "app_id": "ring",
     "type": "privacy",
     "url": "https://ring.com/privacy-notice",
-    "last_checked": "2026-12-22T17:41:58Z",
+    "last_checked": "2026-12-23T17:26:47Z",
     "http_status": 200,
     "final_url": "https://ring.com/privacy-notice",
     "status": "ok",
@@ -409,13 +409,13 @@
     "chars": 15172,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "apple__privacy": {
     "app_id": "apple",
     "type": "privacy",
     "url": "https://www.apple.com/legal/privacy/en-ww/",
-    "last_checked": "2026-12-22T17:42:03Z",
+    "last_checked": "2026-12-23T17:26:53Z",
     "http_status": 200,
     "final_url": "https://www.apple.com/legal/privacy/en-ww/",
     "status": "ok",
@@ -424,13 +424,13 @@
     "chars": 26487,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "microsoft__privacy": {
     "app_id": "microsoft",
     "type": "privacy",
     "url": "https://privacy.microsoft.com/en-us/privacystatement",
-    "last_checked": "2026-12-22T17:42:08Z",
+    "last_checked": "2026-12-23T17:26:58Z",
     "http_status": 200,
     "final_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
     "status": "ok",
@@ -439,13 +439,13 @@
     "chars": 206440,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "microsoft__tos": {
     "app_id": "microsoft",
     "type": "tos",
     "url": "https://www.microsoft.com/en-us/servicesagreement/",
-    "last_checked": "2026-12-22T17:42:13Z",
+    "last_checked": "2026-12-23T17:27:03Z",
     "http_status": 200,
     "final_url": "https://www.microsoft.com/en-us/servicesagreement/",
     "status": "ok",
@@ -454,13 +454,13 @@
     "chars": 107941,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "yahoo__privacy": {
     "app_id": "yahoo",
     "type": "privacy",
     "url": "https://legal.yahoo.com/us/en/yahoo/privacy/index.html",
-    "last_checked": "2026-12-22T17:42:18Z",
+    "last_checked": "2026-12-23T17:27:09Z",
     "http_status": 200,
     "final_url": "https://legal.yahoo.com/us/en/yahoo/privacy/index.html",
     "status": "ok",
@@ -469,13 +469,13 @@
     "chars": 16493,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "tinder__privacy": {
     "app_id": "tinder",
     "type": "privacy",
     "url": "https://policies.tinder.com/privacy/intl/en",
-    "last_checked": "2026-12-22T17:42:24Z",
+    "last_checked": "2026-12-23T17:27:14Z",
     "http_status": 200,
     "final_url": "https://policies.tinder.com/privacy/intl/en/",
     "status": "ok",
@@ -484,13 +484,13 @@
     "chars": 34315,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "strava__privacy": {
     "app_id": "strava",
     "type": "privacy",
     "url": "https://www.strava.com/legal/privacy",
-    "last_checked": "2026-12-22T17:42:29Z",
+    "last_checked": "2026-12-23T17:27:19Z",
     "http_status": 200,
     "final_url": "https://www.strava.com/legal/privacy",
     "status": "ok",
@@ -499,13 +499,13 @@
     "chars": 26805,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "myq__tos": {
     "app_id": "myq",
     "type": "tos",
     "url": "https://www.myq.com/terms-of-use",
-    "last_checked": "2026-12-22T17:42:34Z",
+    "last_checked": "2026-12-23T17:27:24Z",
     "http_status": 200,
     "final_url": "https://www.myq.com/terms-of-use",
     "status": "ok",
@@ -514,13 +514,13 @@
     "chars": 223953,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "wetransfer__privacy": {
     "app_id": "wetransfer",
     "type": "privacy",
     "url": "https://wetransfer.com/legal/privacy",
-    "last_checked": "2026-12-22T17:42:39Z",
+    "last_checked": "2026-12-23T17:27:30Z",
     "http_status": 200,
     "final_url": "https://wetransfer.com/explore/legal/privacy",
     "rendered": true,
@@ -530,13 +530,13 @@
     "chars": 43676,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "dropbox__privacy": {
     "app_id": "dropbox",
     "type": "privacy",
     "url": "https://www.dropbox.com/privacy",
-    "last_checked": "2026-12-22T17:42:51Z",
+    "last_checked": "2026-12-23T17:27:41Z",
     "http_status": 200,
     "final_url": "https://www.dropbox.com/privacy",
     "status": "ok",
@@ -545,13 +545,13 @@
     "chars": 17661,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "canva__privacy": {
     "app_id": "canva",
     "type": "privacy",
     "url": "https://www.canva.com/policies/privacy-policy/",
-    "last_checked": "2026-12-22T17:42:56Z",
+    "last_checked": "2026-12-23T17:27:47Z",
     "http_status": 200,
     "final_url": "https://www.canva.com/policies/privacy-policy/",
     "status": "ok",
@@ -560,13 +560,13 @@
     "chars": 56948,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "grammarly__privacy": {
     "app_id": "grammarly",
     "type": "privacy",
     "url": "https://www.grammarly.com/privacy-policy",
-    "last_checked": "2026-12-22T17:43:01Z",
+    "last_checked": "2026-12-23T17:27:52Z",
     "http_status": 200,
     "final_url": "https://superhuman.com/legal/privacy-policy",
     "status": "ok",
@@ -575,13 +575,13 @@
     "chars": 36797,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "firefox__privacy": {
     "app_id": "firefox",
     "type": "privacy",
     "url": "https://www.mozilla.org/en-US/privacy/firefox/",
-    "last_checked": "2026-12-22T17:43:07Z",
+    "last_checked": "2026-12-23T17:27:58Z",
     "http_status": 200,
     "final_url": "https://www.mozilla.org/en-US/privacy/firefox/",
     "status": "ok",
@@ -590,14 +590,14 @@
     "chars": 35404,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-15"
   },
   "chatgpt__privacy": {
     "app_id": "chatgpt",
     "type": "privacy",
     "url": "https://openai.com/policies/privacy-policy/",
-    "last_checked": "2026-12-22T17:43:12Z",
+    "last_checked": "2026-12-23T17:28:03Z",
     "http_status": 200,
     "final_url": "https://openai.com/policies/privacy-policy/",
     "status": "ok",
@@ -606,14 +606,14 @@
     "chars": 28470,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-17"
   },
   "claude__privacy": {
     "app_id": "claude",
     "type": "privacy",
     "url": "https://www.anthropic.com/legal/privacy",
-    "last_checked": "2026-12-22T17:43:17Z",
+    "last_checked": "2026-12-23T17:28:08Z",
     "http_status": 200,
     "final_url": "https://www.anthropic.com/legal/privacy",
     "status": "ok",
@@ -622,35 +622,35 @@
     "chars": 40200,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "perplexity__privacy": {
     "app_id": "perplexity",
     "type": "privacy",
     "url": "https://www.perplexity.ai/hub/legal/privacy-policy",
-    "last_checked": "2026-12-22T17:43:22Z",
+    "last_checked": "2026-12-23T17:28:13Z",
     "http_status": 403,
     "final_url": "https://www.perplexity.ai/hub/legal/privacy-policy",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "character-ai__privacy": {
     "app_id": "character-ai",
     "type": "privacy",
     "url": "https://character.ai/privacy",
-    "last_checked": "2026-12-22T17:43:27Z",
+    "last_checked": "2026-12-23T17:28:18Z",
     "http_status": 200,
     "final_url": "https://character.ai/privacy",
     "status": "too_short",
     "detail": "Only 0 characters of text found; the page may need JavaScript or have moved.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "slack__privacy": {
     "app_id": "slack",
     "type": "privacy",
     "url": "https://slack.com/trust/privacy/privacy-policy",
-    "last_checked": "2026-12-22T17:43:40Z",
+    "last_checked": "2026-12-23T17:28:58Z",
     "http_status": 200,
     "final_url": "https://slack.com/trust/privacy/privacy-policy",
     "status": "ok",
@@ -659,13 +659,13 @@
     "chars": 34952,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "zoom__privacy": {
     "app_id": "zoom",
     "type": "privacy",
     "url": "https://www.zoom.com/en/trust/privacy/privacy-statement/",
-    "last_checked": "2026-12-22T17:43:45Z",
+    "last_checked": "2026-12-23T17:29:04Z",
     "http_status": 200,
     "final_url": "https://www.zoom.com/en/trust/privacy/privacy-statement/",
     "status": "ok",
@@ -674,13 +674,13 @@
     "chars": 48401,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "microsoft-clarity__tos": {
     "app_id": "microsoft-clarity",
     "type": "tos",
     "url": "https://clarity.microsoft.com/terms",
-    "last_checked": "2026-12-22T17:43:50Z",
+    "last_checked": "2026-12-23T17:29:09Z",
     "http_status": 200,
     "final_url": "https://clarity.microsoft.com/terms",
     "rendered": true,
@@ -690,22 +690,22 @@
     "chars": 21548,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "linkedin__privacy": {
     "app_id": "linkedin",
     "type": "privacy",
     "url": "https://www.linkedin.com/legal/privacy-policy",
-    "last_checked": "2026-12-22T17:44:01Z",
+    "last_checked": "2026-12-23T17:29:20Z",
     "status": "robots_blocked",
     "detail": "This site's robots.txt asks bots not to fetch this page. Skipped.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "notion__privacy": {
     "app_id": "notion",
     "type": "privacy",
     "url": "https://www.notion.so/notion/Privacy-Policy-3468d120cf614d4c9014c09f6adc9091",
-    "last_checked": "2026-12-22T17:44:01Z",
+    "last_checked": "2026-12-23T17:29:20Z",
     "http_status": 200,
     "final_url": "https://notion.notion.site/Privacy-Policy-3468d120cf614d4c9014c09f6adc9091",
     "status": "ok",
@@ -714,13 +714,13 @@
     "chars": 3318,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "atlassian__privacy": {
     "app_id": "atlassian",
     "type": "privacy",
     "url": "https://www.atlassian.com/legal/privacy-policy",
-    "last_checked": "2026-12-22T17:44:07Z",
+    "last_checked": "2026-12-23T17:29:26Z",
     "http_status": 200,
     "final_url": "https://www.atlassian.com/legal/privacy-policy",
     "status": "ok",
@@ -729,13 +729,13 @@
     "chars": 58077,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "loom__privacy": {
     "app_id": "loom",
     "type": "privacy",
     "url": "https://www.loom.com/privacy-policy",
-    "last_checked": "2026-12-22T17:44:12Z",
+    "last_checked": "2026-12-23T17:29:31Z",
     "http_status": 200,
     "final_url": "https://www.atlassian.com/legal/privacy-policy",
     "status": "ok",
@@ -744,24 +744,24 @@
     "chars": 58077,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "asana__privacy": {
     "app_id": "asana",
     "type": "privacy",
     "url": "https://asana.com/terms/privacy",
-    "last_checked": "2026-12-22T17:44:18Z",
+    "last_checked": "2026-12-23T17:29:37Z",
     "http_status": 404,
     "final_url": "https://asana.com/terms/privacy",
     "status": "http_error",
     "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "monday__privacy": {
     "app_id": "monday",
     "type": "privacy",
     "url": "https://monday.com/l/privacy/privacy-policy/",
-    "last_checked": "2026-12-22T17:44:23Z",
+    "last_checked": "2026-12-23T17:29:42Z",
     "http_status": 200,
     "final_url": "https://monday.com/l/privacy/privacy-policy/",
     "status": "ok",
@@ -770,13 +770,13 @@
     "chars": 44377,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "clickup__privacy": {
     "app_id": "clickup",
     "type": "privacy",
     "url": "https://clickup.com/privacy",
-    "last_checked": "2026-12-22T17:44:28Z",
+    "last_checked": "2026-12-23T17:29:48Z",
     "http_status": 200,
     "final_url": "https://clickup.com/terms/privacy",
     "status": "ok",
@@ -785,13 +785,13 @@
     "chars": 25898,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "figma__privacy": {
     "app_id": "figma",
     "type": "privacy",
     "url": "https://www.figma.com/privacy/",
-    "last_checked": "2026-12-22T17:44:33Z",
+    "last_checked": "2026-12-23T17:29:53Z",
     "http_status": 200,
     "final_url": "https://www.figma.com/legal/privacy/",
     "status": "ok",
@@ -800,14 +800,14 @@
     "chars": 54285,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-18"
   },
   "miro__privacy": {
     "app_id": "miro",
     "type": "privacy",
     "url": "https://miro.com/legal/privacy-policy/",
-    "last_checked": "2026-12-22T17:44:39Z",
+    "last_checked": "2026-12-23T17:29:58Z",
     "http_status": 200,
     "final_url": "https://miro.com/legal/privacy-policy/",
     "status": "ok",
@@ -816,13 +816,13 @@
     "chars": 31425,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "adobe__privacy": {
     "app_id": "adobe",
     "type": "privacy",
     "url": "https://www.adobe.com/privacy/policy.html",
-    "last_checked": "2026-12-22T17:44:44Z",
+    "last_checked": "2026-12-23T17:30:03Z",
     "http_status": 200,
     "final_url": "https://www.adobe.com/privacy/policy.html",
     "status": "ok",
@@ -831,13 +831,13 @@
     "chars": 40678,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "otter__privacy": {
     "app_id": "otter",
     "type": "privacy",
     "url": "https://otter.ai/privacy-policy",
-    "last_checked": "2026-12-22T17:44:49Z",
+    "last_checked": "2026-12-23T17:30:08Z",
     "http_status": 200,
     "final_url": "https://otter.ai/privacy-policy",
     "status": "ok",
@@ -846,13 +846,13 @@
     "chars": 36277,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "calendly__privacy": {
     "app_id": "calendly",
     "type": "privacy",
     "url": "https://calendly.com/legal/privacy-notice",
-    "last_checked": "2026-12-22T17:44:55Z",
+    "last_checked": "2026-12-23T17:30:14Z",
     "http_status": 200,
     "final_url": "https://calendly.com/legal/privacy-notice",
     "status": "ok",
@@ -861,13 +861,13 @@
     "chars": 37917,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "docusign__privacy": {
     "app_id": "docusign",
     "type": "privacy",
     "url": "https://www.docusign.com/privacy",
-    "last_checked": "2026-12-22T17:45:00Z",
+    "last_checked": "2026-12-23T17:30:19Z",
     "http_status": 200,
     "final_url": "https://www.docusign.com/privacy",
     "status": "ok",
@@ -876,13 +876,13 @@
     "chars": 56048,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "salesforce__privacy": {
     "app_id": "salesforce",
     "type": "privacy",
     "url": "https://www.salesforce.com/company/privacy/",
-    "last_checked": "2026-12-22T17:45:05Z",
+    "last_checked": "2026-12-23T17:30:24Z",
     "http_status": 200,
     "final_url": "https://www.salesforce.com/company/legal/privacy/?bc=HL",
     "status": "ok",
@@ -891,13 +891,13 @@
     "chars": 33479,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "hubspot__privacy": {
     "app_id": "hubspot",
     "type": "privacy",
     "url": "https://legal.hubspot.com/privacy-policy",
-    "last_checked": "2026-12-22T17:45:11Z",
+    "last_checked": "2026-12-23T17:30:29Z",
     "http_status": 200,
     "final_url": "https://legal.hubspot.com/privacy-policy",
     "status": "ok",
@@ -906,13 +906,13 @@
     "chars": 55118,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "zendesk__privacy": {
     "app_id": "zendesk",
     "type": "privacy",
     "url": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
-    "last_checked": "2026-12-22T17:45:16Z",
+    "last_checked": "2026-12-23T17:30:35Z",
     "http_status": 200,
     "final_url": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
     "status": "ok",
@@ -921,13 +921,13 @@
     "chars": 39447,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "github__privacy": {
     "app_id": "github",
     "type": "privacy",
     "url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
-    "last_checked": "2026-12-22T17:45:21Z",
+    "last_checked": "2026-12-23T17:30:40Z",
     "http_status": 200,
     "final_url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
     "status": "ok",
@@ -936,13 +936,13 @@
     "chars": 40147,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "cursor__privacy": {
     "app_id": "cursor",
     "type": "privacy",
     "url": "https://cursor.com/privacy",
-    "last_checked": "2026-12-22T17:45:27Z",
+    "last_checked": "2026-12-23T17:30:45Z",
     "http_status": 200,
     "final_url": "https://cursor.com/privacy",
     "status": "ok",
@@ -951,14 +951,14 @@
     "chars": 16691,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-16"
   },
   "webex__privacy": {
     "app_id": "webex",
     "type": "privacy",
     "url": "https://www.cisco.com/c/en/us/about/legal/privacy-full.html",
-    "last_checked": "2026-12-22T17:45:32Z",
+    "last_checked": "2026-12-23T17:30:50Z",
     "http_status": 200,
     "final_url": "https://www.cisco.com/site/us/en/about/legal/privacy.html",
     "status": "ok",
@@ -967,13 +967,13 @@
     "chars": 30822,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "evernote__privacy": {
     "app_id": "evernote",
     "type": "privacy",
     "url": "https://evernote.com/privacy/policy",
-    "last_checked": "2026-12-22T17:45:37Z",
+    "last_checked": "2026-12-23T17:30:55Z",
     "http_status": 200,
     "final_url": "https://evernote.com/privacy/policy",
     "status": "ok",
@@ -982,28 +982,29 @@
     "chars": 35722,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "shopify__privacy": {
     "app_id": "shopify",
     "type": "privacy",
     "url": "https://www.shopify.com/legal/privacy",
-    "last_checked": "2026-12-22T17:45:42Z",
+    "last_checked": "2026-12-23T17:31:01Z",
     "http_status": 200,
     "final_url": "https://www.shopify.com/legal/privacy",
-    "status": "ok",
-    "detail": "No change.",
-    "hash": "fc4c8758a2ba9352d8c59bf35198b3d22cba89f9f39f59a3b3cebfbeaaa60e8f",
-    "chars": 21853,
+    "status": "changed",
+    "detail": "1 paragraph edited.",
+    "hash": "43e1c23eabf64694382360bcbbdbf7940f3e84bb76b6b7cb8ea0952e3e4c862e",
+    "chars": 21818,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23",
+    "last_changed": "2026-12-23"
   },
   "mailchimp__privacy": {
     "app_id": "mailchimp",
     "type": "privacy",
     "url": "https://www.intuit.com/privacy/statement/",
-    "last_checked": "2026-12-22T17:45:47Z",
+    "last_checked": "2026-12-23T17:31:28Z",
     "http_status": 200,
     "final_url": "https://www.intuit.com/privacy/statement/",
     "status": "ok",
@@ -1012,13 +1013,13 @@
     "chars": 74423,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "mailchimp__tos": {
     "app_id": "mailchimp",
     "type": "tos",
     "url": "https://mailchimp.com/legal/terms/",
-    "last_checked": "2026-12-22T17:45:53Z",
+    "last_checked": "2026-12-23T17:31:33Z",
     "http_status": 200,
     "final_url": "https://mailchimp.com/legal/terms/",
     "status": "ok",
@@ -1027,14 +1028,14 @@
     "chars": 92378,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-19"
   },
   "squarespace__privacy": {
     "app_id": "squarespace",
     "type": "privacy",
     "url": "https://www.squarespace.com/privacy",
-    "last_checked": "2026-12-22T17:45:58Z",
+    "last_checked": "2026-12-23T17:31:38Z",
     "http_status": 200,
     "final_url": "https://www.squarespace.com/privacy",
     "status": "ok",
@@ -1043,13 +1044,13 @@
     "chars": 74283,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "wix__privacy": {
     "app_id": "wix",
     "type": "privacy",
     "url": "https://www.wix.com/about/privacy",
-    "last_checked": "2026-12-22T17:46:03Z",
+    "last_checked": "2026-12-23T17:31:43Z",
     "http_status": 200,
     "final_url": "https://www.wix.com/about/privacy",
     "status": "ok",
@@ -1058,13 +1059,13 @@
     "chars": 10764,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "webflow__privacy": {
     "app_id": "webflow",
     "type": "privacy",
     "url": "https://webflow.com/legal/privacy",
-    "last_checked": "2026-12-22T17:46:09Z",
+    "last_checked": "2026-12-23T17:31:49Z",
     "http_status": 200,
     "final_url": "https://webflow.com/legal/privacy",
     "status": "ok",
@@ -1073,13 +1074,13 @@
     "chars": 33414,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "google-classroom__privacy": {
     "app_id": "google-classroom",
     "type": "privacy",
     "url": "https://workspace.google.com/terms/education_privacy/",
-    "last_checked": "2026-12-22T17:46:14Z",
+    "last_checked": "2026-12-23T17:31:54Z",
     "http_status": 200,
     "final_url": "https://workspace.google.com/terms/education_privacy/",
     "status": "ok",
@@ -1088,13 +1089,13 @@
     "chars": 14051,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "canvas__privacy": {
     "app_id": "canvas",
     "type": "privacy",
     "url": "https://www.instructure.com/policies/product-privacy-policy",
-    "last_checked": "2026-12-22T17:46:19Z",
+    "last_checked": "2026-12-23T17:31:59Z",
     "http_status": 200,
     "final_url": "https://www.instructure.com/policies/product-privacy-policy",
     "status": "ok",
@@ -1103,13 +1104,13 @@
     "chars": 25739,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "brightspace__privacy": {
     "app_id": "brightspace",
     "type": "privacy",
     "url": "https://www.d2l.com/legal/privacy/",
-    "last_checked": "2026-12-22T17:46:24Z",
+    "last_checked": "2026-12-23T17:32:04Z",
     "http_status": 200,
     "final_url": "https://www.d2l.com/legal/privacy-notice/",
     "status": "ok",
@@ -1118,24 +1119,24 @@
     "chars": 36178,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "powerschool__privacy": {
     "app_id": "powerschool",
     "type": "privacy",
     "url": "https://www.powerschool.com/privacy/",
-    "last_checked": "2026-12-22T17:46:29Z",
+    "last_checked": "2026-12-23T17:32:09Z",
     "http_status": 200,
     "final_url": "https://www.powerschool.com/privacy/",
     "status": "too_short",
     "detail": "Only 0 characters of text found; the page may need JavaScript or have moved.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "turnitin__privacy": {
     "app_id": "turnitin",
     "type": "privacy",
     "url": "https://www.turnitin.com/privacy",
-    "last_checked": "2026-12-22T17:47:09Z",
+    "last_checked": "2026-12-23T17:32:49Z",
     "http_status": 200,
     "final_url": "https://www.turnitin.com/privacy-policy-website/",
     "status": "ok",
@@ -1144,24 +1145,24 @@
     "chars": 25709,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "quizlet__privacy": {
     "app_id": "quizlet",
     "type": "privacy",
     "url": "https://quizlet.com/privacy",
-    "last_checked": "2026-12-22T17:47:14Z",
+    "last_checked": "2026-12-23T17:32:55Z",
     "http_status": 403,
     "final_url": "https://quizlet.com/privacy",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "khan-academy__privacy": {
     "app_id": "khan-academy",
     "type": "privacy",
     "url": "https://www.khanacademy.org/about/privacy-policy",
-    "last_checked": "2026-12-22T17:47:19Z",
+    "last_checked": "2026-12-23T17:33:00Z",
     "http_status": 200,
     "final_url": "https://www.khanacademy.org/about/privacy-policy",
     "rendered": true,
@@ -1171,24 +1172,24 @@
     "chars": 25225,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "duolingo__privacy": {
     "app_id": "duolingo",
     "type": "privacy",
     "url": "https://www.duolingo.com/privacy",
-    "last_checked": "2026-12-22T17:47:31Z",
+    "last_checked": "2026-12-23T17:33:11Z",
     "http_status": 200,
     "final_url": "https://www.duolingo.com/privacy",
     "status": "bot_check",
     "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "coursera__privacy": {
     "app_id": "coursera",
     "type": "privacy",
     "url": "https://www.coursera.org/about/privacy",
-    "last_checked": "2026-12-22T17:47:36Z",
+    "last_checked": "2026-12-23T17:33:16Z",
     "http_status": 200,
     "final_url": "https://www.coursera.org/about/privacy",
     "status": "ok",
@@ -1197,14 +1198,14 @@
     "chars": 84512,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-18"
   },
   "edx__privacy": {
     "app_id": "edx",
     "type": "privacy",
     "url": "https://www.edx.org/edx-privacy-policy",
-    "last_checked": "2026-12-22T17:47:41Z",
+    "last_checked": "2026-12-23T17:33:21Z",
     "http_status": 200,
     "final_url": "https://www.edx.org/edx-privacy-policy",
     "status": "ok",
@@ -1213,24 +1214,24 @@
     "chars": 42969,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "udemy__privacy": {
     "app_id": "udemy",
     "type": "privacy",
     "url": "https://www.udemy.com/terms/privacy/",
-    "last_checked": "2026-12-22T17:47:46Z",
+    "last_checked": "2026-12-23T17:33:26Z",
     "http_status": 403,
     "final_url": "https://www.udemy.com/terms/privacy/",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "chegg__privacy": {
     "app_id": "chegg",
     "type": "privacy",
     "url": "https://www.chegg.com/privacypolicy",
-    "last_checked": "2026-12-22T17:47:52Z",
+    "last_checked": "2026-12-23T17:33:32Z",
     "http_status": 200,
     "final_url": "https://www.chegg.com/en-US/privacypolicy",
     "status": "ok",
@@ -1239,24 +1240,24 @@
     "chars": 93488,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "course-hero__privacy": {
     "app_id": "course-hero",
     "type": "privacy",
     "url": "https://www.coursehero.com/privacy/",
-    "last_checked": "2026-12-22T17:47:57Z",
+    "last_checked": "2026-12-23T17:33:37Z",
     "http_status": 403,
     "final_url": "https://www.coursehero.com/privacy/",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "kahoot__privacy": {
     "app_id": "kahoot",
     "type": "privacy",
     "url": "https://trust.kahoot.com/privacy-policy/",
-    "last_checked": "2026-12-22T17:48:02Z",
+    "last_checked": "2026-12-23T17:33:42Z",
     "http_status": 200,
     "final_url": "https://trust.kahoot.com/privacy-policy/",
     "status": "ok",
@@ -1265,13 +1266,13 @@
     "chars": 76760,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "classdojo__privacy": {
     "app_id": "classdojo",
     "type": "privacy",
     "url": "https://www.classdojo.com/privacy/",
-    "last_checked": "2026-12-22T17:48:07Z",
+    "last_checked": "2026-12-23T17:33:47Z",
     "http_status": 200,
     "final_url": "https://www.classdojo.com/privacy/",
     "status": "ok",
@@ -1280,13 +1281,13 @@
     "chars": 186516,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "remind__privacy": {
     "app_id": "remind",
     "type": "privacy",
     "url": "https://www.remind.com/privacy-policy",
-    "last_checked": "2026-12-22T17:48:12Z",
+    "last_checked": "2026-12-23T17:33:52Z",
     "http_status": 200,
     "final_url": "https://www.remind.com/terms/parentsquare-terms-of-use",
     "status": "ok",
@@ -1295,13 +1296,13 @@
     "chars": 16850,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "nearpod__privacy": {
     "app_id": "nearpod",
     "type": "privacy",
     "url": "https://nearpod.com/privacy-policy",
-    "last_checked": "2026-12-22T17:48:18Z",
+    "last_checked": "2026-12-23T17:33:58Z",
     "http_status": 200,
     "final_url": "https://nearpod.com/privacy-notice",
     "status": "ok",
@@ -1310,24 +1311,24 @@
     "chars": 17362,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "edpuzzle__privacy": {
     "app_id": "edpuzzle",
     "type": "privacy",
     "url": "https://edpuzzle.com/privacy",
-    "last_checked": "2026-12-22T17:48:23Z",
+    "last_checked": "2026-12-23T17:34:03Z",
     "http_status": 200,
     "final_url": "https://edpuzzle.com/privacy",
     "status": "bot_check",
     "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "padlet__privacy": {
     "app_id": "padlet",
     "type": "privacy",
     "url": "https://padlet.com/about/privacy",
-    "last_checked": "2026-12-22T17:48:28Z",
+    "last_checked": "2026-12-23T17:34:08Z",
     "http_status": 200,
     "final_url": "https://legal.padlet.com/privacy",
     "status": "ok",
@@ -1336,13 +1337,13 @@
     "chars": 26691,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "ixl__privacy": {
     "app_id": "ixl",
     "type": "privacy",
     "url": "https://www.ixl.com/privacypolicy",
-    "last_checked": "2026-12-22T17:48:33Z",
+    "last_checked": "2026-12-23T17:34:13Z",
     "http_status": 200,
     "final_url": "https://www.ixl.com/privacypolicy",
     "status": "ok",
@@ -1351,13 +1352,13 @@
     "chars": 982,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "codecademy__privacy": {
     "app_id": "codecademy",
     "type": "privacy",
     "url": "https://www.codecademy.com/policy",
-    "last_checked": "2026-12-22T17:48:38Z",
+    "last_checked": "2026-12-23T17:34:18Z",
     "http_status": 200,
     "final_url": "https://www.codecademy.com/policy",
     "status": "ok",
@@ -1366,36 +1367,36 @@
     "chars": 46010,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "brainly__privacy": {
     "app_id": "brainly",
     "type": "privacy",
     "url": "https://brainly.com/pages/privacy_policy",
-    "last_checked": "2026-12-22T17:48:43Z",
+    "last_checked": "2026-12-23T17:34:23Z",
     "http_status": 403,
     "final_url": "https://brainly.com/pages/privacy_policy",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "seesaw__privacy": {
     "app_id": "seesaw",
     "type": "privacy",
     "url": "https://web.seesaw.me/privacy-policy",
-    "last_checked": "2026-12-22T17:48:48Z",
+    "last_checked": "2026-12-23T17:34:28Z",
     "http_status": 200,
     "final_url": "https://seesaw.com/privacy-policy/",
     "rendered": true,
     "status": "too_short",
     "detail": "Only 299 characters of text found; the page may need JavaScript or have moved.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "magicschool__privacy": {
     "app_id": "magicschool",
     "type": "privacy",
     "url": "https://www.magicschool.ai/privacy-policy",
-    "last_checked": "2026-12-22T17:49:00Z",
+    "last_checked": "2026-12-23T17:34:40Z",
     "http_status": 200,
     "final_url": "https://www.magicschool.ai/privacy-security/privacy-policy",
     "status": "ok",
@@ -1404,13 +1405,13 @@
     "chars": 57587,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "clever__privacy": {
     "app_id": "clever",
     "type": "privacy",
     "url": "https://www.clever.com/trust/privacy/policy",
-    "last_checked": "2026-12-22T17:49:05Z",
+    "last_checked": "2026-12-23T17:34:45Z",
     "http_status": 200,
     "final_url": "https://www.clever.com/trust/privacy/policy",
     "status": "ok",
@@ -1419,13 +1420,13 @@
     "chars": 30580,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "goguardian__privacy": {
     "app_id": "goguardian",
     "type": "privacy",
     "url": "https://www.goguardian.com/privacy-information",
-    "last_checked": "2026-12-22T17:49:10Z",
+    "last_checked": "2026-12-23T17:34:50Z",
     "http_status": 200,
     "final_url": "https://www.goguardian.com/privacy-and-trust",
     "status": "ok",
@@ -1434,13 +1435,13 @@
     "chars": 1132,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "prodigy__privacy": {
     "app_id": "prodigy",
     "type": "privacy",
     "url": "https://www.prodigygame.com/main-en/privacy-policy/",
-    "last_checked": "2026-12-22T17:49:15Z",
+    "last_checked": "2026-12-23T17:34:55Z",
     "http_status": 200,
     "final_url": "https://webflow.prodigygame.com/main-en/privacy-policy",
     "status": "ok",
@@ -1449,14 +1450,14 @@
     "chars": 57820,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-21"
   },
   "pearson__privacy": {
     "app_id": "pearson",
     "type": "privacy",
     "url": "https://www.pearson.com/en-us/legal-information/privacy-policy.html",
-    "last_checked": "2026-12-22T17:49:20Z",
+    "last_checked": "2026-12-23T17:35:00Z",
     "http_status": 200,
     "final_url": "https://www.pearson.com/en-us/privacy-center/privacy-notices.html",
     "status": "ok",
@@ -1465,24 +1466,24 @@
     "chars": 8184,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "newsela__privacy": {
     "app_id": "newsela",
     "type": "privacy",
     "url": "https://newsela.com/about/privacy/",
-    "last_checked": "2026-12-22T17:49:26Z",
+    "last_checked": "2026-12-23T17:35:05Z",
     "http_status": 404,
     "final_url": "https://newsela.com/privacy",
     "status": "http_error",
     "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "babbel__privacy": {
     "app_id": "babbel",
     "type": "privacy",
     "url": "https://www.babbel.com/privacy",
-    "last_checked": "2026-12-22T17:49:31Z",
+    "last_checked": "2026-12-23T17:35:11Z",
     "http_status": 200,
     "final_url": "https://www.babbel.com/legal/privacy",
     "status": "ok",
@@ -1491,13 +1492,13 @@
     "chars": 66977,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "google__tos": {
     "app_id": "google",
     "type": "tos",
     "url": "https://policies.google.com/terms",
-    "last_checked": "2026-12-22T17:49:36Z",
+    "last_checked": "2026-12-23T17:35:16Z",
     "http_status": 200,
     "final_url": "https://policies.google.com/terms",
     "status": "ok",
@@ -1506,22 +1507,22 @@
     "chars": 26885,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "facebook__tos": {
     "app_id": "facebook",
     "type": "tos",
     "url": "https://www.facebook.com/terms.php",
-    "last_checked": "2026-12-22T17:49:37Z",
+    "last_checked": "2026-12-23T17:35:17Z",
     "status": "robots_blocked",
     "detail": "This site's robots.txt asks bots not to fetch this page. Skipped.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "whatsapp__tos": {
     "app_id": "whatsapp",
     "type": "tos",
     "url": "https://www.whatsapp.com/legal/terms-of-service",
-    "last_checked": "2026-12-22T17:49:37Z",
+    "last_checked": "2026-12-23T17:35:17Z",
     "http_status": 200,
     "final_url": "https://www.whatsapp.com/legal/terms-of-service",
     "status": "ok",
@@ -1530,22 +1531,22 @@
     "chars": 32839,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "x__tos": {
     "app_id": "x",
     "type": "tos",
     "url": "https://x.com/en/tos",
-    "last_checked": "2026-12-22T17:49:37Z",
+    "last_checked": "2026-12-23T17:35:17Z",
     "status": "robots_blocked",
     "detail": "This site's robots.txt asks bots not to fetch this page. Skipped.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "tiktok__tos": {
     "app_id": "tiktok",
     "type": "tos",
     "url": "https://www.tiktok.com/legal/page/us/terms-of-service/en",
-    "last_checked": "2026-12-22T17:49:37Z",
+    "last_checked": "2026-12-23T17:35:17Z",
     "http_status": 200,
     "final_url": "https://www.tiktok.com/legal/page/us/terms-of-service/en",
     "status": "ok",
@@ -1554,13 +1555,13 @@
     "chars": 41434,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "capcut__tos": {
     "app_id": "capcut",
     "type": "tos",
     "url": "https://www.capcut.com/clause/terms-of-service",
-    "last_checked": "2026-12-22T17:49:37Z",
+    "last_checked": "2026-12-23T17:35:17Z",
     "http_status": 200,
     "final_url": "https://www.capcut.com/clause/terms-of-service",
     "status": "ok",
@@ -1569,13 +1570,13 @@
     "chars": 43298,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "pinterest__tos": {
     "app_id": "pinterest",
     "type": "tos",
     "url": "https://policy.pinterest.com/en/terms-of-service",
-    "last_checked": "2026-12-22T17:49:37Z",
+    "last_checked": "2026-12-23T17:35:18Z",
     "http_status": 200,
     "final_url": "https://policy.pinterest.com/en/terms-of-service",
     "status": "ok",
@@ -1584,13 +1585,13 @@
     "chars": 31948,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "discord__tos": {
     "app_id": "discord",
     "type": "tos",
     "url": "https://discord.com/terms",
-    "last_checked": "2026-12-22T17:49:38Z",
+    "last_checked": "2026-12-23T17:35:18Z",
     "http_status": 200,
     "final_url": "https://discord.com/terms",
     "status": "ok",
@@ -1599,13 +1600,13 @@
     "chars": 59896,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "telegram__tos": {
     "app_id": "telegram",
     "type": "tos",
     "url": "https://telegram.org/tos",
-    "last_checked": "2026-12-22T17:49:38Z",
+    "last_checked": "2026-12-23T17:35:18Z",
     "http_status": 200,
     "final_url": "https://telegram.org/tos",
     "status": "ok",
@@ -1614,13 +1615,13 @@
     "chars": 14201,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "bluesky__tos": {
     "app_id": "bluesky",
     "type": "tos",
     "url": "https://bsky.social/about/support/tos",
-    "last_checked": "2026-12-22T17:49:38Z",
+    "last_checked": "2026-12-23T17:35:18Z",
     "http_status": 200,
     "final_url": "https://bsky.social/about/support/tos",
     "status": "ok",
@@ -1629,13 +1630,13 @@
     "chars": 30466,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "tumblr__tos": {
     "app_id": "tumblr",
     "type": "tos",
     "url": "https://www.tumblr.com/policy/en/terms-of-service",
-    "last_checked": "2026-12-22T17:49:38Z",
+    "last_checked": "2026-12-23T17:35:19Z",
     "http_status": 200,
     "final_url": "https://www.tumblr.com/policy/en/terms-of-service",
     "status": "ok",
@@ -1644,57 +1645,57 @@
     "chars": 36634,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "medium__tos": {
     "app_id": "medium",
     "type": "tos",
     "url": "https://policy.medium.com/medium-terms-of-service-9db0094a1e0f",
-    "last_checked": "2026-12-22T17:49:38Z",
+    "last_checked": "2026-12-23T17:35:19Z",
     "http_status": 403,
     "final_url": "https://policy.medium.com/medium-terms-of-service-9db0094a1e0f",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "substack__tos": {
     "app_id": "substack",
     "type": "tos",
     "url": "https://substack.com/tos",
-    "last_checked": "2026-12-22T17:49:39Z",
+    "last_checked": "2026-12-23T17:35:19Z",
     "http_status": 403,
     "final_url": "https://substack.com/tos",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "quora__tos": {
     "app_id": "quora",
     "type": "tos",
     "url": "https://www.quora.com/about/tos",
-    "last_checked": "2026-12-22T17:49:39Z",
+    "last_checked": "2026-12-23T17:35:19Z",
     "http_status": 403,
     "final_url": "https://www.quora.com/about/tos",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "deviantart__tos": {
     "app_id": "deviantart",
     "type": "tos",
     "url": "https://www.deviantart.com/about/policy/service/",
-    "last_checked": "2026-12-22T17:49:39Z",
+    "last_checked": "2026-12-23T17:35:19Z",
     "http_status": 403,
     "final_url": "https://www.deviantart.com/about/policy/service/",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "twitch__tos": {
     "app_id": "twitch",
     "type": "tos",
     "url": "https://www.twitch.tv/p/en/legal/terms-of-service/",
-    "last_checked": "2026-12-22T17:49:39Z",
+    "last_checked": "2026-12-23T17:35:19Z",
     "http_status": 200,
     "final_url": "https://legal.twitch.com/en/legal/terms-of-service/",
     "rendered": true,
@@ -1704,13 +1705,13 @@
     "chars": 47293,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "spotify__tos": {
     "app_id": "spotify",
     "type": "tos",
     "url": "https://www.spotify.com/us/legal/end-user-agreement/",
-    "last_checked": "2026-12-22T17:49:45Z",
+    "last_checked": "2026-12-23T17:35:25Z",
     "http_status": 200,
     "final_url": "https://www.spotify.com/us/legal/end-user-agreement/",
     "status": "ok",
@@ -1719,13 +1720,13 @@
     "chars": 54911,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "netflix__tos": {
     "app_id": "netflix",
     "type": "tos",
     "url": "https://help.netflix.com/legal/termsofuse",
-    "last_checked": "2026-12-22T17:49:48Z",
+    "last_checked": "2026-12-23T17:35:26Z",
     "http_status": 200,
     "final_url": "https://help.netflix.com/legal/termsofuse",
     "status": "ok",
@@ -1734,24 +1735,24 @@
     "chars": 55800,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "amazon__tos": {
     "app_id": "amazon",
     "type": "tos",
     "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
-    "last_checked": "2026-12-22T17:49:48Z",
+    "last_checked": "2026-12-23T17:35:26Z",
     "http_status": 503,
     "final_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
     "status": "http_error",
     "detail": "The page returned HTTP 503. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "ring__tos": {
     "app_id": "ring",
     "type": "tos",
     "url": "https://ring.com/terms",
-    "last_checked": "2026-12-22T17:50:18Z",
+    "last_checked": "2026-12-23T17:35:56Z",
     "http_status": 200,
     "final_url": "https://ring.com/terms",
     "status": "ok",
@@ -1760,13 +1761,13 @@
     "chars": 24868,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "apple__tos": {
     "app_id": "apple",
     "type": "tos",
     "url": "https://www.apple.com/legal/internet-services/itunes/us/terms.html",
-    "last_checked": "2026-12-22T17:50:18Z",
+    "last_checked": "2026-12-23T17:35:57Z",
     "http_status": 200,
     "final_url": "https://www.apple.com/legal/internet-services/itunes/us/terms.html",
     "status": "ok",
@@ -1775,13 +1776,13 @@
     "chars": 37238,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "microsoft-365__privacy": {
     "app_id": "microsoft-365",
     "type": "privacy",
     "url": "https://privacy.microsoft.com/en-us/privacystatement",
-    "last_checked": "2026-12-22T17:50:18Z",
+    "last_checked": "2026-12-23T17:35:57Z",
     "http_status": 200,
     "final_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
     "status": "ok",
@@ -1790,13 +1791,13 @@
     "chars": 206440,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "microsoft-365__tos": {
     "app_id": "microsoft-365",
     "type": "tos",
     "url": "https://www.microsoft.com/en-us/servicesagreement/",
-    "last_checked": "2026-12-22T17:50:18Z",
+    "last_checked": "2026-12-23T17:35:57Z",
     "http_status": 200,
     "final_url": "https://www.microsoft.com/en-us/servicesagreement/",
     "status": "ok",
@@ -1805,13 +1806,13 @@
     "chars": 107941,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "yahoo__tos": {
     "app_id": "yahoo",
     "type": "tos",
     "url": "https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html",
-    "last_checked": "2026-12-22T17:50:18Z",
+    "last_checked": "2026-12-23T17:35:57Z",
     "http_status": 200,
     "final_url": "https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html",
     "status": "ok",
@@ -1820,13 +1821,13 @@
     "chars": 105046,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "tinder__tos": {
     "app_id": "tinder",
     "type": "tos",
     "url": "https://policies.tinder.com/terms/intl/en",
-    "last_checked": "2026-12-22T17:50:19Z",
+    "last_checked": "2026-12-23T17:35:58Z",
     "http_status": 200,
     "final_url": "https://policies.tinder.com/terms/intl/en/",
     "status": "ok",
@@ -1835,13 +1836,13 @@
     "chars": 99392,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "strava__tos": {
     "app_id": "strava",
     "type": "tos",
     "url": "https://www.strava.com/legal/terms",
-    "last_checked": "2026-12-22T17:50:19Z",
+    "last_checked": "2026-12-23T17:35:58Z",
     "http_status": 200,
     "final_url": "https://www.strava.com/legal/terms",
     "status": "ok",
@@ -1850,13 +1851,13 @@
     "chars": 47243,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "wetransfer__tos": {
     "app_id": "wetransfer",
     "type": "tos",
     "url": "https://wetransfer.com/legal/terms",
-    "last_checked": "2026-12-22T17:50:20Z",
+    "last_checked": "2026-12-23T17:35:58Z",
     "http_status": 200,
     "final_url": "https://wetransfer.com/explore/legal/terms",
     "rendered": true,
@@ -1866,13 +1867,13 @@
     "chars": 132240,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "dropbox__tos": {
     "app_id": "dropbox",
     "type": "tos",
     "url": "https://www.dropbox.com/terms",
-    "last_checked": "2026-12-22T17:50:26Z",
+    "last_checked": "2026-12-23T17:36:05Z",
     "http_status": 200,
     "final_url": "https://www.dropbox.com/terms",
     "status": "ok",
@@ -1881,24 +1882,24 @@
     "chars": 25199,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "canva__tos": {
     "app_id": "canva",
     "type": "tos",
     "url": "https://www.canva.com/policies/terms-of-use/",
-    "last_checked": "2026-12-22T17:50:27Z",
+    "last_checked": "2026-12-23T17:36:06Z",
     "http_status": 403,
     "final_url": "https://www.canva.com/policies/terms-of-use/",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "grammarly__tos": {
     "app_id": "grammarly",
     "type": "tos",
     "url": "https://www.grammarly.com/terms",
-    "last_checked": "2026-12-22T17:50:27Z",
+    "last_checked": "2026-12-23T17:36:06Z",
     "http_status": 200,
     "final_url": "https://www.grammarly.com/terms",
     "status": "ok",
@@ -1907,13 +1908,13 @@
     "chars": 56953,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "firefox__tos": {
     "app_id": "firefox",
     "type": "tos",
     "url": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
-    "last_checked": "2026-12-22T17:50:27Z",
+    "last_checked": "2026-12-23T17:36:06Z",
     "http_status": 200,
     "final_url": "https://www.mozilla.org/en-US/about/legal/terms/firefox/",
     "status": "ok",
@@ -1922,13 +1923,13 @@
     "chars": 5504,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "chatgpt__tos": {
     "app_id": "chatgpt",
     "type": "tos",
     "url": "https://openai.com/policies/terms-of-use/",
-    "last_checked": "2026-12-22T17:50:27Z",
+    "last_checked": "2026-12-23T17:36:07Z",
     "http_status": 200,
     "final_url": "https://openai.com/policies/terms-of-use/",
     "status": "ok",
@@ -1937,13 +1938,13 @@
     "chars": 20379,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "claude__tos": {
     "app_id": "claude",
     "type": "tos",
     "url": "https://www.anthropic.com/legal/consumer-terms",
-    "last_checked": "2026-12-22T17:50:28Z",
+    "last_checked": "2026-12-23T17:36:07Z",
     "http_status": 200,
     "final_url": "https://www.anthropic.com/legal/consumer-terms",
     "status": "ok",
@@ -1952,35 +1953,35 @@
     "chars": 28408,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "perplexity__tos": {
     "app_id": "perplexity",
     "type": "tos",
     "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
-    "last_checked": "2026-12-22T17:50:28Z",
+    "last_checked": "2026-12-23T17:36:07Z",
     "http_status": 403,
     "final_url": "https://www.perplexity.ai/hub/legal/terms-of-service",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "character-ai__tos": {
     "app_id": "character-ai",
     "type": "tos",
     "url": "https://character.ai/tos",
-    "last_checked": "2026-12-22T17:50:28Z",
+    "last_checked": "2026-12-23T17:36:07Z",
     "http_status": 200,
     "final_url": "https://character.ai/tos",
     "status": "too_short",
     "detail": "Only 0 characters of text found; the page may need JavaScript or have moved.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "slack__tos": {
     "app_id": "slack",
     "type": "tos",
     "url": "https://slack.com/terms-of-service",
-    "last_checked": "2026-12-22T17:50:35Z",
+    "last_checked": "2026-12-23T17:36:15Z",
     "http_status": 200,
     "final_url": "https://slack.com/main-services-agreement",
     "status": "ok",
@@ -1989,13 +1990,13 @@
     "chars": 1196,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "zoom__tos": {
     "app_id": "zoom",
     "type": "tos",
     "url": "https://www.zoom.com/en/trust/terms/",
-    "last_checked": "2026-12-22T17:50:35Z",
+    "last_checked": "2026-12-23T17:36:15Z",
     "http_status": 200,
     "final_url": "https://www.zoom.com/en/trust/terms/",
     "status": "ok",
@@ -2004,22 +2005,22 @@
     "chars": 88413,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "linkedin__tos": {
     "app_id": "linkedin",
     "type": "tos",
     "url": "https://www.linkedin.com/legal/user-agreement",
-    "last_checked": "2026-12-22T17:50:35Z",
+    "last_checked": "2026-12-23T17:36:15Z",
     "status": "robots_blocked",
     "detail": "This site's robots.txt asks bots not to fetch this page. Skipped.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "atlassian__tos": {
     "app_id": "atlassian",
     "type": "tos",
     "url": "https://www.atlassian.com/legal/cloud-terms-of-service",
-    "last_checked": "2026-12-22T17:50:35Z",
+    "last_checked": "2026-12-23T17:36:15Z",
     "http_status": 200,
     "final_url": "https://www.atlassian.com/legal/atlassian-customer-agreement",
     "status": "ok",
@@ -2028,13 +2029,13 @@
     "chars": 46238,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "loom__tos": {
     "app_id": "loom",
     "type": "tos",
     "url": "https://www.loom.com/terms",
-    "last_checked": "2026-12-22T17:50:37Z",
+    "last_checked": "2026-12-23T17:36:16Z",
     "http_status": 200,
     "final_url": "https://www.atlassian.com/legal/atlassian-customer-agreement",
     "status": "ok",
@@ -2043,13 +2044,13 @@
     "chars": 46238,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "asana__tos": {
     "app_id": "asana",
     "type": "tos",
     "url": "https://asana.com/terms/terms-of-service",
-    "last_checked": "2026-12-22T17:50:39Z",
+    "last_checked": "2026-12-23T17:36:17Z",
     "http_status": 200,
     "final_url": "https://asana.com/terms/terms-of-service",
     "status": "ok",
@@ -2058,28 +2059,29 @@
     "chars": 25439,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "monday__tos": {
     "app_id": "monday",
     "type": "tos",
     "url": "https://monday.com/l/legal/tos/",
-    "last_checked": "2026-12-22T17:50:39Z",
+    "last_checked": "2026-12-23T17:36:17Z",
     "http_status": 200,
     "final_url": "https://monday.com/l/legal/tos/",
-    "status": "ok",
-    "detail": "No change.",
-    "hash": "98db528938e95b519e3fe3a4249ae77a91a5d78bb8a0c94b467086d37bd33ab4",
-    "chars": 80855,
+    "status": "changed",
+    "detail": "1 paragraph edited.",
+    "hash": "bb629ddce43c992519a19416c5827a91b037e6bddcac4748976230e5607d9666",
+    "chars": 80854,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23",
+    "last_changed": "2026-12-23"
   },
   "clickup__tos": {
     "app_id": "clickup",
     "type": "tos",
     "url": "https://clickup.com/terms",
-    "last_checked": "2026-12-22T17:50:39Z",
+    "last_checked": "2026-12-23T17:36:42Z",
     "http_status": 200,
     "final_url": "https://clickup.com/terms",
     "status": "ok",
@@ -2088,13 +2090,13 @@
     "chars": 41842,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "figma__tos": {
     "app_id": "figma",
     "type": "tos",
     "url": "https://www.figma.com/legal/tos/",
-    "last_checked": "2026-12-22T17:50:39Z",
+    "last_checked": "2026-12-23T17:36:43Z",
     "http_status": 200,
     "final_url": "https://www.figma.com/legal/tos/",
     "status": "ok",
@@ -2103,13 +2105,13 @@
     "chars": 37577,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "miro__tos": {
     "app_id": "miro",
     "type": "tos",
     "url": "https://miro.com/legal/terms-of-service/",
-    "last_checked": "2026-12-22T17:50:40Z",
+    "last_checked": "2026-12-23T17:36:43Z",
     "http_status": 200,
     "final_url": "https://miro.com/legal/terms-of-service/",
     "status": "ok",
@@ -2118,24 +2120,24 @@
     "chars": 39731,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "adobe__tos": {
     "app_id": "adobe",
     "type": "tos",
     "url": "https://www.adobe.com/legal/terms.html",
-    "last_checked": "2026-12-22T17:50:40Z",
+    "last_checked": "2026-12-23T17:36:43Z",
     "http_status": 200,
     "final_url": "https://www.adobe.com/legal/terms.html",
     "status": "too_short",
     "detail": "Only 79 characters of text found; the page may need JavaScript or have moved.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "otter__tos": {
     "app_id": "otter",
     "type": "tos",
     "url": "https://otter.ai/terms-of-service",
-    "last_checked": "2026-12-22T17:50:46Z",
+    "last_checked": "2026-12-23T17:36:49Z",
     "http_status": 200,
     "final_url": "https://otter.ai/terms-of-service",
     "status": "ok",
@@ -2144,24 +2146,24 @@
     "chars": 80654,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "calendly__tos": {
     "app_id": "calendly",
     "type": "tos",
     "url": "https://calendly.com/legal/customer-terms",
-    "last_checked": "2026-12-22T17:50:46Z",
+    "last_checked": "2026-12-23T17:36:49Z",
     "http_status": 404,
     "final_url": "https://calendly.com/legal/customer-terms",
     "status": "http_error",
     "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "hubspot__tos": {
     "app_id": "hubspot",
     "type": "tos",
     "url": "https://legal.hubspot.com/terms-of-service",
-    "last_checked": "2026-12-22T17:50:47Z",
+    "last_checked": "2026-12-23T17:36:50Z",
     "http_status": 200,
     "final_url": "https://legal.hubspot.com/terms-of-service",
     "status": "ok",
@@ -2170,13 +2172,13 @@
     "chars": 64712,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "github__tos": {
     "app_id": "github",
     "type": "tos",
     "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
-    "last_checked": "2026-12-22T17:50:47Z",
+    "last_checked": "2026-12-23T17:36:50Z",
     "http_status": 200,
     "final_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
     "status": "ok",
@@ -2185,13 +2187,13 @@
     "chars": 45401,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "cursor__tos": {
     "app_id": "cursor",
     "type": "tos",
     "url": "https://cursor.com/terms-of-service",
-    "last_checked": "2026-12-22T17:50:47Z",
+    "last_checked": "2026-12-23T17:36:50Z",
     "http_status": 200,
     "final_url": "https://cursor.com/terms-of-service",
     "status": "ok",
@@ -2200,13 +2202,13 @@
     "chars": 30757,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "evernote__tos": {
     "app_id": "evernote",
     "type": "tos",
     "url": "https://evernote.com/legal/terms-of-service",
-    "last_checked": "2026-12-22T17:50:48Z",
+    "last_checked": "2026-12-23T17:36:51Z",
     "http_status": 200,
     "final_url": "https://evernote.com/legal/terms-of-service",
     "status": "ok",
@@ -2215,13 +2217,13 @@
     "chars": 108675,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "shopify__tos": {
     "app_id": "shopify",
     "type": "tos",
     "url": "https://www.shopify.com/legal/terms",
-    "last_checked": "2026-12-22T17:50:48Z",
+    "last_checked": "2026-12-23T17:36:51Z",
     "http_status": 200,
     "final_url": "https://www.shopify.com/legal/terms",
     "status": "ok",
@@ -2230,13 +2232,13 @@
     "chars": 73270,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "squarespace__tos": {
     "app_id": "squarespace",
     "type": "tos",
     "url": "https://www.squarespace.com/terms-of-service",
-    "last_checked": "2026-12-22T17:50:48Z",
+    "last_checked": "2026-12-23T17:36:51Z",
     "http_status": 200,
     "final_url": "https://www.squarespace.com/terms-of-service",
     "status": "ok",
@@ -2245,13 +2247,13 @@
     "chars": 66832,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "wix__tos": {
     "app_id": "wix",
     "type": "tos",
     "url": "https://www.wix.com/about/terms-of-use",
-    "last_checked": "2026-12-22T17:50:48Z",
+    "last_checked": "2026-12-23T17:36:51Z",
     "http_status": 200,
     "final_url": "https://www.wix.com/about/terms-of-use",
     "status": "ok",
@@ -2260,13 +2262,13 @@
     "chars": 7444,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "webflow__tos": {
     "app_id": "webflow",
     "type": "tos",
     "url": "https://webflow.com/legal/terms",
-    "last_checked": "2026-12-22T17:50:49Z",
+    "last_checked": "2026-12-23T17:36:52Z",
     "http_status": 200,
     "final_url": "https://webflow.com/legal/terms",
     "status": "ok",
@@ -2275,24 +2277,24 @@
     "chars": 68240,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "quizlet__tos": {
     "app_id": "quizlet",
     "type": "tos",
     "url": "https://quizlet.com/tos",
-    "last_checked": "2026-12-22T17:50:49Z",
+    "last_checked": "2026-12-23T17:36:52Z",
     "http_status": 403,
     "final_url": "https://quizlet.com/tos",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "khan-academy__tos": {
     "app_id": "khan-academy",
     "type": "tos",
     "url": "https://www.khanacademy.org/about/tos",
-    "last_checked": "2026-12-22T17:50:49Z",
+    "last_checked": "2026-12-23T17:36:52Z",
     "http_status": 200,
     "final_url": "https://www.khanacademy.org/about/tos",
     "rendered": true,
@@ -2302,24 +2304,24 @@
     "chars": 87369,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "duolingo__tos": {
     "app_id": "duolingo",
     "type": "tos",
     "url": "https://www.duolingo.com/terms",
-    "last_checked": "2026-12-22T17:50:55Z",
+    "last_checked": "2026-12-23T17:36:59Z",
     "http_status": 200,
     "final_url": "https://www.duolingo.com/terms",
     "status": "bot_check",
     "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "coursera__tos": {
     "app_id": "coursera",
     "type": "tos",
     "url": "https://www.coursera.org/about/terms",
-    "last_checked": "2026-12-22T17:50:56Z",
+    "last_checked": "2026-12-23T17:36:59Z",
     "http_status": 200,
     "final_url": "https://www.coursera.org/about/terms",
     "status": "ok",
@@ -2328,14 +2330,14 @@
     "chars": 60238,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-18"
   },
   "edx__tos": {
     "app_id": "edx",
     "type": "tos",
     "url": "https://www.edx.org/edx-terms-service",
-    "last_checked": "2026-12-22T17:50:56Z",
+    "last_checked": "2026-12-23T17:36:59Z",
     "http_status": 200,
     "final_url": "https://www.edx.org/edx-terms-service",
     "status": "ok",
@@ -2344,24 +2346,24 @@
     "chars": 71028,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "udemy__tos": {
     "app_id": "udemy",
     "type": "tos",
     "url": "https://www.udemy.com/terms/",
-    "last_checked": "2026-12-22T17:50:56Z",
+    "last_checked": "2026-12-23T17:36:59Z",
     "http_status": 403,
     "final_url": "https://www.udemy.com/terms/",
     "status": "http_error",
     "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "chegg__tos": {
     "app_id": "chegg",
     "type": "tos",
     "url": "https://www.chegg.com/termsofuse",
-    "last_checked": "2026-12-22T17:50:56Z",
+    "last_checked": "2026-12-23T17:36:59Z",
     "http_status": 200,
     "final_url": "https://www.chegg.com/en-US/termsofuse",
     "status": "ok",
@@ -2370,13 +2372,13 @@
     "chars": 102199,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "course-hero__tos": {
     "app_id": "course-hero",
     "type": "tos",
     "url": "https://www.coursehero.com/terms-of-use/",
-    "last_checked": "2026-12-22T17:50:57Z",
+    "last_checked": "2026-12-23T17:37:00Z",
     "http_status": 200,
     "final_url": "https://www.coursehero.com/copyright/#/terms-of-use",
     "rendered": true,
@@ -2386,13 +2388,13 @@
     "chars": 27768,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "kahoot__tos": {
     "app_id": "kahoot",
     "type": "tos",
     "url": "https://trust.kahoot.com/terms-and-conditions/",
-    "last_checked": "2026-12-22T17:51:04Z",
+    "last_checked": "2026-12-23T17:37:08Z",
     "http_status": 200,
     "final_url": "https://trust.kahoot.com/terms-and-conditions/",
     "status": "ok",
@@ -2401,13 +2403,13 @@
     "chars": 41852,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "classdojo__tos": {
     "app_id": "classdojo",
     "type": "tos",
     "url": "https://www.classdojo.com/terms/",
-    "last_checked": "2026-12-22T17:51:05Z",
+    "last_checked": "2026-12-23T17:37:08Z",
     "http_status": 200,
     "final_url": "https://www.classdojo.com/terms/",
     "status": "ok",
@@ -2416,13 +2418,13 @@
     "chars": 125890,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "nearpod__tos": {
     "app_id": "nearpod",
     "type": "tos",
     "url": "https://nearpod.com/terms-conditions",
-    "last_checked": "2026-12-22T17:51:05Z",
+    "last_checked": "2026-12-23T17:37:08Z",
     "http_status": 200,
     "final_url": "https://www.renaissance.com/terms-of-use/",
     "status": "ok",
@@ -2431,25 +2433,25 @@
     "chars": 29039,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-18"
   },
   "edpuzzle__tos": {
     "app_id": "edpuzzle",
     "type": "tos",
     "url": "https://edpuzzle.com/terms",
-    "last_checked": "2026-12-22T17:51:05Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://edpuzzle.com/terms",
     "status": "bot_check",
     "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed.",
-    "consecutive_failures": 12
+    "consecutive_failures": 13
   },
   "padlet__tos": {
     "app_id": "padlet",
     "type": "tos",
     "url": "https://padlet.com/about/terms",
-    "last_checked": "2026-12-22T17:51:05Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://legal.padlet.com/terms",
     "status": "ok",
@@ -2458,13 +2460,13 @@
     "chars": 24364,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "ixl__tos": {
     "app_id": "ixl",
     "type": "tos",
     "url": "https://www.ixl.com/termsofservice",
-    "last_checked": "2026-12-22T17:51:06Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://www.ixl.com/termsofservice",
     "status": "ok",
@@ -2473,14 +2475,14 @@
     "chars": 83606,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "last_changed": "2026-12-19"
   },
   "codecademy__tos": {
     "app_id": "codecademy",
     "type": "tos",
     "url": "https://www.codecademy.com/terms",
-    "last_checked": "2026-12-22T17:51:06Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://www.codecademy.com/terms",
     "status": "ok",
@@ -2489,13 +2491,13 @@
     "chars": 46367,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "youtube__privacy": {
     "app_id": "youtube",
     "type": "privacy",
     "url": "https://policies.google.com/privacy",
-    "last_checked": "2026-12-22T17:51:06Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://policies.google.com/privacy",
     "status": "ok",
@@ -2504,13 +2506,13 @@
     "chars": 64538,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "microsoft-education__privacy": {
     "app_id": "microsoft-education",
     "type": "privacy",
     "url": "https://privacy.microsoft.com/en-us/privacystatement",
-    "last_checked": "2026-12-22T17:51:06Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
     "status": "ok",
@@ -2519,13 +2521,13 @@
     "chars": 206440,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "grammarly-edu__privacy": {
     "app_id": "grammarly-edu",
     "type": "privacy",
     "url": "https://www.grammarly.com/privacy-policy",
-    "last_checked": "2026-12-22T17:51:06Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://superhuman.com/legal/privacy-policy",
     "status": "ok",
@@ -2534,13 +2536,13 @@
     "chars": 36797,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "slack__ai": {
     "app_id": "slack",
     "type": "ai",
     "url": "https://slack.com/trust/data-management/privacy-principles",
-    "last_checked": "2026-12-22T17:51:06Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://slack.com/trust/data-management/privacy-principles",
     "status": "ok",
@@ -2549,13 +2551,13 @@
     "chars": 6970,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   },
   "google-workspace__privacy": {
     "app_id": "google-workspace",
     "type": "privacy",
     "url": "https://policies.google.com/privacy",
-    "last_checked": "2026-12-22T17:51:06Z",
+    "last_checked": "2026-12-23T17:37:09Z",
     "http_status": 200,
     "final_url": "https://policies.google.com/privacy",
     "status": "ok",
@@ -2564,6 +2566,6 @@
     "chars": 64538,
     "first_seen": "2026-12-12",
     "consecutive_failures": 0,
-    "last_ok": "2026-12-22"
+    "last_ok": "2026-12-23"
   }
 }
