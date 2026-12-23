@@ -1,4 +1,4 @@
-/* PolicyWatch site script. Plain JavaScript, no libraries, no external requests.
+/* AI Privacy Policy Tracker site script. Plain JavaScript, no libraries, no external requests.
    Each page sets <body data-page="..."> and this file renders it from /data. */
 (function () {
   "use strict";
@@ -109,7 +109,7 @@
     if (header) {
       header.className = "site-header";
       header.innerHTML = `<div class="wrap site-header__inner">
-        <a class="brand" href="${ROOT}index.html">${MARK}<span>PolicyWatch</span></a>
+        <a class="brand" href="${ROOT}index.html">${MARK}<span>AI Privacy Policy Tracker</span></a>
         <nav class="site-nav" aria-label="Main">
           ${NAV.map(([href, label, key]) => `<a href="${ROOT}${href}"${key === page ? ' aria-current="page"' : ""}>${label}</a>`).join("")}
           <button class="theme-toggle" type="button" id="theme-toggle"></button>
@@ -120,7 +120,7 @@
     if (footer) {
       footer.className = "site-footer";
       footer.innerHTML = `<div class="wrap site-footer__grid">
-        <div><p><strong>PolicyWatch</strong> checks public privacy policies and terms every day and flags wording about AI and model training. It is not legal advice, and automated flags can be wrong. Always read the original page.</p>
+        <div><p><strong>AI Privacy Policy Tracker</strong> checks public privacy policies and terms every day and flags wording about AI and model training. It is not legal advice, and automated flags can be wrong. Always read the original page.</p>
         <p id="privacy-line">No ads, no cookies, no outside fonts.</p></div>
         <div><p><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a></p></div>
       </div>`;
@@ -335,7 +335,7 @@
         out.innerHTML = `<div class="page-head"><h1>App not found</h1><p>There's no app with the id “${esc(id)}”. <a href="apps.html">Browse all apps</a>.</p></div>`;
         return;
       }
-      document.title = `${app.name}: AI policy changes and opt-out | PolicyWatch`;
+      document.title = `${app.name}: AI policy changes and opt-out | AI Privacy Policy Tracker`;
       const byId = Object.fromEntries(apps.map((a) => [a.id, a]));
       const changes = (changesDoc.changes || []).filter((c) => c.app_id === app.id);
       const hist = (historyDoc.entries || []).filter((e) => (e.app_ids || []).includes(app.id))
@@ -356,9 +356,9 @@
         <div class="split">
           <div>
             <section class="section" style="margin-top:1rem" aria-labelledby="ch-h">
-              <div class="section__head"><h2 id="ch-h">Changes PolicyWatch detected</h2></div>
+              <div class="section__head"><h2 id="ch-h">Changes AI Privacy Policy Tracker detected</h2></div>
               ${changes.length ? `<ol class="docket">${changes.map((c) => changeItem(c, byId)).join("")}</ol>`
-                : `<div class="empty"><p>No changes detected yet. PolicyWatch compares these pages every day and will list edits here.</p></div>`}
+                : `<div class="empty"><p>No changes detected yet. AI Privacy Policy Tracker compares these pages every day and will list edits here.</p></div>`}
             </section>
             ${hist.length ? `<section class="section" aria-labelledby="hi-h"><div class="section__head"><h2 id="hi-h">Earlier history</h2><a href="timeline.html">Full timeline</a></div>
               <ol class="docket">${hist.map((e) => `<li class="docket__item" data-sev="${esc(e.impact)}"><div class="docket__date">${fmtDate(e.date)}</div><div>
@@ -434,7 +434,7 @@
       const entry = (idx.changes || []).find((x) => x.id === c.id);
       if (entry) ["reviewed", "reviewer_note", "severity"].forEach((k) => { if (k in entry) c[k] = entry[k]; });
       const app = (appsDoc.apps || []).find((a) => a.id === c.app_id);
-      document.title = `${c.app_name} ${c.doc_label} change, ${fmtDate(c.detected_at)} | PolicyWatch`;
+      document.title = `${c.app_name} ${c.doc_label} change, ${fmtDate(c.detected_at)} | AI Privacy Policy Tracker`;
       const url = safeUrl(c.url);
       const anyAI = (c.blocks || []).some((b) => b.ai_terms && b.ai_terms.length);
       out.innerHTML = `
@@ -543,7 +543,7 @@
           <div class="tl-item__date">${fmtDate(c.detected_at)}</div><div class="tl-item__dot" aria-hidden="true"></div>
           <div class="tl-item__body">
             <h3><a href="change.html?id=${encodeURIComponent(c.id)}">${esc(c.app_name)}: ${esc(c.doc_label)} changed</a></h3>
-            <div class="tl-item__meta"><span>${c.archived ? "Found in archived copies" : "Detected by PolicyWatch"}</span>${sevHTML(c.severity)}${reviewTag(c)}</div>
+            <div class="tl-item__meta"><span>${c.archived ? "Found in archived copies" : "Detected by AI Privacy Policy Tracker"}</span>${sevHTML(c.severity)}${reviewTag(c)}</div>
             <p class="tl-item__summary">${esc(c.summary)}</p>
             ${c.also && c.also.length ? `<p class="small muted">The same page also covers ${esc(c.also.join(", "))}.</p>` : ""}
             ${c.excerpt ? `<p class="docket__excerpt" style="margin-bottom:0.5rem">${hl(c.excerpt)}</p>` : ""}
@@ -560,7 +560,7 @@
         if (!launch && kind !== "historical") html += `<p class="notice notice--info">Daily tracking starts the first time the checker runs. After that, new changes appear at the top of this timeline, above the historical entries.</p>`;
         if (!list.length) { out.innerHTML = html + `<div class="empty"><h3>Nothing matches these filters</h3><p>Try “All” or clear the company filter.</p></div>`; return; }
         let year = null, launched = false, open = false;
-        const launchHTML = () => `<li class="tl-launch" aria-label="PolicyWatch started tracking on ${fmtDate(launch)}"><div class="tl-launch__date">${fmtDate(launch)}</div><div class="tl-launch__line">PolicyWatch started daily tracking here</div></li>`;
+        const launchHTML = () => `<li class="tl-launch" aria-label="AI Privacy Policy Tracker started tracking on ${fmtDate(launch)}"><div class="tl-launch__date">${fmtDate(launch)}</div><div class="tl-launch__line">AI Privacy Policy Tracker started daily tracking here</div></li>`;
         for (const i of list) {
           const y = yearOf(i.key);
           if (launch && !launched && kind === "all" && i.key < launch) {

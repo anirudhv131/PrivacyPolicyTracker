@@ -63,7 +63,7 @@ def head(title, desc, canonical, root, page, gc):
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(canonical)}">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="PolicyWatch">
+<meta property="og:site_name" content="AI Privacy Policy Tracker">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canonical)}">
@@ -96,10 +96,10 @@ def guide(app, apps, base, gc):
     n = int(o["friction"])
     name = app["name"]
     if n == 0:
-        title = f"Does {name} train AI on your data? | PolicyWatch"
+        title = f"Does {name} train AI on your data? | AI Privacy Policy Tracker"
         h1 = f"Does {name} train AI on your data?"
     else:
-        title = f"How to opt out of AI training on {name} | PolicyWatch"
+        title = f"How to opt out of AI training on {name} | AI Privacy Policy Tracker"
         h1 = f"How to opt out of AI training on {name}"
     first = (o.get("steps") or [""])[0]
     desc = clip(f"{verdict(app, n)} {first} Steps, sources and policy changes tracked daily.")
@@ -143,7 +143,7 @@ def guide(app, apps, base, gc):
   </section>
   <div class="guide__side">
     <section aria-labelledby="w-h">
-      <h2 id="w-h">Pages PolicyWatch checks every day</h2>
+      <h2 id="w-h">Pages AI Privacy Policy Tracker checks every day</h2>
       <ul class="plainlist">{docs}</ul>
       <p><a href="../app.html?id={e(app["id"])}">See every change detected for {e(name)}</a></p>
     </section>
@@ -163,7 +163,7 @@ def guide(app, apps, base, gc):
 
 
 def index_page(apps, base, gc):
-    title = "How to opt out of AI training: guides for every app | PolicyWatch"
+    title = "How to opt out of AI training: guides for every app | AI Privacy Policy Tracker"
     desc = clip(f"Step-by-step guides to stop {len(apps)} apps, including TikTok, Instagram, LinkedIn, ChatGPT and Zoom, from using your data to train AI. Each one is rated and sourced.")
     parts = []
     for cat in ("consumer", "workplace", "edtech"):
