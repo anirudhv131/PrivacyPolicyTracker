@@ -45,4 +45,4 @@ jobs:
             git commit -m "Rebuild opt-out guides"
             git pull --rebase --autostash
             git push
-          fi.github/workflows/guides.yml
+          fi
