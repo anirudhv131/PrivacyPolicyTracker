@@ -11,10 +11,11 @@
   const param = (k) => new URLSearchParams(location.search).get(k);
   const safeUrl = (u) => (typeof u === "string" && /^(https?:|mailto:)/i.test(u) ? u : null);
 
+  const ROOT = (document.body && document.body.dataset.root) || "";
   const cache = {};
   function load(name) {
     if (!cache[name]) {
-      cache[name] = fetch("data/" + name, { cache: "no-cache" }).then((r) => {
+      cache[name] = fetch(ROOT + "data/" + name, { cache: "no-cache" }).then((r) => {
         if (!r.ok) throw new Error(name + " returned " + r.status);
         return r.json();
       });
@@ -108,9 +109,9 @@
     if (header) {
       header.className = "site-header";
       header.innerHTML = `<div class="wrap site-header__inner">
-        <a class="brand" href="index.html">${MARK}<span>PolicyWatch</span></a>
+        <a class="brand" href="${ROOT}index.html">${MARK}<span>PolicyWatch</span></a>
         <nav class="site-nav" aria-label="Main">
-          ${NAV.map(([href, label, key]) => `<a href="${href}"${key === page ? ' aria-current="page"' : ""}>${label}</a>`).join("")}
+          ${NAV.map(([href, label, key]) => `<a href="${ROOT}${href}"${key === page ? ' aria-current="page"' : ""}>${label}</a>`).join("")}
           <button class="theme-toggle" type="button" id="theme-toggle"></button>
         </nav></div>`;
       setupTheme();
@@ -120,10 +121,28 @@
       footer.className = "site-footer";
       footer.innerHTML = `<div class="wrap site-footer__grid">
         <div><p><strong>PolicyWatch</strong> checks public privacy policies and terms every day and flags wording about AI and model training. It is not legal advice, and automated flags can be wrong. Always read the original page.</p>
-        <p>This site loads no trackers, ads, analytics or outside fonts.</p></div>
-        <div><p><a href="about.html">How it works</a><br><a href="about.html#status">Checker status</a><br><a href="about.html#help">Report a missed change</a></p></div>
+        <p id="privacy-line">No ads, no cookies, no outside fonts.</p></div>
+        <div><p><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a></p></div>
       </div>`;
     }
+    setupAnalytics();
+  }
+
+  // Anonymous visit counting with GoatCounter (no cookies, no personal data).
+  // Turned on by putting your GoatCounter code in data/settings.json.
+  function setupAnalytics() {
+    loadOpt("settings.json", {}).then((st) => {
+      const code = String((st && st.goatcounter) || "").trim().toLowerCase();
+      if (!/^[a-z0-9-]+$/.test(code)) return;
+      const line = $("#privacy-line");
+      if (line) line.innerHTML = `No ads, no cookies. Visits are counted anonymously with <a href="https://www.goatcounter.com/" rel="noopener noreferrer" target="_blank">GoatCounter</a>.`;
+      if (location.hostname === "localhost" || location.hostname === "127.0.0.1" || location.protocol === "file:") return;
+      const sc = document.createElement("script");
+      sc.async = true;
+      sc.src = "https://gc.zgo.at/count.js";
+      sc.dataset.goatcounter = `https://${code}.goatcounter.com/count`;
+      document.head.appendChild(sc);
+    });
   }
 
   function setupTheme() {
@@ -291,6 +310,7 @@
       </dl>
       ${o.notes ? `<p class="small">${esc(o.notes)}</p>` : ""}
       ${safeUrl(o.source) ? `<p class="small"><a href="${esc(o.source)}" rel="noopener noreferrer" target="_blank">Source for these steps</a></p>` : ""}
+      <p class="small"><a href="${ROOT}opt-out/${encodeURIComponent(app.id)}.html">Printable opt-out guide</a></p>
     </section>`;
   }
 
@@ -403,7 +423,7 @@
       const id = param("id");
       if (!id || !/^[\w.-]+$/.test(id)) throw new Error("No change was specified in the link");
       const [c, appsDoc] = await Promise.all([
-        fetch("data/changes/" + encodeURIComponent(id) + ".json", { cache: "no-cache" }).then((r) => {
+        fetch(ROOT + "data/changes/" + encodeURIComponent(id) + ".json", { cache: "no-cache" }).then((r) => {
           if (!r.ok) throw new Error("This change couldn't be found (it may have been an example that was cleared)");
           return r.json();
         }),
@@ -568,7 +588,7 @@
       const rated = apps.filter(isRated).sort((a, b) => b.optout.friction - a.optout.friction || a.name.localeCompare(b.name));
       const unrated = apps.filter((a) => !isRated(a));
       out.innerHTML = `<div class="table-scroll"><table class="directory"><thead><tr><th scope="col">App</th><th scope="col">Difficulty</th><th scope="col">How you opt out</th><th scope="col">Default</th></tr></thead><tbody>
-        ${rated.map((a) => `<tr><td class="directory__name"><a href="app.html?id=${encodeURIComponent(a.id)}">${esc(a.name)}</a><span class="directory__company">${esc(a.company)}</span></td>
+        ${rated.map((a) => `<tr><td class="directory__name"><a href="opt-out/${encodeURIComponent(a.id)}.html">${esc(a.name)}</a><span class="directory__company">${esc(a.company)}</span></td>
           <td data-label="Difficulty">${frictionHTML(a.optout.friction)}</td><td data-label="How">${esc(a.optout.method || "")}</td><td data-label="Default">${esc(a.optout.default || "")}</td></tr>`).join("")}
         </tbody></table></div>
         ${unrated.length ? `<p class="small muted" style="margin-top:1rem">${unrated.length} more apps haven't been rated yet: ${unrated.slice(0, 40).map((a) => `<a href="app.html?id=${encodeURIComponent(a.id)}">${esc(a.name)}</a>`).join(", ")}${unrated.length > 40 ? ", and others" : ""}.</p>` : ""}`;
@@ -592,7 +612,7 @@
   // ------------------------------------------------------------------ boot
   document.addEventListener("DOMContentLoaded", () => {
     const page = document.body.dataset.page;
-    renderChrome({ app: "apps", change: "home" }[page] || page);
+    renderChrome({ app: "apps", change: "home", guide: "leaderboard" }[page] || page);
     if (pages[page]) pages[page]();
   });
 })();

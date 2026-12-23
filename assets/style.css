@@ -299,7 +299,7 @@ mark, .hl {
 .app-head { padding-block: 2.5rem 1rem; }
 .app-head__meta { display: flex; gap: 0.5rem 1rem; flex-wrap: wrap; align-items: center; margin-top: 0.6rem; color: var(--ink-2); }
 .optout-card { background: var(--sheet); box-shadow: var(--shadow-sheet); border-radius: var(--radius-m); padding: 1.75rem; border-top: 5px solid var(--f-top, var(--rule)); }
-.optout-card[data-score="1"], .optout-card[data-score="2"] { --f-top: var(--green); }
+.optout-card[data-score="0"], .optout-card[data-score="1"], .optout-card[data-score="2"] { --f-top: var(--green); }
 .optout-card[data-score="3"] { --f-top: var(--amber); }
 .optout-card[data-score="4"], .optout-card[data-score="5"] { --f-top: var(--red); }
 .optout-card h2 { font-size: var(--step-2); margin-bottom: 0.75rem; }
@@ -416,3 +416,18 @@ mark, .hl {
   body { background: #fff; }
   .sheet, .diff, .optout-card, .summary-box { box-shadow: none; border: 1px solid #ccc; }
 }
+
+/* ---------- Opt-out guide pages ---------- */
+.crumbs { padding-top: 2rem; color: var(--ink-3); }
+.crumbs + .page-head { padding-top: 0.75rem; }
+.guide { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.guide__side section + section { margin-top: 2rem; }
+.guide__side h2, .guide + .section h2 { font-size: var(--step-1); margin-bottom: 0.6rem; }
+.plainlist { list-style: none; padding: 0; margin: 0 0 1rem; }
+.plainlist li { padding: 0.4rem 0; border-bottom: 1px solid var(--rule); }
+.guide-index { columns: 2 20rem; column-gap: 2.5rem; }
+.guide-index li { break-inside: avoid; }
+@media (max-width: 760px) { .guide { grid-template-columns: 1fr; } }
+.ranklist--plain li { grid-template-columns: 1fr; }
+.ranklist--plain li::before { content: none; }
+.ranklist--plain .friction { grid-column: 1; }
