@@ -5695,6 +5695,363 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "busuu",
+      "name": "Busuu",
+      "company": "Chegg",
+      "category": "edtech",
+      "homepage": "https://www.busuu.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.busuu.com/en/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.busuu.com/en/privacy",
+        "steps": [
+          "Busuu says audio from Speaking Practice and AI Conversations can be used to train its machine learning models, with human reviewers.",
+          "There's no setting to stop this. Email privacy@busuu.com to request deletion."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.busuu.com/en/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "speak",
+      "name": "Speak",
+      "company": "Speak",
+      "category": "edtech",
+      "homepage": "https://www.speak.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.speak.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.speak.com/privacy",
+        "steps": [
+          "Speak uses your voice recordings to improve its speech recognition and to train AI tools.",
+          "There's no training opt-out. You can turn off microphone access in your phone's settings, but the app needs it for lessons."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.speak.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "photomath",
+      "name": "Photomath",
+      "company": "Google",
+      "category": "edtech",
+      "homepage": "https://photomath.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://photomath.com/en/privacypolicy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request (object)",
+        "url": "mailto:privacy@photomath.com",
+        "steps": [
+          "Photomath uses the photos and feedback you send to improve its math solving and its AI.",
+          "There's no toggle. Email privacy@photomath.com to object or ask for deletion."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://photomath.com/en/privacypolicy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "company": "eBay",
+      "category": "consumer",
+      "homepage": "https://www.ebay.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "User Privacy Notice",
+          "url": "https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting (AI preferences)",
+        "url": "https://accountsettings.ebay.com/ai-preferences",
+        "steps": [
+          "eBay says it may use your personal data, like how you use the site, to train AI models.",
+          "Go to accountsettings.ebay.com/ai-preferences and object to AI training."
+        ],
+        "default": "Opted in",
+        "regions": "Only certain users",
+        "retroactive": "Unknown",
+        "source": "https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260",
+        "notes": "eBay says the objection option applies only to certain users.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "company": "Warp",
+      "category": "workplace",
+      "homepage": "https://www.warp.dev",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.warp.dev/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "App setting",
+        "url": "https://www.warp.dev/privacy-policy",
+        "steps": [
+          "Warp says it may use your data to train and fine-tune the models behind its AI features.",
+          "In Warp's settings, turn off AI input and output collection and choose not to share terminal data."
+        ],
+        "default": "Depends on settings",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.warp.dev/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt.new",
+      "company": "StackBlitz",
+      "category": "workplace",
+      "homepage": "https://bolt.new",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://stackblitz.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://bolt.new",
+        "steps": [
+          "Since October 7, 2026, Bolt can use your prompts, AI output and project files to train AI models and license them as de-identified datasets.",
+          "Turn it off in your account settings or email privacy@stackblitz.com."
+        ],
+        "default": "Opted in",
+        "regions": "Not EEA/UK/Switzerland",
+        "retroactive": "No (future content only)",
+        "source": "https://stackblitz.com/privacy-policy",
+        "notes": "Accounts in the EEA, UK and Switzerland are excluded.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "opus-clip",
+      "name": "Opus Clip",
+      "company": "Opus",
+      "category": "consumer",
+      "homepage": "https://www.opus.pro",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.opus.pro/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out (EU only by email)",
+        "url": "https://www.opus.pro/privacy-policy",
+        "steps": [
+          "Opus uses your videos, images and transcripts to improve its products and for AI research and model development.",
+          "Only EU/EEA users can opt out, by emailing Opus's privacy contact with the subject 'AI R&D – Opt-Out'."
+        ],
+        "default": "Opted in",
+        "regions": "EU/EEA only",
+        "retroactive": "Unknown",
+        "source": "https://www.opus.pro/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "captions",
+      "name": "Captions",
+      "company": "Mirage",
+      "category": "consumer",
+      "homepage": "https://mirage.app",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://mirage.app/legal/privacy-policy",
+          "active": true
+        },
+        {
+          "type": "privacy",
+          "label": "EEA Supplement",
+          "url": "https://mirage.app/legal/eea",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Privacy request form",
+        "url": "https://mirage.app/legal/privacy-policy",
+        "steps": [
+          "Captions uses your videos and images to train its AI models. Face and voice data is used with your consent.",
+          "There's no toggle. Object or withdraw consent through its Privacy Rights Requests form."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://mirage.app/legal/eea",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "company": "Riverside",
+      "category": "workplace",
+      "homepage": "https://riverside.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://riverside.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out (business plans only)",
+        "url": "https://riverside.com/privacy-policy",
+        "steps": [
+          "Riverside says your recordings and other content can be used to train its AI and machine learning models.",
+          "Only business-plan customers can opt out, through a written agreement."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://riverside.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "wayground",
+      "name": "Wayground (Quizizz)",
+      "company": "Wayground",
+      "category": "edtech",
+      "homepage": "https://wayground.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://wayground.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://wayground.com/privacy",
+        "steps": [
+          "Wayground says its AI providers can't train on your data, and what you upload is only used to make learning materials and improve the service."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://wayground.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "memrise",
+      "name": "Memrise",
+      "company": "Memrise",
+      "category": "edtech",
+      "homepage": "https://www.memrise.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.memrise.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Contact request (object)",
+        "url": "https://www.memrise.com/privacy",
+        "steps": [
+          "Memrise says your in-app conversations and messages are used to train its AI models.",
+          "There's no toggle. Contact Memrise through the link in its privacy policy to object."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.memrise.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
