@@ -9464,6 +9464,706 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "wealthfront",
+      "name": "Wealthfront",
+      "company": "Wealthfront",
+      "category": "consumer",
+      "homepage": "https://www.wealthfront.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.wealthfront.com/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Contact request",
+        "url": "https://www.wealthfront.com/legal/privacy",
+        "steps": [
+          "Since December 23, 2026, Wealthfront may use some of your personal information to train and improve its AI features.",
+          "There's no setting. Contact Wealthfront to withdraw consent."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.wealthfront.com/legal/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "monzo",
+      "name": "Monzo",
+      "company": "Monzo",
+      "category": "consumer",
+      "homepage": "https://monzo.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://monzo.com/legal/privacy-notice",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://monzo.com/legal/privacy-notice",
+        "steps": [
+          "Monzo says it may use your data to train its AI systems when anonymising it isn't possible.",
+          "There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://monzo.com/legal/privacy-notice",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "maven-clinic",
+      "name": "Maven Clinic",
+      "company": "Maven Clinic",
+      "category": "consumer",
+      "homepage": "https://www.mavenclinic.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.maven.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.maven.com/privacy",
+        "steps": [
+          "Maven says it may use data to train and fine-tune its AI models. Chatbot inputs are only used anonymized.",
+          "There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.maven.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "ovia",
+      "name": "Ovia Health",
+      "company": "Ovia Health",
+      "category": "consumer",
+      "homepage": "https://www.oviahealth.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.oviahealth.com/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.oviahealth.com/privacy-policy/",
+        "steps": [
+          "Ovia says it uses personal data to develop machine learning, large language models and other AI. It says it doesn't sell data for AI training.",
+          "There's no opt-out besides deleting your account."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.oviahealth.com/privacy-policy/",
+        "notes": "Ovia tracks fertility and pregnancy, so this is sensitive health data.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "clue",
+      "name": "Clue",
+      "company": "BioWink",
+      "category": "consumer",
+      "homepage": "https://helloclue.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://helloclue.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Privacy setting",
+        "url": "https://helloclue.com/privacy",
+        "steps": [
+          "Clue may use records of your AI interactions to improve and develop its AI features.",
+          "Turn off AI features or withdraw consent in your privacy settings."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://helloclue.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "company": "Stripe",
+      "category": "consumer",
+      "homepage": "https://stripe.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://stripe.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://stripe.com/privacy",
+        "steps": [
+          "Stripe says it trains AI models to power its services and catch fraud. That includes data from people who pay through Stripe at online stores.",
+          "Call recordings and transcripts with Stripe may also be used. There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://stripe.com/privacy",
+        "notes": "You may never have signed up for Stripe, but it processes your card when you buy from many websites.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "gemini-exchange",
+      "name": "Gemini (crypto exchange)",
+      "company": "Gemini Trust",
+      "category": "consumer",
+      "homepage": "https://www.gemini.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.gemini.com/legal/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.gemini.com/legal/privacy-policy",
+        "steps": [
+          "Gemini says it may use anonymized personal information to train AI models for internal use.",
+          "There's no opt-out for this."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.gemini.com/legal/privacy-policy",
+        "notes": "This is the crypto exchange, not Google's Gemini.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "splitwise",
+      "name": "Splitwise",
+      "company": "Splitwise",
+      "category": "consumer",
+      "homepage": "https://www.splitwise.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.splitwise.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.splitwise.com/privacy",
+        "steps": [
+          "Splitwise says the outside service that scans your receipts may train its algorithm on the receipts you upload.",
+          "There's no opt-out for this besides not using receipt scanning."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.splitwise.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "toast",
+      "name": "Toast",
+      "company": "Toast",
+      "category": "consumer",
+      "homepage": "https://pos.toasttab.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://pos.toasttab.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://pos.toasttab.com/privacy",
+        "steps": [
+          "Since December 15, 2026, Toast says it uses personal information to develop, train and deploy algorithms and AI models.",
+          "There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://pos.toasttab.com/privacy",
+        "notes": "Toast runs the card readers and online ordering at many restaurants, so it can have your data even if you never signed up.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "plaid",
+      "name": "Plaid",
+      "company": "Plaid",
+      "category": "consumer",
+      "homepage": "https://plaid.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://plaid.com/legal/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 3,
+        "method": "Delete data in Plaid Portal",
+        "url": "https://my.plaid.com/",
+        "steps": [
+          "Plaid says it may use your data to develop, train, test and deploy AI systems.",
+          "There's no AI-specific setting. You can disconnect apps and delete your data in Plaid Portal, and object to processing in some cases."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://plaid.com/legal/",
+        "notes": "Plaid connects your bank to apps like Venmo and budgeting tools.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "thumbtack",
+      "name": "Thumbtack",
+      "company": "Thumbtack",
+      "category": "consumer",
+      "homepage": "https://www.thumbtack.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.thumbtack.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.thumbtack.com/privacy",
+        "steps": [
+          "Thumbtack and its providers may use AI tools like large language models to process your information, including to train its internal systems.",
+          "There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.thumbtack.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "fandango",
+      "name": "Fandango and Rotten Tomatoes",
+      "company": "Versant",
+      "category": "consumer",
+      "homepage": "https://www.fandango.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.versantprivacy.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.versantprivacy.com/privacy",
+        "steps": [
+          "The privacy policy covering Fandango and Rotten Tomatoes lists training its internal systems, including AI and agentic AI tools, as a use of your data.",
+          "There's no AI-specific opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.versantprivacy.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "siriusxm",
+      "name": "SiriusXM",
+      "company": "Sirius XM",
+      "category": "consumer",
+      "homepage": "https://www.siriusxm.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.siriusxm.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.siriusxm.com/privacy-policy",
+        "steps": [
+          "SiriusXM says chats with its AI support agent may be kept and used so the agent can learn and improve.",
+          "The only way to avoid it is not using the chat."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.siriusxm.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "writer",
+      "name": "Writer",
+      "company": "Writer",
+      "category": "workplace",
+      "homepage": "https://writer.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://writer.com/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://writer.com/privacy-policy/",
+        "steps": [
+          "Writer says it won't use the data you give it, including inputs and outputs, to train its models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://writer.com/privacy-policy/",
+        "notes": "Its models are trained on public and licensed data, which may include personal information.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "ahrefs",
+      "name": "Ahrefs",
+      "company": "Ahrefs",
+      "category": "workplace",
+      "homepage": "https://ahrefs.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://ahrefs.com/legal/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://ahrefs.com/legal/privacy-policy",
+        "steps": [
+          "Ahrefs says it uses your information to improve its AI products, including by training its machine learning models.",
+          "There's no opt-out for this."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://ahrefs.com/legal/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "piktochart",
+      "name": "Piktochart",
+      "company": "Piktochart",
+      "category": "workplace",
+      "homepage": "https://piktochart.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://piktochart.com/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request",
+        "url": "mailto:ai-privacy@piktochart.com",
+        "steps": [
+          "By default, everything you make and upload in Piktochart is included in its AI training program.",
+          "Email ai-privacy@piktochart.com to opt out. It only covers future use."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "No (future use only)",
+        "source": "https://piktochart.com/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "fox-news",
+      "name": "Fox News",
+      "company": "Fox Corporation",
+      "category": "consumer",
+      "homepage": "https://www.foxnews.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.foxnews.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.foxnews.com/privacy-policy",
+        "steps": [
+          "Fox says it may use your information to train its technologies, including through large language models.",
+          "There's no AI-specific opt-out. The opt-out links only cover targeted ads and sales."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.foxnews.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "photopea",
+      "name": "Photopea",
+      "company": "Photopea",
+      "category": "consumer",
+      "homepage": "https://www.photopea.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.photopea.com/privacy.html",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.photopea.com/privacy.html",
+        "steps": [
+          "Photopea says files you open in it are never sent anywhere and aren't used for any other purpose."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.photopea.com/privacy.html",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "fitbit",
+      "name": "Fitbit",
+      "company": "Google",
+      "category": "consumer",
+      "homepage": "https://www.fitbit.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://support.google.com/product-documentation/answer/14815921",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://support.google.com/product-documentation/answer/14815921",
+        "steps": [
+          "Fitbit says it uses your information to develop new features and services, which may include generative AI models.",
+          "There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://support.google.com/product-documentation/answer/14815921",
+        "notes": "Fitbit collects health data like heart rate and sleep.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "mailbox-org",
+      "name": "mailbox.org",
+      "company": "Heinlein Support",
+      "category": "consumer",
+      "homepage": "https://mailbox.org",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://mailbox.org/en/data-protection/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://mailbox.org/en/data-protection/",
+        "steps": [
+          "mailbox.org says your data is only used for the stated purposes and isn't evaluated or shared for anything else."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://mailbox.org/en/data-protection/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "fireflies",
+      "name": "Fireflies.ai",
+      "company": "Fireflies",
+      "category": "workplace",
+      "homepage": "https://fireflies.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://fireflies.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://fireflies.ai/privacy",
+        "steps": [
+          "Fireflies says it doesn't use your personal information or meeting content to train AI, and bars its vendors from doing so."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://fireflies.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "synthesia",
+      "name": "Synthesia",
+      "company": "Synthesia",
+      "category": "workplace",
+      "homepage": "https://www.synthesia.io",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.synthesia.io/legal/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.synthesia.io/legal/privacy-policy",
+        "steps": [
+          "Synthesia processes your usage data and the content you give it to enhance its models' capabilities and safety.",
+          "There's no opt-out for this. Avatar face data is used to fine-tune your own avatar."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.synthesia.io/legal/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
