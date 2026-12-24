@@ -4,11 +4,13 @@ guide without running JavaScript.
 
 Run it after changing data/apps.json:
     python scripts/build_guides.py
-It only reads data/apps.json and data/settings.json.
+It reads data/apps.json, data/settings.json and data/changes.json, and also
+writes the alert feeds: feed.xml (every AI-related change) and feeds/<app>.xml.
 """
 import html
 import json
-from datetime import date
+from datetime import date, datetime, timezone
+from email.utils import format_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,11 +31,12 @@ DOC = {"privacy": "Privacy Policy", "tos": "Terms of Service", "ai": "AI / data-
 e = lambda s: html.escape(str(s or ""), quote=True)
 
 
+GRADE = {0: "A", 1: "B", 2: "C", 3: "D", 4: "E", 5: "F"}
+
+
 def friction_html(n):
-    pips = "".join(f'<span class="friction__pip{" is-on" if i <= n else ""}"></span>' for i in range(1, 6))
-    label = FRICTION[0][0] if n == 0 else f"{n} – {FRICTION[n][0]}"
-    return (f'<span class="friction" data-score="{n}"><span class="friction__pips" aria-hidden="true">{pips}</span>'
-            f'<span class="friction__label"><span class="visually-hidden">Opt-out difficulty </span>{e(label)}</span></span>')
+    return (f'<span class="friction" data-score="{n}"><span class="grade" data-score="{n}" aria-hidden="true">{GRADE[n]}</span>'
+            f'<span class="friction__label"><span class="visually-hidden">Grade {GRADE[n]}: </span>{e(FRICTION[n][0])}</span></span>')
 
 
 def verdict(app, n):
@@ -140,6 +143,7 @@ def guide(app, apps, base, gc):
     <dl class="facts">{facts}<dt>Checked</dt><dd>{e(checked_txt)}</dd></dl>
     {notes}
     {src}
+    <div data-share-app="{e(app["id"])}"></div>
   </section>
   <div class="guide__side">
     <section aria-labelledby="w-h">
@@ -148,8 +152,16 @@ def guide(app, apps, base, gc):
       <p><a href="../app.html?id={e(app["id"])}">See every change detected for {e(name)}</a></p>
     </section>
     <section aria-labelledby="s-h">
-      <h2 id="s-h">What the score means</h2>
-      <p class="small">{e(FRICTION[n][0])}: {e(FRICTION[n][1])} Scores run from 1 (one click) to 5 (no real opt-out). <a href="../leaderboard.html">See how every app ranks</a>.</p>
+      <h2 id="s-h">What the grade means</h2>
+      <p class="small">Grade {GRADE[n]}, {e(FRICTION[n][0].lower())}: {e(FRICTION[n][1])} Grades run from A (the company says it doesn't train on your content) to F (no real opt-out). <a href="../leaderboard.html">See every app's grade</a>.</p>
+    </section>
+    <section aria-labelledby="a-h">
+      <h2 id="a-h">Get alerts</h2>
+      <div data-alerts-app="{e(app["id"])}"><p class="small"><a href="../feeds/{e(app["id"])}.xml">RSS feed of {e(name)} policy changes</a></p></div>
+    </section>
+    <section aria-labelledby="c-h">
+      <h2 id="c-h">Check your other apps</h2>
+      <p class="small">Pick the apps you use and get your own grade. <a href="../check.html">Check my apps</a></p>
     </section>
   </div>
 </div>
@@ -174,11 +186,65 @@ def index_page(apps, base, gc):
         parts.append(f'<section class="section" aria-labelledby="c-{cat}"><h2 id="c-{cat}">{e(CAT[cat])}</h2><ul class="ranklist ranklist--plain guide-index">{items}</ul></section>')
     body = f"""<header class="page-head">
   <h1>How to opt out of AI training</h1>
-  <p>Guides for {len(apps)} apps. Each one says whether the company trains AI on your content, how to stop it, how hard that is, and where the information comes from.</p>
+  <p>Guides for {len(apps)} apps, each graded from A (doesn't train on your content) to F (no real way out). Each one says whether the company trains AI on your content, how to stop it, and where the information comes from. <a href="../check.html">Get a grade for the apps you use</a>.</p>
 </header>
 {"".join(parts)}
 """
     return head(title, desc, f"{base}opt-out/", "../", "guide", gc) + body + FOOT
+
+
+def rss_date(s):
+    try:
+        d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            d = datetime.fromisoformat(str(s)[:10])
+        except ValueError:
+            d = datetime.now(timezone.utc)
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return format_datetime(d)
+
+
+def rss(title, link, desc, self_url, items):
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
+           f"<title>{e(title)}</title><link>{e(link)}</link><description>{e(desc)}</description><language>en</language>",
+           f'<atom:link href="{e(self_url)}" rel="self" type="application/rss+xml"/>']
+    for it in items:
+        out.append(f"<item><title>{e(it['title'])}</title><link>{e(it['link'])}</link><guid isPermaLink=\"false\">{e(it['guid'])}</guid>"
+                   f"<pubDate>{rss_date(it['date'])}</pubDate><description>{e(it['desc'])}</description></item>")
+    out.append("</channel></rss>")
+    return "\n".join(out) + "\n"
+
+
+def write_feeds(apps, base):
+    """feed.xml lists every AI-related change; feeds/<id>.xml lists one app's."""
+    path = DATA / "changes.json"
+    changes = json.loads(path.read_text(encoding="utf-8")).get("changes", []) if path.exists() else []
+    changes = [c for c in changes if c.get("ai_related") and not c.get("example")]
+    changes.sort(key=lambda c: str(c.get("detected_at", "")), reverse=True)
+
+    def item(c):
+        return {"title": f"{c.get('app_name')}: {c.get('doc_label') or 'policy'} changed",
+                "link": f"{base}change.html?id={c.get('id')}", "guid": str(c.get("id")),
+                "date": c.get("detected_at"), "desc": c.get("summary") or ""}
+    (ROOT / "feed.xml").write_text(rss("AI Privacy Policy Tracker: AI policy changes", base,
+                                       "New AI-training wording in the privacy policies and terms of popular apps.",
+                                       f"{base}feed.xml", [item(c) for c in changes[:50]]), encoding="utf-8")
+    fd = ROOT / "feeds"
+    fd.mkdir(exist_ok=True)
+    keep = set()
+    for a in apps:
+        mine = [item(c) for c in changes if c.get("app_id") == a["id"]][:30]
+        name = f"{a['id']}.xml"
+        (fd / name).write_text(rss(f"{a['name']}: AI policy changes | AI Privacy Policy Tracker", f"{base}opt-out/{a['id']}.html",
+                                   f"Changes to {a['name']}'s privacy policy and terms that mention AI or model training.",
+                                   f"{base}feeds/{name}", mine), encoding="utf-8")
+        keep.add(name)
+    for p in fd.glob("*.xml"):
+        if p.name not in keep:
+            p.unlink()
 
 
 def main():
@@ -199,9 +265,11 @@ def main():
         if p.name not in keep:
             p.unlink()
 
+    write_feeds(apps, base)
+
     today = date.today().isoformat()
-    urls = [("", "daily"), ("timeline.html", "weekly"), ("apps.html", "weekly"), ("leaderboard.html", "weekly"),
-            ("about.html", "monthly"), ("opt-out/", "weekly")] + [(f"opt-out/{a['id']}.html", "monthly") for a in apps]
+    urls = [("", "daily"), ("check.html", "weekly"), ("timeline.html", "weekly"), ("apps.html", "weekly"), ("leaderboard.html", "weekly"),
+            ("press.html", "weekly"), ("about.html", "monthly"), ("opt-out/", "weekly")] + [(f"opt-out/{a['id']}.html", "monthly") for a in apps]
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for path, freq in urls:
         xml.append(f"  <url><loc>{e(base + path)}</loc><lastmod>{today}</lastmod><changefreq>{freq}</changefreq></url>")
