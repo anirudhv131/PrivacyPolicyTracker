@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Privacy Policy Tracker: catch AI training changes in privacy policies</title>
-<meta name="description" content="AI Privacy Policy Tracker checks the privacy policies of 100+ apps every day for new AI-training wording, shows exactly what changed, and explains how to opt out.">
+<meta name="description" content="AI Privacy Policy Tracker checks the privacy policies of 300 apps every day for new AI-training wording, shows exactly what changed, and explains how to opt out.">
 <link rel="canonical" href="https://anirudhv131.github.io/PrivacyPolicyTracker/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Privacy Policy Tracker">
 <meta property="og:title" content="AI Privacy Policy Tracker: catch AI training changes in privacy policies">
-<meta property="og:description" content="AI Privacy Policy Tracker checks the privacy policies of 100+ apps every day for new AI-training wording, shows exactly what changed, and explains how to opt out.">
+<meta property="og:description" content="AI Privacy Policy Tracker checks the privacy policies of 300 apps every day for new AI-training wording, shows exactly what changed, and explains how to opt out.">
 <meta property="og:url" content="https://anirudhv131.github.io/PrivacyPolicyTracker/">
 <meta name="twitter:card" content="summary">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="AI Privacy Policy Tracker: AI policy changes" href="feed.xml">
 <script>
   document.documentElement.classList.add("js");
   try { var t = localStorage.getItem("pw-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -29,9 +30,10 @@
 <section class="hero" aria-labelledby="hero-h">
   <div>
     <h1 id="hero-h">Your data is training AI right now.</h1>
-    <p class="hero__lede">Apps quietly rewrite their privacy policies and terms so that what you post, upload and type can train AI models. AI Privacy Policy Tracker reads those pages for 100+ consumer, workplace and school apps every day, shows you exactly what changed, and tells you how to opt out.</p>
+    <p class="hero__lede">Apps quietly rewrite their privacy policies and terms so that what you post, upload and type can train AI models. AI Privacy Policy Tracker reads those pages for 300 consumer, workplace and school apps every day, shows you exactly what changed, and tells you how to opt out.</p>
     <div class="hero__actions">
-      <a class="btn btn--primary" href="#recent">See recent changes</a>
+      <a class="btn btn--primary" href="check.html">Check your apps</a>
+      <a class="btn btn--quiet" href="#recent">See recent changes</a>
       <a class="btn btn--quiet" href="opt-out/">How to opt out, app by app</a>
     </div>
     <p class="hero__status" id="hero-status">Loading the latest check…</p>
@@ -41,6 +43,17 @@
     <p class="sheet__clause">We use the content you upload to provide the Service<span class="redline-del">.</span><span class="redline-ins"> and to <mark>train</mark> our <mark>artificial intelligence models</mark> and those of our partners.</span></p>
     <figcaption class="sheet__note">An example of the kind of one-line edit that's easy to miss in a 9,000-word policy.</figcaption>
   </figure>
+</section>
+
+<section class="stat-band" aria-labelledby="stat-num">
+  <div>
+    <p class="stat-band__big" id="stat-num">Loading…</p>
+    <p class="stat-band__sub" id="stat-sub"></p>
+    <p class="small" style="margin-top:1rem"><a href="leaderboard.html">See every app's grade</a><br><a href="check.html">Get your own grade</a></p>
+  </div>
+  <ul class="stat-bars" id="stat-bars" aria-label="Apps by grade"></ul>
+  <div class="cite"><p class="cite__text" id="cite-text"></p><button type="button" class="btn btn--quiet" id="cite-copy" data-copy="">Copy citation</button>
+    <a class="small" href="press.html">Data for reporters</a></div>
 </section>
 
 <div class="split section" id="recent">
@@ -56,6 +69,10 @@
       <h2 id="hard-h">Hardest to opt out of</h2>
       <div id="hardest"></div>
       <p class="small" style="margin-top:0.75rem"><a href="leaderboard.html">Full opt-out ranking</a></p>
+    </section>
+    <section class="aside-block" aria-labelledby="alert-h">
+      <h2 id="alert-h">Get alerts</h2>
+      <div id="alerts-home"></div>
     </section>
     <section class="aside-block" aria-labelledby="past-h">
       <h2 id="past-h">Before we started watching</h2>
