@@ -5249,6 +5249,452 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "oura",
+      "name": "Oura",
+      "company": "Oura Health",
+      "category": "consumer",
+      "homepage": "https://ouraring.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://ouraring.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request (object)",
+        "url": "mailto:dataprotection@ouraring.com",
+        "steps": [
+          "Oura says it may use your personal data, including health data from the ring, to build and improve its own AI and machine learning features.",
+          "There's no setting for this. Email dataprotection@ouraring.com to object."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://ouraring.com/privacy-policy",
+        "notes": "Oura says it doesn't sell your data to train other companies' AI.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "uber",
+      "name": "Uber",
+      "company": "Uber",
+      "category": "consumer",
+      "homepage": "https://www.uber.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "US Privacy Notice",
+          "url": "https://www.uber.com/legal/en/document/?name=privacy-notice&country=united-states&lang=en",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://privacy.uber.com/us",
+        "steps": [
+          "Uber says it uses your data for research and development, including training machine learning models.",
+          "There's no opt-out for that. At privacy.uber.com/us you can opt out of Uber selling or sharing your data, which includes call recordings sold to AI developers."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.uber.com/legal/en/document/?name=privacy-notice&country=united-states&lang=en",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "company": "PayPal",
+      "category": "consumer",
+      "homepage": "https://www.paypal.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Statement",
+          "url": "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.paypal.com/myaccount/privacy/",
+        "steps": [
+          "PayPal's privacy statement says it may use your personal information to train its AI models.",
+          "There's no opt-out for training. Under Data and Privacy in your settings you can turn off sharing with merchants for personalized shopping."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "cash-app",
+      "name": "Cash App",
+      "company": "Block",
+      "category": "consumer",
+      "homepage": "https://cash.app",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://cash.app/legal/us/en-us/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://cash.app/legal/us/en-us/privacy",
+        "steps": [
+          "Cash App says it may use your data to improve its services, including by training AI and machine learning models.",
+          "There's no opt-out for this in the policy."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://cash.app/legal/us/en-us/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "betterhelp",
+      "name": "BetterHelp",
+      "company": "Teladoc Health",
+      "category": "consumer",
+      "homepage": "https://www.betterhelp.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.betterhelp.com/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.betterhelp.com/privacy/",
+        "steps": [
+          "BetterHelp says it doesn't use your therapy messages, journals, worksheets or sessions to train AI models unless you agree to it."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.betterhelp.com/privacy/",
+        "notes": "In 2023 the FTC fined BetterHelp $7.8 million for sharing health data with advertisers.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "company": "Airbnb",
+      "category": "consumer",
+      "homepage": "https://www.airbnb.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.airbnb.com/help/article/3175",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://www.airbnb.com/account-settings/privacy",
+        "steps": [
+          "Airbnb says it uses your personal information to develop and improve its AI.",
+          "Go to Menu > Account settings > Privacy. Under Data privacy, uncheck the option about helping improve AI-powered features."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.airbnb.com/help/article/4097",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "peloton",
+      "name": "Peloton",
+      "company": "Peloton",
+      "category": "consumer",
+      "homepage": "https://www.onepeloton.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.onepeloton.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://members.onepeloton.com/preferences/privacy",
+        "steps": [
+          "Peloton uses your data to build, train and improve its machine learning models.",
+          "In your Profile, go to Preferences > Privacy and turn off Personalized Experiences."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.onepeloton.com/privacy-policy",
+        "notes": "Data sent to outside AI providers is de-identified and not used to train their general models.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "epic-games",
+      "name": "Epic Games (Fortnite)",
+      "company": "Epic Games",
+      "category": "consumer",
+      "homepage": "https://www.epicgames.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.epicgames.com/site/en-US/privacypolicy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.epicgames.com/site/en-US/privacypolicy",
+        "steps": [
+          "Epic says it may use your data to train machine learning models that detect and moderate toxic or harmful content.",
+          "There's no opt-out for this."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.epicgames.com/site/en-US/privacypolicy",
+        "notes": "This is moderation AI, not chatbots or image generators.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "luma",
+      "name": "Luma AI (Dream Machine)",
+      "company": "Luma AI",
+      "category": "consumer",
+      "homepage": "https://lumalabs.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://lumalabs.ai/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://lumalabs.ai/legal/privacy",
+        "steps": [
+          "Luma says it uses your prompts and uploaded images and videos to train its AI models.",
+          "There's no opt-out. You can request deletion at hello@lumalabs.ai."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://lumalabs.ai/legal/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "company": "Pika Labs",
+      "category": "consumer",
+      "homepage": "https://pika.art",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://pika.art/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://pika.art/privacy-policy",
+        "steps": [
+          "Pika says it may use your inputs and outputs to improve its AI models, where the law allows or with your consent.",
+          "There's no training opt-out in the policy. Data used to make your 'AI Self' isn't used to train other models."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://pika.art/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "company": "HeyGen",
+      "category": "workplace",
+      "homepage": "https://www.heygen.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.heygen.com/policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request",
+        "url": "https://www.heygen.com/policy",
+        "steps": [
+          "HeyGen says your voice, scripts, images and videos may be used to train its models, including avatar models.",
+          "To opt out, email HeyGen's privacy address listed in its privacy policy."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.heygen.com/policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "wordtune",
+      "name": "Wordtune",
+      "company": "AI21 Labs",
+      "category": "consumer",
+      "homepage": "https://www.wordtune.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.wordtune.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request",
+        "url": "mailto:privacy@wordtune.com",
+        "steps": [
+          "Wordtune says it may use your data, including in de-identified form, to develop and train its products.",
+          "Email privacy@wordtune.com to opt out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.wordtune.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "fathom",
+      "name": "Fathom",
+      "company": "Fathom",
+      "category": "workplace",
+      "homepage": "https://www.fathom.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.fathom.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://www.fathom.ai/privacy",
+        "steps": [
+          "Fathom may turn your meeting recordings and transcripts into de-identified data to train its own AI models.",
+          "Open your Fathom account settings and turn this off."
+        ],
+        "default": "Depends on settings",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.fathom.ai/privacy",
+        "notes": "Fathom says OpenAI and Anthropic can't train on your meetings.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "tldv",
+      "name": "tl;dv",
+      "company": "tldx Solutions",
+      "category": "workplace",
+      "homepage": "https://tldv.io",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://tldv.io/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://tldv.io/privacy/",
+        "steps": [
+          "tl;dv says it doesn't use your recordings or transcripts to train its own or anyone else's models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://tldv.io/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
