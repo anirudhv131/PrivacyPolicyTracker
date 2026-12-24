@@ -6497,6 +6497,292 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "company": "Gumroad",
+      "category": "workplace",
+      "homepage": "https://gumroad.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://gumroad.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://gumroad.com/privacy",
+        "steps": [
+          "Gumroad says it doesn't use data from its AI features for advertising or to train its own models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://gumroad.com/privacy",
+        "notes": "The policy doesn't say what its outside AI providers may do.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "ecosia",
+      "name": "Ecosia",
+      "company": "Ecosia",
+      "category": "consumer",
+      "homepage": "https://www.ecosia.org",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.ecosia.org/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request",
+        "url": "mailto:support@ecosia.org",
+        "steps": [
+          "With your consent, Ecosia may review a small anonymised sample of AI Chat conversations to improve its answers.",
+          "Email support@ecosia.org to opt out."
+        ],
+        "default": "Only with consent",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.ecosia.org/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "kagi",
+      "name": "Kagi",
+      "company": "Kagi",
+      "category": "consumer",
+      "homepage": "https://kagi.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://kagi.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://kagi.com/privacy",
+        "steps": [
+          "Kagi doesn't train on your searches or Assistant chats, and it uses AI providers that don't save or train on your data whenever possible.",
+          "Assistant threads are deleted after one day by default."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://kagi.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "company": "Walmart",
+      "category": "consumer",
+      "homepage": "https://www.walmart.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://corporate.walmart.com/privacy-security/walmart-privacy-notice",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://corporate.walmart.com/privacy-security/walmart-privacy-notice",
+        "steps": [
+          "Walmart's privacy notice lists 'training our AI' as one way it uses your personal information.",
+          "There's no opt-out for this. 'Your Privacy Choices' only covers targeted ads and sale or sharing."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://corporate.walmart.com/privacy-security/walmart-privacy-notice",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "cvs",
+      "name": "CVS Pharmacy",
+      "company": "CVS Health",
+      "category": "consumer",
+      "homepage": "https://www.cvs.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.cvs.com/help/privacy_policy.jsp",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.cvs.com/account/compliance/do-not-sell",
+        "steps": [
+          "CVS says it may talk to you through bots trained on your inputs using AI.",
+          "There's no opt-out for this. The Do Not Sell page only covers sale, sharing and targeted ads."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.cvs.com/help/privacy_policy.jsp",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "goodnotes",
+      "name": "Goodnotes",
+      "company": "Goodnotes",
+      "category": "edtech",
+      "homepage": "https://www.goodnotes.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.goodnotes.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in only)",
+        "url": "https://www.goodnotes.com/privacy-policy",
+        "steps": [
+          "Goodnotes only trains its AI on your notebook content if you give explicit opt-in consent.",
+          "If you said yes and want to undo it, email legal@goodnotes.com."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.goodnotes.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "zoho",
+      "name": "Zoho",
+      "company": "Zoho",
+      "category": "workplace",
+      "homepage": "https://www.zoho.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.zoho.com/privacy.html",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.zoho.com/privacy.html",
+        "steps": [
+          "Zoho may use anonymized pieces of your data to improve its algorithms, and your organization's data to build models just for your organization.",
+          "There's no AI-specific opt-out in the policy."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.zoho.com/privacy.html",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "mem",
+      "name": "Mem",
+      "company": "Mem Labs",
+      "category": "workplace",
+      "homepage": "https://get.mem.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://get.mem.ai/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://get.mem.ai/privacy-policy",
+        "steps": [
+          "Mem says it doesn't use your personal information or notes to train AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://get.mem.ai/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "company": "Dynalist",
+      "category": "workplace",
+      "homepage": "https://obsidian.md",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://obsidian.md/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://obsidian.md/privacy",
+        "steps": [
+          "Obsidian saves your notes on your device and never sends them to its servers, so there's nothing for it to train on.",
+          "Sync and Publish are optional paid add-ons."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://obsidian.md/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
