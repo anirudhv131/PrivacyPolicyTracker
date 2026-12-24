@@ -7572,6 +7572,512 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "ente",
+      "name": "Ente Photos",
+      "company": "Ente",
+      "category": "consumer",
+      "homepage": "https://ente.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://ente.com/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://ente.com/privacy/",
+        "steps": [
+          "Ente's photos are end-to-end encrypted, so it says it can't see them, let alone train on them."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://ente.com/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "irobot",
+      "name": "iRobot (Roomba)",
+      "company": "iRobot",
+      "category": "consumer",
+      "homepage": "https://www.irobot.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.irobot.com/en_US/privacy-policy.html",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.irobot.com/en_US/privacy-policy.html",
+        "steps": [
+          "iRobot says it doesn't use your personal data to train AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.irobot.com/en_US/privacy-policy.html",
+        "notes": "Roombas with cameras collect obstacle images of your home.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "wyze",
+      "name": "Wyze",
+      "company": "Wyze",
+      "category": "consumer",
+      "homepage": "https://www.wyze.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.wyze.com/policies/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in only)",
+        "url": "https://www.wyze.com/policies/privacy-policy",
+        "steps": [
+          "Wyze only uses Descriptive Alert videos to improve its models if you consent.",
+          "To stop other non-personal video data use, email privacy@wyze.com."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.wyze.com/policies/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit r1",
+      "company": "Rabbit",
+      "category": "consumer",
+      "homepage": "https://www.rabbit.tech",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.rabbit.tech/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Device setting",
+        "url": "https://www.rabbit.tech/privacy",
+        "steps": [
+          "Rabbit may use your inputs and outputs to train its models unless you opt out.",
+          "In settings, go to account > model training and turn off 'help improve rabbit's models'."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.rabbit.tech/privacy",
+        "notes": "This doesn't stop the outside AI providers Rabbit uses from training.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "bee",
+      "name": "Bee (Amazon)",
+      "company": "Amazon",
+      "category": "consumer",
+      "homepage": "https://www.bee.computer",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://www.bee.computer/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.bee.computer/privacy",
+        "steps": [
+          "Bee is now Amazon's. Its notice says Amazon uses data to develop its generative AI models and uses voice input to improve its services.",
+          "There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.bee.computer/privacy",
+        "notes": "Bee is a wearable that records conversations around you.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "threema",
+      "name": "Threema",
+      "company": "Threema",
+      "category": "consumer",
+      "homepage": "https://threema.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy",
+          "url": "https://threema.com/en/why-threema/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://threema.com/en/why-threema/privacy",
+        "steps": [
+          "Threema collects very little data and deletes messages from its servers once they're delivered. It doesn't mention AI training."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://threema.com/en/why-threema/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "capital-one",
+      "name": "Capital One",
+      "company": "Capital One",
+      "category": "consumer",
+      "homepage": "https://www.capitalone.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Online Privacy Policy",
+          "url": "https://www.capitalone.com/privacy/online-privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.capitalone.com/privacy/online-privacy-policy/",
+        "steps": [
+          "Capital One says it may use your data to develop and train models for things like fraud prevention and personalization.",
+          "There's no opt-out for model training."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.capitalone.com/privacy/online-privacy-policy/",
+        "notes": "Capital One also owns Discover.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "robinhood",
+      "name": "Robinhood",
+      "company": "Robinhood",
+      "category": "consumer",
+      "homepage": "https://robinhood.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://robinhood.com/us/en/support/articles/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://robinhood.com/us/en/support/articles/privacy-policy/",
+        "steps": [
+          "Robinhood says what you type into its chatbots and AI features may be used to train its AI.",
+          "There's no opt-out. Questions go to privacy@robinhood.com."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://robinhood.com/us/en/support/articles/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "company": "Ford",
+      "category": "consumer",
+      "homepage": "https://www.ford.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://www.ford.com/help/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.ford.com/help/privacy/",
+        "steps": [
+          "Ford says it may use your personal information to develop and improve its AI.",
+          "There's no AI-specific opt-out. Connecticut residents are excluded from LLM training."
+        ],
+        "default": "Opted in",
+        "regions": "All except Connecticut (LLMs)",
+        "retroactive": "Unknown",
+        "source": "https://www.ford.com/help/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "intuit",
+      "name": "Intuit (TurboTax, Credit Karma, QuickBooks)",
+      "company": "Intuit",
+      "category": "consumer",
+      "homepage": "https://www.intuit.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Global Privacy Statement",
+          "url": "https://www.intuit.com/privacy/statement/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.intuit.com/privacy/statement/",
+        "steps": [
+          "Intuit says it uses your data to train its AI and machine learning models. That covers TurboTax, Credit Karma, QuickBooks and Mailchimp.",
+          "There's no AI-specific opt-out. You can request access or deletion in the Intuit Privacy Center."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.intuit.com/privacy/statement/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "t-mobile",
+      "name": "T-Mobile",
+      "company": "T-Mobile",
+      "category": "consumer",
+      "homepage": "https://www.t-mobile.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://www.t-mobile.com/privacy-center/our-practices/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.t-mobile.com/privacy-center/our-practices/privacy-policy",
+        "steps": [
+          "T-Mobile says it uses your personal data to train AI models, for example to improve its network and customer service.",
+          "There's no AI-training opt-out. The Privacy Dashboard only covers consent-based choices and profiling."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.t-mobile.com/privacy-center/our-practices/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "numerade",
+      "name": "Numerade",
+      "company": "Numerade",
+      "category": "edtech",
+      "homepage": "https://www.numerade.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.numerade.com/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.numerade.com/privacy-policy/",
+        "steps": [
+          "Numerade says the personal data you give it or that it collects isn't used to train any AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.numerade.com/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "packback",
+      "name": "Packback",
+      "company": "Packback",
+      "category": "edtech",
+      "homepage": "https://www.packback.co",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.packback.co/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.packback.co/privacy-policy",
+        "steps": [
+          "Packback says none of its AI providers have the right to train models on data it processes."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.packback.co/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "overleaf",
+      "name": "Overleaf",
+      "company": "Digital Science",
+      "category": "edtech",
+      "homepage": "https://www.overleaf.com",
+      "documents": [
+        {
+          "type": "tos",
+          "label": "Terms of Service",
+          "url": "https://www.overleaf.com/legal",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.overleaf.com/legal",
+        "steps": [
+          "Overleaf's terms say it won't use your AI inputs or outputs to train or develop AI models without your consent."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.overleaf.com/legal",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "later",
+      "name": "Later",
+      "company": "Later",
+      "category": "workplace",
+      "homepage": "https://later.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://later.com/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://later.com/privacy/",
+        "steps": [
+          "Later says it may use your content, engagement data and activity on the platform to train its AI models.",
+          "There's no opt-out in the policy."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://later.com/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "linktree",
+      "name": "Linktree",
+      "company": "Linktree",
+      "category": "consumer",
+      "homepage": "https://linktr.ee",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://linktr.ee/s/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://linktr.ee/s/privacy",
+        "steps": [
+          "Linktree says it uses your data to train and improve its algorithms, and its outside AI providers may train on data shared with them.",
+          "You can turn off data sharing with AI providers in account settings, but there's no opt-out from Linktree's own training."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "No",
+        "source": "https://linktr.ee/s/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
