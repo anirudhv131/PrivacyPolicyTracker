@@ -1,10 +1,10 @@
 {
-  "started": "2026-12-23T17:23:46Z",
-  "checked": 181,
+  "started": "2026-12-24T17:18:35Z",
+  "checked": 405,
   "unchanged": 140,
-  "changed": 2,
-  "ai_flagged": 0,
-  "baseline": 0,
+  "changed": 3,
+  "ai_flagged": 1,
+  "baseline": 189,
   "problems": [
     {
       "app_id": "youtube",
@@ -183,6 +183,174 @@
       "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json."
     },
     {
+      "app_id": "quillbot",
+      "app_name": "QuillBot",
+      "doc": "Data privacy",
+      "url": "https://quillbot.com/data-privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "vsco",
+      "app_name": "VSCO",
+      "doc": "Privacy Policy",
+      "url": "https://www.vsco.co/about/privacy_policy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "poe",
+      "app_name": "Poe",
+      "doc": "Poe Privacy Policy",
+      "url": "https://poe.com/privacy",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "gamma",
+      "app_name": "Gamma",
+      "doc": "Privacy Policy",
+      "url": "https://gamma.app/privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "soundcloud",
+      "app_name": "SoundCloud",
+      "doc": "Privacy Policy",
+      "url": "https://soundcloud.com/pages/privacy",
+      "status": "too_short",
+      "detail": "Only 270 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "box",
+      "app_name": "Box",
+      "doc": "Privacy Policy",
+      "url": "https://www.box.com/legal/privacypolicy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "roblox",
+      "app_name": "Roblox",
+      "doc": "Privacy and Cookie Policy",
+      "url": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "leonardo",
+      "app_name": "Leonardo.Ai",
+      "doc": "Privacy Policy",
+      "url": "https://leonardo.ai/privacy-policy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "paypal",
+      "app_name": "PayPal",
+      "doc": "Privacy Statement",
+      "url": "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "epic-games",
+      "app_name": "Epic Games (Fortnite)",
+      "doc": "Privacy Policy",
+      "url": "https://www.epicgames.com/site/en-US/privacypolicy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "copyleaks",
+      "app_name": "Copyleaks",
+      "doc": "Privacy Policy",
+      "url": "https://copyleaks.com/privacy-policy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "ecosia",
+      "app_name": "Ecosia",
+      "doc": "Privacy Policy",
+      "url": "https://www.ecosia.org/privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "cvs",
+      "app_name": "CVS Pharmacy",
+      "doc": "Privacy Policy",
+      "url": "https://www.cvs.com/help/privacy_policy.jsp",
+      "status": "fetch_error",
+      "detail": "ConnectionError: ('Connection aborted.', HTTPException('got more than 100 headers'))"
+    },
+    {
+      "app_id": "basecamp",
+      "app_name": "Basecamp and HEY",
+      "doc": "Privacy Policy",
+      "url": "https://37signals.com/policies/privacy",
+      "status": "bot_check",
+      "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
+    },
+    {
+      "app_id": "ford",
+      "app_name": "Ford",
+      "doc": "Privacy Notice",
+      "url": "https://www.ford.com/help/privacy/",
+      "status": "too_short",
+      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "numerade",
+      "app_name": "Numerade",
+      "doc": "Privacy Policy",
+      "url": "https://www.numerade.com/privacy-policy/",
+      "status": "too_short",
+      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "linktree",
+      "app_name": "Linktree",
+      "doc": "Privacy Notice",
+      "url": "https://linktr.ee/s/privacy",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "hims",
+      "app_name": "Hims & Hers",
+      "doc": "Privacy Policy",
+      "url": "https://www.hims.com/privacy-policy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "transunion",
+      "app_name": "TransUnion",
+      "doc": "Privacy Notice",
+      "url": "https://www.transunion.com/privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "toast",
+      "app_name": "Toast",
+      "doc": "Privacy Policy",
+      "url": "https://pos.toasttab.com/privacy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "thumbtack",
+      "app_name": "Thumbtack",
+      "doc": "Privacy Policy",
+      "url": "https://www.thumbtack.com/privacy",
+      "status": "too_short",
+      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
       "app_id": "facebook",
       "app_name": "Facebook",
       "doc": "Terms of Service",
@@ -317,7 +485,111 @@
       "url": "https://edpuzzle.com/terms",
       "status": "bot_check",
       "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
+    },
+    {
+      "app_id": "deepl",
+      "app_name": "DeepL",
+      "doc": "Free Services Terms of Use",
+      "url": "https://www.deepl.com/pro-license?tab=free",
+      "status": "too_short",
+      "detail": "Only 81 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "quillbot",
+      "app_name": "QuillBot",
+      "doc": "Terms of Service",
+      "url": "https://quillbot.com/terms",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "vsco",
+      "app_name": "VSCO",
+      "doc": "Terms of Use",
+      "url": "https://www.vsco.co/about/terms_of_use",
+      "status": "http_error",
+      "detail": "The page returned HTTP 404. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "poe",
+      "app_name": "Poe",
+      "doc": "Poe Terms of Service",
+      "url": "https://poe.com/tos",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "soundcloud",
+      "app_name": "SoundCloud",
+      "doc": "Terms of Use",
+      "url": "https://soundcloud.com/terms-of-use",
+      "status": "too_short",
+      "detail": "Only 270 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "roblox",
+      "app_name": "Roblox",
+      "doc": "Terms of Use",
+      "url": "https://en.help.roblox.com/hc/en-us/articles/115004647846",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "meta-ai",
+      "app_name": "Meta AI",
+      "doc": "Privacy Policy",
+      "url": "https://www.facebook.com/privacy/policy/",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "alexa",
+      "app_name": "Amazon Alexa",
+      "doc": "Amazon Privacy Notice",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+      "status": "http_error",
+      "detail": "The page returned HTTP 503. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "meta-ai",
+      "app_name": "Meta AI",
+      "doc": "Meta AI Terms",
+      "url": "https://www.facebook.com/legal/ai-terms",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "alexa",
+      "app_name": "Amazon Alexa",
+      "doc": "Alexa Privacy",
+      "url": "https://www.amazon.com/alexa-privacy/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 503. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "meta-ai",
+      "app_name": "Meta AI",
+      "doc": "Generative AI at Meta",
+      "url": "https://www.facebook.com/privacy/genai/",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "messenger",
+      "app_name": "Messenger",
+      "doc": "Privacy Policy",
+      "url": "https://www.facebook.com/privacy/policy/",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "messenger",
+      "app_name": "Messenger",
+      "doc": "Meta Terms of Service",
+      "url": "https://www.facebook.com/terms.php",
+      "status": "robots_blocked",
+      "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
     }
   ],
-  "finished": "2026-12-23T17:37:10Z"
+  "finished": "2026-12-24T17:51:42Z"
 }

@@ -1,0 +1,218 @@
+Privacy policy .
+1. Introduction
+1.1 English, Not Legalese
+Most Terms of Use and Privacy Policy documents are unreadable. They are written by lawyers and for lawyers, and in our opinion are not very effective.
+Privacy is important, and we want you to understand the issues involved. For that reason we decided to use plain English as much as possible, to make our position as clear as possible. Some sections still have room for improvement - we plan to tackle these over time and remain open to feedback.
+Where you read 'Element', 'Element Matrix Services', 'EMS', 'the Element app store', 'ESS' or 'element.io' it refers to all services made available at https://element.io for:
+The Element chat app, an open source Matrix client which you can use to connect to any server that implements the Matrix protocol;
+The purchase, provisioning, configuration, monitoring and management of hosted homeservers and associated services via the Element Server Suite (ESS), Element Matrix Services (EMS), or the Element app store.
+Where you read 'homeserver', 'homeservers' or 'the Homeserver', it refers to the services configured within Element which store the user account and personal conversation history, provide additional functionality such as bots and bridges, and (where enabled by the Customer) communicate via the open Matrix decentralised communication protocol with the public Matrix Network.
+Where you read 'the Service' in this document, it refers to the Element chat app instances exposed on https://element.io (or subdomains) by Element Creations Limited (trading as Element), and hosted instances via EMS and/or ESS.
+Where you read 'Element' or 'we' or 'us' below, it refers to Element, a trading name of Element Creations Limited, its French subsidiary: Element Software SARL, its U.S. subsidiary: Element Software Inc, its German subsidiary: Element Software GmbH, and their agents.
+Element Creations Ltd is the data controller for the personal data described in this document, such as your ESS or EMS account and billing details, the diagnostic data the Element apps send us, and the data we collect through our website and marketing. Where a Customer uses ESS or EMS to host a homeserver, the Customer is the controller of the messages, files and user accounts on that homeserver, and we process that data on the Customer's behalf under our data processing agreement with them. The matrix.org homeserver and the matrix.org website are run by The Matrix.org Foundation, a separate organisation that is the controller for that data and has its own privacy notice.
+We can be contacted as per the details below:
+Email: [email protected]
+Postal address: Element c/o New Vector Ltd 10 Queen Street Place London United Kingdom EC4R 1AG
+Should you have other questions or concerns about this document, please send us an email to [email protected] .
+1.2 Scope of This Document
+This document explains how we process personal data, as it relates to:
+Element chat app users: Element chat app users use Element to connect to any server that implements the Matrix Protocol.
+Element Customers: Element Customers use EMS and ESS to provision and manage hosted homeservers. Apart from where otherwise noted, this document does not address data protection issues relating to the messaging and file data submitted by Users to the hosted homeserver instances, as this is the legal responsibility of the Customer. For general Terms of Use for Homeserver users, please see our Software and Services Level Agreement (SSLA) .
+This document does not cover:
+Your relationship with the Matrix server if it isn't provided by Element: Your account details and preferences, messages, files and any other data you share via the Matrix protocol are the responsibility of the Matrix server, and it is the provider of that server's job to make sure your data is handled appropriately and that you are well informed.
+Your relationship with identity servers: you might choose to use an identity server, to allow other Matrix users to discover you via the Element app. This is optional and requires your explicit consent to discover users from your personal contacts. For the identity server made available by us, please see the Identity Server Privacy Policy .
+If you are using the matrix.org server provided by the Matrix Foundation, you can find the relevant Privacy Notice and Terms and Conditions here .
+1.3 The Customer and the User
+This document is designed to explain Data Protections issues relating to Element Customers and Users. Put simply, you're a Customer if you're paying (or otherwise compensating) Element to provide a dedicated hosted messaging service. If you have an account registered on a homeserver that you use to send and receive messages, or use the Element chat app to connect any server within the Matrix Protocol, you are a User.
+It is possible to be both a Customer and a User, but we encourage you to consider these roles separately when thinking about Data Protection concerns.
+1.4 Changes to This Document
+Over time we may make changes to this document. If we make a material change we will provide the Customer with reasonable notice prior to the change. We will set forth the date upon which the changes will become effective; any use of Element by the Customer, or any use of Services by a User will constitute their acceptance of these changes.
+Your access and use of Element is always subject to the most current version of this document. The date of the current version, and a summary of what changed, is shown in the Document History at the end of this document.
+2. Access to Your Data
+2.1 What is the legal basis for processing my data and how does this affect my rights under GDPR (General Data Protection Regulation)?
+2.1.1 Legal Basis for Processing
+Element has different legal basis for processing, based on which product you are using:
+Element Users: we collect your IP address when you request access to the Element client from our web server. This data is collected under Legitimate Interest , to support operational maintenance and to protect against malicious actions against our infrastructure.
+Element Customers: your data is processed under Performance of Contract . This means that we process your data only as necessary to meet our contractual obligations to you, or to engage with you to do something before entering into a contract (such as providing a quote);
+Product analytics in the Element apps, and analytics and advertising cookies on our website: your consent. You can withdraw it at any time in the app's settings or through our cookie banner.
+Error and crash reporting: your consent, where you opt in (Element X and Element Classic); and our legitimate interest in keeping Element Call working and secure, where reports are sent automatically.
+Bug reports and debug logs: our legitimate interest in diagnosing and fixing the problems you report to us.
+Push notifications: our legitimate interest in delivering the notifications you have asked your app to show.
+Marketing communications: your consent, or our legitimate interest in telling business customers and prospective business customers about similar products and services, where electronic marketing rules allow it. You can opt out at any time.
+Billing and financial records: compliance with our legal obligations, such as tax and accounting rules.
+2.1.2 Data Ownership - Messaging and File data within hosted homeservers
+The Customer can use ESS to provision and manage hosted Matrix homeservers. The Customer owns and controls all messages and files submitted to their homeserver by User accounts registered natively on their homeserver. This ownership does not extend to messages and files submitted over federation or bridging.
+This means that, in addition to the usual data access controls defined by the Matrix protocol, all unencrypted messages and files can be accessed by the Customer, and that access is retained even if no User account within the system retains access to the data.
+2.1.3 Your Rights as Data Subject
+You have rights in relation to the personal data we hold about you. Some of these only apply in certain circumstances. Some of these rights are explored in more detail elsewhere in this document. For completeness, your rights under GDPR are:
+The right to be informed
+The right of access
+The right to rectification
+The right to erasure
+The right to restrict processing
+The right to data portability
+The right to object
+Rights in relation to automated decision making and profiling.
+For more information about these rights, please see the guidance provided by the ICO . If you have any questions or are unsure how to exercise your rights, please contact us at [email protected] .
+Where we rely on your consent, you can withdraw it at any time, for example by changing your analytics settings in the app or your choices in our cookie banner. Withdrawing consent does not affect processing that took place before you withdrew it.
+2.2 What Information Do You Collect About Me and Why?
+The information we collect is for the purpose of supporting your management of hosted homeservers, or to support operational maintenance of the Element apps. We do not profile homeserver Users or their data, but we might profile metadata pertaining to the configuration and management of hosted homeservers so that we can improve our products and services.
+2.2.1 Information you provide to us:
+We collect information about you when you input it to the Element or Element Matrix Services apps or otherwise provide it directly to us.
+ESS and EMS Customer Account and Profile Information
+We collect information when you register for an account. This information is kept to a minimum on purpose, and is restricted to:
+Email address
+Authentication Identifier; one of:
+Email address and password
+Google id
+Your authentication identifier is used to authenticate your access to Element Matrix Services at https://ems.host and to uniquely identify you.
+You will be given the choice to set up 2-Factor Authentication to secure your account. For 2FA over SMS, we will require your phone number. This information will be shared with Twilio , a SMS service provider.
+ESS and EMS Account Transaction and Billing Information
+Paying for hosted homeserver services is handled entirely by our payment processor, Stripe . The processor stores your credit card information as well as your billing contact information in order to process your monthly or annual automatic renewals, or to allow you to upgrade or downgrade your subscription without re-entering a credit card number.
+We never have access to, nor store your full credit card information.
+The payment processor code we use also sets a cookie in your browser, to remember your information for future purchases. You can delete or block that cookie if you wish; our website will continue to work.
+We require you to enter your billing information. This data, as well as the last four digits of your credit card, is sent to us by our payment processor, and is stored in our transaction database in order to maintain our financial records. This information appears on your invoice, which can be accessed by anyone who has been sent the url link to your invoice. We make the invoice links purposefully long and hard to guess for added security, and we prevent search engines from indexing them.
+The history of changes to the billing contact information on the invoice made by you or our team are logged and stored in our transaction database.
+The data we collect in our transaction database, including Personal Data, is not shared with third parties, except for the purposes of determining the validity of a payment. In this case we may share the name and email address associated with the purchase with the credit card holder, your company's accounting department, or with our payment processor when responding to a chargeback.
+We use a third-party, Quaderno , to help us with tax automation within our billing system.
+Lead generation and marketing information
+We might collect information about you through adverts placed in third-party platforms such as LinkedIn , Twitter or Google . Whenever you click an advert on these platforms you may be asked to provide details such as:
+Email address
+Organisation of employment
+Job title
+Within each of these adverts you will be notified of the legal basis under which your data will be processed. This information will be stored on our marketing automation platform Hubspot and our CRM systems Salesforce , and will be processed in accordance with this policy. We also use Hubspot to manage our website analytics and marketing automation.
+With your consent, our website also uses Google Analytics (loaded through Google Tag Manager), HubSpot analytics and the LinkedIn Insight Tag, to understand how visitors use the website and to measure our advertising. These tools set cookies or similar technologies only if you accept analytics or marketing cookies in our cookie banner, and you can change your choice at any time. Our Cookie Policy lists each of them.
+2.2.2 Information we collect automatically as you use the service:
+Connection Information
+We log the IP addresses of everyone who accesses Element. This data is used in order to mitigate abuse, debug operational issues, and monitor traffic patterns. Our logs are kept for:
+30 days, for Customer IP addresses;
+180 days, for Element chat app IP addresses;
+180 days, for bug reports and debug logs.
+Usage Information
+We track usage data for Element hosting services. When you are signed in to your account we may track your usage of the site and associate that information with your account details. This data helps us understand how our users are using the application so that we can make improvements to the Service.
+Our analytics for the EMS hosting console are powered by the Free and Open Source analytics platform Matomo , hosted entirely within our network. The servers which host this data are located in London, United Kingdom. We don't share any analytics data with third parties.
+Product analytics in the Element apps
+Element Web, Element Desktop, Element X, Element Classic (our previous-generation mobile apps) and Element Call can collect product-usage analytics using PostHog, but only if you agree. You will be asked whether you want to share analytics data. The apps work in the same way whether or not you agree, and you can change your choice at any time in the app's settings.
+If you agree, the app sends us information about how you use it, such as which screens and features you use and when, together with the app version, your platform and a randomly generated analytics ID. We do not send your own Matrix ID or the contents of your messages. Element Web and Element Desktop currently also send the address of the first page you open in each session, and of the page that linked you to the app. These addresses can include the ID or address of a room, or the Matrix ID of another person whose profile you opened. In Element Web, Element Desktop and Element Classic, the analytics ID is stored in your Matrix account, so that we can recognise activity on your different devices as coming from the same account; Element X instead uses one ID for each device, so if you have added more than one account to Element X on the same device, those accounts share the same analytics ID. In Element Call, analytics also include the ID of the room in which the call takes place and, if you choose to rate a call, any comments you write.
+Our PostHog service is hosted by us in the EU. Analytics data linked to your analytics ID is kept for 30 days, after which we keep only aggregated data, for operational and statistical purposes.
+When you open Element Web, PostHog stores a randomly generated identifier in your browser, in a cookie and in local storage, before you have made a choice. No analytics data is sent to us unless you agree.
+Error and crash reporting
+When errors or crashes occur we may collect diagnostic information to help us find a solution, using the application-monitoring platform Sentry, which we run ourselves on AWS servers in Frankfurt, Germany. In Element X and Element Classic, error and crash reporting is switched on only if you opt in, and you can switch it off at any time in settings. Element Web and Element Desktop do not currently send error reports to Sentry. Element Call sends error reports, and performance information about how its pages load, to Sentry automatically. Diagnostic reports may include your IP address, your Matrix ID and device ID, your app, browser and platform version, the address of the page you were using, and technical status information about your session (such as which optional features are enabled and whether encryption key backup is set up). They do not include the contents of your messages. Submitted error reports are kept for 180 days.
+Bug reports and debug logs
+If you report a problem using "Submit debug logs" in Element Web or Element Desktop, "Report a problem" in Element X, or the equivalent option in our other apps, we collect the information described below. A report is sent only if you choose to send one, except where stated below for Element Classic. We keep these reports for 180 days.
+Element Web and Element Desktop collect: your app settings, such as which optional features are switched on, your theme and font size, and your notification settings, but not your more personal settings, such as your language, time zone, recently visited rooms, recently used emoji or searches; the app version, your browser's user agent and relevant browser features; how much storage the app is using on your device, and whether you are using a touch screen; your Matrix ID and device ID; the public parts of your encryption keys and the state of your encryption recovery set-up; your homeserver's domain and server version; and logs from your session. Most reports are sent to our own server, though it is possible to configure a different destination.
+Element X (iOS and Android) collects: your description of the problem; whether you agree to be contacted about it; your Matrix ID and device ID, if you are logged in; the public part of your device's encryption keys; a reference to the relevant crash report, if your report follows a crash; and app, device and language information. If you leave "Send logs" switched on, this also includes your app's log files. On Android, if you switch on "Send notification settings", your account's notification rules are also included. You may also choose to attach a screenshot.
+Element Classic (our previous-generation iOS and Android apps) collects broadly the same information as Element X, plus your homeserver's server version. If you choose to include device logs, this also includes a copy of the app's own technical log, which necessarily contains room IDs, event IDs and similar technical identifiers created as you use the app; and, on Android only, if you switch on "include key share history", details of encryption key-sharing requests involving your device, including the Matrix IDs and device IDs of other people you have exchanged keys with. You may also choose to attach a screenshot. Element Classic also has an optional setting, switched off by default, which, when a message cannot be decrypted, automatically sends a report without asking you each time, and asks the sender's device to do the same. We only do this if you have chosen to turn this setting on.
+Element Call collects: your description of the problem; your display name, Matrix ID and device ID, if you are signed in; the room ID, if you are in a call when you send the report; the public parts of your encryption keys and information about whether key backup and secure key storage are set up on your device; and diagnostic information about your browser and device. If you leave "send logs" switched on (which it is by default), this also includes technical logs.
+In every app, the logs included in a report contain technical identifiers created as you use the app, such as room IDs, event IDs, device IDs and the public parts of encryption keys, and can include the Matrix IDs of other people in your rooms. We do not intend to collect the contents of your messages this way. Sending a report is always something you choose to do, except for the automatic Element Classic setting described above, which you must also choose to turn on.
+Element X
+Element X (our next-generation mobile apps for iOS and Android) collects product-usage analytics only if you opt in, as described under 'Product analytics in the Element apps' above, and sends error and crash diagnostics and performance measures to Sentry only if you opt in. You can switch both off at any time in settings. Push notifications in Element X work as described under 'Push notifications' below.
+Location Information
+We may collect location data on you, if you choose to use the static or live location sharing features within the Element app. This includes your longitude, altitude and latitude data in order to accurately calculate your precise location.
+Location data is held within the room in which it is shared, so it will be encrypted in encrypted rooms and not encrypted in rooms where encryption is switched off. You will be shown a disclaimer during your first time using this feature, but please apply caution and consideration when sharing your personal data within the app.
+The Element clients use the third-party service MapTiler to provide the images used to display maps.
+Element Call
+To provide the Element Call service, including audio and video calls, Element processes network and usage information including IP addresses for the meeting participants as well as the specified URL used to host the meeting. Additionally, Element collects participant usernames (made up of a Matrix ID and device ID) as well as timestamps and data associated with the type of call (e.g. audio or video).
+The content of calls is end-to-end encrypted. Element Call also collects analytics, if you agree, and error reports, as described above.
+For calls made in the Element app and at call.element.io, we use LiveKit Cloud to route call media. For ESS, including ESS Pro, we use a self-hosted version of LiveKit by default, although customers can choose to use LiveKit Cloud. When you call someone whose account is on a different homeserver, that homeserver's own call infrastructure may also be involved. LiveKit Cloud processes participants' IP addresses and technical information about the call in order to connect it, in the EU. It cannot access the content of calls, which is end-to-end encrypted. For more details on LiveKit's processing of data, please refer to their privacy policy.
+Push functions
+When you receive a message, your homeserver sends a notification request to Element's push gateway. The gateway passes it on to Apple's push notification service (on iPhone) or Google's Firebase Cloud Messaging (on Android) so that your device can be woken up. Element runs the push gateway for our mobile apps, including when you use your own or your organisation's homeserver.
+The request contains a push token that Apple or Google assigns to your device and app, the ID of the room and of the message that triggered the notification, the notification's priority, and your unread message count. It does not contain the message itself, who sent it, or what kind of message it is. Your app fetches and decrypts the message on your device.
+Because the room ID and message ID reach Apple and Google, they could in principle use them to see patterns, such as how active a room is or which devices share a room.
+Our push gateway does not store this data, apart from its logs. The logs record the IP address and software version of the homeserver that sent the request, the push token, and the room and message IDs. We delete them after no longer than 30 days. Apple and Google handle this data under their own privacy policies, and may process it outside the UK and EEA.
+2.3 How Long Do You Keep My Data?
+We keep personal data only for as long as we need it for the purposes described in this document. Our retention periods are:
+• IP address logs: 30 days for ESS and EMS Customers; 180 days for users of the Element apps.
+• Bug reports and debug logs: 180 days.
+• Error and crash reports (Sentry): 180 days.
+• Product analytics: 30 days linked to your analytics ID, after which only aggregated data is kept.
+• Push gateway logs: no longer than 30 days.
+• Deprovisioned servers and redacted messages, including media: 7 days before permanent deletion.
+• ESS and EMS account and profile information: for as long as you have an account, and 7 years after it is closed.
+• Billing and transaction records: 7 years from the end of the financial year to which they relate, to meet our tax and accounting obligations.
+• Sales and marketing records: 5 years, or until you ask us to stop contacting you.
+2.4 Sharing Data in Compliance with Enforcement Requests and Applicable Laws; Enforcement of Our Rights
+In exceptional circumstances, we may share information about you with a third party if we believe that sharing is reasonably necessary to:
+(a) comply with any applicable law, regulation, legal process or governmental request,
+(b) protect the security or integrity of our products and services (e.g. for a security audit),
+(c) protect Element and our users from harm or illegal activities, or
+(d) respond to an emergency which we believe in good faith requires us to disclose information to assist in preventing the serious bodily harm of any person.
+Shared information is exclusively limited to what we are technically able to see, which means end-to-end encrypted information is never accessed by our teams or shared externally.
+2.5 How Do You Handle Passwords?
+We never store password data in plain text; instead they are stored hashed (with at least 12 rounds of bcrypt, including both a salt and a server-side pepper secret). Passwords sent to the server are encrypted using SSL.
+It is your sole responsibility to keep your user name, password and other sensitive information confidential. Actions taken using your credentials shall be deemed to be actions taken by you, with all consequences including service termination, civil and criminal penalties.
+Users should manage good password hygiene (e.g. using a password manager) and change their password if they believe their account is compromised.
+If you forget your password (and you have registered an email address) you can use the password reset facility to reset it. If you have not associated an email address with your account and forget your password your account will be deemed lost. For your own privacy and security we do not reset passwords on any account.
+2.6 Our Commitment to Children's Privacy
+We never knowingly collect or maintain information in Element, through any of the Services provided, from those we know are under 18, and no part of Element is structured to attract anyone under 18. If you are under 18, please do not use the Service.
+2.7 How Can I Access or Correct My Information?
+If you are a customer of Element Matrix Services (EMS) you can access all personal information that we collect by using the account management interface at https://element.io You can download a copy of all your data as per section 2.1.3.
+If you are a user of the Element chat app you can request a copy of your data by emailing [email protected] . We are working on a solution which will allow you to download the data automatically.
+If you want to correct any of your information you can do so within the settings area of the Element app.
+Currently, when deprovisioning a server or redacting messages these are stored for 7 days before their permanent deletion. This includes all forms of media.
+2.8 Who Can See My Homeserver Configuration?
+Non-encrypted data stored by Element is accessible by the Customer's account and by Element engineers (employees and contractors) under the conditions outlined below.
+2.9 What Are the Guidelines that Element Follows When Accessing My Data?
+We restrict who at Element (employees and contractors) can access Element non-encrypted data to roles which require access in order to maintain the health of the Element apps and services. We also enable logs and have strict access control procedures, in accordance with ISO 27001:2022.
+We never share what we see with other users or the general public.
+We never make attempts to decrypt encrypted data.
+2.10 Who Else Has Access to My Data?
+We host the Element Matrix Services on Amazon Web Services (AWS), specifically:
+Our admin server is hosted in an AWS data centre in Amsterdam;
+Our deployment server is hosted in an AWS data centre in Stockholm;
+Customer deployments have the option to select the geographical location which is the most convenient for them;
+Amazon employees may have access to some of this data. Here's Amazon's privacy policy . Amazon controls physical access to their locations.
+We use Cloudflare to mitigate the risk of DDoS attacks. Here's CloudFlare's privacy policy .
+Physical access to our offices and locations use typical physical access restrictions.
+We use secure private keys when accessing servers via SSH, and protect our AWS console passwords locally with a password management tool.
+Nobody at Element, or any of our processors, is able to access encrypted data.
+AWS also hosts our error-reporting service (Sentry), in Frankfurt, Germany. In addition to AWS and Cloudflare, we use the following service providers. They process personal data on our behalf and only on our instructions:
+• Stripe (payments) and Quaderno (tax automation): EU
+• Twilio (SMS for two-factor authentication): [EU
+• Salesforce (CRM) and HubSpot (marketing automation and website analytics): EU
+• Google (Google Analytics and Google Tag Manager) and LinkedIn (advertising measurement), only with your consent: EU
+• LiveKit (call routing for Element Call, as described in section 2.2.2): EU
+• MapTiler (map images for location sharing): EU
+• Mythic Beasts (hosting for our push gateway): United Kingdom
+Apple and Google deliver push notifications to your device through their own push services, as described in section 2.2.2. They do this as independent controllers, under their own privacy policies.
+International transfers
+Element Creations Ltd is based in the United Kingdom, and some of our group companies are in the European Union and the United States. If you are in the European Economic Area (EEA), personal data you provide to us is transferred to the UK on the basis of the European Commission's adequacy decision for the UK.
+Some of our service providers process personal data outside the UK and the EEA, mainly in the United States. Where they do, we rely on either a) adequacy regulations or decisions, including the UK Extension to the EU-US Data Privacy Framework (and, for data from the EEA, the EU-US Data Privacy Framework) where the provider is certified, or b) the UK International Data Transfer Agreement or the UK Addendum to the EU Standard Contractual Clauses (and, for data from the EEA, the EU Standard Contractual Clauses). You can ask our Data Protection Officer for details of the safeguard used for a particular provider.
+2.11 What happens if Element is sold?
+In the event that we sell or buy any business or assets, we may disclose your personal data to the prospective seller or buyer of such business or assets.
+If we or substantially all of our assets are acquired by a third party, personal data held by us about our users will be one of the transferred assets.
+2.12 How Is My Data Protected from Another User's Data?
+All of the Element user data resides within the same dedicated cluster. We use software best practices to guarantee that only the Customer can access it. In other words, we segment User data via software. We do our best and are very confident we're doing a good job at it, but, like every other service that hosts User data on the same database, we cannot guarantee that it is immune to a sophisticated attack.
+2.13 What Should I Do If I Find a Security Vulnerability in the Service?
+If you have discovered a security concern, please email us at [email protected] . We'll work with you to make sure that we understand the scope of the issue, and that we fully address your concern. Information security is our highest priority, and we work to address any issues that arise as quickly as possible.
+Please act in good faith towards our users' privacy and data during your disclosure. White hat security researchers are always appreciated. For further details please consult our Security Disclosure Policy .
+3. Making a Complaint
+We try to meet the highest standards when collecting and using personal information. For this reason, we take any complaints we receive about this very seriously. We encourage people to bring it to our attention at [email protected] if they think that our collection or use of information is unfair, misleading or inappropriate. We would also welcome any suggestions for improving our procedures.
+If you want to make a complaint about the way we have processed your personal information to the supervisory authority, you can contact the ICO (the statutory body which oversees data protection law in the UK) at https://www.ico.org.uk/concerns .
+If you are in the EEA, you can also complain to the data protection authority in the country where you live or work, or where you believe the infringement took place.
+4. CCPA and CPRA Addendum
+This California Consumer Privacy Act and California Privacy Rights Act Addendum ("CCPA and CPRA Addendum") supplements the Element Data Processing Agreement and any applicable Order Forms and Services Addenda ("Agreement"). It is effective upon acceptance of Element's Software and Services License Agreement("SSLA").
+This CCPA and CPRA Addendum is being entered into pursuant to the California Consumer Privacy Act of 2018 and the California Privacy Rights Act 2020 and reflects the parties' agreement on the processing of Personal Information by Element pursuant to the Agreement. Except as otherwise modified by this CCPA and CPRA Addendum, all provisions of the Agreement shall remain in full force and effect.
+Definitions. Capitalized terms not defined in this CCPA and CPRA Addendum shall have the same meaning given to them in the Agreement. In this CCPA and CPRA Addendum:
+(a) "CCPA" means the California Consumer Privacy Act of 2018, including amendments and final regulations.
+(b) "CPRA" means the California Privacy Rights Act of 2020, and its implementing regulations, as amended or superseded from time to time.
+(c) "Personal Information" has the same meaning given to it under section 1798.140 of the CCPA.
+(d) "Commercial Purposes," "Sell," and "Service Provider" have the meanings assigned to them in section 1798.140 of the CCPA.
+Relationships of the Parties. Subject to the terms of this CCPA and CPRA Addendum, Element will act as the Customer's Service Provider solely with respect to Personal Information. The Customer is responsible for compliance with its own obligations as a business under CCPA and CPRA and shall ensure that it has provided notice and has obtained or shall obtain all consents and rights necessary under the CCPA and the CPRA for Element to collect and process the personal information for the Services specified in the Agreement.
+Restrictions. Element will not: (i) sell (as defined in the CCPA) Personal Information, (ii) collect, retain, use, or disclose Personal Information for any purpose other than for the specific purpose of performing the Services specified in the Agreement, including collecting, retaining, using, or disclosing Personal Information for any Commercial Purpose other than providing the Services specified in the Agreement unless otherwise permitted under the CCPA and CPRA, or (iii) retain, use or disclose personal data outside the direct business relationship between the parties.
+Data Subject Requests: Where Element acts as the Customer's Service Provider it will reasonably assist the customer with any data subject rights under the CCPA and CPRA, unless Element has direct permission to carry out any data subject rights on behalf of the customer.
+Effect of CCPA and CPRA Addendum: In the event of any conflict or inconsistency between the terms of this CCPA and CPRA Addendum and the terms of the Agreement with respect to the subject matter and only where the CCPA and CPRA applies the terms of this CCPA and CPRA Addendum shall prevail.
+5. Document History
+2018, March 28: Policy document for public homeserver exposed at https://matrix.org was created.
+2018, August 2: This document was derived from the above.
+2020, July 15: Document revision
+2020, August 14: Updates to section 2.2.2 and 2.10
+2020, October 2: Update to section 2 to include Gitter user data and section 2.2.2 to include Sentry error log collection
+2021, February 22: Updates to section 2, to include Element Home offering and update to section 2.2.1 to include marketing Information
+2021, April 23: Updates to 1.1 to include US subsidiary and 2.2.1 to cover Twilio for 2FA
+2021, October 11: updates to 2.2.1 to cover changes in Marketing subprocessors
+2021, December 1: updates to 1.2 to define relationship with identity servers
+2022, May 30: updates to 2.2.2 to include location sharing
+2024, August 2: adding CCPA section
+2025, February 24: annual review, adding details on Element call and push functions
+2026, December 4: annual review. Clarifications on controller role and legal bases, retention periods, service providers, international transfers and DPO contact details; described product analytics, error reporting, bug reports, Element X, Element Call infrastructure and push notifications.

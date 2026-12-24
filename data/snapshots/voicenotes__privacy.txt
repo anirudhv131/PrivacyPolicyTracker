@@ -1,0 +1,209 @@
+Voicenotes | Privacy Policy
+Welcome to Voicenotes.com . We take your privacy seriously. Here, you'll find a straightforward run-down of how we look after your personal info when you use our services.
+1. Categories of personal data we collect
+We collect the following categories of personal data. Each row also lists the purpose(s) we use it for and the categories of recipients it is shared with (full subprocessor list in Section 4).
+Category
+Examples
+Purposes
+Recipients
+Account data
+Name, email address, hashed password (or SSO identifier), account creation date
+Create and authenticate your account; communicate with you; deliver the service
+Auth provider, email provider
+Audio recordings
+Voice memos & meetings you record or upload
+Store your recordings; transcribe them; produce summaries and AI features you request
+AWS (storage), Soniox/Eleven labs/OpenAI (for transcription)
+Transcripts and AI outputs
+Transcripts of your recordings, summaries, "Ask AI" answers, tags
+Display your notes; power search; respond to AI prompts you initiate
+AWS, OpenAI / Anthropic
+Imported content
+Documents, text, or files you import into Voicenotes
+Make imported content searchable and usable inside your account
+AWS, Mistral / OpenAI / Anthropic
+Search queries and prompts
+Text you type into search or "Ask AI"
+Return results; power AI responses
+AWS, OpenAI / Anthropic
+Tags and organizational metadata
+Tags, folders, splits
+Organize your notes
+AWS
+Device and log data
+IP address, browser type, OS, device type, request timestamps, error logs
+Operate the service, prevent abuse, debug issues, security monitoring
+AWS, Sentry
+Usage analytics
+Pages visited, features used, aggregated event counts
+Understand how the product is used; improve it
+PostHog
+Cookies and similar tech
+Session cookies, preference cookies, limited analytics cookies
+Keep you signed in; remember preferences; measure product usage
+Voicenotes; Google Analytics
+Billing data
+Subscription plan, billing email; payment card details are collected and stored by Stripe, not by us
+Process subscription payments; provide receipts
+Stripe/RevenueCat
+Support communications
+Messages you send us, attachments, ticket metadata
+Respond to your questions and resolve issues
+Intercom
+Integrations & automations data
+OAuth connection metadata, integration settings, webhook configuration, sync status, trigger/action rules, delivery status, error logs, and the content or metadata sent to or received from integrations you enable. Depending on the integration, this may include note titles, transcripts, summaries, tags, dates, tasks, imported content, or message content that you choose to send or sync.
+Connect Voicenotes with external tools you choose, sync or export notes, create tasks, send messages, run automations, deliver webhooks, troubleshoot errors, prevent abuse, and maintain security.
+The integration provider or destination you authorize, such as Webhooks, Zapier, Readwise, Obsidian, Notion, Todoist, Things 3, WhatsApp, OpenClaw, or another connected service.
+MCP connection data
+OAuth connection metadata, tool-call inputs, and tool-call outputs, including note titles, UUIDs, note types, transcripts, transcript excerpts, summaries, imported-document text, split text, tags, dates, duration, speaker labels, timestamps, formatting markup, and text notes created through the integration
+Authorize tool calls, search or retrieve notes at your request, create text notes at your request, prevent abuse, troubleshoot errors, and maintain security.
+The connected client you authorize, such as ChatGPT/OpenAI, Claude/Anthropic, or another supported MCP client. See Section 6.
+We do not request government identifiers, payment card numbers, protected health information, biometric identifiers, precise location, passwords, API keys, or authentication secrets. However, because Voicenotes lets you record, upload, and import your own content, user content may contain sensitive information you choose to provide. We process that content only to provide the service and integrations you request.
+2. Purposes of use
+We use the data above only to:
+Deliver the service. Store your notes, transcribe them, and power features you choose to use (search, summaries, "Ask AI," integrations).
+Communicate with you. Send order confirmations, invoices, technical notices, security alerts, and support replies.
+Maintain and improve the product. Diagnose bugs, monitor reliability and security, and analyze aggregated usage so we can make the product better.
+Comply with our legal obligations and protect against abuse, fraud, or unauthorized access.
+Process payments when you subscribe.
+We do not use your notes, recordings, transcripts, or imported content to train any AI model - neither our own models nor those of our providers. We do not profile you or sell your data, and we do not share your data with advertisers.
+3. AI processing
+This section describes AI processing that Voicenotes performs inside our own product. Data shared with ChatGPT, Claude, or another MCP client through a user-authorized integration is described separately in Section 6.
+To power transcription, summaries, "Ask AI," and similar features, we send the relevant content (your audio, transcripts, prompts, or imported text) to trusted third-party AI providers - currently OpenAI or Anthropic - through their commercial APIs. We send only what is needed for the feature you invoked.
+Your data is encrypted in transit and at rest.
+True end-to-end encryption is not feasible for AI features, because the provider needs to be able to read the content in order to process it.
+OpenAI and Anthropic do not use API inputs or outputs to train their models. Per their published terms, they retain API content only for the period needed for abuse monitoring and legal compliance (currently up to 30 days, subject to legal holds), after which it is deleted from their systems.
+We do not opt in to any program that would make your data available for model training.
+4. Categories of recipients (subprocessors)
+We share personal data only with vendors that need it to help us run Voicenotes, and only under contracts that require them to protect it. The current list:
+Recipient
+Role
+Data categories
+Location
+Amazon Web Services (AWS)
+Hosting and primary storage
+All content stored in your account, logs
+United States
+OpenAI
+Transcription & AI features (commercial API)
+Audio, transcripts, prompts, imported text relevant to the request
+United States
+Anthropic
+AI features (commercial API)
+Transcripts, prompts, imported text relevant to the request
+United States
+Stripe
+Payment processing
+Billing email, subscription details, card data (handled directly by Stripe)
+United States
+Intercom
+Help center and customer support
+Support messages, contact info
+United States / Ireland
+Mailercloud
+Transactional and account emails
+Name, email, message contents
+United States
+PostHog
+Product analytics
+Pseudonymous event data, device/browser info
+United States
+Sentry
+Crash and error reporting
+Error context, device info, no note content
+United States
+Eleven Labs
+Cloud provider for transcription
+Recorded audio
+United States
+Connected MCP clients, including ChatGPT/OpenAI, Claude/Anthropic, or another client you authorize
+User-authorized integration client
+OAuth connection metadata, tool-call inputs, and tool-call outputs, including note titles, note UUIDs, transcript snippets or full transcripts when requested, tags, dates, duration, recording type, and text notes created through the integration According to the connected client's own terms, privacy policy, and data controls
+According to the connected client's own terms, privacy policy, and data controls
+We may also disclose data when legally compelled - for example, in response to a valid subpoena or court order, or to prevent imminent harm or fraud. Where the law permits, we will tell you about such requests.
+We do not sell personal data, and we do not share data with advertisers or data brokers.
+5. Where data is stored and who can access it
+All recordings and account data are stored on AWS servers in the United States . The app is secure by design. Voicenotes personnel cannot access private notes or recordings through normal workflows. Access to underlying systems is restricted to a single vetted authorized personnel with a business need, subject to confidentiality, logging, and security controls for maintenance and upgrades.
+We never monitor, review, filter, or analyze your notes, recordings, or transcripts for keywords, sensitive content, advertising, or any other purpose.
+6. The Voicenotes app/connector for ChatGPT/Claude and other MCP clients
+This section covers the Voicenotes MCP connection for ChatGPT, Claude, and other MCP clients. Other integrations and automations, such as Zapier, Webhooks, Readwise, Obsidian, Notion, Todoist, Things 3, WhatsApp, and OpenClaw, are covered in Section 1 under "Connected integrations and automations.
+6.1 How the connection works
+You initiate the connection from ChatGPT or another supported client and authenticate to Voicenotes through OAuth. The connected client receives an access token that allows it to call the Voicenotes MCP tools you authorize. We do not receive your ChatGPT, Claude, or third-party account password.
+While the connection is active, the connected client can call the four MCP tools listed below: search_notes , list_notes , get_transcript , and create_text_note . These tools allow ChatGPT/connected client to search across your voice notes, imported documents, and note splits; list notes using filters; retrieve the full transcript of a specific note; and create a new text note in your Voicenotes account at your request. We receive the tool name and the input fields needed to perform that tool call. We do not request or receive your full chat history, system prompts, developer messages, saved memories, unrelated files, screenshots, or other conversation context unless that content is explicitly included by the client in a tool input.
+We may process minimal technical metadata about tool calls, such as the connected account, tool name, request time, status, and error information, to keep the integration secure, debug issues, prevent abuse, and maintain reliability.
+6.2 Tool inputs and outputs
+Tool
+What ChatGPT sends to Voicenotes/input
+What Voicenotes returns to ChatGPT/output
+Action type
+search_notes
+A search query string
+Matching results from voice notes, imported documents, and note splits. Results may include title, UUID, note type, transcript text or transcript excerpt, summary text or summary excerpt, imported-document text, tags, and dates.
+Read-only
+list_notes
+Optional date range, optional tags, pagination cursor, and result limit
+A filtered list of notes. Results may include title, UUID, note type, date, tags, summary, transcript preview, and pagination information.
+Read-only
+get_transcript
+The UUID of a single Voicenote
+The selected note's title, UUID, note type, creation date, duration, full transcript, speaker labels, timestamps, tags where available, and formatting markup.
+Read-only
+create_text_note
+Transcript text for the new note and optional tags
+Confirmation that a new text note was created in the user's Voicenotes account, and where supported, metadata for the created note.
+Write
+We do not send your raw audio recordings to ChatGPT/Claude through these MCP tools. The tools return text and metadata only, such as transcripts, summaries, imported-document text, note titles, UUIDs, tags, dates, duration, note type, speaker labels, timestamps, and formatting markup. ChatGPT/connected client only receives content returned by a tool call made through the connected integration.
+The "Create a text note" tool changes your Voicenotes account by adding a new note. It does not publish content publicly, send messages, email anyone, or post to third-party services.
+Search results may include content from imported documents and note splits, not only voice recordings. If a result is returned from an imported document or split, ChatGPT may receive the matching text and related metadata needed to answer your request.
+6.3 Data limits
+The integration is designed to return only the data needed for the user's request. It does not request payment card data, passwords, API keys, government identifiers, precise location, or authentication secrets.
+Voicenotes does not use data sent through MCP integrations to train AI models. Once content is returned to ChatGPT, Claude, or another connected client, that client processes it under its own terms, privacy policy, retention settings, and model-improvement controls.
+6.4 What happens to your data on the ChatGPT/Claude side
+Once Voicenotes returns content to ChatGPT, Claude, or another connected client, that client processes the content under its own terms, privacy policy, and data controls. For example, notes returned to ChatGPT may become part of that ChatGPT conversation unless you delete or manage the conversation in ChatGPT. In OpenAI's ChatGPT, chats are saved until deleted, and deleted chats are scheduled for deletion from OpenAI systems within 30 days unless an exception applies.
+Deleting a note in Voicenotes prevents future retrieval from Voicenotes, but it does not automatically delete copies of that note that were already returned to a connected client. To remove those copies, use the deletion controls offered by that client.
+6.5 Disconnecting
+You can disconnect the integration at any time:
+In ChatGPT : Settings → Apps → Voicenotes → Disconnect.
+In Claude : Settings → Connectors → Voicenotes → Disconnect
+After disconnection, the client will no longer be able to make new tool calls to your Voicenotes account. Content that was already returned to the client may remain in that client's conversation history or logs according to that client's own retention controls.
+7. Retention
+We retain Personal Data about you for as long as necessary to provide you with our Services or to perform our business or commercial purposes for collecting your Personal Data. When establishing a retention period for specific categories of data, we consider factors such as our purposes for collecting and the sensitivity of such data. In some cases we retain Personal Data for longer, if doing so is necessary to comply with our legal obligations, resolve disputes or collect fees owed, or is otherwise permitted or required by applicable law, rule or regulation. We may further retain information in an anonymous or aggregated form where that information would not identify you personally.
+For integrations, OAuth connection records and access tokens are retained until you disconnect the integration, delete your account, or the token expires or is revoked. Text notes created through an integration are retained like any other Voicenotes note until you delete them or delete your account. Tool-call logs and related security/debugging metadata are not retained.
+When you delete a note, its audio and transcript are deleted from Voicenotes servers immediately. There is no soft delete or trash.
+Audio recordings are not kept in backups.
+Transcripts and other note data can remain in encrypted database backups for up to 7 days after deletion, then are permanently removed. Backups are used only for disaster recovery, never to restore individual notes.
+8. Your rights and controls
+Depending on where you live, you have some or all of the following rights. We honor them for everyone, regardless of location, to the extent practical.
+Access a copy of your personal data.
+Correct inaccurate data.
+Delete your data, including the option to delete individual notes from inside the app or your entire account from Account settings.
+Export your notes and transcripts via the in-app export feature.
+Restrict or object to certain processing.
+Withdraw consent where processing is based on consent.
+Product analytics are collected in the apps to improve the product. This includes pseudonymous usage events and device or browser information. There is currently no in-app opt-out.
+Manage cookies through your browser controls. Visitors to voicenotes.com are also shown a cookie consent banner where they can accept or decline non-essential cookies (analytics, performance, advertising).
+Disconnect integrations so connected clients can no longer make new tool calls to your Voicenotes account. Content already returned to a connected client must be managed using that client's deletion and retention controls.
+Lodge a complaint with your local data protection authority.
+To exercise any of these rights, use the in-app controls where available, or email [email protected] . EU/UK residents can also use the secure portal listed in Section 11.
+8.1 California, Colorado, Virginia, and other U.S. state rights
+If you are a California resident, you have rights under the CCPA/CPRA, including the right to know, delete, correct, and limit the use of sensitive personal information, and the right to opt out of "sales" and "sharing" (we do not sell or share your data as those terms are defined). Residents of other U.S. states with comprehensive privacy laws (Colorado, Connecticut, Virginia, Utah, Texas, Oregon, and others) have similar rights. To exercise them, email [email protected] with the subject line "Privacy request."
+We will not discriminate against you for exercising these rights.
+9. Security
+We protect your data through a combination of technical and administrative controls, including encryption in transit and at rest, strict access controls, audit logging, and regular third-party security reviews. We are SOC 2 Type II compliant with Vanta. You can learn more about it from our Trust page .
+If we ever experience a security incident that affects your personal data, we will notify you and applicable regulators in accordance with the law.
+10. Children
+Voicenotes is not directed to children under 16, and we do not knowingly collect personal data from anyone under 16. If you believe a child has provided us with personal data, contact [email protected] and we will delete it.
+11. GDPR Representatives (EU/UK)
+If you are located in the EU or UK and have questions or concerns regarding your personal data, you may contact our appointed GDPR representative:
+EU Representative:
+Euverify Ltd (Ireland)
+Unit 3D North Point House, North Point Business Park, New Mallow Road Cork, T23 AT2P, Ireland
+Email: [email protected]
+UK Representative:
+Euverify Ltd (UK)
+3rd Floor, 86-90 Paul Street, London, EC2A 4NE, United Kingdom
+Email: [email protected]
+To submit a Data Subject Access Request (DSAR), data deletion request, or any other GDPR-related inquiry, please use our secure portal .
+This link allows you to verify our appointed representative and submit GDPR requests directly. Requests submitted through this portal are logged and tracked to ensure timely response and compliance.
+12. Contact Us
+For further clarification about these terms or if you have any concerns about your privacy, please get in touch with us at: Coping Hard Inc. 2810 N Church St PMB 50137, Wilmington, DE, 19802-4447, United States Email: [email protected] .

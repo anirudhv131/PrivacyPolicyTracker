@@ -1,0 +1,297 @@
+Privacy Policy
+This privacy policy (the " Privacy Policy ") describes the privacy practices of FaceApp in connection with the FaceApp mobile applications (each, an " App " and collectively, the " Apps ") and the FaceApp.com website (the " Site ").
+WELCOME TO FACEAPP'S PRIVACY POLICY!
+To help you to get the main ideas of the Privacy Policy quickly, we've highlighted the key points about FaceApp's privacy practices:
+The iOS and Android Apps are photo and video editors that allow users to edit portraits with highly realistic facial transformations.
+We do not use photos or videos you provide when you use the Apps for any reason other than to provide you with the editing functionality of the Apps (including embedding applicable watermarks).
+We use trusted cloud providers - specifically, Google Cloud Platform and Amazon Web Services - to process and edit photos and videos.
+We only send to the cloud the photos or videos that you specifically select for editing.
+Photos, videos and isolated frame regions are temporarily cached on the cloud servers during the editing process and encrypted using a key stored locally on your mobile device.
+Because we do not have access to your device's key, our servers remain completely blind to your cached files outside of active user-initiated requests.
+Photos, videos and isolated frame regions remain in the cloud for a maximum period of 1 to 2 hours, to allow for quick re-editing and to lower your device's bandwidth usage.
+Additionally, when you edit video clips, our cloud servers execute a transient face isolation process that runs a face comparison model strictly to isolate the selected face and apply filters accurately across the video frames. The model generates transient numerical similarity probability scores that are processed entirely in volatile memory and are thrown away instantly.
+We do not extract persistent templates. Although we use application-level identifiers to differentiate app instances, our photo or video processing never seeks to identify individual human beings.
+We do not sell or trade any data from faces, photos, or videos-or the photos or videos themselves-to third parties. Your content is used strictly to deliver the processing services you request.
+Our Site does not use cookies and does not offer editing services. Any references to photo or video editing services in this Privacy Policy apply solely to the Apps.
+See How We Process Your Information and our US Privacy Snapshot for a tabulated summary of our privacy practices.
+The data controller for personal data we collect via the Site and Apps is FaceApp Technology Limited, located at 28th October Ave 319a, 5th Floor - Office 501B, Limassol, 3105, Cyprus.
+Here's more on our privacy practices.
+KEY DEFINITIONS
+User-selected face region - the portion of a photo or video that you select to indicate the face you want to edit. It is a rectangular pixel region containing a face and is used solely to ensure the correct face receives the requested transformation, represented by the rectangle's corner coordinates.
+Frame region - any rectangular pixel region, represented by its corner coordinates, within a video frame that contains a face. Since a single frame can have multiple faces in it, it can contain multiple frame regions.
+Isolated frame regions - frame regions in a video clip determined to probabilistically contain the same face as the one in the user-selected face region and are isolated for editing during the face isolation process.
+Transient similarity probability scores - short‐lived numerical probability values generated only during the face isolation process to determine whether frame regions in a video clip contain the same face as one in the user-selected frame region. These probability scores exist exclusively in volatile memory, are discarded immediately after comparison is complete and are never written to persistent storage.
+These transient similarity probability scores are simply numerical probability values; they do not encode facial features, are not facial embeddings and cannot be used for recognition, identification, or authentication.
+Face Isolation Process - a video-editing specific process that compares the user-selected face region with other frame regions in a video clip, to obtain the isolated frame regions. The process executes a face comparison model that generates transient similarity probability scores solely to determine whether frame regions probabilistically contain the same face as the one in the user-selected face region. All probability scores are transient, discarded immediately after comparison and never written to persistent storage.
+1. INFORMATION WE PROCESS
+1.1. When you use the Apps, we may process the following categories of information:
+Photos or videos you select when you use the Apps , via your camera or via your gallery or photo library (if you have granted the Apps the permission to access your camera or your gallery or photo library). We process only the specific photos or videos you choose to modify using the Apps; and we do not collect other photos or videos within an album, or any complete photo or video album, even if you grant us access to an album. We safeguard each photo or video that you select using an encryption key stored locally on your device. This means that the only device that can view the photo or video is the device from which the photo or video was submitted using the Apps - the user's device. The photos or videos you select for editing are cached on cloud servers for processing to render the requested editing service (including embedding applicable watermarks). Photos or videos remain cached in the cloud for a limited period between 1 to 2 hours after your first editing request, so that you can return to them and make additional changes if you so choose. Please note that while we do not require or request any metadata attached to the photos or videos you select for editing, metadata (including, for example, geotags) may be associated with your photos or videos by default.
+Face Isolation. When you select a face to be edited in a video clip, the App sends the video content together with the user‐selected face region to our servers to apply the requested edits consistently throughout the clip. When you edit a video, our servers run a transient face‐isolation process to ensure that edits apply only to the face you selected. To perform this comparison, the process executes a face‐comparison model on the server side to compare the user‐selected face region with other frame regions containing faces in the video.
+Transient similarity probability scores. The face comparison model generates transient similarity probability scores used solely to determine which frame regions probabilistically contain the same face as the one in the user-selected face region, so that your requested edit is applied consistently across the clip. These probability scores are processed entirely in volatile memory and are discarded immediately once the comparison is complete. These probability scores are never written to persistent storage, never reused, and never converted into persistent templates or identifiers. We do not use the transient probability scores to identify any individual or to train our neural network models. For more information, please see Section 3 of this Privacy Policy.
+Isolated Frame Regions . When you edit a video, the face isolation process determines which frame regions probabilistically contain the same face as the one in the user-selected face region. When a probabilistic comparison occurs, the corresponding frame region is isolated and queued for transformation, solely to fulfill your editing request. All isolated frame regions are encrypted and temporarily cached alongside the video for 1-2 hours to facilitate subsequent re-edits. We do not use isolated frame regions to identify any individual or to train our neural network models. For more information, please see Section 3 of this Privacy Policy.
+Online identifiers , such as App Instance ID (assigned to an instance of the App installed on your mobile device) and IP address (a fundamental component of internet communication, enabling the transmission and receipt of data).
+Online identifiers such as App Instance ID and IP address are generally considered personal data. However, we are not in a position to identify you specifically by name or address, or other directly identifying information, on the basis of such identifiers.
+App usage information , such as information about how you use the Apps and interact with them, including the features you use, the date and time when you first installed the Apps and the date and time when you launch the Apps as well as the installation source.
+App-related purchase history , such as information we receive from the relevant application store about your in-app purchases, including subscriptions, as well as records we maintain about your subscription statuses, available balances, and access to paid features. We do not receive your billing address, credit card information or other similar information (as such information is processed by the application store and we don't distribute subscriptions directly).
+Device data , such as information about the device you use to access the Apps, including your mobile device operating system type and version number, manufacturer and model, push tokens, browser type, screen resolution, preferred language and approximate region/country derived from IP address.
+1.2. When you visit the Site, we may process the following categories of information:
+Site access information, such as your browser type, browser version, browser user agent string, sources of referrals to the Site as well as pages you visit, and technical identifiers such as IP address (and approximate region/country derived from IP address). Online identifiers such as IP addresses are generally considered personal data. However, we are not in a position to identify you specifically by name or address, or other directly identifying information, on the basis of such identifiers. This information is collected to ensure reliable page availability and to support secure access and protection from abuse (e.g., DDoS attacks).
+The Site does not use cookies. For more information, please see our Cookie Policy .
+1.3. When you contact us (e.g., by email, phone, or postal mail), we may process:
+Contact and communication information , such as your name, email address, phone number, postal address, and the content of your inquiry or communication - depending on how you choose to contact us. We use this information solely to respond to your request or as required for legal and compliance purposes, and we do not link it to your photos or videos. This applies to App users, Site visitors, or any persons who contact us.
+1.4. We may collect personal information from the following categories of sources:
+Directly from you , when you actively provide information to us, such as when you select photos or videos for editing, submit inquiries, or otherwise communicate with us.
+Automatically through your use of the Apps or the Site , when information is generated as a result of your interactions with our services, including through our Apps using device APIs and software development kits ("SDKs"). Where SDKs are used, certain information may be collected directly within the Apps by our processors, acting on our behalf and under our instructions. Our Site does not use cookies. For more information, visit our Cookie Policy .
+From app distribution platforms , such as the Apple App Store or Google Play Store, which may provide limited information related to your subscriptions and other in-app purchases from the store's billing service.
+2. HOW WE PROCESS YOUR INFORMATION
+2.1. WHEN YOU USE OUR APPS
+Category of personal data: Photos or videos you select when you use the Apps
+2.1.1
+To provide photo and video editing functionality. We process the photos and videos you provide when you use the Apps to provide the requested editing functionality (including embedding visible brand watermarks).
+Processing is necessary for the performance of (or to enter into) a contract with you under our Terms of Use.
+2.1.2
+To apply Transparency Markings. We process applicable transformed content to embed machine-readable invisible watermarks containing digital provenance ("Transparency Markings"), indicating that the content has been transformed using our neural network models as described in Section 3.9.
+Where Transparency Markings are required by applicable law, processing is carried out to comply with applicable legal obligations to which we are subject under European Union or EU Member State law and, where relevant requirements arise under the laws of other jurisdictions, based on our legitimate interests.
+2.1.3
+To support re-editing of selected content. We temporarily cache encrypted versions of the photos or videos you select to allow you to make additional edits.
+Processing is necessary for the performance of (or to enter into) a contract with you under our Terms of Use.
+Category of personal data: Transient similarity probability scores, Isolated frame regions
+2.1.4
+To maintain functional video editing continuity. When you use our video editing tools, the App executes a face isolation process, prior to applying the requested transformation, to isolate frame regions that probabilistically contain the same face as the one in the user-selected face region as described in Section 3.4 of this Privacy Policy. This ensures that your desired edits apply accurately and consistently to the selected face across the video clip.
+Transient similarity probability scores are generated and immediately thrown away after the comparison is complete.
+The isolated frame regions are encrypted and temporarily cached to allow you to make additional edits to the same selected face region. We process transient similarity probability scores and isolated frame regions solely to maintain functional video editing continuity and are not used for any other purposes.
+Processing is necessary for the performance of (or to enter into) a contract with you under our Terms of Use.
+Processing is carried out based on your consent where required under local laws.
+Category of personal data: Other data
+For the purposes described below, we process one or more of the following categories of personal data, depending on the specific functionality and the context of processing: Online identifiers, App usage information, Device data, App-related purchase history.
+2.1.5
+To operate and maintain the Apps. We process personal information as necessary to operate the Apps and provide their functionality, including to ensure proper installation, licensing, and access; to support compatibility, configuration, and localization; to make the Apps' features and editing tools available and properly configured for use; and to maintain connectivity and continuity of user-requested editing workflows.
+Processing is necessary for the performance of (or to enter into) a contract with you under our Terms of Use.
+2.1.6
+To retrieve in-app purchases and deliver paid features. If you make an in-app purchase, including subscription, through an app distribution platform, we process limited purchase-related information provided by the relevant application store in order to activate and deliver paid features, and records we maintain about your subscription status, available balances and access to paid features. We do not collect any billing information ourselves.
+Processing is necessary for the performance of (or to enter into) a contract with you under our Terms of Use.
+2.1.7
+To improve quality, monitor the Apps and resolve technical issues. We process personal information to monitor, diagnose, troubleshoot, test and research technical issues in order to improve the reliability and quality of the Apps by recording errors, application crashes and performance issues (including through the use of third-party services).
+Processing is carried out based on our legitimate interests.
+2.1.8
+To secure and protect the Apps. We process personal information to ensure the security and integrity of the Apps and keep them safe and secure for our users.
+Processing is carried out based on our legitimate interests.
+2.1.9
+To promote FaceApp's own services. We may use personal information to decide which offers relating to FaceApp's own services to show our users through push notifications.
+Processing is carried out based on our legitimate interests.
+2.1.10
+To measure App install attribution. We evaluate the performance of distribution channels by measuring App installs and engagement based on installation source using privacy-centric attribution frameworks. We do not collect Advertising IDs as we do not display Ads of any format in our Apps.
+Processing is carried out based on our legitimate interests.
+2.1.11
+To prevent fraud and detect misuse. We process personal information to detect, investigate, and deter fraudulent, abusive, harmful, unauthorized, unethical, or unlawful activity related to the use of the Apps.
+Processing is carried out based on our legitimate interests.
+2.1.12
+To enforce our Terms of Use, protect rights and defend legal claims. We process personal information as necessary to enforce the Terms of Use that govern the Apps; protect our rights and the rights, privacy, safety, and property of our users and others; and establish, exercise, or defend legal claims.
+Processing is carried out based on our legitimate interests.
+2.1.13
+To comply with applicable legal obligations and regulatory requirements. We process personal information as necessary to comply with legal and regulatory requirements applicable to our activities, including handling and responding to data subject rights requests under applicable privacy laws, documenting user choices/opt-outs for consent-based processing, retaining records or logs where required by law, and responding to lawful requests from public authorities or other legally binding processes.
+Processing is carried out to comply with applicable legal obligations to which we are subject under European Union or EU Member State law and, where relevant requirements arise under the laws of other jurisdictions, based on our legitimate interests.
+2.1.14
+To create and use anonymous, aggregated or de-identified data. We may create and use anonymous , aggregated, or de-identified data for lawful business purposes, including for service improvement, privacy-preserving attribution measurement and analytics. Where such data no longer identifies, and cannot reasonably be used to identify, any individual, it does not constitute personal information.
+Processing is carried out based on our legitimate interests.
+2.1.15
+To provide user communications and support related to the Apps. We process personal information to deliver App-related communications through in-App messages or push notifications, respond to user requests and feedback, and provide technical support and maintenance for the Apps. If you choose to share your email address or other contact or communication information, we process that information as described in Section 2.3.
+Processing is necessary for the performance of (or to enter into) a contract with you under our Terms of Use.
+We will only process personal information on the basis of our legitimate interests where such interests are not overridden by your interests or your fundamental rights and freedoms.
+Where we rely on consent, including where required by applicable law, we obtain your consent before carrying out the relevant processing. You may withdraw your consent at any time, without affecting the lawfulness of processing carried out before its withdrawal. Where processing is based on your consent, you have the right to withdraw it at any time.
+You are responsible for ensuring that your use of the Apps does not infringe on anyone's privacy rights or other rights. By uploading a photo or video, you represent that you have the necessary rights and permissions to upload and use that photo or video and to allow us to process the content it contains. We do not seek to identify any individuals depicted in photos or videos and are not able to determine whether a photo or video depicts you or another person.
+2.2. WHEN YOU VISIT OUR SITE
+Category of personal data: Site access information
+2.2.1
+To operate and ensure the proper functioning of the Site. We process personal information as necessary to provide and maintain the Site, including reliable page availability, session continuity and compatibility with device browser, and localization settings.
+Processing is carried out based on our legitimate interests.
+2.2.2
+To secure and protect the Site. We process personal information to ensure the security and integrity of the Site and keep it safe and secure for our visitors.
+Processing is carried out based on our legitimate interests.
+2.2.3
+To understand how users find our Site and to improve the Site's visibility. We process limited personal information, including referral source data and other Site access information, to generate aggregated, anonymized and de-identified metrics relating to Site visits, referral channels, and search performance, using privacy-centric analytics frameworks.
+Processing is carried out based on our legitimate interests.
+2.2.4
+To comply with applicable legal obligations. We process personal information as necessary to comply with legal and regulatory requirements applicable to our activities, including handling and responding to lawful requests from public authorities, complying with data protection requirements, and maintaining records where required by applicable law.
+Processing is carried out based on our legitimate interests and to comply with applicable legal obligations to which we are subject.
+2.3. WHEN YOU CONTACT US
+Category of personal data: Contact and communication information
+2.3.1
+To respond to inquiries and provide user support. We process personal information to respond to inquiries, questions, feedback, complaints, or requests submitted by you, and to communicate with you in connection with such requests, including providing customer or technical support related to the Apps or the Site.
+Processing is carried out based on our legitimate interests (if you do not use our Apps).
+2.3.2
+To maintain records for accountability, dispute handling, and compliance purposes. We process and retain personal information as necessary to document and demonstrate compliance with applicable legal obligations, handle and resolve complaints or disputes, respond to legal or regulatory requests, and retain records of communications where required for compliance or accountability purposes.
+Processing is carried out based on our legitimate interests and to comply with applicable legal obligations to which we are subject.
+3. HOW WE EDIT PHOTOS AND VIDEOS
+In this Section 3, we explain how our editor works.
+3.1. In general , our photo and video editor enables you to easily edit, adjust, and transform your photos or videos using a wide range of filters and editing tools. These features allow you to modify facial expressions, experiment with hairstyles, add a smile, simulate aging effects, and apply many other transformations.
+The filters and editing tools are powered by our in-house developed neural network models that process your photos or videos based on the specific editing request you select. For example, when you apply the "age" filter, our neural network models transform an aged version of the selected face within the photo or video. The editing tools also offer capabilities like adjustments to brightness, contrast, and color, as well as cropping and background changes.
+3.2. The App processes your selected photo or video solely to deliver the core visual editing you request. When you select a photo or video for editing, you also select the face by choosing the region of photo or video you want to edit, the "user-selected face region". The selected photo or video, together with the user‐selected face region, is transmitted to our servers solely to fulfill your editing request. The user‐selected face region is simply the rectangular pixel area containing the face you tapped on to be edited. The user-selected face region is used solely to ensure the correct face receives the requested edit. It contains no facial geometry, no facial measurements, no facial embeddings, no facial templates, and is not converted into any persistent facial identifiers.
+The photo or video is temporarily cached for a 1-2 hour period to support potential re-editing, and is encrypted using a key stored locally on your device. As a result, the photo or video remains inaccessible to us unless you initiate an editing request from the Apps. Our neural network models, hosted on trusted cloud providers (Google Cloud Platform and Amazon Web Services) then apply the chosen filter or edit. Once processing is complete, the edited photo or video is delivered directly to your device and is not retained on our servers. The final edited photo or video is stored on your device, where you can save, share, or delete it as you wish.
+3.3. Photo Editing: Our neural network models transform the face contained in the user‐selected face region in the photo. The edited result is then sent back to your device. No transient similarity probability scores are generated for photo editing. The original photo, together with the user‐selected face region, is encrypted and stored for 1-2 hours to allow you to make additional edits. After this period, the content is permanently deleted.
+3.4. Video Editing: When you use our video editor, we execute a face isolation process that runs a face comparison model to isolate the frame regions that probabilistically contain the same face as the one in the user-selected face region so that edits are applied correctly and consistently throughout the clip. This face isolation processing, including all associated data, is used only to fulfill your editing request and is never used for training, identification, or any other purpose.
+To apply your chosen visual styles to a video without altering other people in the video, our app utilizes a streamlined, secure server pipeline:
+1. Transmitting Content: When you select a video clip and choose a face to edit, the video and the user-selected face region are securely transmitted to our cloud processing servers.
+2. Face Isolation Process: To isolate your chosen face from other faces in the video, our servers execute a face isolation process that runs a face comparison model. This model transiently compares the user‐selected face region with other face regions detected in the video frames. For each comparison, the model generates a transient similarity probability score used solely to probabilistically determine which frame regions contain the same face as the one in the user-selected face region. These probability scores exist only in volatile memory, are discarded immediately after the isolated frame regions are identified, and are never written to persistent storage, tracked, or retained for any other purpose.
+The user‐selected face region is never converted into persistent templates, facial embeddings, faceprints, facial vectors, or any other persistent identifier. It exists solely to route your requested edit to the correct face and is permanently deleted along with all isolated frame regions within the 1-2 hour caching window. Each time you select a face region in a video clip, a new face isolation process is executed.
+3. Style Transformation: Once the set of isolated frame regions is determined from the video clip, our neural network models apply the requested editing transformations to this set of isolated frame regions, to produce your final output.
+4. Secure Local Keys & Quick Re-Editing: To allow you to make quick adjustments to your video without uploading it again, the video and the isolated frame regions are temporarily cached on our secure servers for 1 to 2 hours. This cache is encrypted using a cryptographic key stored exclusively on your device. Because we do not store or have access to the encryption key, our servers are completely blind to your cached content unless you explicitly initiate a new editing request. All cached data is permanently deleted within the 1-2 hour caching period.
+5. Identification: We never use this pipeline to identify individuals or to ascertain your identity. We do not require account logins, and we never link faces to names or user profiles.
+3.5. Server-Side Photo and Video Handling: To ensure total transparency regarding how our server-side infrastructure handles photo and video files, we maintain the following strict engineering boundaries:
+No facial geometry templates or tracking profiles are ever generated or stored on our servers. Some of our editing tools, such as our photo editor, apply your selected edits using neural networks that simply transform your input photo to a transformed output photo. Other editing tools, such as our video editor, execute transient face isolation processing by running a face comparison model that compares the user selected face region against other frame regions in the video clip. This face comparison model generates transient similarity probability scores used solely to isolate the frame regions for editing. These transient similarity probability scores are deleted immediately after comparison, and are never written to storage. The isolated frame regions exist strictly to facilitate the localized video editing.
+To support multi-step re-editing without forcing you to re-upload the same photos and videos, the photos and videos selected for editing are temporarily cached on our secure cloud servers for a maximum of 1 to 2 hours. Crucially, this cache is locked using an encryption key generated and stored solely on your mobile device. FaceApp does not store your local decryption key; therefore, our servers remain technically blind to your cached files unless you explicitly authorize access via an active editing request.
+3.6. Your photos and videos are never used for training, identification, or any secondary purpose. We do not use any data from faces, photos, or videos - nor the photos or videos themselves - to match individuals to names or other personally identifying traits, to link different photos or videos together, or to train our neural network models. Our neural networks do not perform identification of any individuals depicted in the photos or videos you select and submit for editing. We do not sell or trade any data from faces, photos, or videos-or the photos or videos themselves-to third parties.
+3.7. In certain jurisdictions, your use of our Apps may be subject to enhanced protections under applicable privacy laws. Some of the processing by our editing tools may be considered biometric processing under applicable laws in certain jurisdictions. For users subject to laws governing biometric data, our content-processing may be legally defined as biometric processing in some jurisdictions. We do not use this processing to identify any individual - whether by uniquely identifying a natural person or by otherwise establishing their identity. It is never linked to any user account. We do not retain any information that could qualify as biometric data under applicable laws once the content is transformed as per your editing request, and any such processing strictly adheres to the data retention terms outlined in Section 9. Furthermore, we do not support user login accounts, or request user name, email address, phone number in order to use the Apps.
+3.8. Our editor does not collect or store any data from faces, photos, or videos, nor the photos or videos themselves, beyond what is described in this Privacy Policy, and only with your authorization through use of the editor.
+3.9. Transparency Markings: We embed Transparency Markings into applicable transformed content to indicate that the applicable content has been transformed using our neural network models. These Transparency Markings apply to all applicable transformed content (including content edited by PRO subscribers) and are separate from any visible brand watermark applied to content transformed by free users. These Transparency Markings serve to support compliance with applicable AI transparency laws and standards across different jurisdictions, such as Regulation (EU) 2024/1689 (the "EU AI Act"), including by allowing individuals, organizations, compatible verification tools and services to verify whether the content has been transformed using FaceApp's neural network models. Information about verifying these Transparency Markings through our Content Verification Service is governed by our Content Verification Service Terms of Use and Content Verification Service Privacy Policy .
+4. US PRIVACY SNAPSHOT
+These tables outline the categories of personal information we process, the business or commercial purposes for its processing, and whether the information is sold or shared, to meet our transparency requirements under US state consumer privacy laws, including the California Consumer Privacy Act (CCPA). For a general description of sources from which we obtain personal information, please see Section 1.4 above.
+4.1. Privacy Snapshot for App Users
+4.1.1
+Identifiers
+App Instance ID, IP address
+Operate, maintain, and secure the Apps; support, accountability and compliance; promote FaceApp's own services via push notifications
+No
+4.1.2
+Internet or Other Electronic Network Activity
+App usage data such as features used, your preferred language, app launch timestamps, App installation source and related engagement information measured through privacy-centric attribution frameworks.
+Operate and improve the Apps; diagnose and resolve technical issues; promote FaceApp's own services via push notifications.
+No
+4.1.3
+Device Data
+Mobile operating system type and version, device manufacturer and model, push tokens, browser type and screen resolution.
+Operate, improve, and secure the Apps; promote FaceApp's own services via push notifications.
+No
+4.1.4
+Commercial Information
+Information about in-app purchases, including subscriptions, from application store (no access to raw billing details such as credit card information, etc.) as well as records we maintain about your subscription statuses, available balances and access to paid features
+Activate and deliver paid features, manage subscription status and in-app purchases, and address subscription and in-app purchase-related inquiries.
+No
+4.1.5
+Geolocation Data
+Approximate region/country derived from user's IP address (no precise or real-time location collected)
+Enable localization and region-specific operational settings.
+No
+4.1.6
+Audio, Electronic, Visual, or Similar Information
+User-selected photos, videos, and isolated frame regions used for editing (encrypted using a local device key and temporarily cached for 1-2 hours)
+Provide photo and video editing functionality; support multi-step re-editing within a limited time window; apply visible brand watermark to content edited free of charge; apply machine-readable invisible watermarks containing digital provenance to applicable transformed content.
+No
+4.1.7
+Face Isolation Process (Where it qualifies as biometric data under applicable state frameworks)
+In certain jurisdictions, our face-processing may involve biometric data under applicable laws. For example, our face isolation process that executes a face comparison model generates transient numerical similarity probability scores, which may be biometric data under applicable laws. We do not use this data to identify any individual. To learn more, please refer to Section 3 ("How We Edit Photos and Videos") of our Privacy Policy.
+Provide core editing functionality, enabling localized editing and applying edits consistently across video clips. This ensures that edits are applied solely to the selected face.
+No
+4.1.8
+Inferences Drawn
+Aggregated, anonymized datasets
+Research, analytics, and internal service improvement.
+No
+4.2. Privacy Snapshot for Site Visitors
+4.2.1
+Identifiers
+IP address.
+Operate and ensure availability of the Site.
+No
+4.2.2
+Internet or Other Electronic Network Activity
+Site access information, including browser type, browser version, and browser user agent string.
+Ensure Site performance, reliability, security and compliance.
+No
+4.2.3
+Geolocation data
+Approximate region/country derived from IP address (no precise location collected).
+Routing optimization; security and compliance.
+No
+4.3. Privacy Snapshot for Individuals Who Contact Us
+4.3.1
+Identifiers
+Name and email address voluntarily provided; IP address associated with inquiries.
+Respond to inquiries; provide support; handle complaints; comply with legal requests.
+No
+4.3.2
+Communications
+Email contents and attachments; messages submitted via contact forms.
+Provide support; resolve requests; maintain records for compliance and accountability purposes.
+No
+4.4. We do not sell personal information, we do not share personal information for cross-context behavioral advertising, and we do not use Advertising IDs . FaceApp does not display ads, apart from promoting own services through push notifications.
+However, we may disclose personal information to certain trusted service providers to support the Apps and the Site. These service providers include hosting, infrastructure, communications, and analytics providers, as described in Section 5 ("How We Share Your Information") of this Privacy Policy.
+For information about your rights please refer to Section 6 ("Your Choices") of this Privacy Policy.
+5.1. Photos and videos. We do not disclose user photos or videos to third parties (with the exception of temporarily caching an encrypted version with our trusted cloud providers, Google Cloud Platform and Amazon Web Services, to provide the photo and video editing features of the Apps). We cannot disclose the photos or videos cached for processing because we do not store the encryption keys.
+5.2. Face Isolation processing. We do not share or disclose any face isolation processing information or any transient similarity probability score evaluations associated with our face comparison model with any third parties (with the exception of hosting the face comparison model, and evaluating the resulting transient similarity probability scores in volatile memory to obtain the isolated frame regions that are encrypted and cached, with our trusted cloud providers, Google Cloud Platform and Amazon Web Services). The face isolation process for the video editing features of the Apps occurs strictly to apply the requested edits correctly and consistently to the selected face. The transient similarity probability scores associated with the face isolation process are deleted right after the comparison is complete to obtain the isolated frame regions that probabilistically contain the same face as the one in the user-selected face region. These probability scores are never shared or written to persistent storage.
+5.3. Other data. We do not sell your personal information and we do not share personal information for cross-context behavioral advertising. We may share your non-photo and non-video information in the following circumstances:
+Affiliates. We may share information we collect from you with our subsidiaries and affiliates, for purposes consistent with this Privacy Policy.
+Service providers. We may share your information with trusted service providers that perform technical services on our behalf or help us operate and secure the Apps (such as hosting, database management, infrastructure, security/fraud detection, analytics, email delivery, marketing and customer service), including Cloudflare, Google Cloud Platform and Amazon Web Services. Specifically, to detect, investigate, and prevent automated abuse, fraud, or cyber threats, operational system logs containing technical online identifiers (such as IP addresses and App Instance IDs) are analyzed via automated machine learning models and cloud analytics hosted securely on Google Cloud Platform and Amazon Web Services. We employ Cloudflare's Web Application Firewall (WAF) to protect against Distributed Denial of Service (DDoS) attacks. These service providers may use your information only as directed or authorized by us and in a manner consistent with this Privacy Policy and are prohibited from using or disclosing your information for any other purpose. These service providers are contractually bound to process personal information only under our instructions, and solely for the purpose of delivering the contracted service, and for no other purpose.
+Social Media Sharing. If you voluntarily choose to share an edited photo or edited video on social media or social networking platforms (e.g., Instagram, TikTok) via your account, this action is governed by the terms and privacy policy of the respective platform.
+Professional advisors. We may disclose your information to professional advisors, such as lawyers or auditors, where necessary in the course of the professional services that they render to us.
+Business transfers. We may also transfer or assign your personal data in the course of corporate divestitures, consolidations, mergers, acquisitions, reorganizations or other transfers of assets, or in the event of bankruptcy or dissolution. Any such transfer or assignment will be subject to appropriate safeguards.
+Compliance with law . We may disclose non-photo and non-video information when required by law, subpoena, or court order, or when we believe it is necessary to:
+comply with a legal obligation;
+respond to a lawful request from public authorities;
+enforce our Terms of Use or protect our rights;
+detect, prevent and address fraud, abuse, or other unlawful activity.
+We do not have access to your photos or videos because they are cached in encrypted format and the key resides on the user's device so we cannot disclose such content.
+6. YOUR CHOICES
+Consumers have the right to request access, deletion, and correction of their personal information. These rights can be exercised by using the "Send Privacy Request" option in the "Privacy & Legal" section of the Apps' settings or by contacting privacy@faceapp.com . You can appeal our response to your request and empower authorized agents as provided below.
+Opt out of push notifications. You may opt out of the push notifications we may send you by changing the settings on your mobile device.
+Device permissions. You may revoke any permissions you previously granted to us, such as permission to access your camera, gallery, photo library, or microphone through the settings on your mobile device.
+Cloud processing. You may request that we remove your photos and videos that are temporarily cached on Google Cloud Platform or Amazon Web Services, prior to the 1 to 2 hour post first-edit caching period, by clicking the "Delete Cloud Content Cache" button in the "Privacy & Legal" section of the Apps' settings.
+Personal information requests and rights. We also offer you choices that affect how we handle the personal information that we process. Depending on your jurisdiction, you may exercise your rights in relation to your personal information:
+Information: about how we have collected and processed your personal information. We have made this information available to you without having to request it by including it in this Privacy Policy.
+Access: obtain confirmation whether we process your personal information and receive a copy of the data we hold about you.
+Rectification: request correction of inaccurate or outdated personal data. Note: Because FaceApp does not process profile information (such as name or address), and photos and videos are only processed for editing and then deleted, there may be little or no data that can be rectified.
+Erasure: request deletion of personal data that we no longer need to provide the services or that must be erased to comply with legal obligations.
+Restriction: request limitation of processing in certain cases. However, most technical data processed by FaceApp is essential for functionality and cannot be restricted without disabling core services.
+Data portability : where technically feasible, receive your personal data in a structured, commonly used, machine-readable format and transmit it to another controller. Note: Due to the nature of our processing, portability may be limited (e.g., encrypted photos cannot be decrypted by us).
+Objection: object to processing based on our legitimate interests except where we have compelling interests, such as for security purposes.
+Additional rights : Depending on your jurisdiction, additional rights may apply to you under applicable data protection laws. These rights may include, for example, the right to non-discrimination under California privacy law, and, under some U.S. state privacy laws, the right to appeal our refusal to take action on a privacy request. Where such a right of appeal applies, we will inform you of the applicable appeal process in our response, and, if we deny your appeal, provide information on how to lodge a complaint with the relevant authority or other jurisdiction-specific entitlements that also may apply.
+To make a request, please use the "Send Privacy Request" option in the "Privacy & Legal" section of the Apps' settings or email us at privacy@faceapp.com . We may ask for specific information from you to help us confirm your identity.
+In some jurisdictions, you can empower an "authorized agent" to submit requests on your behalf, in accordance with applicable law. However, because we do not collect information that directly identifies individuals (such as names or address) in the ordinary course, we may not be able to associate an authorized agent's request with your information except through the App itself, and we may request additional confirmation directly from the user's device. We will require authorized agents to confirm their identity and authority, in accordance with applicable laws.
+If you would like to submit a complaint about our use of your personal information or our response to your requests regarding your personal information, you may contact us or submit a complaint to the data protection regulator in your jurisdiction. If you are in Europe, you can find your data protection regulator here . If you are in the United Kingdom, the Information Commissioner's Office is the competent authority.
+Limits on your choices. In some instances, your choices may be limited, such as where fulfilling your request would impair the rights of others, our ability to provide a service you have requested, or our ability to comply with our legal obligations or enforce our legal rights. If you are not satisfied with how we address your request, you may submit a complaint by contacting us as provided in the "How to Contact Us" section below. Please note that we may require additional information in order to verify your identity and process your request.
+7. OTHER SITES, MOBILE APPLICATIONS, AND SERVICES
+The Apps may contain links to other websites, mobile applications, and online services operated by third parties. These links are not an endorsement of, or representation that we are affiliated with, any third party. In addition, our content may be included on web pages or in mobile applications or online services that are not associated with us. We do not control third party websites, mobile applications, or online services, and we are not responsible for their actions. Other websites, mobile applications, and online services follow different rules regarding the collection, use, and sharing of your personal information. We encourage you to read the privacy policies of the other websites, mobile applications, and online services you use.
+8. SECURITY PRACTICES
+We use commercially reasonable security practices to help keep the information collected and processed through our services secure. However, FaceApp cannot guarantee the security of any information you provide, as bad actors, for example, may try to access, disclose, alter, or destroy your information.
+Please do your part to help us. You are responsible for maintaining the confidentiality of your information, and for controlling access to communications between you and FaceApp, at all times. We are not responsible for the functionality, privacy, or security measures of any other organization.
+9. RETENTION
+9.1. Photos and videos. Photos and videos that are encrypted and temporarily cached on Google Cloud Platform or Amazon Web Services are deleted within 1 to 2 hours after the photo or video was first edited using the Apps. This allows you to make additional modifications during that time without having to send the photo or video to the servers for each edit. Photos and videos that are encrypted and temporarily cached are never retained for any purpose, including the legal, compliance and security purposes described in Section 9.4. You may request that we remove your photos or videos that are temporarily cached, prior to the 1 to 2 hour post first-edit caching period, by clicking the "Delete Cloud Content Cache" button in the "Privacy & Legal" section of the Apps' settings.
+9.2. Transient similarity probability scores and Isolated frame regions. The transient similarity probability scores generated during video editing are volatile session components and are discarded immediately upon the completion of the comparison check for face isolation process to obtain the isolated frame regions that probabilistically contain the same face as the one in the user-selected face region. These transient similarity probability scores are never written to persistent storage or retained for any purpose. The resulting set of isolated frame regions are encrypted and temporarily cached on Google Cloud Platform or Amazon Web Services, in exactly the same manner as the temporarily cached videos. The isolated frame regions are also completely deleted within 1 to 2 hours after the video was first edited using the Apps, as described further in Section 3 of this Privacy Policy. These transient similarity probability scores and the set of isolated frame regions are never retained for any purpose, including the legal, compliance and security purposes described in Section 9.4. You may request that we remove the set of isolated frame regions that is temporarily cached, prior to the 1-to-2-hour post first-edit caching period, by clicking the "Delete Cloud Content Cache" button in the "Privacy & Legal" section of the Apps' settings.
+9.3. Other data. For all other data (i.e., data other than 9.1 photos and videos, and 9.2 transient similarity probability scores and the resulting isolated frame regions associated with the face comparison), we will retain such information only for as long as necessary to fulfill the purposes we have set out in this Privacy Policy, unless a different retention period is permitted or required by applicable law. For example:
+IP Addresses. We convert IP addresses collected through use of our Apps and our Site, to their corresponding generalized geographic region (e.g., country in which you are located). We retain the original, full raw IP addresses for a maximum of six months, unless longer retention is required for legal, compliance or security purposes as described below in Section 9.4.
+App-related purchase history. We may retain information about subscriptions and in-app purchases for as long as necessary to provide you with paid features, unless longer retention is required for legal, compliance and security purposes as described below in Section 9.4.
+Device data. If you do not access or use the Apps for two years, all data associated with your Apps are deleted, unless longer retention is required for legal, compliance or security purposes as described below in Section 9.4.
+App usage information. We retain app usage data for a maximum of two years from the date of collection, after which it is permanently deleted, aggregated or anonymized such that it cannot be reassociated with a specific user, unless longer retention is required for legal, compliance or security purposes as described below in Section 9.4.
+Site information and online activity data. Information about visits to our Site, including online identifiers such as IP address, is retained for up to six months, unless longer retention is required for legal, compliance or security purposes as described below in Section 9.4.
+Contact and communication information . Information you provide when you contact us is retained only as long as necessary to respond to the inquiry, unless longer retention is required for legal, compliance or security purposes as described below in Section 9.4.
+9.4. Legal, compliance and security purposes. The deletion process of all non-photo and non-video data may be suspended if required for legal or compliance purposes, including to comply with preservation obligations arising from active litigation or regulatory inquiries. Deletion of non-photo or non-video data may also be suspended to pursue our legitimate interests in preserving the security and integrity of our services or addressing threats to the security and integrity of our services, including to record, investigate and block suspicious activities that may impair service functionality, disrupt our systems or violate intellectual property rights.
+9.5. Request deletion. You may ask that we delete your data using the "Send Privacy Request" option in the "Privacy & Legal" section of the Apps' settings.
+10. CROSS-BORDER DATA TRANSFERS
+If we transfer your personal information internationally, these countries may not provide the same protections as the data protection laws where you are based. Where we transfer information internationally, we:
+Make sure the data transfer complies with applicable law; and
+Make sure that the relevant safeguards are in place to afford adequate protection for your personal information.
+We do this using a variety of protections, as appropriate for each data transfer. For example, we use:
+Standard Contractual Clauses (or an alternative legal tool, such as the UK Government-approved International Data Transfer Agreement or Addendum) to require the third party to protect your data and to provide you with EU- and UK-level rights and protections;
+Technical protections, such as automated deletion, encryption, and pseudonymization; and
+Policies and processes to challenge disproportionate or unlawful government authority requests.
+Note, our technical support team may also access your information, such as Apps usage information, in locations outside of your state, province, or country.
+11. CHILDREN
+The minimum 'Age Limit' for our Apps is 18 years old. Our Apps are not directed at subjects under the age of 18 years. If you are under the Age Limit, please do not use our Apps. If you are a parent or guardian of a person under the Age Limit, please do not allow such person to use our Apps.
+We do not knowingly collect data from subjects under the Age Limit. Please do not upload photos or videos of children under the Age Limit.
+If you believe that we have collected personal data from a subject under the Age Limit, please contact us at privacy@faceapp.com .
+12. CHANGES TO THE PRIVACY POLICY
+We reserve the right to modify this Privacy Policy at any time. If we make material changes to this Privacy Policy, we will notify you by updating the date of this Privacy Policy and posting it on the Apps and Site. We may, and if required by law will, provide notification of changes in another way that we believe is reasonably likely to reach you, such as through the Apps.
+Any modifications to this Privacy Policy will be effective upon our posting the new terms to the Site and/or upon implementation of the new changes on the Apps and Site (or as otherwise indicated at the time of posting). In all cases, your continued use of our services after the posting of any modified Privacy Policy indicates your acceptance of the terms of the modified Privacy Policy.
+13. HOW TO CONTACT US
+FaceApp Technology Limited is the entity responsible for the processing of your personal information, and is the data controller in respect of such processing.
+If you have any questions about FaceApp, or any concerns regarding your privacy, you can contact us at: privacy@faceapp.com .
+If you have any questions regarding this Privacy Policy, or if you wish to make a complaint about how your personal data is being processed by FaceApp, you can contact our Data Protection Officer ("DPO") at dpo@faceapp.com .
+You may also write to us via postal mail at:
+Data Controller
+FaceApp Technology Limited Attn: Privacy Manager 28th October Ave 319a 5th Floor - Office 501B Limassol, 3105 Cyprus
+14. UK REPRESENTATIVE CONTACT INFORMATION
+For users in the United Kingdom, VeraSafe has been appointed as FaceApp's representative in the United Kingdom for data protection matters, pursuant to Article 27 of the UK General Data Protection Regulation. VeraSafe can be contacted only on matters related to the processing of personal data or data protection.
+To make such an inquiry, please contact VeraSafe using this contact form: https://verasafe.com/public-resources/contact-data-protection-representative or via telephone at: +44 (20) 4532 2003.
+Please do not contact VeraSafe for customer service inquiries or issues unrelated to data protection.
+Alternatively, VeraSafe can be contacted at:
+VeraSafe United Kingdom Ltd. 37 Albert Embankment London SE1 7TL United Kingdom

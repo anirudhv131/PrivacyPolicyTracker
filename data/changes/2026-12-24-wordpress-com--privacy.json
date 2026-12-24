@@ -1,0 +1,256 @@
+{
+  "id": "2026-12-24-wordpress-com--privacy",
+  "app_id": "wordpress-com",
+  "app_name": "WordPress.com",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://automattic.com/privacy/",
+  "detected_at": "2026-12-24T17:20:10Z",
+  "previous_check": "2026-12-23",
+  "wayback_url": "https://web.archive.org/web/20261224172010/https://automattic.com/privacy/",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "2 paragraphs edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "If you reside in the Designated Countries:"
+    },
+    {
+      "kind": "change",
+      "before": "Aut O'Mattic A8C Ireland Ltd. Grand Canal Dock, 25 Herbert Pl Dublin, D02 AY86 Ireland Automattic Inc. is also the controller for some of the processing activities related to Services provided by Aut O'Mattic A8C Ireland Ltd.",
+      "after": "Aut O'Mattic A8C Ireland Ltd. 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland Automattic Inc. is also the controller for some of the processing activities related to Services provided by Aut O'Mattic A8C Ireland Ltd.",
+      "words": [
+        [
+          "=",
+          "Aut O'Mattic A8C Ireland Ltd. "
+        ],
+        [
+          "-",
+          "Grand"
+        ],
+        [
+          "+",
+          "6th"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Canal Dock"
+        ],
+        [
+          "+",
+          "Floor"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "25"
+        ],
+        [
+          "+",
+          "South"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Herbert"
+        ],
+        [
+          "+",
+          "Bank"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Pl"
+        ],
+        [
+          "+",
+          "House, Barrow Street,"
+        ],
+        [
+          "=",
+          " Dublin"
+        ],
+        [
+          "+",
+          " 4"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "D02"
+        ],
+        [
+          "+",
+          "D04"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "AY86"
+        ],
+        [
+          "+",
+          "TR29,"
+        ],
+        [
+          "=",
+          " Ireland Automattic Inc. is also the controller for some of the processing activities related to Services provided by Aut O'Mattic A8C Ireland Ltd."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Woo Services"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you reside in the Designated Countries:"
+    },
+    {
+      "kind": "change",
+      "before": "WooCommerce Ireland Ltd. Grand Canal Dock, 25 Herbert Pl Dublin, D02 AY86 Ireland Automattic Inc. and WooCommerce, Inc. are also the joint controllers for some of the processing activities related to Services provided by WooCommerce Ireland Ltd.",
+      "after": "WooCommerce Ireland Ltd. 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland Automattic Inc. and WooCommerce, Inc. are also the joint controllers for some of the processing activities related to Services provided by WooCommerce Ireland Ltd.",
+      "words": [
+        [
+          "=",
+          "WooCommerce Ireland Ltd. "
+        ],
+        [
+          "-",
+          "Grand"
+        ],
+        [
+          "+",
+          "6th"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Canal Dock"
+        ],
+        [
+          "+",
+          "Floor"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "25"
+        ],
+        [
+          "+",
+          "South"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Herbert"
+        ],
+        [
+          "+",
+          "Bank"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Pl"
+        ],
+        [
+          "+",
+          "House, Barrow Street,"
+        ],
+        [
+          "=",
+          " Dublin"
+        ],
+        [
+          "+",
+          " 4"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "D02"
+        ],
+        [
+          "+",
+          "D04"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "AY86"
+        ],
+        [
+          "+",
+          "TR29,"
+        ],
+        [
+          "=",
+          " Ireland Automattic Inc. and WooCommerce, Inc. are also the joint controllers for some of the processing activities related to Services provided by WooCommerce Ireland Ltd."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11. How to Reach Us"
+    }
+  ]
+}

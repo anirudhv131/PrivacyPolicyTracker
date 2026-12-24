@@ -1,0 +1,141 @@
+{
+  "id": "2026-12-24-wordpress-com--tos",
+  "app_id": "wordpress-com",
+  "app_name": "WordPress.com",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://wordpress.com/tos/",
+  "detected_at": "2026-12-24T17:20:32Z",
+  "previous_check": "2026-12-23",
+  "wayback_url": "https://web.archive.org/web/20261224172032/https://wordpress.com/tos/",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "If you cancel this contract, we will reimburse you all payments we have received from you, including delivery costs (with the exception of additional costs resulting from the fact that you have chosen a type of delivery other than the most favorable standard delivery offered by us), without undue delay and no later than within fourteen days from the day on which we received the notification of your cancellation of this contract. For this repayment, we will use the same means of payment that you used for the original transaction, unless expressly agreed otherwise with you; you will not be charged for this repayment. If we have already begun our services during the withdrawal period, you will pay us a prorated amount corresponding to the services already provided up to the time you notify us of the exercise of the withdrawal right compared to the total scope of the services provided for in the contract. If you cancel your contract with us, you will refrain from using the digital content or digital services or making them available to third parties."
+    },
+    {
+      "kind": "change",
+      "before": "You may exercise your right to withdrawal by sending a clear, written request to: Aut O'Mattic A8C Ireland Ltd., Grand Canal Dock, 25 Herbert Pl, Dublin, D02 AY86 Ireland or by using this model form .",
+      "after": "You may exercise your right to withdrawal by sending a clear, written request to: Aut O'Mattic A8C Ireland Ltd., 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland or by using this model form .",
+      "words": [
+        [
+          "=",
+          "You may exercise your right to withdrawal by sending a clear, written request to: Aut O'Mattic A8C Ireland Ltd., "
+        ],
+        [
+          "-",
+          "Grand"
+        ],
+        [
+          "+",
+          "6th"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Canal Dock"
+        ],
+        [
+          "+",
+          "Floor"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "25"
+        ],
+        [
+          "+",
+          "South"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Herbert"
+        ],
+        [
+          "+",
+          "Bank"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Pl"
+        ],
+        [
+          "+",
+          "House, Barrow Street"
+        ],
+        [
+          "=",
+          ", Dublin"
+        ],
+        [
+          "+",
+          " 4"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "D02"
+        ],
+        [
+          "+",
+          "D04"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "AY86"
+        ],
+        [
+          "+",
+          "TR29,"
+        ],
+        [
+          "=",
+          " Ireland or by using this model form ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "b. Fees Collected by Website Owners"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+1. Introduction
+2. Local vs. Cloud
+A. Local / Static Mode (Default): By default, TypingMind operates as a static web application. All of your data-including API keys, chat history, prompts, and messages-is stored locally on your device's browser using Local Storage and IndexedDB. We do not have a backend server that reads or collects this local data. We have no ability to access, view, or recover any data stored locally on your device. Data is stored per browser - using different browsers or devices results in separate, independent data sets.
+B. Self-Hosted Deployments: If you download and deploy the self-hostable version of TypingMind on your own server or infrastructure, the application runs entirely within your environment. No data from self-hosted deployments is transmitted to or accessible by us. You are solely responsible for the security, backup, and management of data within your self-hosted instance.
+C. TypingMind Cloud Services (Opt-in & SaaS): If you actively opt-in to TypingMind Cloud (for Sync, Backup, or Sharing) or use our multi-tenant SaaS features (TypingMind Team), we must process and store your data on our servers to provide those services.
+3. How AI Requests and Proxies Work
+4. What Data We Collect
+Account & Contact Data: Email address, first name, and last name.
+License Data: Your purchased license key(s).
+Cloud Data (Opt-in only): If you use TypingMind Cloud, we store your selected chats, prompts, messages, AI agents, and bookmarks.
+Technical Data: IP address, anonymous crash logs, and aggregated website analytics (visitor counts).
+Payment Data: Processed entirely by our payment processor/merchant of record. We do not collect or store your full credit card information.
+5. How and On What Legal Ground We Use Your Data
+Performance of a Contract (Art. 6(1)(b) GDPR): To verify your license key, provide access to premium features, sync your data across devices via TypingMind Cloud, and generally provide the Services you requested.
+Your Consent (Art. 6(1)(a) GDPR): To send you newsletters, product updates, or to process specific data when you explicitly opt-in (e.g., generating public share links for your chats). You have the right to withdraw your consent at any time without affecting the lawfulness of processing based on consent before its withdrawal.
+Legitimate Interests (Art. 6(1)(f) GDPR): To monitor application stability via anonymous crash logs, maintain website security, prevent fraud, and handle customer support inquiries or dispute resolution.
+6. How We Store and Protect Your Data
+All communication with our servers is encrypted using HTTPS.
+Data stored on our cloud databases (provided by AWS) is encrypted at rest.
+For locally stored data, the application offers an optional encryption feature that allows you to encrypt sensitive information (such as API keys) on your device using industry-standard encryption. This encryption is performed entirely on your device - we have no access to your encryption password or encrypted data.
+We store your data only for the period of time needed to realize the purpose for which it was collected. Once that period expires (or upon your deletion request), we delete or securely anonymize the data.
+If you do not have a paid subscription with us and your account has had no activity for the last 90 days, we will delete your data and will notify you in advance.
+Service Providers (Subprocessors): We retain trusted third-party providers for hosting, cloud infrastructure, analytics, crash reporting, and payment processing. They may use the information solely in conjunction with the specific services they provide for us. For a complete, up-to-date list of our providers, please refer to our Subprocessors List.
+For Legal Purposes: We may disclose information to respond to duly authorized requests of police and governmental authorities, comply with any law or court order, investigate fraud or security threats, or protect the rights and safety and our users.
+How we use them: If you enable TypingMind Cloud for Sync and Backup, we use cookies strictly to store your logged-in state. This provides a seamless sync experience without requiring you to repeatedly log in. Our authentication cookie expires after 30 days of inactivity.
+Managing Cookies: You can set your browser to refuse cookies. However, if you do so, the TypingMind Cloud Sync features will not function properly.
+9. Representative
+European Union (EU)
+10. Changes to This Privacy Policy
+11. Contact Us
+Was this page helpful?
