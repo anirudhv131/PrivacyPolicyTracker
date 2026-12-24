@@ -6052,6 +6052,291 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "consensus",
+      "name": "Consensus",
+      "company": "Consensus",
+      "category": "edtech",
+      "homepage": "https://consensus.app",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://consensus.app/home/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://consensus.app/home/privacy-policy/",
+        "steps": [
+          "Consensus says your searches, content and personal information are never used to train AI models, its own or anyone else's."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://consensus.app/home/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "wispr-flow",
+      "name": "Wispr Flow",
+      "company": "Wispr",
+      "category": "workplace",
+      "homepage": "https://wisprflow.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://wisprflow.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "App setting",
+        "url": "https://wisprflow.ai/privacy",
+        "steps": [
+          "Wispr's 'Improve the model for everyone' setting is on by default and lets it train on your audio, transcripts and edits.",
+          "Go to Settings > Data and Privacy and turn it off."
+        ],
+        "default": "Opted in (off on Growth/Enterprise)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://wisprflow.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "raycast",
+      "name": "Raycast",
+      "company": "Raycast",
+      "category": "workplace",
+      "homepage": "https://www.raycast.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.raycast.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.raycast.com/privacy",
+        "steps": [
+          "Raycast says it sets up its AI providers so your inputs and outputs aren't used to train their models.",
+          "You can turn off AI Memory in settings if you don't want it remembering things."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.raycast.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "copyleaks",
+      "name": "Copyleaks",
+      "company": "Copyleaks",
+      "category": "edtech",
+      "homepage": "https://copyleaks.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://copyleaks.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request",
+        "url": "https://copyleaks.com/privacy-policy",
+        "steps": [
+          "Copyleaks says text you submit can be used to train its AI models.",
+          "Email Copyleaks support to opt out. If your school or job set it up, you have to ask them instead."
+        ],
+        "default": "Opted in",
+        "regions": "Not EU-stored content",
+        "retroactive": "Unknown",
+        "source": "https://copyleaks.com/privacy-policy",
+        "notes": "Text sent through its API or stored on EU servers isn't used. Students: your essays may be in this.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "merlin",
+      "name": "Merlin AI",
+      "company": "Foyer",
+      "category": "consumer",
+      "homepage": "https://www.getmerlin.in",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.getmerlin.in/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "App setting",
+        "url": "https://www.getmerlin.in/privacy-policy",
+        "steps": [
+          "Since December 2, 2026, Merlin may share de-identified data from your chats with partners, including AI developers, to train their models.",
+          "Turn it off in Settings, or email the privacy contact in section 4.8 of its policy."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.getmerlin.in/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "superwhisper",
+      "name": "Superwhisper",
+      "company": "Superwhisper",
+      "category": "workplace",
+      "homepage": "https://superwhisper.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://superwhisper.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://superwhisper.com/privacy",
+        "steps": [
+          "Superwhisper says your data isn't used to train AI models or for any other machine learning."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://superwhisper.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "surveymonkey",
+      "name": "SurveyMonkey",
+      "company": "SurveyMonkey",
+      "category": "workplace",
+      "homepage": "https://www.surveymonkey.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://www.surveymonkey.com/mp/legal/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.surveymonkey.com/mp/legal/privacy/",
+        "steps": [
+          "SurveyMonkey says it uses de-identified survey responses to train its models. That includes answers people give to surveys they take.",
+          "There's no opt-out for this in the policy."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.surveymonkey.com/mp/legal/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "jotform",
+      "name": "Jotform",
+      "company": "Jotform",
+      "category": "workplace",
+      "homepage": "https://www.jotform.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.jotform.com/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.jotform.com/privacy/",
+        "steps": [
+          "Jotform says your personal data is never used to train its or its AI providers' models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.jotform.com/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "freepik",
+      "name": "Freepik (Magnific)",
+      "company": "Magnific AI",
+      "category": "consumer",
+      "homepage": "https://www.freepik.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.magnific.com/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 3,
+        "method": "Account page or email (object)",
+        "url": "https://www.magnific.com/legal/privacy",
+        "steps": [
+          "Freepik's AI tools can use your prompts and outputs to improve its services. It says it never uses your uploaded images or voice for AI training.",
+          "To object, use your account page or email rpd@magnific.com."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.magnific.com/legal/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
