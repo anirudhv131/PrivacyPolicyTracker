@@ -9052,6 +9052,418 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "lindy",
+      "name": "Lindy",
+      "company": "Lindy",
+      "category": "workplace",
+      "homepage": "https://www.lindy.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.lindy.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.lindy.ai/privacy",
+        "steps": [
+          "Lindy says your personal information will never be used to train a generative AI product."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.lindy.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "aragon",
+      "name": "Aragon AI",
+      "company": "Aragon",
+      "category": "consumer",
+      "homepage": "https://www.aragon.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.aragon.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.aragon.ai/privacy",
+        "steps": [
+          "Aragon says your face photos aren't used to train general AI models or pooled face datasets, and its AI providers are barred from it."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.aragon.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "originality",
+      "name": "Originality.ai",
+      "company": "Originality.ai",
+      "category": "edtech",
+      "homepage": "https://originality.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://originality.ai/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account opt-out",
+        "url": "https://originality.ai/privacy-policy",
+        "steps": [
+          "Originality.ai may use your scan history, including the text you check, to train its models unless you opt out.",
+          "Every user can opt out in their account."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://originality.ai/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "winston-ai",
+      "name": "Winston AI",
+      "company": "Winston AI",
+      "category": "edtech",
+      "homepage": "https://gowinston.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://gowinston.ai/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://gowinston.ai/privacy-policy/",
+        "steps": [
+          "Winston AI says it doesn't train on what you submit without your explicit opt-in."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://gowinston.ai/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "zerogpt",
+      "name": "ZeroGPT",
+      "company": "ZeroGPT",
+      "category": "edtech",
+      "homepage": "https://www.zerogpt.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.zerogpt.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.zerogpt.com/privacy-policy",
+        "steps": [
+          "ZeroGPT says it doesn't use your private content to train AI or machine learning models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.zerogpt.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "browser-use",
+      "name": "Browser Use",
+      "company": "Browser Use",
+      "category": "workplace",
+      "homepage": "https://browser-use.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://browser-use.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://browser-use.com/privacy",
+        "steps": [
+          "Browser Use says it uses your inputs to train its AI models.",
+          "There's no opt-out in the policy."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://browser-use.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "gizmo",
+      "name": "Gizmo",
+      "company": "Gizmo",
+      "category": "edtech",
+      "homepage": "https://gizmo.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://gizmo.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://gizmo.ai/privacy",
+        "steps": [
+          "Gizmo says it may sometimes use your personal information, which includes your study materials and photos, to train the models behind its AI features.",
+          "There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://gizmo.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "anara",
+      "name": "Anara (Unriddle)",
+      "company": "Anara",
+      "category": "edtech",
+      "homepage": "https://anara.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://anara.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://anara.com/privacy",
+        "steps": [
+          "Anara says it may use personal information for quality control and model training.",
+          "There's no opt-out for model training."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://anara.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "king",
+      "name": "Candy Crush (King)",
+      "company": "King (Microsoft)",
+      "category": "consumer",
+      "homepage": "https://www.king.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.king.com/privacyPolicy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.king.com/privacyPolicy",
+        "steps": [
+          "King says it will develop, train and improve its AI using your data, under 'legitimate interests'.",
+          "There's no AI-training opt-out. In-game Privacy settings only cover ads and marketing."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.king.com/privacyPolicy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "nerdwallet",
+      "name": "NerdWallet",
+      "company": "NerdWallet",
+      "category": "consumer",
+      "homepage": "https://www.nerdwallet.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.nerdwallet.com/p/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.nerdwallet.com/p/privacy-policy",
+        "steps": [
+          "Since December 21, 2026, NerdWallet says it may use your personal information and how you interact with it to train its AI models.",
+          "There's no opt-out. It says not to use its AI features if you object."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.nerdwallet.com/p/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "hims",
+      "name": "Hims & Hers",
+      "company": "Hims & Hers Health",
+      "category": "consumer",
+      "homepage": "https://www.hims.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.hims.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.hims.com/privacy-policy",
+        "steps": [
+          "Hims & Hers may use de-identified information to train its AI models and AI-supported services.",
+          "There's no opt-out for this."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.hims.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "cronometer",
+      "name": "Cronometer",
+      "company": "Cronometer",
+      "category": "consumer",
+      "homepage": "https://cronometer.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://cronometer.com/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://cronometer.com/privacy/",
+        "steps": [
+          "Cronometer uses your food photos and the comments and corrections you give to train its models and AI, including with analytics partners.",
+          "There's no opt-out besides deleting your account or emailing privacy@cronometer.com."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://cronometer.com/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "transunion",
+      "name": "TransUnion",
+      "company": "TransUnion",
+      "category": "consumer",
+      "homepage": "https://www.transunion.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://www.transunion.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 3,
+        "method": "Opt out of data sale (form)",
+        "url": "https://service.transunion.com/dss/ccpa_optout.page",
+        "steps": [
+          "TransUnion says it doesn't train large language models on your data itself, but companies that buy its data may use it to customize their own.",
+          "Use TransUnion's opt-out form to stop it selling or sharing your data."
+        ],
+        "default": "Opted in",
+        "regions": "Opt-out mainly for US state privacy laws",
+        "retroactive": "Unknown",
+        "source": "https://www.transunion.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
