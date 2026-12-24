@@ -6337,6 +6337,166 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "wysa",
+      "name": "Wysa",
+      "company": "Wysa",
+      "category": "consumer",
+      "homepage": "https://www.wysa.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://legal.wysa.io/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (consent only)",
+        "url": "https://legal.wysa.io/privacy-policy",
+        "steps": [
+          "Wysa only uses de-identified chats to train its own AI if you give explicit consent. Outside AI providers never train on your chats.",
+          "If you agreed and want to undo it, use 'Reset my data' in the app."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://legal.wysa.io/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "glassdoor",
+      "name": "Glassdoor",
+      "company": "Indeed (Recruit)",
+      "category": "consumer",
+      "homepage": "https://www.glassdoor.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://hrtechprivacy.com/brands/glassdoor",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://hrtechprivacy.com/brands/glassdoor",
+        "steps": [
+          "Glassdoor says it may use your personal data, including reviews and resumes, to develop and train AI models.",
+          "There's no opt-out. The policy says if you don't want this, you may need to stop using Glassdoor."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://hrtechprivacy.com/brands/glassdoor",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "indeed",
+      "name": "Indeed",
+      "company": "Recruit",
+      "category": "consumer",
+      "homepage": "https://www.indeed.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://hrtechprivacy.com/brands/indeed",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request (object)",
+        "url": "mailto:privacy-dept@indeed.com",
+        "steps": [
+          "Indeed says it uses your personal data, including your profile and activity, to develop and train AI models.",
+          "There's no setting. Email privacy-dept@indeed.com to object."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://hrtechprivacy.com/brands/indeed",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "stability",
+      "name": "Stability AI",
+      "company": "Stability AI",
+      "category": "consumer",
+      "homepage": "https://stability.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://stability.ai/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://stability.ai/privacy-center#optout",
+        "steps": [
+          "Stability may use your prompts and generated images to train and fine-tune its models.",
+          "Opt out in your Account Settings or through its privacy center."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://stability.ai/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "company": "OpenRouter",
+      "category": "workplace",
+      "homepage": "https://openrouter.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://openrouter.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://openrouter.ai/privacy",
+        "steps": [
+          "OpenRouter says it doesn't train on your prompts or outputs.",
+          "Some model providers it routes to may train on them. Pick providers that don't train on your data."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://openrouter.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
