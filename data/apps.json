@@ -66,7 +66,7 @@
         "default": "Opted in",
         "regions": "Where offered",
         "retroactive": "Unknown",
-        "source": null,
+        "source": "https://support.google.com/gemini/answer/13594961",
         "notes": "Check Google's current notice for what turning activity off does and does not cover.",
         "last_verified": null,
         "verified": false
@@ -402,7 +402,7 @@
       "optout": {
         "friction": 5,
         "method": "No individual opt-out known",
-        "url": null,
+        "url": "https://www.reddit.com/policies/privacy-policy",
         "steps": [
           "Reddit licenses public content to AI companies; there is no known per-user opt-out.",
           "Deleting posts removes them from future data feeds but may not affect data already shared."
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "microsoft",
-      "name": "Microsoft account",
+      "name": "Microsoft Copilot (Microsoft account)",
       "company": "Microsoft",
       "category": "consumer",
       "homepage": "https://account.microsoft.com",
@@ -1431,7 +1431,7 @@
         "default": "Opted in",
         "regions": "Where offered",
         "retroactive": "Unknown",
-        "source": null,
+        "source": "https://help.openai.com/en/articles/7730893-data-controls-faq",
         "notes": "Applies to consumer accounts; business plans have separate terms.",
         "last_verified": null,
         "verified": false
@@ -2102,7 +2102,7 @@
         "default": "Opted in",
         "regions": "Where offered",
         "retroactive": "Unknown",
-        "source": null,
+        "source": "https://helpx.adobe.com/manage-account/using/machine-learning-faq.html",
         "notes": "Adobe says it does not train generative AI on customer content; content analysis covers other product improvement.",
         "last_verified": null,
         "verified": false
@@ -2825,7 +2825,7 @@
       "optout": {
         "friction": 5,
         "method": "No individual opt-out; set by institution",
-        "url": null,
+        "url": "https://www.turnitin.com/privacy",
         "steps": [
           "Students and instructors generally can't opt out individually.",
           "Ask your school which End-User License Agreement version it has accepted and whether it covers AI development."
@@ -3745,6 +3745,541 @@
         "source": "https://www.babbel.com/privacy",
         "notes": "",
         "last_verified": "2026-12-22",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "company": "xAI",
+      "category": "consumer",
+      "homepage": "https://grok.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://x.ai/legal/privacy-policy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Service",
+          "url": "https://x.ai/legal/terms-of-service",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 1,
+        "method": "Account setting",
+        "url": "https://grok.com/",
+        "steps": [
+          "On grok.com or in the Grok app, open Settings, then Data Controls.",
+          "Turn off 'Improve the Model'.",
+          "If you also use Grok inside X, turn off the separate X setting: Settings and privacy > Privacy and safety > Grok & Third-party Collaborators."
+        ],
+        "default": "Opted in",
+        "regions": "Where offered",
+        "retroactive": "No (future chats only)",
+        "source": "https://help.x.com/en/using-x/about-grok",
+        "notes": "Grok on X and standalone Grok have separate settings. Feedback you give with thumbs up/down can still be used.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "company": "DeepSeek",
+      "category": "consumer",
+      "homepage": "https://www.deepseek.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Use",
+          "url": "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 1,
+        "method": "Account setting",
+        "url": "https://chat.deepseek.com/",
+        "steps": [
+          "Open the left sidebar and tap the three dots next to your name.",
+          "Open Settings, then Data.",
+          "Turn off 'Improve the model for everyone'."
+        ],
+        "default": "Opted in",
+        "regions": "Where offered",
+        "retroactive": "No (future chats only)",
+        "source": "https://cdn.deepseek.com/policies/en-US/model-algorithm-disclosure.html",
+        "notes": "DeepSeek stores data on servers in China. The API terms don't say whether API data is used for training.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI",
+      "company": "Meta",
+      "category": "consumer",
+      "homepage": "https://www.meta.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.facebook.com/privacy/policy/",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Meta AI Terms",
+          "url": "https://www.facebook.com/legal/ai-terms",
+          "active": true
+        },
+        {
+          "type": "ai",
+          "label": "Generative AI at Meta",
+          "url": "https://www.facebook.com/privacy/genai/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out (US); objection form (EU/UK)",
+        "url": "https://www.facebook.com/privacy/genai/",
+        "steps": [
+          "Meta uses what you share with Meta AI, including text and photos, to train its models. There's no setting to stop this in the US.",
+          "You can delete your Meta AI chats, and avoid sharing anything sensitive with it.",
+          "In the EU, UK and some other regions you can submit an objection through Meta's Privacy Center."
+        ],
+        "default": "Opted in",
+        "regions": "Objection mainly EU/UK",
+        "retroactive": "Unknown",
+        "source": "https://www.technologyreview.com/2024/06/14/1093789/how-to-opt-out-of-meta-ai-training/",
+        "notes": "Meta also uses Meta AI chats to personalize ads, with no opt-out.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "company": "Meta",
+      "category": "consumer",
+      "homepage": "https://www.threads.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Threads Supplemental Privacy Policy",
+          "url": "https://help.instagram.com/515230437301944",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Threads Terms of Use",
+          "url": "https://help.instagram.com/769983657850450",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No general opt-out (US); objection form (EU/UK)",
+        "url": "https://www.facebook.com/privacy/genai/",
+        "steps": [
+          "Meta trains its AI on public posts from its apps, including public Threads posts. There's no opt-out setting in the US.",
+          "Making your profile private keeps future posts out of public content.",
+          "In the EU and UK you can object through Meta's Privacy Center."
+        ],
+        "default": "Opted in",
+        "regions": "Objection mainly EU/UK",
+        "retroactive": "Unknown",
+        "source": "https://www.technologyreview.com/2024/06/14/1093789/how-to-opt-out-of-meta-ai-training/",
+        "notes": "Same Meta policy as Instagram and Facebook.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "messenger",
+      "name": "Messenger",
+      "company": "Meta",
+      "category": "consumer",
+      "homepage": "https://www.messenger.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.facebook.com/privacy/policy/",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Meta Terms of Service",
+          "url": "https://www.facebook.com/terms.php",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out for Meta AI chats",
+        "url": "https://www.facebook.com/privacy/genai/",
+        "steps": [
+          "Meta says it doesn't train AI on your private messages with friends and family.",
+          "Messages you send to Meta AI, or that someone in a chat shares with Meta AI, can be used for training. There's no setting to stop that in the US.",
+          "Delete Meta AI chats you don't want kept, and avoid tagging Meta AI in private chats."
+        ],
+        "default": "Opted in",
+        "regions": "Objection mainly EU/UK",
+        "retroactive": "Unknown",
+        "source": "https://www.technologyreview.com/2024/06/14/1093789/how-to-opt-out-of-meta-ai-training/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral Vibe (Le Chat)",
+      "company": "Mistral AI",
+      "category": "consumer",
+      "homepage": "https://mistral.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://legal.mistral.ai/terms/privacy-policy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Service",
+          "url": "https://legal.mistral.ai/terms",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 1,
+        "method": "Account setting",
+        "url": "https://chat.mistral.ai/",
+        "steps": [
+          "On mobile: open Settings, then Data & Account Controls, and uncheck 'Enable data sharing'.",
+          "On the web: open Admin, then Privacy, and turn off data sharing for model training."
+        ],
+        "default": "Opted in",
+        "regions": "Where offered",
+        "retroactive": "No (future chats only)",
+        "source": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
+        "notes": "Le Chat was renamed Vibe in August 2026. Free, Pro and Student plans train by default; Enterprise is opted out by default.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "company": "Google",
+      "category": "consumer",
+      "homepage": "https://mail.google.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Google Privacy Policy",
+          "url": "https://policies.google.com/privacy",
+          "active": true
+        },
+        {
+          "type": "ai",
+          "label": "Gemini in Workspace privacy",
+          "url": "https://support.google.com/mail/answer/14615114",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://myaccount.google.com/",
+        "steps": [
+          "Google says it doesn't use your Gmail content to train its Gemini models.",
+          "Gmail's 'smart features' (Settings > General) use your email for sorting, spam filtering and suggestions. You can turn them off, but that's separate from AI training."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://support.google.com/mail/answer/14615114",
+        "notes": "If you connect Gmail to other Google AI services, those services' own terms apply.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "company": "Signal Foundation",
+      "category": "consumer",
+      "homepage": "https://signal.org",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Terms & Privacy Policy",
+          "url": "https://signal.org/legal/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://signal.org/legal/",
+        "steps": [
+          "Signal messages and calls are end-to-end encrypted, so Signal can't read them or use them to train AI."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://signal.org/legal/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL",
+      "company": "DeepL SE",
+      "category": "consumer",
+      "homepage": "https://www.deepl.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.deepl.com/privacy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Free Services Terms of Use",
+          "url": "https://www.deepl.com/pro-license?tab=free",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out on the free version",
+        "url": "https://www.deepl.com/pro",
+        "steps": [
+          "DeepL's free Translator and Write may use your texts and documents for a limited time to train and improve its models. There's no setting to turn this off.",
+          "Texts from paid DeepL Pro subscriptions aren't used for training."
+        ],
+        "default": "Opted in (free)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.deepl.com/privacy",
+        "notes": "Only a paid Pro subscription keeps your texts out of training.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "quillbot",
+      "name": "QuillBot",
+      "company": "Learneo",
+      "category": "consumer",
+      "homepage": "https://quillbot.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Data privacy",
+          "url": "https://quillbot.com/data-privacy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Service",
+          "url": "https://quillbot.com/terms",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting (Data and Privacy)",
+        "url": "https://quillbot.com/",
+        "steps": [
+          "Sign in, then open your QuillBot settings (in the extension: View All Settings).",
+          "Open Data and Privacy.",
+          "Turn off using your text inputs to train QuillBot's models. You can also turn off storing your inputs."
+        ],
+        "default": "Opted in",
+        "regions": "Where offered",
+        "retroactive": "Unknown",
+        "source": "https://help.quillbot.com/hc/en-us/articles/35449639832983-About-the-November-8-2025-Privacy-Policy-Update",
+        "notes": "The training opt-out is only for signed-in account holders. Team Plan inputs aren't used for training.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "grindr",
+      "name": "Grindr",
+      "company": "Grindr",
+      "category": "consumer",
+      "homepage": "https://www.grindr.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.grindr.com/privacy-policy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Service",
+          "url": "https://www.grindr.com/terms-of-service",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting (AI Technology Controls)",
+        "url": "https://help.grindr.com/hc/en-us/articles/7169085929491",
+        "steps": [
+          "Open the side drawer, then Safety & Privacy Center > Privacy > Privacy Settings.",
+          "Under 'AI Technology Controls', turn off AI training on your data (photos, age, display name and taps are used by default).",
+          "Leave 'Special Category Data' training off. Chats and sexual preferences are only used if you opt in."
+        ],
+        "default": "Opted in (limited data)",
+        "regions": "All",
+        "retroactive": "No (future data only)",
+        "source": "https://help.grindr.com/hc/en-us/articles/7169085929491",
+        "notes": "Opting out of training doesn't turn off AI features; those are separate toggles.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo (Duck.ai)",
+      "company": "DuckDuckGo",
+      "category": "consumer",
+      "homepage": "https://duckduckgo.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://duckduckgo.com/privacy",
+          "active": true
+        },
+        {
+          "type": "ai",
+          "label": "Duck.ai privacy",
+          "url": "https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy",
+        "steps": [
+          "DuckDuckGo says Duck.ai chats aren't used to train AI models, by DuckDuckGo or by the model providers it uses (like OpenAI and Anthropic)."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "vsco",
+      "name": "VSCO",
+      "company": "VSCO",
+      "category": "consumer",
+      "homepage": "https://www.vsco.co",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.vsco.co/about/privacy_policy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Use",
+          "url": "https://www.vsco.co/about/terms_of_use",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (generative AI)",
+        "url": "https://www.vsco.co/about/terms_of_use",
+        "steps": [
+          "VSCO says it won't use your photos to train generative AI, and that the outside AI providers behind its features have agreed not to either."
+        ],
+        "default": "Not used for generative AI",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://petapixel.com/2026/11/10/vsco-updates-its-policy-to-explicitly-state-it-wont-train-ai-on-your-photos/",
+        "notes": "Policy updated Nov 2026. Earlier terms let VSCO train on free users' content; check the current terms if you're on a free account.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "picsart",
+      "name": "Picsart",
+      "company": "Picsart",
+      "category": "consumer",
+      "homepage": "https://picsart.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://picsart.com/privacy-policy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Use",
+          "url": "https://picsart.com/terms-and-conditions",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://help.picsart.io/hc/en-us/articles/10874079457949-Do-you-use-my-images-to-train-the-AI",
+        "steps": [
+          "Picsart says it doesn't use your images to train its AI unless you send them to support yourself."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://help.picsart.io/hc/en-us/articles/10874079457949-Do-you-use-my-images-to-train-the-AI",
+        "notes": "",
+        "last_verified": "2026-12-23",
         "verified": false
       },
       "verified": false
