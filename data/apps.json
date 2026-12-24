@@ -6783,6 +6783,228 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "motion",
+      "name": "Motion",
+      "company": "Motion",
+      "category": "workplace",
+      "homepage": "https://www.usemotion.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.usemotion.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.usemotion.com/privacy",
+        "steps": [
+          "Motion lists training and developing machine learning algorithms as one way it uses your information.",
+          "There's no opt-out. You can email privacy@usemotion.com to review or delete your data, but Motion says that may not always be possible."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.usemotion.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "reclaim",
+      "name": "Reclaim.ai",
+      "company": "Reclaim (Dropbox)",
+      "category": "workplace",
+      "homepage": "https://reclaim.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://reclaim.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in only)",
+        "url": "https://reclaim.ai/privacy",
+        "steps": [
+          "Reclaim says it won't use your personal or calendar data to train generative AI unless you explicitly consent first."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://reclaim.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "prezi",
+      "name": "Prezi",
+      "company": "Prezi",
+      "category": "workplace",
+      "homepage": "https://prezi.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://prezi.com/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 3,
+        "method": "Keep content private or opt out",
+        "url": "https://prezi.com/privacy-policy/",
+        "steps": [
+          "Prezi may use public presentations to train its AI models and may share public 'reusable' ones with AI partners.",
+          "Keep your presentations private. You can also opt out in your account's privacy settings or by emailing privacy@prezi.com."
+        ],
+        "default": "Public content opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://prezi.com/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "basecamp",
+      "name": "Basecamp and HEY",
+      "company": "37signals",
+      "category": "workplace",
+      "homepage": "https://basecamp.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://37signals.com/policies/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://37signals.com/policies/privacy",
+        "steps": [
+          "37signals says it doesn't use your content to train AI models, and its AI providers are contractually barred from training on it."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://37signals.com/policies/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "hume",
+      "name": "Hume AI",
+      "company": "Hume AI",
+      "category": "workplace",
+      "homepage": "https://www.hume.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.hume.ai/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request",
+        "url": "mailto:assist@hume.ai",
+        "steps": [
+          "Hume uses personal information, including audio and video sent to it, to train and evaluate its AI models.",
+          "Email assist@hume.ai to opt out. If your voice is in someone else's upload, you can ask the same address to exclude it."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.hume.ai/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "cartesia",
+      "name": "Cartesia",
+      "company": "Cartesia",
+      "category": "workplace",
+      "homepage": "https://cartesia.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://cartesia.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 3,
+        "method": "Online form",
+        "url": "https://play.cartesia.ai/privacy/data-controls",
+        "steps": [
+          "Cartesia may use your content, including voice recordings, to train its models.",
+          "Fill out its data controls form to stop certain kinds of data being used."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "No (future use only)",
+        "source": "https://cartesia.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "invideo",
+      "name": "Invideo AI",
+      "company": "Invideo",
+      "category": "consumer",
+      "homepage": "https://invideo.io",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.invideo.io/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Privacy setting",
+        "url": "https://invideo.io",
+        "steps": [
+          "Invideo may use your data, including videos you upload, to train its AI models.",
+          "Turn off model training in your privacy settings."
+        ],
+        "default": "Opted in (off in EEA/UK)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.invideo.io/privacy-policy",
+        "notes": "Avatar face and voice data and Business/Enterprise data aren't used.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
