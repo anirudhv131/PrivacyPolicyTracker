@@ -8078,6 +8078,505 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "base44",
+      "name": "Base44",
+      "company": "Wix",
+      "category": "workplace",
+      "homepage": "https://base44.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://base44.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request (object)",
+        "url": "mailto:compliance@base44.com",
+        "steps": [
+          "Base44 may use your prompts, instructions and usage data to improve its services, including machine learning models.",
+          "There's no setting. Email compliance@base44.com to object."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://base44.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "glide",
+      "name": "Glide",
+      "company": "Glide",
+      "category": "workplace",
+      "homepage": "https://www.glideapps.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.glideapps.com/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out on most plans",
+        "url": "https://www.glideapps.com/legal/privacy",
+        "steps": [
+          "Glide may use your prompts, AI conversations and app structure to train AI models. It says your data values and personal data aren't used.",
+          "You can only opt out if your account type offers it."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.glideapps.com/legal/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "bubble",
+      "name": "Bubble",
+      "company": "Bubble",
+      "category": "workplace",
+      "homepage": "https://bubble.io",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://bubble.io/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://bubble.io/privacy",
+        "steps": [
+          "Bubble may use what you put into and get out of its AI tools to train and develop them.",
+          "There's no opt-out. Email privacy@bubble.io with questions."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://bubble.io/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "company": "n8n",
+      "category": "workplace",
+      "homepage": "https://n8n.io",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://n8n.io/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://n8n.io/legal/privacy",
+        "steps": [
+          "n8n says it doesn't use personal data, including data from connected services, to train AI or machine learning models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://n8n.io/legal/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "smallpdf",
+      "name": "Smallpdf",
+      "company": "Smallpdf",
+      "category": "consumer",
+      "homepage": "https://smallpdf.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://smallpdf.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://smallpdf.com/privacy",
+        "steps": [
+          "Smallpdf says it doesn't use your files to train models, and deletes them within an hour unless you save them."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://smallpdf.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "ilovepdf",
+      "name": "iLovePDF",
+      "company": "iLovePDF",
+      "category": "consumer",
+      "homepage": "https://www.ilovepdf.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.ilovepdf.com/help/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.ilovepdf.com/help/privacy",
+        "steps": [
+          "iLovePDF says it doesn't use your content to train its own or anyone else's AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.ilovepdf.com/help/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "typingmind",
+      "name": "TypingMind",
+      "company": "TypingMind",
+      "category": "consumer",
+      "homepage": "https://www.typingmind.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://docs.typingmind.com/security-and-compliance/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://docs.typingmind.com/security-and-compliance/privacy-policy",
+        "steps": [
+          "TypingMind keeps chats on your device unless you opt in to cloud storage. Your AI provider's own rules still apply."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://docs.typingmind.com/security-and-compliance/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "company": "Element Labs",
+      "category": "consumer",
+      "homepage": "https://lmstudio.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://lmstudio.ai/app-privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://lmstudio.ai/app-privacy",
+        "steps": [
+          "LM Studio says local chats never leave your device and cloud requests aren't used for training."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://lmstudio.ai/app-privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "company": "Ollama",
+      "category": "consumer",
+      "homepage": "https://ollama.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://ollama.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://ollama.com/privacy",
+        "steps": [
+          "Ollama says it doesn't use your inputs or outputs to train any AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://ollama.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "jan",
+      "name": "Jan",
+      "company": "Menlo Research",
+      "category": "consumer",
+      "homepage": "https://www.jan.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.jan.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.jan.ai/privacy",
+        "steps": [
+          "Jan stores your chats on your computer. If you connect a remote AI service, that provider's policy applies."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.jan.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "reflect",
+      "name": "Reflect",
+      "company": "Reflect",
+      "category": "workplace",
+      "homepage": "https://www.reflect.app",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.reflect.app/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.reflect.app/privacy",
+        "steps": [
+          "Reflect's notes are end-to-end encrypted. Text you send to its AI goes to OpenAI or Anthropic, not linked to your account."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.reflect.app/privacy",
+        "notes": "Reflect says those providers may use prompts as training data.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "tana",
+      "name": "Tana",
+      "company": "Tana",
+      "category": "workplace",
+      "homepage": "https://tana.inc",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://tana.inc/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://tana.inc/privacy",
+        "steps": [
+          "Tana says it won't train AI on your content unless it tells you first and lets you opt out."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://tana.inc/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "voicenotes",
+      "name": "Voicenotes",
+      "company": "Voicenotes",
+      "category": "consumer",
+      "homepage": "https://voicenotes.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://help.voicenotes.com/en/articles/9196879-voicenotes-privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://help.voicenotes.com/en/articles/9196879-voicenotes-privacy-policy",
+        "steps": [
+          "Voicenotes says it doesn't use your notes, recordings or transcripts to train any AI model, including its providers' models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://help.voicenotes.com/en/articles/9196879-voicenotes-privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "sider",
+      "name": "Sider",
+      "company": "Sider",
+      "category": "consumer",
+      "homepage": "https://sider.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://sider.ai/policies/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://sider.ai/policies/privacy",
+        "steps": [
+          "Sider says it doesn't use your content to train or fine-tune AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://sider.ai/policies/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "cal-com",
+      "name": "Cal.com",
+      "company": "Cal.com",
+      "category": "workplace",
+      "homepage": "https://cal.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://cal.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://cal.com/privacy",
+        "steps": [
+          "Cal.com says it doesn't use your data to train AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://cal.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "surfshark",
+      "name": "Surfshark",
+      "company": "Surfshark",
+      "category": "consumer",
+      "homepage": "https://surfshark.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://surfshark.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://surfshark.com/privacy",
+        "steps": [
+          "Surfshark says it doesn't use any of your data to train its AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://surfshark.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
