@@ -4758,6 +4758,497 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "company": "Gamma Tech",
+      "category": "workplace",
+      "homepage": "https://gamma.app",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://gamma.app/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://gamma.app/privacy",
+        "steps": [
+          "Gamma's policy says it may use your information, including the decks and docs you make, to train its AI models.",
+          "There's no setting to stop this. You can email privacy@gamma.app to use your state privacy rights, like deletion."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://gamma.app/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "company": "Replit",
+      "category": "workplace",
+      "homepage": "https://replit.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://replit.com/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://replit.com/privacy-policy",
+        "steps": [
+          "Replit says it uses personal data to improve the accuracy of its machine learning tools, like code generation.",
+          "The policy doesn't offer a way to opt out of this. You can request deletion in account settings or by email."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://replit.com/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "soundcloud",
+      "name": "SoundCloud",
+      "company": "SoundCloud",
+      "category": "consumer",
+      "homepage": "https://soundcloud.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://soundcloud.com/pages/privacy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Use",
+          "url": "https://soundcloud.com/terms-of-use",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://soundcloud.com/terms-of-use",
+        "steps": [
+          "SoundCloud's terms say it won't use your uploads to train generative AI that copies your voice, music or likeness unless you opt in.",
+          "You don't need to do anything unless you turned that on."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://soundcloud.com/terms-of-use",
+        "notes": "SoundCloud added this promise after backlash over a 2024 terms change. Other AI uses, like recommendations, aren't covered.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "company": "Box",
+      "category": "workplace",
+      "homepage": "https://www.box.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.box.com/legal/privacypolicy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.box.com/legal/privacypolicy",
+        "steps": [
+          "Box says it won't train AI models on your content without your explicit permission.",
+          "Admins can turn Box AI off in settings if they don't want it used at all."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.box.com/legal/privacypolicy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "krisp",
+      "name": "Krisp",
+      "company": "Krisp Technologies",
+      "category": "workplace",
+      "homepage": "https://krisp.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://krisp.ai/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://krisp.ai/privacy-policy/",
+        "steps": [
+          "Krisp says it doesn't monitor, sell or use your recordings and meeting notes for any other purpose.",
+          "Meeting content can go to outside AI providers to make summaries."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://krisp.ai/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "company": "Roblox",
+      "category": "consumer",
+      "homepage": "https://www.roblox.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy and Cookie Policy",
+          "url": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
+          "active": true
+        },
+        {
+          "type": "tos",
+          "label": "Terms of Use",
+          "url": "https://en.help.roblox.com/hc/en-us/articles/115004647846",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
+        "steps": [
+          "Roblox says it may use content users post, plus voice chat audio, for training.",
+          "There's no setting to stop this. In the EEA and Brazil, voice recordings are only used for training with your consent."
+        ],
+        "default": "Opted in",
+        "regions": "Consent only in EEA/Brazil",
+        "retroactive": "Unknown",
+        "source": "https://en.help.roblox.com/hc/en-us/articles/115004630823-Roblox-Privacy-and-Cookie-Policy",
+        "notes": "Many Roblox players are kids, so this one matters for parents.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "you-com",
+      "name": "You.com",
+      "company": "You.com",
+      "category": "consumer",
+      "homepage": "https://you.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://you.com/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://you.com/legal/privacy",
+        "steps": [
+          "You.com says it doesn't use your prompts, files or answers to train its own models, and its AI providers are barred from training on them."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://you.com/legal/privacy",
+        "notes": "On the free tier, de-identified chat data may be used to pick ads. You can opt out of that on its Do Not Sell or Share page.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "read-ai",
+      "name": "Read AI",
+      "company": "Read AI",
+      "category": "workplace",
+      "homepage": "https://www.read.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.read.ai/pp",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://app.read.ai/",
+        "steps": [
+          "Read says it uses information to train and improve its models, in line with your account settings.",
+          "Open your Read account settings and turn off the Customer Experience Program."
+        ],
+        "default": "Depends on settings",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.read.ai/pp",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "pi",
+      "name": "Pi",
+      "company": "Inflection AI",
+      "category": "consumer",
+      "homepage": "https://pi.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://inflection.ai/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://pi.ai",
+        "steps": [
+          "Inflection says it uses your inputs, including text and voice, to train the models behind Pi.",
+          "Open your account settings page and turn off model training."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://inflection.ai/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "company": "Lovable",
+      "category": "workplace",
+      "homepage": "https://lovable.dev",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://lovable.dev/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://lovable.dev/settings",
+        "steps": [
+          "Lovable uses your projects and usage data to train its AI models by default.",
+          "Open your account settings and turn off model training. It's free on every plan."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "No (future training only)",
+        "source": "https://lovable.dev/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo.Ai",
+      "company": "Canva",
+      "category": "consumer",
+      "homepage": "https://leonardo.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://leonardo.ai/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Private mode toggle",
+        "url": "https://app.leonardo.ai/",
+        "steps": [
+          "Leonardo uses your prompts, uploads and generations to train its models.",
+          "Turn on private mode with the toggle on the generation page. Private content isn't used for training."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "No (public content stays usable)",
+        "source": "https://leonardo.ai/privacy-policy",
+        "notes": "You have to set it for each generation. Anything that was public before can still be used.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "superhuman",
+      "name": "Superhuman",
+      "company": "Superhuman",
+      "category": "workplace",
+      "homepage": "https://superhuman.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://superhuman.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://superhuman.com/privacy",
+        "steps": [
+          "Superhuman says it uses your content, including emails and drafts, to train its AI models.",
+          "Open account settings and switch off the AI training control."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://superhuman.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung (Galaxy AI)",
+      "company": "Samsung",
+      "category": "consumer",
+      "homepage": "https://www.samsung.com/us/",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "US Privacy Policy",
+          "url": "https://www.samsung.com/us/account/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.samsung.com/us/privacy/rights/",
+        "steps": [
+          "Samsung's US policy says it may use your personal information to develop and train its AI models.",
+          "There's no setting just for this. You can file a privacy rights request at samsung.com/us/privacy/rights or call 1-800-SAMSUNG."
+        ],
+        "default": "Opted in",
+        "regions": "US policy",
+        "retroactive": "Unknown",
+        "source": "https://www.samsung.com/us/account/privacy-policy/",
+        "notes": "Bixby's wake-up voiceprint stays on your phone, but voice commands are sent to Samsung's servers.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "chai",
+      "name": "Chai",
+      "company": "Chai Research",
+      "category": "consumer",
+      "homepage": "https://www.chai-research.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.chai-research.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request (object)",
+        "url": "mailto:dpo@chai-research.com",
+        "steps": [
+          "Chai uses your chats, with names and IDs removed, to fine-tune its chatbot models.",
+          "There's no toggle. Email dpo@chai-research.com to object, or delete your account."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.chai-research.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "granola",
+      "name": "Granola",
+      "company": "Granola",
+      "category": "workplace",
+      "homepage": "https://www.granola.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://docs.granola.ai/help-center/policies/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://docs.granola.ai/help-center/policies/privacy-policy",
+        "steps": [
+          "Granola uses de-identified meeting data to train AI models.",
+          "Open your Granola settings and turn off AI training. Enterprise workspaces are opted out by default."
+        ],
+        "default": "Opted in (except Enterprise)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://docs.granola.ai/help-center/policies/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
