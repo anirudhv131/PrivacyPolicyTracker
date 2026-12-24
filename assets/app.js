@@ -176,15 +176,16 @@
     let y = 270;
     for (const l of wrapLines(x, spec.title, W - 300)) { x.fillText(l, 150, y); y += spec.title.length > 22 ? 74 : 92; }
     // grade tile
-    const g = spec.grade, gs = 300, gx = 150, gy = y + 10;
+    const hasList = spec.list && spec.list.length > 1;
+    const g = spec.grade, gs = hasList ? 190 : 300, gx = 150, gy = y + 10;
     x.fillStyle = gradeColor(spec.score); x.fillRect(gx, gy, gs, gs);
-    x.fillStyle = "#ffffff"; x.font = disp(800, 240); x.textAlign = "center"; x.fillText(g, gx + gs / 2, gy + gs / 2 + 85); x.textAlign = "left";
+    x.fillStyle = "#ffffff"; x.font = disp(800, Math.round(gs * 0.8)); x.textAlign = "center"; x.fillText(g, gx + gs / 2, gy + gs / 2 + gs * 0.28); x.textAlign = "left";
     x.fillStyle = CARD.ink; x.font = disp(700, 46);
     let ly = gy + 70;
     for (const l of wrapLines(x, spec.gradeLabel, W - gx - gs - 200)) { x.fillText(l, gx + gs + 40, ly); ly += 56; }
-    y = gy + gs + 90;
-    x.fillStyle = CARD.ink; x.font = body(46);
-    for (const l of wrapLines(x, spec.line, W - 300).slice(0, 4)) { x.fillText(l, 150, y); y += 62; }
+    y = gy + gs + (hasList ? 75 : 90);
+    x.fillStyle = CARD.ink; x.font = body(hasList ? 40 : 46);
+    for (const l of wrapLines(x, spec.line, W - 300).slice(0, 4)) { x.fillText(l, 150, y); y += hasList ? 54 : 62; }
     if (spec.sub) {
       y += 24; x.fillStyle = CARD.ink2; x.font = disp(700, 36);
       for (const l of wrapLines(x, spec.sub, W - 300).slice(0, 3)) { x.fillText(l, 150, y); y += 48; }
@@ -192,11 +193,11 @@
     if (spec.list && spec.list.length) {
       y += 20;
       x.font = disp(700, 40);
-      for (const it of spec.list.slice(0, Math.max(0, Math.floor((H - 250 - y) / 58)))) {
+      for (const it of spec.list.slice(0, Math.max(0, Math.floor((H - 205 - y) / 54)))) {
         x.fillStyle = gradeColor(it.score); x.fillRect(150, y - 36, 48, 48);
         x.fillStyle = "#ffffff"; x.textAlign = "center"; x.fillText(gradeOf(it.score), 174, y + 2); x.textAlign = "left";
         x.fillStyle = CARD.ink; x.fillText(it.name, 220, y);
-        y += 58;
+        y += 54;
       }
     }
     x.fillStyle = CARD.rule; x.fillRect(150, H - 200, W - 300, 2);
@@ -204,6 +205,7 @@
     x.fillStyle = CARD.ink; x.font = disp(700, 38); x.fillText(SITE_SHORT, 150, H - 90);
     return new Promise((res) => c.toBlob(res, "image/png"));
   }
+  window.PWCard = { draw: drawCard };
   async function shareCard(spec, filename, btn) {
     const old = btn ? btn.textContent : "";
     if (btn) btn.textContent = "Making image…";
