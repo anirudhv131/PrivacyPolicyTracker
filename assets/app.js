@@ -64,16 +64,31 @@
     4: ["Email or manual request", "You (or an admin) must email the company and wait."],
     5: ["No real opt-out", "No opt-out, or only for some regions or account types."],
   };
+  // Letter grades: A = the company says it doesn't train on your content, F = no real way out.
+  const GRADE = { 0: "A", 1: "B", 2: "C", 3: "D", 4: "E", 5: "F" };
+  const gradeOf = (n) => GRADE[parseInt(n, 10)] || "?";
+  const gradeHTML = (n, big) => `<span class="grade${big ? " grade--big" : ""}" data-score="${parseInt(n, 10)}" aria-hidden="true">${gradeOf(n)}</span>`;
   function frictionHTML(score, opts) {
     opts = opts || {};
     const n = parseInt(score, 10);
     if (isNaN(n) || !FRICTION[n]) {
-      return `<span class="friction friction--none"><span class="friction__pips" aria-hidden="true">${"<span class=\"friction__pip\"></span>".repeat(5)}</span><span class="friction__label">Not rated yet</span></span>`;
+      return `<span class="friction friction--none"><span class="grade grade--none" aria-hidden="true">?</span><span class="friction__label">Not rated yet</span></span>`;
     }
-    let pips = "";
-    for (let i = 1; i <= 5; i++) pips += `<span class="friction__pip${i <= n ? " is-on" : ""}"></span>`;
-    const label = opts.short ? (n === 0 ? "0" : `${n}/5`) : (n === 0 ? FRICTION[0][0] : `${n} – ${FRICTION[n][0]}`);
-    return `<span class="friction" data-score="${n}" title="${n === 0 ? esc(FRICTION[0][1]) : `Opt-out difficulty ${n} of 5: ${esc(FRICTION[n][0])}`}"><span class="friction__pips" aria-hidden="true">${pips}</span><span class="friction__label"><span class="visually-hidden">Opt-out difficulty </span>${esc(label)}</span></span>`;
+    const label = opts.short ? "" : FRICTION[n][0];
+    return `<span class="friction" data-score="${n}" title="Grade ${GRADE[n]}: ${esc(FRICTION[n][0])}. ${esc(FRICTION[n][1])}">${gradeHTML(n)}<span class="friction__label"><span class="visually-hidden">Grade ${GRADE[n]}${label ? ": " : ""}</span>${esc(label)}</span></span>`;
+  }
+
+  // One-sentence verdict, shared by the guide pages and the share cards.
+  function verdict(app) {
+    const n = parseInt(app.optout && app.optout.friction, 10), name = app.name, co = app.company;
+    return ({
+      0: `${co} says it doesn't train AI on your ${name} content.`,
+      1: `${name} trains AI on your data, but there's a clear opt-out setting.`,
+      2: `${name} trains AI on your data. The opt-out setting is easy to miss.`,
+      3: `${name} can train AI on your data. Opting out takes a form or a support ticket.`,
+      4: `${name} can train AI on your data. Opting out takes an email or a manual request.`,
+      5: `${name} can use your data for AI, and there's no real way to opt out.`,
+    })[n] || "";
   }
   const isRated = (a) => !!(a && a.optout) && a.optout.friction !== null && a.optout.friction !== undefined && a.optout.friction !== "" && !isNaN(parseInt(a.optout.friction, 10));
   const sevHTML = (sev) => sev ? `<span class="sev sev--${esc(sev)}">${esc(sev)}</span>` : "";
@@ -94,9 +109,142 @@
     return `<a class="btn btn--optout" href="${esc(url)}" rel="noopener noreferrer" target="_blank">${esc(label || (parseInt(o.friction, 10) === 0 ? "Read policy" : "Opt out"))}</a>`;
   }
 
+  // ------------------------------------------------------------------ stats, citations, alerts, share cards
+  const SITE_URL = "https://anirudhv131.github.io/PrivacyPolicyTracker/";
+  const SITE_SHORT = "anirudhv131.github.io/PrivacyPolicyTracker";
+  const absUrl = (path) => { try { return new URL(ROOT + path, location.href).href; } catch (e) { return SITE_URL + path; } };
+
+  function statsOf(apps) {
+    const rated = apps.filter(isRated);
+    const by = (f) => rated.filter((a) => parseInt(a.optout.friction, 10) === f).length;
+    const updated = rated.map((a) => a.optout.last_verified || "").sort().pop() || "";
+    return { total: rated.length, none: by(5), hard: by(2) + by(3) + by(4), easy: by(1), clean: by(0), updated,
+      counts: [0, 1, 2, 3, 4, 5].map(by) };
+  }
+  function citation(s) {
+    return `AI Privacy Policy Tracker, "${s.none} of ${s.total} popular apps give users no real way to opt out of AI training," updated ${fmtDate(s.updated)}, ${SITE_URL}leaderboard.html`;
+  }
+  function copyText(text, btn) {
+    const done = () => { if (!btn) return; const t = btn.textContent; btn.textContent = "Copied"; setTimeout(() => { btn.textContent = t; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, () => window.prompt("Copy this:", text));
+    else window.prompt("Copy this:", text);
+  }
+  function wireCopy(root) {
+    (root || document).querySelectorAll("[data-copy]").forEach((b) => {
+      if (b.dataset.wired) return;
+      b.dataset.wired = "1";
+      b.addEventListener("click", () => copyText(b.dataset.copy, b));
+    });
+  }
+
+  function alertsHTML(app) {
+    const feed = absUrl(app ? `feeds/${app.id}.xml` : "feed.xml");
+    return `<div class="alerts">
+      <p class="alerts__lede">${app ? `Get told when ${esc(app.name)} changes its policy.` : "Get told when any of these apps changes its policy."}</p>
+      <p class="small">Paste this feed link into a free feed-to-email service like <a href="https://blogtrottr.com/" rel="noopener noreferrer" target="_blank">Blogtrottr</a> to get each change by email, or into any RSS reader.</p>
+      <div class="alerts__row"><code class="alerts__url">${esc(feed)}</code>
+        <button type="button" class="btn btn--quiet" data-copy="${esc(feed)}">Copy feed link</button>
+        <a class="btn btn--quiet" href="https://blogtrottr.com/" rel="noopener noreferrer" target="_blank">Open Blogtrottr</a></div>
+    </div>`;
+  }
+
+  // Share cards: 1080 x 1350 images for Instagram, Stories, X and texts. Drawn in the browser, nothing uploaded.
+  const CARD = { paper: "#e8ecf0", sheet: "#ffffff", ink: "#1c2533", ink2: "#4b5768", ink3: "#6b7686", red: "#b3261e", green: "#1d6a46", amber: "#8f5300", rule: "#cbd3dc" };
+  const gradeColor = (n) => (n >= 4 ? CARD.red : n === 3 ? CARD.amber : CARD.green);
+  function wrapLines(ctx, text, maxW) {
+    const words = String(text).split(/\s+/), lines = [];
+    let line = "";
+    for (const w of words) {
+      const t = line ? line + " " + w : w;
+      if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t;
+    }
+    if (line) lines.push(line);
+    return lines;
+  }
+  async function drawCard(spec) {
+    try { await Promise.all(["800 90px Archivo", "700 40px Archivo"].map((f) => document.fonts && document.fonts.load(f))); } catch (e) { /* fonts optional */ }
+    const W = 1080, H = 1350, c = document.createElement("canvas");
+    c.width = W; c.height = H;
+    const x = c.getContext("2d");
+    const disp = (w, s) => `${w} ${s}px Archivo, "Segoe UI", Arial, sans-serif`;
+    const body = (s) => `${s}px Charter, "Bitstream Charter", Georgia, serif`;
+    x.fillStyle = CARD.paper; x.fillRect(0, 0, W, H);
+    x.fillStyle = CARD.sheet; x.fillRect(60, 60, W - 120, H - 120);
+    x.fillStyle = CARD.red; x.fillRect(100, 130, 8, H - 320);
+    x.fillStyle = CARD.ink3; x.font = disp(700, 34); x.fillText("AI Privacy Policy Tracker", 150, 160);
+    x.fillStyle = CARD.ink; x.font = disp(800, spec.title.length > 22 ? 64 : 84);
+    let y = 270;
+    for (const l of wrapLines(x, spec.title, W - 300)) { x.fillText(l, 150, y); y += spec.title.length > 22 ? 74 : 92; }
+    // grade tile
+    const g = spec.grade, gs = 300, gx = 150, gy = y + 10;
+    x.fillStyle = gradeColor(spec.score); x.fillRect(gx, gy, gs, gs);
+    x.fillStyle = "#ffffff"; x.font = disp(800, 240); x.textAlign = "center"; x.fillText(g, gx + gs / 2, gy + gs / 2 + 85); x.textAlign = "left";
+    x.fillStyle = CARD.ink; x.font = disp(700, 46);
+    let ly = gy + 70;
+    for (const l of wrapLines(x, spec.gradeLabel, W - gx - gs - 200)) { x.fillText(l, gx + gs + 40, ly); ly += 56; }
+    y = gy + gs + 90;
+    x.fillStyle = CARD.ink; x.font = body(46);
+    for (const l of wrapLines(x, spec.line, W - 300).slice(0, 4)) { x.fillText(l, 150, y); y += 62; }
+    if (spec.sub) {
+      y += 24; x.fillStyle = CARD.ink2; x.font = disp(700, 36);
+      for (const l of wrapLines(x, spec.sub, W - 300).slice(0, 3)) { x.fillText(l, 150, y); y += 48; }
+    }
+    if (spec.list && spec.list.length) {
+      y += 20;
+      x.font = disp(700, 40);
+      for (const it of spec.list.slice(0, Math.max(0, Math.floor((H - 250 - y) / 58)))) {
+        x.fillStyle = gradeColor(it.score); x.fillRect(150, y - 36, 48, 48);
+        x.fillStyle = "#ffffff"; x.textAlign = "center"; x.fillText(gradeOf(it.score), 174, y + 2); x.textAlign = "left";
+        x.fillStyle = CARD.ink; x.fillText(it.name, 220, y);
+        y += 58;
+      }
+    }
+    x.fillStyle = CARD.rule; x.fillRect(150, H - 200, W - 300, 2);
+    x.fillStyle = CARD.ink2; x.font = disp(700, 36); x.fillText(spec.footer || "Check your apps:", 150, H - 140);
+    x.fillStyle = CARD.ink; x.font = disp(700, 38); x.fillText(SITE_SHORT, 150, H - 90);
+    return new Promise((res) => c.toBlob(res, "image/png"));
+  }
+  async function shareCard(spec, filename, btn) {
+    const old = btn ? btn.textContent : "";
+    if (btn) btn.textContent = "Making image…";
+    try {
+      const blob = await drawCard(spec);
+      const file = new File([blob], filename, { type: "image/png" });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try { await navigator.share({ files: [file], title: spec.title, text: spec.line }); return; } catch (e) { if (e && e.name === "AbortError") return; }
+      }
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    } catch (e) { console.warn(e); alert("Sorry, this browser couldn't make the image."); }
+    finally { if (btn) btn.textContent = old; }
+  }
+  function appCardSpec(app) {
+    const n = parseInt(app.optout.friction, 10);
+    return { title: app.name, grade: gradeOf(n), score: n, gradeLabel: FRICTION[n][0], line: verdict(app),
+      sub: n === 0 ? "" : `How: ${app.optout.method || FRICTION[n][0]}`,
+      footer: n === 0 ? "Check your other apps:" : "How to opt out, and your other apps:" };
+  }
+  function shareRowHTML(app) {
+    return `<div class="share-row">
+      <button type="button" class="btn btn--quiet" data-card="${esc(app.id)}">Share this grade</button>
+      <button type="button" class="btn btn--quiet" data-copy="${esc(absUrl(`opt-out/${app.id}.html`))}">Copy link</button>
+    </div>`;
+  }
+  function wireCards(root, byId) {
+    (root || document).querySelectorAll("[data-card]").forEach((b) => {
+      if (b.dataset.wired) return;
+      b.dataset.wired = "1";
+      b.addEventListener("click", () => { const a = byId[b.dataset.card]; if (a && isRated(a)) shareCard(appCardSpec(a), `${a.id}-ai-privacy-grade.png`, b); });
+    });
+    wireCopy(root);
+  }
+
   // ------------------------------------------------------------------ layout
   const NAV = [
     ["index.html", "Changes", "home"],
+    ["check.html", "Check my apps", "check"],
     ["timeline.html", "Timeline", "timeline"],
     ["apps.html", "Apps", "apps"],
     ["leaderboard.html", "Opt-out difficulty", "leaderboard"],
@@ -122,7 +270,7 @@
       footer.innerHTML = `<div class="wrap site-footer__grid">
         <div><p><strong>AI Privacy Policy Tracker</strong> checks public privacy policies and terms every day and flags wording about AI and model training. It is not legal advice, and automated flags can be wrong. Always read the original page.</p>
         <p id="privacy-line">No ads, no cookies, no outside fonts.</p></div>
-        <div><p><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a></p></div>
+        <div><p><a href="${ROOT}check.html">Check my apps</a><br><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}press.html">For reporters: data and citations</a><br><a href="${ROOT}feed.xml">Alerts feed (RSS)</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a></p></div>
       </div>`;
     }
     setupAnalytics();
@@ -216,6 +364,19 @@
       const byId = Object.fromEntries(apps.map((a) => [a.id, a]));
       $("#hero-status").textContent = lastRunLine(site, apps);
 
+      const st = statsOf(apps);
+      const big = $("#stat-num");
+      if (big) {
+        big.textContent = `${st.none} of ${st.total} apps`;
+        $("#stat-sub").textContent = `give you no real way to stop them using your data for AI. Another ${st.hard} make you dig for a setting, fill in a form or send an email. ${st.clean} say they don't train on your content.`;
+        $("#cite-text").textContent = citation(st);
+        $("#cite-copy").dataset.copy = citation(st);
+        $("#stat-bars").innerHTML = [5, 4, 3, 2, 1, 0].map((n) => `<li><span class="grade" data-score="${n}" aria-hidden="true">${GRADE[n]}</span><span class="stat-bars__label">${esc(FRICTION[n][0])}</span><span class="stat-bars__track"><span class="stat-bars__fill" data-score="${n}" style="width:${(100 * st.counts[n] / Math.max(1, st.total)).toFixed(1)}%"></span></span><span class="stat-bars__n">${st.counts[n]}</span></li>`).join("");
+      }
+      const al = $("#alerts-home");
+      if (al) al.innerHTML = alertsHTML(null);
+      wireCopy(document);
+
       const all = changesDoc.changes || [];
       const toggle = $("#show-all");
       const draw = () => {
@@ -232,8 +393,9 @@
       toggle.addEventListener("change", draw);
       draw();
 
+      const pop = (a) => (POPULAR.includes(a.id) ? 0 : 1);
       const ranked = apps.filter(isRated)
-        .sort((a, b) => b.optout.friction - a.optout.friction || a.name.localeCompare(b.name)).slice(0, 6);
+        .sort((a, b) => b.optout.friction - a.optout.friction || pop(a) - pop(b) || a.name.localeCompare(b.name)).slice(0, 6);
       $("#hardest").innerHTML = ranked.length
         ? `<ol class="ranklist">${ranked.map((a) => `<li><a href="app.html?id=${encodeURIComponent(a.id)}">${esc(a.name)}</a>${frictionHTML(a.optout.friction)}</li>`).join("")}</ol>`
         : `<p class="muted">No apps rated yet.</p>`;
@@ -311,6 +473,7 @@
       ${o.notes ? `<p class="small">${esc(o.notes)}</p>` : ""}
       ${safeUrl(o.source) ? `<p class="small"><a href="${esc(o.source)}" rel="noopener noreferrer" target="_blank">Source for these steps</a></p>` : ""}
       <p class="small"><a href="${ROOT}opt-out/${encodeURIComponent(app.id)}.html">Printable opt-out guide</a></p>
+      ${shareRowHTML(app)}
     </section>`;
   }
 
@@ -366,8 +529,9 @@
                 <p class="docket__summary">${esc(e.summary)}</p><p class="small muted"><b>Outcome:</b> ${esc(e.outcome)}</p></div><div class="docket__side">${sevHTML(e.impact)}</div></li>`).join("")}</ol></section>` : ""}
             <section class="section" aria-labelledby="dl-h"><div class="section__head"><h2 id="dl-h">Pages we check</h2></div><ul class="doclist">${docs}</ul></section>
           </div>
-          <aside style="margin-top:1rem">${optoutCard(app)}</aside>
+          <aside style="margin-top:1rem">${optoutCard(app)}<section class="aside-block" style="margin-top:1.5rem" aria-label="Alerts">${alertsHTML(app)}</section></aside>
         </div>`;
+      wireCards(out, byId);
     } catch (e) { fail(out, e); }
   };
 
@@ -487,6 +651,7 @@
       });
       only.addEventListener("change", draw);
       draw();
+      if (app) wireCards(out, { [app.id]: app });
     } catch (e) { fail(out, e); }
   };
 
@@ -609,10 +774,143 @@
     } catch (e) { fail(out, e); }
   };
 
+  // ------------------------------------------------------------------ check my apps
+  const POPULAR = ["chatgpt", "instagram", "tiktok", "snapchat", "youtube", "google", "gmail", "facebook", "whatsapp", "reddit", "x", "discord",
+    "spotify", "linkedin", "pinterest", "grammarly", "canvas", "quizlet", "duolingo", "notion", "zoom", "claude", "gemini", "meta-ai", "capcut", "amazon", "microsoft", "apple"];
+  const STORE = "pw-myapps";
+  function readPicks(byId) {
+    let ids = (param("apps") || "").split(",").filter(Boolean);
+    if (!ids.length) { try { ids = JSON.parse(localStorage.getItem(STORE) || "[]"); } catch (e) { ids = []; } }
+    return new Set(ids.filter((id) => byId[id] && isRated(byId[id])));
+  }
+  function savePicks(set) {
+    const ids = [...set];
+    try { localStorage.setItem(STORE, JSON.stringify(ids)); } catch (e) { /* storage unavailable */ }
+    const u = new URL(location.href);
+    if (ids.length) u.searchParams.set("apps", ids.join(",")); else u.searchParams.delete("apps");
+    history.replaceState(null, "", u);
+  }
+  function personalGrade(list) {
+    const avg = list.reduce((t, a) => t + parseInt(a.optout.friction, 10), 0) / list.length;
+    return Math.min(5, Math.max(0, Math.round(avg)));
+  }
+
+  pages.check = async function () {
+    const res = $("#result");
+    try {
+      const apps = ((await load("apps.json")).apps || []).filter(isRated).sort((a, b) => a.name.localeCompare(b.name));
+      const byId = Object.fromEntries(apps.map((a) => [a.id, a]));
+      const picks = readPicks(byId);
+      $("#cq-label").firstChild.textContent = `Search all ${apps.length} apps `;
+      const quick = $("#quick"), list = $("#pick-list"), q = $("#cq");
+
+      function drawQuick() {
+        quick.innerHTML = POPULAR.filter((id) => byId[id]).map((id) =>
+          `<button type="button" class="chip" data-id="${esc(id)}" aria-pressed="${picks.has(id)}">${esc(byId[id].name)}</button>`).join("");
+      }
+      function drawList() {
+        const term = q.value.trim().toLowerCase();
+        const shown = term ? apps.filter((a) => (a.name + " " + a.company).toLowerCase().includes(term)).slice(0, 60)
+          : apps.filter((a) => picks.has(a.id));
+        list.innerHTML = shown.length ? shown.map((a) => `<label class="check pick"><input type="checkbox" data-id="${esc(a.id)}" ${picks.has(a.id) ? "checked" : ""}> ${esc(a.name)} <span class="small muted">${esc(a.company)}</span></label>`).join("")
+          : `<p class="small muted">${term ? "No app matches that name." : "Tap the popular apps above, or search for any other app you use."}</p>`;
+      }
+      function drawResult() {
+        const mine = [...picks].map((id) => byId[id]).sort((a, b) => b.optout.friction - a.optout.friction || a.name.localeCompare(b.name));
+        if (!mine.length) {
+          res.innerHTML = `<div class="empty"><h3>Your grade shows up here</h3><p>Pick the apps you use. You'll see how many of them can train AI on your data, which ones you can fix in a minute, and which ones give you no way out.</p></div>`;
+          return;
+        }
+        const g = personalGrade(mine);
+        const none = mine.filter((a) => a.optout.friction == 5), fix = mine.filter((a) => a.optout.friction >= 1 && a.optout.friction <= 4)
+          .sort((a, b) => a.optout.friction - b.optout.friction), clean = mine.filter((a) => a.optout.friction == 0);
+        const row = (a) => `<li>${frictionHTML(a.optout.friction, { short: true })}<span><a href="opt-out/${encodeURIComponent(a.id)}.html">${esc(a.name)}</a><span class="small muted"> ${esc(a.optout.method || FRICTION[a.optout.friction][0])}</span></span></li>`;
+        const headline = none.length ? `${none.length} of your ${mine.length} apps give you no real way to opt out of AI training.`
+          : fix.length ? `All ${mine.length} of your apps let you opt out, but ${fix.length} make you do it yourself.` : `None of your ${mine.length} apps say they train AI on your content.`;
+        res.innerHTML = `<div class="result">
+          <div class="result__top">${gradeHTML(g, true)}<div><p class="result__kicker">Your AI privacy grade</p><p class="result__line">${esc(headline)}</p></div></div>
+          ${fix.length ? `<h3>Fix these first</h3><p class="small muted">Easiest first. Each link has the exact steps.</p><ul class="mylist">${fix.map(row).join("")}</ul>` : ""}
+          ${none.length ? `<h3>No real way out</h3><p class="small muted">The policy doesn't offer an opt-out. Use these knowing your data can be used for AI.</p><ul class="mylist">${none.map(row).join("")}</ul>` : ""}
+          ${clean.length ? `<h3>Already fine</h3><ul class="mylist">${clean.map(row).join("")}</ul>` : ""}
+          <div class="share-row">
+            <button type="button" class="btn btn--primary" id="share-me">Share my grade</button>
+            <button type="button" class="btn btn--quiet" data-copy="${esc(location.href)}">Copy link to my results</button>
+            <button type="button" class="btn btn--quiet" id="clear-me">Start over</button>
+          </div>
+          <section class="aside-block" style="margin-top:2rem" aria-label="Alerts">${alertsHTML(null)}</section>
+        </div>`;
+        $("#share-me").addEventListener("click", (e) => shareCard({
+          title: "My apps' AI privacy grade", grade: GRADE[g], score: g, gradeLabel: `${mine.length} apps checked`,
+          line: headline, list: mine.map((a) => ({ name: a.name, score: parseInt(a.optout.friction, 10) })), footer: "What's your grade?",
+        }, "my-ai-privacy-grade.png", e.currentTarget));
+        $("#clear-me").addEventListener("click", () => { picks.clear(); update(); });
+        wireCopy(res);
+      }
+      function update() { savePicks(picks); drawQuick(); drawList(); drawResult(); }
+      const toggle = (id, on) => { if (on) picks.add(id); else picks.delete(id); update(); };
+      quick.addEventListener("click", (e) => { const b = e.target.closest("button[data-id]"); if (b) toggle(b.dataset.id, !picks.has(b.dataset.id)); });
+      list.addEventListener("change", (e) => { const i = e.target.closest("input[data-id]"); if (i) toggle(i.dataset.id, i.checked); });
+      q.addEventListener("input", drawList);
+      update();
+    } catch (e) { fail(res, e); }
+  };
+
+  // ------------------------------------------------------------------ press
+  pages.press = async function () {
+    const out = $("#press-out");
+    try {
+      const apps = (await load("apps.json")).apps || [];
+      const st = statsOf(apps);
+      const big = apps.filter((a) => isRated(a) && a.optout.friction == 5 && POPULAR.concat(["roblox", "paypal", "uber", "walmart", "stripe", "t-mobile", "playstation"]).includes(a.id));
+      out.innerHTML = `
+        <section class="stat-band" aria-label="Key numbers">
+          <p class="stat-band__big">${st.none} of ${st.total} apps</p>
+          <p class="stat-band__sub">give users no real way to opt out of AI training. ${st.hard} more make users find a buried setting, file a form or send an email. ${st.clean} say they don't train on user content.</p>
+        </section>
+        <section class="section"><h2>Cite this</h2>
+          <div class="cite"><p class="cite__text">${esc(citation(st))}</p><button type="button" class="btn btn--quiet" data-copy="${esc(citation(st))}">Copy citation</button></div>
+          <p class="small muted">Free to quote and use with a link back. Every rating links to the company's own policy or help page, and the date it was checked.</p></section>
+        <section class="section"><h2>Big apps with no real opt-out</h2>
+          <ul class="mylist">${big.map((a) => `<li>${frictionHTML(5, { short: true })}<span><a href="opt-out/${encodeURIComponent(a.id)}.html">${esc(a.name)}</a> <span class="small muted">${esc(a.company)}</span></span></li>`).join("")}</ul>
+          <p class="small"><a href="leaderboard.html">Full ranking of all ${st.total} apps</a></p></section>
+        <section class="section"><h2>Get the data</h2>
+          <div class="share-row"><button type="button" class="btn btn--quiet" id="csv">Download the ratings (CSV)</button><a class="btn btn--quiet" href="data/apps.json">Raw data (JSON)</a><a class="btn btn--quiet" href="data/changes.json">Detected changes (JSON)</a></div></section>
+        <section class="section"><h2>How the grades work</h2>
+          <ul class="rubric">${[5, 4, 3, 2, 1, 0].map((n) => `<li>${frictionHTML(n, { short: true })}<span><strong>${esc(FRICTION[n][0])}.</strong> ${esc(FRICTION[n][1])}</span></li>`).join("")}</ul>
+          <p class="small">The daily checker and how it works are explained on <a href="about.html">How it works</a>.</p></section>
+        <section class="section"><h2>Get alerts</h2>${alertsHTML(null)}</section>
+        <section class="section"><h2>Contact</h2><p>Questions, corrections or a tip about a policy change: <a href="https://github.com/anirudhv131/PrivacyPolicyTracker/issues" rel="noopener noreferrer" target="_blank">open an issue on GitHub</a>. Corrections are made quickly and noted.</p></section>`;
+      wireCopy(out);
+      $("#csv").addEventListener("click", () => {
+        const q = (v) => `"${String(v == null ? "" : v).replace(/"/g, '""')}"`;
+        const rows = [["app", "company", "category", "grade", "difficulty", "how_to_opt_out", "default", "source", "checked"]]
+          .concat(apps.filter(isRated).map((a) => [a.name, a.company, a.category, gradeOf(a.optout.friction), FRICTION[a.optout.friction][0], a.optout.method, a.optout.default, a.optout.source, a.optout.last_verified]));
+        const blob = new Blob([rows.map((r) => r.map(q).join(",")).join("\n")], { type: "text/csv" });
+        const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "ai-opt-out-ratings.csv"; document.body.appendChild(a); a.click(); a.remove();
+      });
+    } catch (e) { fail(out, e); }
+  };
+
+  // Guide pages are plain HTML built by scripts/build_guides.py; this adds the share and alert buttons.
+  pages.guide = async function () {
+    const slot = $("[data-share-app]");
+    if (!slot) return;
+    try {
+      const apps = (await load("apps.json")).apps || [];
+      const byId = Object.fromEntries(apps.map((a) => [a.id, a]));
+      const app = byId[slot.dataset.shareApp];
+      if (!app || !isRated(app)) return;
+      slot.innerHTML = shareRowHTML(app);
+      const al = $("[data-alerts-app]");
+      if (al) al.innerHTML = alertsHTML(app);
+      wireCards(document, byId);
+    } catch (e) { console.warn(e); }
+  };
+
   // ------------------------------------------------------------------ boot
   document.addEventListener("DOMContentLoaded", () => {
     const page = document.body.dataset.page;
-    renderChrome({ app: "apps", change: "home", guide: "leaderboard" }[page] || page);
+    renderChrome({ app: "apps", change: "home", guide: "leaderboard", press: "" }[page] ?? page);
     if (pages[page]) pages[page]();
   });
 })();
