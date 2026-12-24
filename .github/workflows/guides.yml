@@ -1,4 +1,4 @@
-# Builds the opt-out guide pages (opt-out/) and sitemap.xml from data/apps.json.
+# Builds the opt-out guide pages (opt-out/), the alert feeds (feed.xml, feeds/) and sitemap.xml from data/apps.json.
 # Runs by itself whenever apps.json changes. You can also run it from the Actions tab.
 name: Build opt-out guides
 
@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - data/apps.json
+      - data/changes.json
       - data/settings.json
       - scripts/build_guides.py
       - .github/workflows/guides.yml
@@ -38,7 +39,7 @@ jobs:
         run: |
           git config user.name "policywatch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add opt-out sitemap.xml
+          git add opt-out sitemap.xml feed.xml feeds
           if git diff --cached --quiet; then
             echo "Nothing new to save."
           else

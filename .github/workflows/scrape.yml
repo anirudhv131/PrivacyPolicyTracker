@@ -51,11 +51,15 @@ jobs:
             python scripts/scrape.py
           fi
 
+      - name: Update the alert feeds and opt-out guides
+        continue-on-error: true
+        run: python scripts/build_guides.py
+
       - name: Save results to the repository
         run: |
           git config user.name "policywatch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data opt-out sitemap.xml feed.xml feeds
           if git diff --cached --quiet; then
             echo "Nothing new to save."
           else
