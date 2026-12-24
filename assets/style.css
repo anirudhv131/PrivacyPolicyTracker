@@ -1,3 +1,6 @@
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/archivo-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/archivo-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 800; font-display: swap; src: url("fonts/archivo-latin-800-normal.woff2") format("woff2"); }
 /* PolicyWatch — "redline" design system
    Cool desk-grey paper, ink-navy text, track-changes red/green,
    highlighter yellow for AI wording, margin change bars for severity.
@@ -24,6 +27,7 @@
   --focus: #1d4fb8;
 
   --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, "Iowan Old Style", Georgia, serif;
+  --display: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   --step--1: 0.875rem;
@@ -106,7 +110,7 @@ img, svg { display: block; max-width: 100%; }
 a { color: var(--link); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin: 0; }
 h1 { font-size: var(--step-4); }
 h2 { font-size: var(--step-3); }
 h3 { font-size: var(--step-1); line-height: 1.3; }
@@ -117,14 +121,14 @@ p { margin: 0 0 1em; }
 
 .wrap { width: min(100% - 2.5rem, var(--wrap)); margin-inline: auto; }
 .prose { max-width: var(--measure); }
-.prose p, .prose li { font-family: var(--serif); font-size: var(--step-1); line-height: 1.6; }
+.prose p, .prose li { font-family: var(--sans); font-size: var(--step-1); line-height: 1.6; }
 .muted { color: var(--ink-2); }
 .small { font-size: var(--step--1); }
 
 /* ---------- Header & footer ---------- */
 .site-header { border-bottom: 1px solid var(--rule); background: var(--paper); }
 .site-header__inner { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; padding-block: 0.9rem; }
-.brand { display: flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none; font-family: var(--serif); font-weight: 700; font-size: 1.25rem; }
+.brand { display: flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; letter-spacing: -0.01em; }
 .brand__mark { width: 26px; height: 30px; }
 .site-nav { display: flex; gap: 0.25rem 1.1rem; flex-wrap: wrap; margin-left: auto; align-items: center; }
 .site-nav a { color: var(--ink-2); text-decoration: none; padding: 0.3rem 0; border-bottom: 2px solid transparent; }
@@ -244,7 +248,7 @@ mark, .hl {
 .docket__item[data-sev="Medium"] { --bar: var(--amber); }
 .docket__item[data-sev="Low"] { --bar: var(--slate); }
 .docket__date { color: var(--ink-2); font-size: var(--step--1); padding-top: 0.2rem; }
-.docket__title { font-family: var(--serif); font-size: var(--step-1); font-weight: 700; margin: 0 0 0.25rem; }
+.docket__title { font-family: var(--display); font-size: var(--step-1); font-weight: 700; margin: 0 0 0.25rem; }
 .docket__title a { color: var(--ink); text-decoration: none; }
 .docket__title a:hover { text-decoration: underline; }
 .docket__meta { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; align-items: center; margin-bottom: 0.5rem; font-size: var(--step--1); color: var(--ink-2); }
@@ -266,14 +270,14 @@ mark, .hl {
 @media (max-width: 60rem) { .split { grid-template-columns: 1fr; } }
 .ranklist { list-style: none; margin: 0; padding: 0; counter-reset: r; }
 .ranklist li { counter-increment: r; display: grid; grid-template-columns: 1.75rem 1fr; gap: 0.25rem 0.5rem; padding: 0.85rem 0; border-bottom: 1px solid var(--rule-2); }
-.ranklist li::before { content: counter(r); font-family: var(--serif); font-size: var(--step-1); color: var(--ink-3); line-height: 1.2; }
+.ranklist li::before { content: counter(r); font-family: var(--display); font-size: var(--step-1); color: var(--ink-3); line-height: 1.2; }
 .ranklist a { color: var(--ink); font-weight: 600; text-decoration: none; }
 .ranklist a:hover { text-decoration: underline; }
 .ranklist .friction { grid-column: 2; }
 
 .datelist { list-style: none; margin: 0; padding: 0; }
 .datelist li { display: flex; flex-direction: column; gap: 0.1rem; padding: 0.75rem 0; border-bottom: 1px solid var(--rule-2); }
-.datelist a { color: var(--ink); font-family: var(--serif); font-weight: 700; text-decoration: none; line-height: 1.3; }
+.datelist a { color: var(--ink); font-family: var(--display); font-weight: 700; text-decoration: none; line-height: 1.3; }
 .datelist a:hover { text-decoration: underline; }
 .aside-block + .aside-block { margin-top: 2.5rem; }
 .aside-block h2 { font-size: var(--step-2); margin-bottom: 0.5rem; }
@@ -283,7 +287,7 @@ mark, .hl {
 .directory th, .directory td { text-align: left; padding: 0.8rem 1rem; border-bottom: 1px solid var(--rule-2); vertical-align: middle; }
 .directory th { font-size: var(--step--1); font-weight: 600; color: var(--ink-2); background: var(--sheet); }
 .directory tbody tr:hover { background: color-mix(in srgb, var(--paper) 45%, var(--sheet)); }
-.directory__name a { font-family: var(--serif); font-weight: 700; font-size: var(--step-1); color: var(--ink); text-decoration: none; }
+.directory__name a { font-family: var(--display); font-weight: 700; font-size: var(--step-1); color: var(--ink); text-decoration: none; }
 .directory__name a:hover { text-decoration: underline; }
 .directory__company { display: block; font-size: var(--step--1); color: var(--ink-3); }
 .count-line { font-size: var(--step--1); color: var(--ink-2); margin: 0 0 0.75rem; }
