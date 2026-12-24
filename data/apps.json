@@ -8577,6 +8577,481 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "hedra",
+      "name": "Hedra",
+      "company": "Hedra",
+      "category": "consumer",
+      "homepage": "https://www.hedra.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.hedra.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.hedra.com/privacy",
+        "steps": [
+          "Hedra may turn your personal information, including uploads, into de-identified data and use it to train its AI models.",
+          "There's no opt-out for this."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.hedra.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "pieces",
+      "name": "Pieces",
+      "company": "Pieces",
+      "category": "workplace",
+      "homepage": "https://pieces.app",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://pieces.app/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://pieces.app/legal/privacy",
+        "steps": [
+          "Pieces says it never uses your data to train its models. You can turn off usage analytics in the app's privacy settings."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://pieces.app/legal/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "chatbox",
+      "name": "Chatbox AI",
+      "company": "Chatbox",
+      "category": "consumer",
+      "homepage": "https://chatboxai.app",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://chatboxai.app/en/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://chatboxai.app/en/privacy",
+        "steps": [
+          "Chatbox stores chats on your device. Messages sent to its online service are only used to answer and aren't stored."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://chatboxai.app/en/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "screen-studio",
+      "name": "Screen Studio",
+      "company": "Screen Studio",
+      "category": "workplace",
+      "homepage": "https://screen.studio",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://screen.studio/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://screen.studio/privacy",
+        "steps": [
+          "Screen Studio processes recordings on your computer and only uploads them if you share. Optional cloud transcription audio is deleted afterward."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://screen.studio/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "scribe",
+      "name": "Scribe",
+      "company": "Scribe",
+      "category": "workplace",
+      "homepage": "https://scribe.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://scribe.com/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Contact request",
+        "url": "https://scribe.com/legal/privacy",
+        "steps": [
+          "Scribe may use your activity and usage data to train its AI models, and may license personal information to other companies for AI training.",
+          "Contact Scribe's Privacy Team or Trust Center to opt out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://scribe.com/legal/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "hilton",
+      "name": "Hilton",
+      "company": "Hilton",
+      "category": "consumer",
+      "homepage": "https://www.hilton.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.hilton.com/en/p/global-privacy-statement/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.hilton.com/en/p/global-privacy-statement/",
+        "steps": [
+          "Hilton says its Digital Assistant is trained on Hilton's own datasets that don't include personal information."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.hilton.com/en/p/global-privacy-statement/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "freshworks",
+      "name": "Freshworks (Freshdesk)",
+      "company": "Freshworks",
+      "category": "workplace",
+      "homepage": "https://www.freshworks.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://www.freshworks.com/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 3,
+        "method": "In-app option or email",
+        "url": "mailto:dpo@freshworks.com",
+        "steps": [
+          "Freshworks may train its algorithms on some hosted data, and uses call recordings from Freshcaller and Freshworks CRM to train speech recognition, with consent.",
+          "Use the in-app options in Freshchat, Freshmarketer or Freshworks CRM, or email dpo@freshworks.com."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.freshworks.com/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "help-scout",
+      "name": "Help Scout",
+      "company": "Help Scout",
+      "category": "workplace",
+      "homepage": "https://www.helpscout.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.helpscout.com/company/legal/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.helpscout.com/company/legal/privacy/",
+        "steps": [
+          "Help Scout says personal information may be processed by AI systems to help improve the AI models it uses.",
+          "There's no AI-training opt-out."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.helpscout.com/company/legal/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "crisp",
+      "name": "Crisp",
+      "company": "Crisp",
+      "category": "workplace",
+      "homepage": "https://crisp.chat",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://crisp.chat/en/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://crisp.chat/en/privacy/",
+        "steps": [
+          "Crisp says it never trains its AI model on its customers' data."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://crisp.chat/en/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "apollo",
+      "name": "Apollo.io",
+      "company": "Apollo",
+      "category": "workplace",
+      "homepage": "https://www.apollo.io",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.apollo.io/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.apollo.io/privacy-policy",
+        "steps": [
+          "Apollo may use its data, including its database of people's contact records and usage data, to train internal models.",
+          "There's no AI-training opt-out. You can ask Apollo to delete your record or stop selling or sharing it."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.apollo.io/privacy-policy",
+        "notes": "Your work contact info may be in Apollo's database even if you've never used it.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation",
+      "company": "Sony Interactive",
+      "category": "consumer",
+      "homepage": "https://www.playstation.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.playstation.com/en-us/legal/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.playstation.com/en-us/legal/privacy-policy/",
+        "steps": [
+          "Sony says it may use your personal information to develop and train AI and machine learning models.",
+          "There's no AI-specific opt-out. The 'Do not share' form only covers ads and sharing."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.playstation.com/en-us/legal/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "riot-games",
+      "name": "Riot Games (League, Valorant)",
+      "company": "Riot Games",
+      "category": "consumer",
+      "homepage": "https://www.riotgames.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://www.riotgames.com/en/privacy-notice",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.riotgames.com/en/privacy-notice",
+        "steps": [
+          "Riot uses anonymized chat logs to improve the AI tools that label and moderate chat.",
+          "There's no opt-out besides muting or turning off text and voice chat."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.riotgames.com/en/privacy-notice",
+        "notes": "This is moderation AI, not chatbots.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "niantic-spatial",
+      "name": "Niantic Spatial (Scaniverse)",
+      "company": "Niantic Spatial",
+      "category": "consumer",
+      "homepage": "https://www.nianticspatial.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.nianticspatial.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request",
+        "url": "mailto:opt-out@nianticspatial.com",
+        "steps": [
+          "Niantic Spatial may use the routes and scans of public places you contribute to train AI models, after blurring them.",
+          "Email opt-out@nianticspatial.com to object."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.nianticspatial.com/privacy",
+        "notes": "Pokémon GO itself now belongs to Scopely; Niantic Spatial kept the mapping tech.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "dailymotion",
+      "name": "Dailymotion",
+      "company": "Dailymotion",
+      "category": "consumer",
+      "homepage": "https://www.dailymotion.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://legal.dailymotion.com/en/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out (only where law requires)",
+        "url": "https://legal.dailymotion.com/en/privacy-policy/",
+        "steps": [
+          "Dailymotion says it may from time to time share some of your data with data partners to train general-purpose AI.",
+          "It only offers an opt-out where the law requires one."
+        ],
+        "default": "Opted in",
+        "regions": "Opt-out only where required by law",
+        "retroactive": "Unknown",
+        "source": "https://legal.dailymotion.com/en/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "yubo",
+      "name": "Yubo",
+      "company": "Yubo",
+      "category": "consumer",
+      "homepage": "https://www.yubo.live",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.yubo.live/legal/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.yubo.live/legal/privacy-policy",
+        "steps": [
+          "Yubo says it uses your data to train its automated safety tools so they get more accurate.",
+          "There's no opt-out for this."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.yubo.live/legal/privacy-policy",
+        "notes": "Yubo is popular with teens. This is moderation AI.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
