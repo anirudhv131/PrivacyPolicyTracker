@@ -490,3 +490,9 @@ mark, .hl {
 .mylist { list-style: none; margin: 0.5rem 0 0; padding: 0; }
 .mylist li { display: flex; gap: 0.75rem; align-items: center; padding: 0.55rem 0; border-bottom: 1px solid var(--rule-2); }
 .rubric li { grid-template-columns: 2.5rem 1fr; }
+/* keep the stat band inside narrow screens */
+.stat-band > * { min-width: 0; }
+.cite__text { overflow-wrap: anywhere; }
+@media (max-width: 56rem) { .stat-band { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 30rem) { .stat-bars li { grid-template-columns: 1.6rem 6.5rem minmax(0, 1fr) 2rem; } }
+.docket__excerpt, .tl-item__body, .tl-item__summary { overflow-wrap: anywhere; }
