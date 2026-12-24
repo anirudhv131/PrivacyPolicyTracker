@@ -7005,6 +7005,573 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "sembly",
+      "name": "Sembly AI",
+      "company": "Sembly",
+      "category": "workplace",
+      "homepage": "https://www.sembly.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.sembly.ai/privacy-policy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 4,
+        "method": "Email request",
+        "url": "mailto:support@sembly.ai",
+        "steps": [
+          "On non-Enterprise plans, Sembly uses your meeting content to improve its product after removing personal details.",
+          "Email support@sembly.ai to opt out. Enterprise content is never used."
+        ],
+        "default": "Opted in (except Enterprise)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.sembly.ai/privacy-policy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "jamie",
+      "name": "Jamie",
+      "company": "Jamie",
+      "category": "workplace",
+      "homepage": "https://www.meetjamie.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.meetjamie.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.meetjamie.ai/privacy",
+        "steps": [
+          "Jamie says it doesn't use your personal data, especially meeting content, to train AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.meetjamie.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "meetgeek",
+      "name": "MeetGeek",
+      "company": "MeetGeek",
+      "category": "workplace",
+      "homepage": "https://meetgeek.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://meetgeek.ai/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in only)",
+        "url": "https://meetgeek.ai/privacy-policy",
+        "steps": [
+          "MeetGeek says it doesn't use your meeting content to train AI unless you opt in in writing."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://meetgeek.ai/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "languagetool",
+      "name": "LanguageTool",
+      "company": "Learneo",
+      "category": "consumer",
+      "homepage": "https://languagetool.org",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://languagetool.org/legal/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://languagetool.org/legal/privacy",
+        "steps": [
+          "LanguageTool says the text you check isn't used to train AI models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://languagetool.org/legal/privacy",
+        "notes": "Its parent company Learneo may use other data it collects to train AI.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "novelai",
+      "name": "NovelAI",
+      "company": "Anlatan",
+      "category": "consumer",
+      "homepage": "https://novelai.net",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://novelai.net/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://novelai.net/privacy",
+        "steps": [
+          "NovelAI says your prompts aren't kept and your stories are end-to-end encrypted, so it can't read them."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://novelai.net/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "company": "Cohere",
+      "category": "workplace",
+      "homepage": "https://cohere.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://cohere.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out (trial users)",
+        "url": "https://cohere.com/privacy",
+        "steps": [
+          "Cohere may use trial users' inputs and outputs for research and model improvement after de-identifying them.",
+          "Trial users get no opt-out. Enterprise customers control this through their contract or privacy@cohere.com."
+        ],
+        "default": "Opted in (trial)",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://cohere.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "company": "Together AI",
+      "category": "workplace",
+      "homepage": "https://www.together.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.together.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in only)",
+        "url": "https://www.together.ai/privacy",
+        "steps": [
+          "Together says it won't train its models on your data without your explicit opt-in.",
+          "To stop it keeping prompts and responses, go to Settings > Profile."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.together.ai/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "recraft",
+      "name": "Recraft",
+      "company": "Recraft",
+      "category": "consumer",
+      "homepage": "https://www.recraft.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.recraft.ai/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Account setting",
+        "url": "https://www.recraft.ai/privacy",
+        "steps": [
+          "Recraft may use what you submit to train its own models.",
+          "Opt out in your account profile settings."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.recraft.ai/privacy",
+        "notes": "Group Workspace and API content isn't used.",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield AI",
+      "company": "Higgsfield",
+      "category": "consumer",
+      "homepage": "https://higgsfield.ai",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://higgsfield.ai/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://higgsfield.ai/privacy-policy",
+        "steps": [
+          "Higgsfield may use your uploads, prompts and outputs to train its AI models.",
+          "There's no opt-out. Deleting content stops future training, but models already trained stay the same."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "No",
+        "source": "https://higgsfield.ai/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "remove-bg",
+      "name": "remove.bg",
+      "company": "Canva",
+      "category": "consumer",
+      "homepage": "https://www.remove.bg",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.remove.bg/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.remove.bg/privacy",
+        "steps": [
+          "remove.bg may use the images you upload to train its algorithms, models and AI products.",
+          "There's no general opt-out. When asked for feedback after a result, you can choose 'No, don't contribute'."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.remove.bg/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel (v0)",
+      "company": "Vercel",
+      "category": "workplace",
+      "homepage": "https://vercel.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Notice",
+          "url": "https://vercel.com/legal/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 2,
+        "method": "Team setting",
+        "url": "https://vercel.com/account",
+        "steps": [
+          "Vercel uses information from its AI products, including your chat prompts in v0, to develop and train its AI models.",
+          "Opt out in your team settings under Team Preferences."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://vercel.com/legal/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "company": "Netlify",
+      "category": "workplace",
+      "homepage": "https://www.netlify.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.netlify.com/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed (opt-in only)",
+        "url": "https://www.netlify.com/privacy/",
+        "steps": [
+          "Netlify says it doesn't use your code or content to train AI models unless you explicitly opt in."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.netlify.com/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "company": "GitLab",
+      "category": "workplace",
+      "homepage": "https://about.gitlab.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Statement",
+          "url": "https://about.gitlab.com/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://about.gitlab.com/privacy/",
+        "steps": [
+          "GitLab says it won't use your AI inputs to train language models without your instruction or consent."
+        ],
+        "default": "Only with your consent",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://about.gitlab.com/privacy/",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "company": "Zed Industries",
+      "category": "workplace",
+      "homepage": "https://zed.dev",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://zed.dev/privacy-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://zed.dev/privacy-policy",
+        "steps": [
+          "Zed says it doesn't let AI providers train on your data, and they have to agree to that in their contracts.",
+          "You can turn off editor telemetry in Settings."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://zed.dev/privacy-policy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "spark-mail",
+      "name": "Spark Mail",
+      "company": "Readdle",
+      "category": "consumer",
+      "homepage": "https://sparkmailapp.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://sparkmailapp.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://sparkmailapp.com/privacy",
+        "steps": [
+          "Spark says it doesn't use your data to train any AI model.",
+          "It may use feedback you choose to give to improve its AI features. Email dpo@sparkmailapp.com to withdraw that consent."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://sparkmailapp.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "dashlane",
+      "name": "Dashlane",
+      "company": "Dashlane",
+      "category": "consumer",
+      "homepage": "https://www.dashlane.com",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.dashlane.com/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.dashlane.com/privacy",
+        "steps": [
+          "Dashlane says it doesn't use personal data to train large language models."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.dashlane.com/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "element",
+      "name": "Element",
+      "company": "Element",
+      "category": "consumer",
+      "homepage": "https://element.io",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://element.io/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://element.io/privacy",
+        "steps": [
+          "Element's policy doesn't use your data for AI, and it says it never accesses end-to-end encrypted messages."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://element.io/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
+    },
+    {
+      "id": "canary-mail",
+      "name": "Canary Mail",
+      "company": "Canary Mail",
+      "category": "consumer",
+      "homepage": "https://www.canarymail.io",
+      "documents": [
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.canarymail.io/privacy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 0,
+        "method": "No opt-out needed",
+        "url": "https://www.canarymail.io/privacy",
+        "steps": [
+          "Canary says your data isn't used to train general AI or machine learning models, and its AI providers don't train on it either."
+        ],
+        "default": "Not used for training",
+        "regions": "All",
+        "retroactive": "Not applicable",
+        "source": "https://www.canarymail.io/privacy",
+        "notes": "",
+        "last_verified": "2026-12-23",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
