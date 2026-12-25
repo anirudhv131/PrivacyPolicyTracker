@@ -1,6 +1,103 @@
 {
   "changes": [
     {
+      "id": "2026-12-25-captions--privacy-2",
+      "app_id": "captions",
+      "app_name": "Captions",
+      "category": "consumer",
+      "doc_type": "privacy",
+      "doc_label": "EEA Supplement",
+      "url": "https://mirage.app/legal/eea",
+      "detected_at": "2026-12-25T17:47:36Z",
+      "previous_check": "2026-12-24",
+      "wayback_url": "https://web.archive.org/web/20261225174736/https://mirage.app/legal/eea",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": true,
+      "severity": "Medium",
+      "direction": "rewrites AI language",
+      "ai_terms": [
+        "AI",
+        "AI partners",
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training",
+        "models"
+      ],
+      "summary": "159 paragraphs added, 8 paragraphs edited, 148 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “machine learning”, “model training”, “models”.",
+      "excerpt": "Develop, operate, improve, maintain, protect, and provide the features and functionality of the Services, including augmented reality features and machine learning models.",
+      "mentions_opt_out": false,
+      "removed_promise": false,
+      "stats": {
+        "added": 159,
+        "removed": 148,
+        "edited": 8
+      }
+    },
+    {
+      "id": "2026-12-25-jamie--privacy",
+      "app_id": "jamie",
+      "app_name": "Jamie",
+      "category": "workplace",
+      "doc_type": "privacy",
+      "doc_label": "Privacy Policy",
+      "url": "https://www.meetjamie.ai/privacy",
+      "detected_at": "2026-12-25T17:35:10Z",
+      "previous_check": "2026-12-24",
+      "wayback_url": "https://web.archive.org/web/20261225173510/https://www.meetjamie.ai/privacy",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": false,
+      "severity": "Info",
+      "direction": "no AI language",
+      "ai_terms": [],
+      "summary": "8 paragraphs edited, 5 paragraphs removed.",
+      "excerpt": null,
+      "mentions_opt_out": false,
+      "removed_promise": false,
+      "stats": {
+        "added": 0,
+        "removed": 5,
+        "edited": 8
+      }
+    },
+    {
+      "id": "2026-12-25-captions--privacy",
+      "app_id": "captions",
+      "app_name": "Captions",
+      "category": "consumer",
+      "doc_type": "privacy",
+      "doc_label": "Privacy Policy",
+      "url": "https://mirage.app/legal/privacy-policy",
+      "detected_at": "2026-12-25T17:31:05Z",
+      "previous_check": "2026-12-24",
+      "wayback_url": "https://web.archive.org/web/20261225173105/https://mirage.app/legal/privacy-policy",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": true,
+      "severity": "High",
+      "direction": "rewrites AI language",
+      "ai_terms": [
+        "AI",
+        "AI partners",
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training",
+        "models"
+      ],
+      "summary": "144 paragraphs added, 12 paragraphs edited, 155 paragraphs removed. Changed wording mentions “AI”, “AI partners”, “algorithm”, “artificial intelligence”, “machine learning”. It appears to cover training on user content.",
+      "excerpt": "Welcome to Mirage , the AI short-form video company. This Privacy Policy explains how Mirage US LLC (\" Mirage \", \" we ,\" \" our ,\" or \" us \") collects, uses, and discloses your information. Except as described in this Privacy Policy, this Policy applies to our platform, mobile applications, websites, and any other…",
+      "mentions_opt_out": true,
+      "removed_promise": false,
+      "stats": {
+        "added": 144,
+        "removed": 155,
+        "edited": 12
+      }
+    },
+    {
       "id": "2026-12-24-captions--privacy",
       "app_id": "captions",
       "app_name": "Captions",

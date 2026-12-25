@@ -1,10 +1,10 @@
 {
-  "started": "2026-12-24T17:18:35Z",
+  "started": "2026-12-25T17:15:18Z",
   "checked": 405,
-  "unchanged": 140,
+  "unchanged": 328,
   "changed": 3,
-  "ai_flagged": 1,
-  "baseline": 189,
+  "ai_flagged": 2,
+  "baseline": 0,
   "problems": [
     {
       "app_id": "youtube",
@@ -335,6 +335,14 @@
       "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
     },
     {
+      "app_id": "gemini-exchange",
+      "app_name": "Gemini (crypto exchange)",
+      "doc": "Privacy Policy",
+      "url": "https://www.gemini.com/legal/privacy-policy",
+      "status": "too_short",
+      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
       "app_id": "toast",
       "app_name": "Toast",
       "doc": "Privacy Policy",
@@ -492,7 +500,7 @@
       "doc": "Free Services Terms of Use",
       "url": "https://www.deepl.com/pro-license?tab=free",
       "status": "too_short",
-      "detail": "Only 81 characters of text found; the page may need JavaScript or have moved."
+      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
     },
     {
       "app_id": "quillbot",
@@ -591,5 +599,5 @@
       "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
     }
   ],
-  "finished": "2026-12-24T17:51:42Z"
+  "finished": "2026-12-25T17:48:46Z"
 }

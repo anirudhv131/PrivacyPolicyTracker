@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-25-jamie--privacy",
+  "app_id": "jamie",
+  "app_name": "Jamie",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.meetjamie.ai/privacy",
+  "detected_at": "2026-12-25T17:35:10Z",
+  "previous_check": "2026-12-24",
+  "wayback_url": "https://web.archive.org/web/20261225173510/https://www.meetjamie.ai/privacy",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "8 paragraphs edited, 5 paragraphs removed.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 5,
+    "edited": 8
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "3.5. Connected accounts and integrations"
+    },
+    {
+      "kind": "change",
+      "before": "You can connect third-party accounts to the App, for example your Google or Microsoft calendar to detect upcoming meetings, or note-taking and CRM tools to export summaries. When you connect an account, we access only the data required for the respective function (e.g. calendar entries with title, time and participants) and only for as long as the connection exists. The legal basis is Article 6(1)(b) GDPR, and, for the technical access to your device or account, your consent under § 25(1) TDDDG, which you give when authorising the connection and can withdraw at any time by disconnecting the account. For some integrations we use an integration platform provider that relays data between the App and the third-party service; it is listed in section 7.1.1.",
+      "after": "You can connect third-party accounts to the App, for example your Google or Microsoft calendar to detect upcoming meetings, or note-taking and CRM tools to export summaries. When you connect an account, we access only the data required for the respective function (e.g. calendar entries with title, time and participants) and only for as long as the connection exists. The legal basis is Article 6(1)(b) GDPR, and, for the technical access to your device or account, your consent under § 25(1) TDDDG, which you give when authorising the connection and can withdraw at any time by disconnecting the account.",
+      "words": [
+        [
+          "=",
+          "You can connect third-party accounts to the App, for example your Google or Microsoft calendar to detect upcoming meetings, or note-taking and CRM tools to export summaries. When you connect an account, we access only the data required for the respective function (e.g. calendar entries with title, time and participants) and only for as long as the connection exists. The legal basis is Article 6(1)(b) GDPR, and, for the technical access to your device or account, your consent under § 25(1) TDDDG, which you give when authorising the connection and can withdraw at any time by disconnecting the account."
+        ],
+        [
+          "-",
+          " For some integrations we use an integration platform provider that relays data between the App and the third-party service; it is listed in section 7.1.1."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "No use of Workspace APIs for AI/ML training. In connection with the use of Google Workspace and the associated APIs, we clarify that we do not use personal data or other user data obtained through these APIs to develop, improve or train artificial intelligence (AI) or machine learning (ML) models. In particular, no storage, analysis or other processing of content provided via Workspace services (e.g. Gmail, Google Calendar, Google Drive) is carried out for these purposes. Our use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Cloud computing platform providing infrastructure, platform, and AI services (IaaS/PaaS)."
+    },
+    {
+      "kind": "change",
+      "before": "European Union (Netherlands)",
+      "after": "European Union",
+      "words": [
+        [
+          "=",
+          "European Union"
+        ],
+        [
+          "-",
+          " (Netherlands)"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Processing and storage take place in the EU (Netherlands). For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).",
+      "after": "Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).",
+      "words": [
+        [
+          "=",
+          "Processing and storage take place in the EU"
+        ],
+        [
+          "-",
+          " (Netherlands)"
+        ],
+        [
+          "=",
+          ". For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Modal Labs, Inc. , 233 Spring Street, Floor 11, New York, NY 10013, USA"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Customer engagement platform for sending push notifications, in-app messages, email, and SMS across web and mobile apps."
+    },
+    {
+      "kind": "remove",
+      "before": "European Union (Netherlands)",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Processing and storage take place in the EU (Netherlands). For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Forge Technology, Inc. (Paragon) , 10900 Wilshire Blvd, Suite 440, Los Angeles, CA 90024, USA",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Embedded integration platform (iPaaS) for shipping native third-party integrations inside a SaaS product.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "European Union"
+    },
+    {
+      "kind": "change",
+      "before": "Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), SCCs (Art. 46 GDPR).",
+      "after": "Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).",
+      "words": [
+        [
+          "=",
+          "Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), "
+        ],
+        [
+          "+",
+          "EU-US DPF (Art. 45 GDPR) and additionally "
+        ],
+        [
+          "=",
+          "SCCs (Art. 46 GDPR)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "10",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Not Just Tickets Ltd (Plain) , 3rd Floor, 1 Ashley Road, Altrincham, Cheshire, WA14 2DT, United Kingdom"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Processing and storage take place in the UK and EEA. UK Adequacy Decision (Art. 45 GDPR); SCCs (Art. 46 GDPR) for onward transfers to US sub-processors."
+    },
+    {
+      "kind": "change",
+      "before": "11",
+      "after": "10",
+      "words": [
+        [
+          "-",
+          "11"
+        ],
+        [
+          "+",
+          "10"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "PlanetScale, Inc. , 535 Mission Street, 14th Floor, San Francisco, CA 94105, USA"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR)."
+    },
+    {
+      "kind": "change",
+      "before": "12",
+      "after": "11",
+      "words": [
+        [
+          "-",
+          "12"
+        ],
+        [
+          "+",
+          "11"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Functional Software, Inc. (d/b/a Sentry) , 45 Fremont Street, 8th Floor, San Francisco, CA 94105, USA"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), SCCs (Art. 46 GDPR)."
+    },
+    {
+      "kind": "change",
+      "before": "13",
+      "after": "12",
+      "words": [
+        [
+          "-",
+          "13"
+        ],
+        [
+          "+",
+          "12"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Soniox Inc. , 1045 Helm Lane, Foster City, CA 94404, USA"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Processing and storage of customer data take place exclusively in the EU. Limited system data (account metadata, operational logs, service telemetry) may be processed outside the EEA; where applicable, SCCs (Art. 46 GDPR)."
+    },
+    {
+      "kind": "change",
+      "before": "14",
+      "after": "13",
+      "words": [
+        [
+          "-",
+          "14"
+        ],
+        [
+          "+",
+          "13"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "WorkOS, Inc. , 548 Market Street, PMB 86125, San Francisco, CA 94104, USA"
+    }
+  ]
+}

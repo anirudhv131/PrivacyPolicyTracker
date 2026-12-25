@@ -84,7 +84,7 @@ Meeting content may incidentally contain special categories of personal data if 
 3.4. Customer data and "Speaker Memory" on behalf of our customers
 When the "Speaker Memory" function is used within a customer organisation, we process personal data of meeting participants exclusively on behalf of and according to the instructions of our customer. The respective customer is responsible for this processing; its data protection information contains the relevant details, including any necessary consents.
 3.5. Connected accounts and integrations
-You can connect third-party accounts to the App, for example your Google or Microsoft calendar to detect upcoming meetings, or note-taking and CRM tools to export summaries. When you connect an account, we access only the data required for the respective function (e.g. calendar entries with title, time and participants) and only for as long as the connection exists. The legal basis is Article 6(1)(b) GDPR, and, for the technical access to your device or account, your consent under § 25(1) TDDDG, which you give when authorising the connection and can withdraw at any time by disconnecting the account. For some integrations we use an integration platform provider that relays data between the App and the third-party service; it is listed in section 7.1.1.
+You can connect third-party accounts to the App, for example your Google or Microsoft calendar to detect upcoming meetings, or note-taking and CRM tools to export summaries. When you connect an account, we access only the data required for the respective function (e.g. calendar entries with title, time and participants) and only for as long as the connection exists. The legal basis is Article 6(1)(b) GDPR, and, for the technical access to your device or account, your consent under § 25(1) TDDDG, which you give when authorising the connection and can withdraw at any time by disconnecting the account.
 No use of Workspace APIs for AI/ML training. In connection with the use of Google Workspace and the associated APIs, we clarify that we do not use personal data or other user data obtained through these APIs to develop, improve or train artificial intelligence (AI) or machine learning (ML) models. In particular, no storage, analysis or other processing of content provided via Workspace services (e.g. Gmail, Google Calendar, Google Drive) is carried out for these purposes. Our use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
 Your relationship with the provider of a connected account is governed solely by your agreement with that provider.
 3.6. Notifications and e-mails
@@ -184,41 +184,36 @@ United States
 Processing and storage take place in the United States. EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).
 Microsoft Azure (Microsoft Deutschland GmbH), Walter-Gropius-Straße 5, 80807 München, Germany
 Cloud computing platform providing infrastructure, platform, and AI services (IaaS/PaaS).
-European Union (Netherlands)
-Processing and storage take place in the EU (Netherlands). For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).
+European Union
+Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).
 Modal Labs, Inc. , 233 Spring Street, Floor 11, New York, NY 10013, USA
 Serverless compute platform for running Python workloads such as AI inference and batch jobs in the cloud.
 European Union
 Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), SCCs (Art. 46 GDPR).
 OneSignal, Inc. , 201 S. B Street, Suite 200, San Mateo, CA 94401, USA
 Customer engagement platform for sending push notifications, in-app messages, email, and SMS across web and mobile apps.
-European Union (Netherlands)
-Processing and storage take place in the EU (Netherlands). For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).
-Forge Technology, Inc. (Paragon) , 10900 Wilshire Blvd, Suite 440, Los Angeles, CA 90024, USA
-Embedded integration platform (iPaaS) for shipping native third-party integrations inside a SaaS product.
 European Union
-Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), SCCs (Art. 46 GDPR).
-10
+Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).
 Not Just Tickets Ltd (Plain) , 3rd Floor, 1 Ashley Road, Altrincham, Cheshire, WA14 2DT, United Kingdom
 Customer support platform for B2B companies with shared inbox and API-first workflows.
 United Kingdom / EEA
 Processing and storage take place in the UK and EEA. UK Adequacy Decision (Art. 45 GDPR); SCCs (Art. 46 GDPR) for onward transfers to US sub-processors.
-11
+10
 PlanetScale, Inc. , 535 Mission Street, 14th Floor, San Francisco, CA 94105, USA
 Managed database platform providing serverless MySQL and Postgres with branching workflows.
 European Union
 Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), EU-US DPF (Art. 45 GDPR) and additionally SCCs (Art. 46 GDPR).
-12
+11
 Functional Software, Inc. (d/b/a Sentry) , 45 Fremont Street, 8th Floor, San Francisco, CA 94105, USA
 Application monitoring platform for error tracking, crash reporting, and performance tracing.
 European Union
 Processing and storage take place in the EU. For exceptional cases (e.g., access from the United States), SCCs (Art. 46 GDPR).
-13
+12
 Soniox Inc. , 1045 Helm Lane, Foster City, CA 94404, USA
 Speech recognition API for real-time and batch speech-to-text transcription.
 European Union
 Processing and storage of customer data take place exclusively in the EU. Limited system data (account metadata, operational logs, service telemetry) may be processed outside the EEA; where applicable, SCCs (Art. 46 GDPR).
-14
+13
 WorkOS, Inc. , 548 Market Street, PMB 86125, San Francisco, CA 94104, USA
 Authentication and identity API platform for adding enterprise features like single sign-on (SSO) and SCIM to SaaS applications.
 United States
