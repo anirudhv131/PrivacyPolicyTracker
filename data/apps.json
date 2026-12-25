@@ -10164,6 +10164,45 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "ea",
+      "name": "EA (Electronic Arts)",
+      "company": "Electronic Arts",
+      "category": "consumer",
+      "homepage": "https://www.ea.com",
+      "documents": [
+        {
+          "type": "terms",
+          "label": "User Agreement",
+          "url": "https://www.ea.com/legal/user-agreement",
+          "active": true
+        },
+        {
+          "type": "privacy",
+          "label": "Privacy and Cookie Policy",
+          "url": "https://www.ea.com/legal/privacy-and-cookie-policy",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out",
+        "url": "https://www.ea.com/legal/user-agreement",
+        "steps": [
+          "EA's User Agreement (updated December 17, 2026) says it may use collected data to train and develop artificial intelligence and machine learning systems.",
+          "There's no AI-specific opt-out. The agreement only says some data collection preferences can be managed in the Settings tab of the EA PC client, without saying whether they cover AI training.",
+          "If you don't accept the agreement, EA says not to use its games."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.ea.com/legal/user-agreement",
+        "notes": "",
+        "last_verified": "2026-12-25",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
