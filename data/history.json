@@ -1528,6 +1528,164 @@
         }
       ],
       "verified": false
+    },
+    {
+      "id": "playstation-2026-09",
+      "date": "2026-09-29",
+      "company": "Sony Interactive Entertainment",
+      "app_ids": [
+        "playstation"
+      ],
+      "category": "consumer",
+      "headline": "PlayStation's privacy policy adds AI training on personal information",
+      "summary": "Version 10 of the PlayStation Privacy Policy says Sony may use personal information to develop new technologies, including developing and training AI and machine learning models. The previous US version, from March 2026, didn't mention AI. The policy's choices cover ads, recommendations, device data and voice data for chat transcription, but none of them mention AI training.",
+      "what_changed": "Personal information can be used to train AI and machine learning models",
+      "outcome": "In effect",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "PlayStation Privacy Policy (Version 10)",
+          "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+        },
+        {
+          "title": "Inven Global: PlayStation privacy policy says personal data may train AI",
+          "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "google-search-2026-11",
+      "date": "2026-11-30",
+      "company": "Google",
+      "app_ids": [
+        "google"
+      ],
+      "category": "consumer",
+      "headline": "Google lets you opt out of AI training on Search activity without turning off history",
+      "summary": "Google added a setting that keeps Search history on while stopping future Search activity from being used to train its generative AI models. Before this, the only way out was turning off Search history entirely. The setting only covers activity after it's switched off, and it's rolling out over the coming months.",
+      "what_changed": "New separate opt-out for AI training on Search activity",
+      "outcome": "Rolling out",
+      "impact": "Medium",
+      "direction": "restricts",
+      "major": false,
+      "sources": [
+        {
+          "title": "The Outpost: Google backs off its AI training policy, but old data stays",
+          "url": "https://theoutpost.ai/news-story/google-backs-off-its-ai-training-policy-but-old-data-stays-34287/"
+        },
+        {
+          "title": "certi.news: Google introduces new option to opt out of AI training",
+          "url": "https://certi.news/en/article/18945"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "irish-dpc-2026-12",
+      "date": "2026-12-04",
+      "company": "Ireland's Data Protection Commission",
+      "app_ids": [],
+      "category": "consumer",
+      "headline": "Tech companies drop plans to train AI on private messages read by AI agents",
+      "summary": "Ireland's privacy regulator said training AI on private emails and messages that AI assistants read for users is a serious intrusion that doesn't comply with the GDPR. It said several large tech companies committed that this training will not now happen, and that sensitive data like health information can't be used for training unless fully GDPR-compliant.",
+      "what_changed": "Commitments not to train on private messages read by AI agents (EU)",
+      "outcome": "Commitments made",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "PPC Land: Tech firms drop plans to train AI on private messages",
+          "url": "https://ppc.land/tech-firms-drop-plans-to-train-ai-on-private-messages-irelands-dpc-says/"
+        },
+        {
+          "title": "i10X: Irish DPC rules out AI training on private messages",
+          "url": "https://i10x.ai/news/irish-dpc-ai-training-private-messages-ai-agents-chatgpt-gemini-claude-copilot"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "tiktok-2026-12",
+      "date": "2026-12-15",
+      "company": "TikTok",
+      "app_ids": [
+        "tiktok"
+      ],
+      "category": "consumer",
+      "headline": "TikTok's new international terms cover AI training on videos, messages and AI chats",
+      "summary": "TikTok published new terms for users outside the US, effective January 14, 2027, that let it train machine learning models by scanning user content, messages and AI interactions where the law allows. US users were already covered by TikTok USDS terms that license content for training machine learning models. Neither version names a setting to opt out.",
+      "what_changed": "AI training on user content, messages and AI chats (outside the US)",
+      "outcome": "Takes effect Jan 14, 2027",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "Snopes: Will TikTok allow AI training on user content?",
+          "url": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/"
+        },
+        {
+          "title": "Pryv: TikTok's January 14, 2027 privacy policy and AI",
+          "url": "https://www.pryv.ai/guides/tiktok-january-14-2027-privacy-policy-ai"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "ea-2026-12",
+      "date": "2026-12-17",
+      "company": "Electronic Arts",
+      "app_ids": [],
+      "category": "consumer",
+      "headline": "EA's user agreement adds AI and machine learning training on player data",
+      "summary": "EA's updated User Agreement lists training artificial intelligence and machine learning systems among the ways it may use collected data, including data from offline play once a device reconnects. It doesn't describe an opt-out for AI training, and players who don't accept the terms are told not to use the games.",
+      "what_changed": "Player data can be used to train AI and machine learning systems",
+      "outcome": "In effect",
+      "impact": "High",
+      "direction": "expands",
+      "major": true,
+      "sources": [
+        {
+          "title": "EA User Agreement",
+          "url": "https://www.ea.com/legal/user-agreement"
+        },
+        {
+          "title": "SimsCommunity: EA AI training in the user agreement",
+          "url": "https://simscommunity.info/2026/12/20/ea-ai-training-user-agreement/"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "id": "meta-glasses-2026-12",
+      "date": "2026-12-24",
+      "company": "Meta",
+      "app_ids": [
+        "meta-ai"
+      ],
+      "category": "consumer",
+      "headline": "Dutch court bans Meta's smart glasses and AI training on recordings of Dutch residents",
+      "summary": "The Amsterdam District Court ordered Meta to stop selling its Ray-Ban Meta and Oakley smart glasses in the Netherlands and barred it from processing recordings of people living there, including to train AI models. The court found the discreet design and weak recording light make it easy to film people without their knowledge. Meta faces fines of 100,000 euros a day if it doesn't comply by January 18. The ruling is provisional and Meta says it will appeal.",
+      "what_changed": "Sales ban and no AI training on recordings (Netherlands)",
+      "outcome": "Provisional ruling; Meta appealing",
+      "impact": "High",
+      "direction": "restricts",
+      "major": true,
+      "sources": [
+        {
+          "title": "NL Times: Meta barred from selling smart glasses in Netherlands",
+          "url": "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks"
+        },
+        {
+          "title": "JURIST: Dutch court orders ban on sales of Meta smart glasses",
+          "url": "https://www.jurist.org/news/2026/12/dutch-court-orders-ban-on-sales-of-meta-smart-glasses-over-privacy-concerns/"
+        }
+      ],
+      "verified": false
     }
   ]
 }
