@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-27-gumroad--privacy",
+  "app_id": "gumroad",
+  "app_name": "Gumroad",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://gumroad.com/privacy",
+  "detected_at": "2026-12-27T17:17:02Z",
+  "previous_check": "2026-12-26",
+  "wayback_url": "https://web.archive.org/web/20261227171702/https://gumroad.com/privacy",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "High",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "AI partners",
+    "artificial intelligence",
+    "models"
+  ],
+  "summary": "3 paragraphs edited. Changed wording mentions “AI”, “AI partners”, “artificial intelligence”, “models”. It appears to cover training on user content.",
+  "excerpt": "Third-party artificial intelligence service providers that power AI features in certain of our applications (such as the store agent). When you use these features, we send your messages and relevant store records retrieved by the feature with your account permissions - which can include product, sales, customer,…",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 3
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "A third party payments processor to process payments made to us. Currently, we use Stripe to process our payments. Stripe may use personal information it collects when processing our payments as directed by us and for certain additional purposes. The information that Stripe obtains in connection with processing our payments is subject to Stripe's Privacy Policy."
+    },
+    {
+      "kind": "change",
+      "before": "Third-party artificial intelligence service providers that power AI features in certain of our applications (such as the store agent). When you use these features, we send your messages and relevant store records retrieved by the feature with your account permissions - which can include product, sales, customer, and payout information - to these providers to answer questions and prepare proposed changes. We may share this information with OpenAI , Anthropic , Vercel , and OpenRouter to provide these features. These providers process this data under contract solely to provide the feature to you and are required to provide the same or equal level of protection for your data as described in this Privacy Policy. See the \"AI Service Providers\" section below for details.",
+      "after": "Third-party artificial intelligence service providers that power AI features in certain of our applications (such as the store agent). When you use these features, we send your messages and relevant store records retrieved by the feature with your account permissions - which can include product, sales, customer, and payout information - to these providers to answer questions and prepare proposed changes. We may share this information with OpenAI , Anthropic , and OpenRouter to provide these features. These providers process this data under contract solely to provide the feature to you and are required to provide the same or equal level of protection for your data as described in this Privacy Policy. See the \"AI Service Providers\" section below for details.",
+      "words": [
+        [
+          "=",
+          "Third-party artificial intelligence service providers that power AI features in certain of our applications (such as the store agent). When you use these features, we send your messages and relevant store records retrieved by the feature with your account permissions - which can include product, sales, customer, and payout information - to these providers to answer questions and prepare proposed changes. We may share this information with OpenAI , Anthropic , "
+        ],
+        [
+          "-",
+          "Vercel , "
+        ],
+        [
+          "=",
+          "and OpenRouter to provide these features. These providers process this data under contract solely to provide the feature to you and are required to provide the same or equal level of protection for your data as described in this Privacy Policy. See the \"AI Service Providers\" section below for details."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "artificial intelligence"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Professional advisors, such as lawyers, bankers, auditors and insurers, where necessary in the course of the professional services that they render to us."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "How we use it - We use this data solely to provide the feature to you: to answer questions, generate or edit content, and prepare proposed changes for you to review and confirm. We do not use this data for advertising or to train our own models."
+    },
+    {
+      "kind": "change",
+      "before": "Who we share it with - To provide these features, we may send relevant messages and store records to OpenAI , Anthropic , Vercel , and OpenRouter . Vercel and OpenRouter use third-party providers to run AI models and process requests. Each provider processes this data under contract solely to provide the service to us and is contractually required to provide the same or equal level of protection for your data as set out in this Privacy Policy. See the linked privacy notices for more information about these companies' privacy practices.",
+      "after": "Who we share it with - To provide these features, we may send relevant messages and store records to OpenAI , Anthropic , and OpenRouter . OpenRouter uses third-party providers to run AI models and process requests. Each provider processes this data under contract solely to provide the service to us and is contractually required to provide the same or equal level of protection for your data as set out in this Privacy Policy. See the linked privacy notices for more information about these companies' privacy practices.",
+      "words": [
+        [
+          "=",
+          "Who we share it with - To provide these features, we may send relevant messages and store records to OpenAI , Anthropic , "
+        ],
+        [
+          "-",
+          "Vercel , "
+        ],
+        [
+          "=",
+          "and OpenRouter . "
+        ],
+        [
+          "-",
+          "Vercel and "
+        ],
+        [
+          "=",
+          "OpenRouter "
+        ],
+        [
+          "-",
+          "use"
+        ],
+        [
+          "+",
+          "uses"
+        ],
+        [
+          "=",
+          " third-party providers to run AI models and process requests. Each provider processes this data under contract solely to provide the service to us and is contractually required to provide the same or equal level of protection for your data as set out in this Privacy Policy. See the linked privacy notices for more information about these companies' privacy practices."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "AI partners",
+        "models"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Your consent and control - You can stop using these features at any time. You may request deletion of your data by contacting us at support@gumroad.com ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "With your consent - Processing is based on your consent. Where we rely on your consent you have the right to withdraw it anytime in the manner indicated in the Service or by contacting us at support@gumroad.com ."
+    },
+    {
+      "kind": "change",
+      "before": "To provide AI-powered features - Where we send content you provide to third-party AI providers ( OpenAI , Anthropic , Vercel , and OpenRouter ) to deliver these features, we rely on your consent and, to the extent this processing is also necessary to perform the contract governing our provision of the Services, that basis additionally applies. You may stop using these features at any time or contact us at support@gumroad.com .",
+      "after": "To provide AI-powered features - Where we send content you provide to third-party AI providers ( OpenAI , Anthropic , and OpenRouter ) to deliver these features, we rely on your consent and, to the extent this processing is also necessary to perform the contract governing our provision of the Services, that basis additionally applies. You may stop using these features at any time or contact us at support@gumroad.com .",
+      "words": [
+        [
+          "=",
+          "To provide AI-powered features - Where we send content you provide to third-party AI providers ( OpenAI , Anthropic"
+        ],
+        [
+          "-",
+          " , Vercel"
+        ],
+        [
+          "=",
+          " , and OpenRouter ) to deliver these features, we rely on your consent and, to the extent this processing is also necessary to perform the contract governing our provision of the Services, that basis additionally applies. You may stop using these features at any time or contact us at support@gumroad.com ."
+        ]
+      ],
+      "ai_terms": [
+        "AI",
+        "AI partners"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Use of Personal Data on Behalf of Our Sellers - We use personal data to comply with the instructions of the data controller, our sellers and, to the extent necessary, to perform the contract governing our provision of the Services or to take steps that you request prior to signing up for the Services."
+    }
+  ]
+}

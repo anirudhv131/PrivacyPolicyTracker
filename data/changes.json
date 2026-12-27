@@ -1,6 +1,108 @@
 {
   "changes": [
     {
+      "id": "2026-12-27-captions--privacy-2",
+      "app_id": "captions",
+      "app_name": "Captions",
+      "category": "consumer",
+      "doc_type": "privacy",
+      "doc_label": "EEA Supplement",
+      "url": "https://mirage.app/legal/eea",
+      "detected_at": "2026-12-27T17:31:26Z",
+      "previous_check": "2026-12-26",
+      "wayback_url": "https://web.archive.org/web/20261227173126/https://mirage.app/legal/eea",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": true,
+      "severity": "Medium",
+      "direction": "rewrites AI language",
+      "ai_terms": [
+        "AI",
+        "AI partners",
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training",
+        "models"
+      ],
+      "summary": "159 paragraphs added, 8 paragraphs edited, 148 paragraphs removed. Changed wording mentions “AI”, “artificial intelligence”, “machine learning”, “model training”, “models”.",
+      "excerpt": "Develop, operate, improve, maintain, protect, and provide the features and functionality of the Services, including augmented reality features and machine learning models.",
+      "mentions_opt_out": false,
+      "removed_promise": false,
+      "stats": {
+        "added": 159,
+        "removed": 148,
+        "edited": 8
+      }
+    },
+    {
+      "id": "2026-12-27-gumroad--privacy",
+      "app_id": "gumroad",
+      "app_name": "Gumroad",
+      "category": "workplace",
+      "doc_type": "privacy",
+      "doc_label": "Privacy Policy",
+      "url": "https://gumroad.com/privacy",
+      "detected_at": "2026-12-27T17:17:02Z",
+      "previous_check": "2026-12-26",
+      "wayback_url": "https://web.archive.org/web/20261227171702/https://gumroad.com/privacy",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": true,
+      "severity": "High",
+      "direction": "adds AI language",
+      "ai_terms": [
+        "AI",
+        "AI partners",
+        "artificial intelligence",
+        "models"
+      ],
+      "summary": "3 paragraphs edited. Changed wording mentions “AI”, “AI partners”, “artificial intelligence”, “models”. It appears to cover training on user content.",
+      "excerpt": "Third-party artificial intelligence service providers that power AI features in certain of our applications (such as the store agent). When you use these features, we send your messages and relevant store records retrieved by the feature with your account permissions - which can include product, sales, customer,…",
+      "mentions_opt_out": false,
+      "removed_promise": false,
+      "stats": {
+        "added": 0,
+        "removed": 0,
+        "edited": 3
+      }
+    },
+    {
+      "id": "2026-12-27-captions--privacy",
+      "app_id": "captions",
+      "app_name": "Captions",
+      "category": "consumer",
+      "doc_type": "privacy",
+      "doc_label": "Privacy Policy",
+      "url": "https://mirage.app/legal/privacy-policy",
+      "detected_at": "2026-12-27T17:15:04Z",
+      "previous_check": "2026-12-26",
+      "wayback_url": "https://web.archive.org/web/20261227171504/https://mirage.app/legal/privacy-policy",
+      "reviewed": false,
+      "reviewer_note": "",
+      "ai_related": true,
+      "severity": "High",
+      "direction": "rewrites AI language",
+      "ai_terms": [
+        "AI",
+        "AI partners",
+        "algorithm",
+        "artificial intelligence",
+        "machine learning",
+        "model training",
+        "models"
+      ],
+      "summary": "144 paragraphs added, 12 paragraphs edited, 155 paragraphs removed. Changed wording mentions “AI”, “AI partners”, “algorithm”, “artificial intelligence”, “machine learning”. It appears to cover training on user content.",
+      "excerpt": "Welcome to Mirage , the AI short-form video company. This Privacy Policy explains how Mirage US LLC (\" Mirage \", \" we ,\" \" our ,\" or \" us \") collects, uses, and discloses your information. Except as described in this Privacy Policy, this Policy applies to our platform, mobile applications, websites, and any other…",
+      "mentions_opt_out": true,
+      "removed_promise": false,
+      "stats": {
+        "added": 144,
+        "removed": 155,
+        "edited": 12
+      }
+    },
+    {
       "id": "2026-12-26-captions--privacy-2",
       "app_id": "captions",
       "app_name": "Captions",
