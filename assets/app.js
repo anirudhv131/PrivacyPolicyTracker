@@ -272,7 +272,7 @@
       footer.innerHTML = `<div class="wrap site-footer__grid">
         <div><p><strong>AI Privacy Policy Tracker</strong> checks public privacy policies and terms every day and flags wording about AI and model training. It is not legal advice, and automated flags can be wrong. Always read the original page.</p>
         <p id="privacy-line">No ads, no cookies, no outside fonts.</p></div>
-        <div><p><a href="${ROOT}check.html">Check my apps</a><br><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}press.html">For reporters: data and citations</a><br><a href="${ROOT}feed.xml">Alerts feed (RSS)</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a></p></div>
+        <div><p><a href="${ROOT}check.html">Check my apps</a><br><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}press.html">For reporters: data and citations</a><br><a href="${ROOT}feed.xml">Alerts feed (RSS)</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a><br><a href="https://ko-fi.com/aipolicytracker" rel="noopener">Support this project</a></p></div>
       </div>`;
     }
     setupAnalytics();
