@@ -362,19 +362,21 @@
         }
       ],
       "optout": {
-        "friction": 5,
-        "method": "No opt-out for My AI training",
-        "url": "https://values.snap.com/privacy/privacy-policy",
+        "friction": 3,
+        "method": "Account setting for public content; My AI chats can only be deleted",
+        "url": "https://www.snapchat.com",
         "steps": [
-          "My AI conversations are used to improve Snap's AI models and can't be excluded.",
-          "Separately: Settings > My Selfie > turn off 'See My Selfie in Ads'."
+          "Open Snapchat, tap your profile, then the gear icon for Settings.",
+          "Go to My Privacy and Data, then Generative AI Settings.",
+          "Turn off \"Allow Use of Public Content\". This covers public Stories, Spotlight and Snap Map posts.",
+          "My AI chats have no training toggle. Snap says it uses what you share with My AI to improve its products. You can delete it under Settings, Clear Data, Clear My AI data."
         ],
         "default": "Opted in",
         "regions": "All",
         "retroactive": "Unknown",
-        "source": "https://institute.commonsensemedia.org/risk-assessments/my-ai",
-        "notes": "Removing My AI from the chat feed needs Snapchat+.",
-        "last_verified": "2026-12-22",
+        "source": "https://snap.com/privacy/privacy-by-product",
+        "notes": "Private Snaps and chats with friends aren't covered. The public-content setting is on by default.",
+        "last_verified": "2026-12-27",
         "verified": false
       },
       "verified": false
