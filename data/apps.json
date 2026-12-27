@@ -1160,19 +1160,20 @@
         }
       ],
       "optout": {
-        "friction": 5,
-        "method": "No opt-out",
-        "url": "https://www.strava.com/legal/privacy",
+        "friction": 1,
+        "method": "Account setting (Product Improvements)",
+        "url": "https://www.strava.com/settings/privacy",
         "steps": [
-          "Strava's privacy policy lists training AI models as a use of your information.",
-          "No setting excludes your activities from training."
+          "On the web, go to strava.com/settings/privacy. In the app, open Settings, then Privacy Controls.",
+          "Find the Product Improvements section.",
+          "Turn off contributing your data. Strava says this data is used for the Global Heatmap, Points of Interest and building AI features."
         ],
         "default": "Opted in",
         "regions": "All",
         "retroactive": "Unknown",
-        "source": "https://www.strava.com/legal/privacy",
-        "notes": "Strava bans third-party apps from training AI on Strava data.",
-        "last_verified": "2026-12-22",
+        "source": "https://support.strava.com/en-us/articles/15402017-how-do-i-control-strava-s-product-improvement-settings",
+        "notes": "Strava's privacy policy (effective January 1, 2026) lists creating, developing and training AI and ML models as a use of your information, including health and location data depending on your settings. Strava's help page says you can choose whether to contribute data under Product Improvements on web and mobile. The help page doesn't say whether turning it off removes data already used.",
+        "last_verified": "2026-12-27",
         "verified": false
       },
       "verified": false
