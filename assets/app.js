@@ -254,8 +254,28 @@
   ];
   const MARK = `<svg class="brand__mark" viewBox="0 0 26 30" aria-hidden="true"><rect x="1" y="1" width="24" height="28" rx="2" style="fill:var(--sheet);stroke:var(--ink)" stroke-width="1.6"/><rect x="4.2" y="7" width="2.6" height="16" rx="1.2" style="fill:var(--red)"/><g style="stroke:var(--ink-3)" stroke-width="1.6" stroke-linecap="round"><line x1="10" y1="8.5" x2="21" y2="8.5"/><line x1="10" y1="13" x2="21" y2="13"/><line x1="10" y1="17.5" x2="18" y2="17.5"/><line x1="10" y1="22" x2="20" y2="22"/></g></svg>`;
 
+  const KOFI = "https://ko-fi.com/aipolicytracker";
+  function supportBanner(header) {
+    const KEY = "pw-support-hidden";
+    try { const t = parseInt(localStorage.getItem(KEY) || "0", 10); if (t && Date.now() - t < 7 * 864e5) return; } catch (e) { /* storage unavailable */ }
+    const bar = document.createElement("div");
+    bar.className = "support-bar";
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Support this project");
+    bar.innerHTML = `<div class="wrap support-bar__inner">
+      <p class="support-bar__text"><strong>This site is free and run by one college student.</strong> If it helped you, a tip keeps it checking 300 apps every day.</p>
+      <a class="support-bar__btn" href="${KOFI}" rel="noopener" target="_blank">Support on Ko-fi</a>
+      <button class="support-bar__close" type="button" aria-label="Hide this message">&times;</button></div>`;
+    bar.querySelector(".support-bar__close").addEventListener("click", () => {
+      bar.remove();
+      try { localStorage.setItem(KEY, String(Date.now())); } catch (e) { /* storage unavailable */ }
+    });
+    header.parentNode.insertBefore(bar, header);
+  }
+
   function renderChrome(page) {
     const header = $("#site-header");
+    if (header) supportBanner(header);
     if (header) {
       header.className = "site-header";
       header.innerHTML = `<div class="wrap site-header__inner">
@@ -272,7 +292,7 @@
       footer.innerHTML = `<div class="wrap site-footer__grid">
         <div><p><strong>AI Privacy Policy Tracker</strong> checks public privacy policies and terms every day and flags wording about AI and model training. It is not legal advice, and automated flags can be wrong. Always read the original page.</p>
         <p id="privacy-line">No ads, no cookies, no outside fonts.</p></div>
-        <div><p><a href="${ROOT}check.html">Check my apps</a><br><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}press.html">For reporters: data and citations</a><br><a href="${ROOT}feed.xml">Alerts feed (RSS)</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a><br><a href="https://ko-fi.com/aipolicytracker" rel="noopener">Support this project</a></p></div>
+        <div><p><a href="${ROOT}check.html">Check my apps</a><br><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}press.html">For reporters: data and citations</a><br><a href="${ROOT}feed.xml">Alerts feed (RSS)</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a><br><a href="${KOFI}" rel="noopener">Support this project</a></p></div>
       </div>`;
     }
     setupAnalytics();

@@ -496,3 +496,16 @@ mark, .hl {
 @media (max-width: 56rem) { .stat-band { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 30rem) { .stat-bars li { grid-template-columns: 1.6rem 6.5rem minmax(0, 1fr) 2rem; } }
 .docket__excerpt, .tl-item__body, .tl-item__summary { overflow-wrap: anywhere; }
+
+/* support banner */
+.support-bar { background: var(--ink); color: var(--paper); font-family: var(--sans); font-size: var(--step--1); }
+.support-bar__inner { display: flex; align-items: center; gap: 0.75rem 1rem; padding-top: 0.6rem; padding-bottom: 0.6rem; flex-wrap: wrap; }
+.support-bar__text { margin: 0; flex: 1 1 18rem; line-height: 1.4; }
+.support-bar__btn { flex: none; background: var(--marker); color: #1c2533; font-weight: 700; text-decoration: none; padding: 0.45rem 0.9rem; border-radius: 999px; animation: support-pulse 1.8s ease-in-out infinite; }
+.support-bar__btn:hover, .support-bar__btn:focus-visible { background: #ffe040; text-decoration: underline; }
+.support-bar__close { flex: none; background: none; border: 0; color: inherit; font-size: 1.5rem; line-height: 1; padding: 0.2rem 0.4rem; cursor: pointer; opacity: 0.8; }
+.support-bar__close:hover, .support-bar__close:focus-visible { opacity: 1; }
+:root[data-theme="dark"] .support-bar { background: #f2f4f7; color: #1c2533; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .support-bar { background: #f2f4f7; color: #1c2533; } }
+@keyframes support-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 222, 64, 0.7); transform: scale(1); } 50% { box-shadow: 0 0 0 8px rgba(255, 222, 64, 0); transform: scale(1.06); } }
+@media (prefers-reduced-motion: reduce) { .support-bar__btn { animation: none; } }
