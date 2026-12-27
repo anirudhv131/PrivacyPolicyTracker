@@ -509,3 +509,4 @@ mark, .hl {
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .support-bar { background: #f2f4f7; color: #1c2533; } }
 @keyframes support-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 222, 64, 0.7); transform: scale(1); } 50% { box-shadow: 0 0 0 8px rgba(255, 222, 64, 0); transform: scale(1.06); } }
 @media (prefers-reduced-motion: reduce) { .support-bar__btn { animation: none; } }
+/* support banner v1 */
