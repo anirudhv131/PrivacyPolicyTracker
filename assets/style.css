@@ -510,3 +510,20 @@ mark, .hl {
 @keyframes support-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 222, 64, 0.7); transform: scale(1); } 50% { box-shadow: 0 0 0 8px rgba(255, 222, 64, 0); transform: scale(1.06); } }
 @media (prefers-reduced-motion: reduce) { .support-bar__btn { animation: none; } }
 /* support banner v1 */
+
+/* keep reading + tip card (every page) */
+.next-up { margin-top: 4rem; }
+.next-up h2 { font-size: var(--step-2); margin-bottom: 1rem; }
+.next-up__grid { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 52rem) { .next-up__grid { grid-template-columns: 1fr; } }
+.next-up__card { display: flex; flex-direction: column; gap: 0.4rem; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius-m); padding: 1rem 1.1rem; color: var(--ink); text-decoration: none; min-width: 0; }
+.next-up__card:hover, .next-up__card:focus-visible { border-color: var(--ink-3); }
+.next-up__card:hover .next-up__title, .next-up__card:focus-visible .next-up__title { text-decoration: underline; }
+.next-up__kicker { font-family: var(--sans); font-size: var(--step--1); color: var(--ink-3); }
+.next-up__title { font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+.tip-card { display: flex; align-items: center; gap: 0.75rem 1.25rem; flex-wrap: wrap; margin-top: 1rem; padding: 1rem 1.1rem; border-radius: var(--radius-m); background: var(--marker); color: var(--ink); }
+.tip-card__text { margin: 0; flex: 1 1 20rem; line-height: 1.45; }
+.tip-card__btn { flex: none; background: var(--ink); color: var(--paper); font-weight: 700; text-decoration: none; padding: 0.5rem 1rem; border-radius: 999px; }
+.tip-card__btn:hover, .tip-card__btn:focus-visible { text-decoration: underline; }
+.tip-line { margin: 0.9rem 0 0; padding: 0.6rem 0.8rem; border-left: 3px solid var(--ink); background: var(--marker); font-size: var(--step--1); line-height: 1.45; }
+.tip-line a { font-weight: 700; color: var(--ink); }

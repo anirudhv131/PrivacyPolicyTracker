@@ -273,6 +273,48 @@
     header.parentNode.insertBefore(bar, header);
   }
 
+  // "Keep reading" block above the footer on every page: newest change, a popular app
+  // with no opt-out, a third link, and a Ko-fi tip card.
+  async function keepReading(page, footer) {
+    const box = document.createElement("section");
+    box.className = "wrap next-up";
+    box.setAttribute("aria-labelledby", "next-up-h");
+    const tip = `<div class="tip-card">
+        <p class="tip-card__text"><strong>Did this help?</strong> AI Privacy Policy Tracker is free and built by one college student. A $3 tip keeps it checking 300 apps every day.</p>
+        <a class="tip-card__btn" href="${KOFI}" rel="noopener" target="_blank">Leave a tip on Ko-fi</a></div>`;
+    box.innerHTML = `<h2 id="next-up-h">Keep reading</h2><div class="next-up__grid"></div>${tip}`;
+    footer.parentNode.insertBefore(box, footer);
+    try {
+      const [hist, appsData] = await Promise.all([loadOpt("history.json", { entries: [] }), loadOpt("apps.json", { apps: [] })]);
+      const apps = (appsData.apps || []).filter(isRated);
+      const byId = Object.fromEntries(apps.map((a) => [a.id, a]));
+      const slot = $("[data-share-app]");
+      const here = (slot && slot.dataset.shareApp) || (page === "apps" ? param("id") : null);
+      const cards = [];
+      const latest = (hist.entries || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)))[0];
+      if (latest && page !== "timeline") {
+        cards.push(`<a class="next-up__card" href="${ROOT}timeline.html#${encodeURIComponent(latest.id)}">
+          <span class="next-up__kicker">Latest change, ${esc(fmtDate(latest.date))}</span>
+          <span class="next-up__title">${esc(latest.headline)}</span></a>`);
+      }
+      const pool = POPULAR.map((id) => byId[id]).filter((a) => a && a.id !== here && parseInt(a.optout.friction, 10) >= 4);
+      if (pool.length) {
+        const a = pool[Math.floor(Math.random() * pool.length)];
+        cards.push(`<a class="next-up__card" href="${ROOT}opt-out/${encodeURIComponent(a.id)}.html">
+          <span class="next-up__kicker">Do you use ${esc(a.name)}?</span>
+          <span class="next-up__title">Can you stop ${esc(a.name)} from training AI on your data?</span>
+          ${frictionHTML(parseInt(a.optout.friction, 10))}</a>`);
+      }
+      cards.push(page === "check"
+        ? `<a class="next-up__card" href="${ROOT}leaderboard.html"><span class="next-up__kicker">Ranked</span><span class="next-up__title">The hardest apps to opt out of</span></a>`
+        : `<a class="next-up__card" href="${ROOT}check.html"><span class="next-up__kicker">Takes a minute</span><span class="next-up__title">Pick the apps you use and get your own grade</span></a>`);
+      if (cards.length < 3 && page !== "leaderboard") {
+        cards.push(`<a class="next-up__card" href="${ROOT}leaderboard.html"><span class="next-up__kicker">Ranked</span><span class="next-up__title">The hardest apps to opt out of</span></a>`);
+      }
+      $(".next-up__grid", box).innerHTML = cards.join("");
+    } catch (e) { $(".next-up__grid", box).remove(); }
+  }
+
   function renderChrome(page) {
     const header = $("#site-header");
     if (header) supportBanner(header);
@@ -294,6 +336,7 @@
         <p id="privacy-line">No ads, no cookies, no outside fonts.</p></div>
         <div><p><a href="${ROOT}check.html">Check my apps</a><br><a href="${ROOT}opt-out/">Opt-out guides for every app</a><br><a href="${ROOT}press.html">For reporters: data and citations</a><br><a href="${ROOT}feed.xml">Alerts feed (RSS)</a><br><a href="${ROOT}about.html">How it works</a><br><a href="${ROOT}about.html#status">Checker status</a><br><a href="${ROOT}about.html#help">Report a missed change</a><br><a href="${KOFI}" rel="noopener">Support this project</a></p></div>
       </div>`;
+      keepReading(page, footer);
     }
     setupAnalytics();
   }
