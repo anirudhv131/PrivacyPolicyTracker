@@ -32,6 +32,11 @@ e = lambda s: html.escape(str(s or ""), quote=True)
 
 
 GRADE = {0: "A", 1: "B", 2: "C", 3: "D", 4: "E", 5: "F"}
+KOFI = "https://ko-fi.com/aipolicytracker"
+# Same order as POPULAR in assets/app.js: well-known apps get listed first under "Apps people check next".
+POPULAR = ["chatgpt", "instagram", "tiktok", "snapchat", "youtube", "google", "gmail", "facebook", "whatsapp", "reddit", "x", "discord",
+           "spotify", "linkedin", "pinterest", "grammarly", "canvas", "quizlet", "duolingo", "notion", "zoom", "claude", "gemini", "meta-ai",
+           "capcut", "amazon", "microsoft", "apple", "playstation", "ea", "strava", "twitch"]
 
 
 def friction_html(n):
@@ -126,7 +131,9 @@ def guide(app, apps, base, gc):
     docs = "".join(
         f'<li><a href="{e(d["url"])}" rel="noopener noreferrer" target="_blank">{e(d.get("label") or DOC.get(d["type"], d["type"]))}</a></li>'
         for d in app.get("documents", []) if d.get("active", True) is not False)
-    related = sorted((a for a in apps if a["category"] == app["category"] and a["id"] != app["id"]), key=lambda a: a["name"].lower())[:12]
+    rank = {i: k for k, i in enumerate(POPULAR)}
+    related = sorted((a for a in apps if a["id"] != app["id"] and (a["id"] in rank or a["category"] == app["category"])),
+                     key=lambda a: (rank.get(a["id"], 999), a["name"].lower()))[:12]
     rel = "".join(f'<li><a href="{e(a["id"])}.html">{e(a["name"])}</a> {friction_html(int(a["optout"]["friction"]))}</li>' for a in related)
     body = f"""<nav class="crumbs small" aria-label="Breadcrumb"><a href="index.html">Opt-out guides</a> / {e(CAT.get(app["category"], ""))}</nav>
 <header class="page-head">
@@ -140,6 +147,7 @@ def guide(app, apps, base, gc):
     <p style="margin:0.75rem 0 0"><strong>{e(o.get("method"))}</strong></p>
     <ol>{steps}</ol>
     {btn}
+    <p class="tip-line">Found this useful? This site is free and built by one college student. <a href="{KOFI}" rel="noopener" target="_blank">Leave a $3 tip on Ko-fi</a></p>
     <dl class="facts">{facts}<dt>Checked</dt><dd>{e(checked_txt)}</dd></dl>
     {notes}
     {src}
@@ -166,7 +174,7 @@ def guide(app, apps, base, gc):
   </div>
 </div>
 <section class="section" aria-labelledby="r-h">
-  <h2 id="r-h">More {e(CAT.get(app["category"], "apps").lower())}</h2>
+  <h2 id="r-h">Apps people check next</h2>
   <ul class="ranklist ranklist--plain">{rel}</ul>
   <p class="small"><a href="index.html">All opt-out guides</a></p>
 </section>
