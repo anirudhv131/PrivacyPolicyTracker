@@ -1,0 +1,914 @@
+{
+  "id": "2026-12-28-fandango--privacy",
+  "app_id": "fandango",
+  "app_name": "Fandango and Rotten Tomatoes",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.versantprivacy.com/privacy",
+  "detected_at": "2026-12-28T21:21:38Z",
+  "previous_check": "2026-12-27",
+  "wayback_url": "https://web.archive.org/web/20261228212138/https://www.versantprivacy.com/privacy",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph added, 21 paragraphs edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 21
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Contact Us"
+    },
+    {
+      "kind": "change",
+      "before": "The tables below explain the categories of personal data we collect (or that our service providers collect on our behalf) and the purposes for which we use such personal data. Each Versant Service's collection and use may vary. We collect this personal data from directly from you or others, automatically from your device(s), and/or from third-party sources as described below. Please note our uses of such data are to the extent permitted by and in compliance with applicable law.",
+      "after": "The tables below explain the categories of personal data we collect (or that our service providers collect on our behalf) and the purposes for which we use such personal data. Each Versant Service's collection and use may vary, in compliance with applicable law. We collect this personal data from directly from you or others, automatically from your device(s), and/or from third-party sources as described below.",
+      "words": [
+        [
+          "=",
+          "The tables below explain the categories of personal data we collect (or that our service providers collect on our behalf) and the purposes for which we use such personal data. Each Versant Service's collection and use may vary"
+        ],
+        [
+          "+",
+          ", in compliance with applicable law"
+        ],
+        [
+          "=",
+          ". We collect this personal data from directly from you or others, automatically from your device(s), and/or from third-party sources as described below."
+        ],
+        [
+          "-",
+          " Please note our uses of such data are to the extent permitted by and in compliance with applicable law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may use any or all of this data to comply with the law, detect or prevent fraud, for safety and security purposes, and to defend our legal rights. Further details about each of the purposes is set out in the \" Additional Information on Purposes \" table below.",
+      "after": "We may use your personal data to provide the Versant Services, comply with the law, for safety, fraud detection and security purposes, and to defend our legal rights. Further details about each of the purposes is set out in the \" Additional Information on Purposes \" table below.",
+      "words": [
+        [
+          "=",
+          "We may use "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or all of this"
+        ],
+        [
+          "+",
+          "personal"
+        ],
+        [
+          "=",
+          " data to"
+        ],
+        [
+          "+",
+          " provide the Versant Services,"
+        ],
+        [
+          "=",
+          " comply with the law, "
+        ],
+        [
+          "-",
+          "detect or prevent fraud, "
+        ],
+        [
+          "=",
+          "for safety"
+        ],
+        [
+          "+",
+          ", fraud detection"
+        ],
+        [
+          "=",
+          " and security purposes, and to defend our legal rights. Further details about each of the purposes is set out in the \" Additional Information on Purposes \" table below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Information you provide to us:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Connection and usage (including information collected through Cookies)"
+    },
+    {
+      "kind": "change",
+      "before": "For example: domain names, browsing activity, scrolling and keystroke activity, advertisements viewed, forms or fields you complete or partially complete, search terms, whether you open an email, content (including videos) you view and duration, quality of the service and interaction with the content, logs, and other similar information. If these events occur while you are offline, they may be logged and uploaded to us when you next connect.",
+      "after": "For example: domain names, browsing activity, scrolling and keystroke activity, advertisements viewed, forms or fields you complete or partially complete, search terms, email engagement ( such as whether you open an email), content (including videos) you view and duration, quality of the service and interaction with the content, logs, and other similar information. If these events occur while you are offline, they may be logged and uploaded to us when you next connect.",
+      "words": [
+        [
+          "=",
+          "For example: domain names, browsing activity, scrolling and keystroke activity, advertisements viewed, forms or fields you complete or partially complete, search terms, "
+        ],
+        [
+          "+",
+          "email engagement ( such as "
+        ],
+        [
+          "=",
+          "whether you open an email"
+        ],
+        [
+          "+",
+          ")"
+        ],
+        [
+          "=",
+          ", content (including videos) you view and duration, quality of the service and interaction with the content, logs, and other similar information. If these events occur while you are offline, they may be logged and uploaded to us when you next connect."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Provide the Versant Services"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Information from public and commercial sources"
+    },
+    {
+      "kind": "change",
+      "before": "For example: demographic including at a household level, contact information, inferences about your preferences, viewing and other consumption choices, loyalty program membership, and purchasing data.",
+      "after": "For example: demographic including at a household level, contact information, inferences about your preferences, viewing and other consumption choices, loyalty program membership, and transactional data.",
+      "words": [
+        [
+          "=",
+          "For example: demographic including at a household level, contact information, inferences about your preferences, viewing and other consumption choices, loyalty program membership, and "
+        ],
+        [
+          "-",
+          "purchasing"
+        ],
+        [
+          "+",
+          "transactional"
+        ],
+        [
+          "=",
+          " data."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Provide the Versant Services"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "authenticating you or verifying your identity"
+    },
+    {
+      "kind": "change",
+      "before": "providing ticketing, payment services, mapping guidance, and offers",
+      "after": "providing ticketing, payment services, location preferences, and offers",
+      "words": [
+        [
+          "=",
+          "providing ticketing, payment services, "
+        ],
+        [
+          "-",
+          "mapping"
+        ],
+        [
+          "+",
+          "location"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "guidance"
+        ],
+        [
+          "+",
+          "preferences"
+        ],
+        [
+          "=",
+          ", and offers"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "displaying content you generate, such as video and comments"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Market and advertise for third parties, for example:"
+    },
+    {
+      "kind": "change",
+      "before": "sending you newsletters, promotional emails, surveys and information about products, services and promotions offered by our partners and other organizations with which we work",
+      "after": "sending you newsletters, promotional emails, surveys and information about products, services and promotions offered by our partners and other organizations we work with",
+      "words": [
+        [
+          "=",
+          "sending you newsletters, promotional emails, surveys and information about products, services and promotions offered by our partners and other organizations "
+        ],
+        [
+          "-",
+          "with which "
+        ],
+        [
+          "=",
+          "we work"
+        ],
+        [
+          "+",
+          " with"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "customizing content that our third-party partners deliver on the Services (e.g., targeted third-party advertising)"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "creating profiles about you, your household, and similar profiles , including adding and combining information we obtain from third parties and matching your interests across devices, which may be used by Versant or others for third-party marketing and advertising, including targeted advertising"
+    },
+    {
+      "kind": "change",
+      "before": "providing personal data to Data Partners who use the data to market and advertise for Versant and for their own purposes, including for marketing and advertising",
+      "after": "providing personal data to Data Partners to market and advertise for Versant and for their own purposes, including for marketing and advertising",
+      "words": [
+        [
+          "=",
+          "providing personal data to Data Partners"
+        ],
+        [
+          "-",
+          " who use the data"
+        ],
+        [
+          "=",
+          " to market and advertise for Versant and for their own purposes, including for marketing and advertising"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "providing personal data to commercial data resellers who combine the data with other data and make it available to third parties for their own purposes, including marketing and advertising"
+    },
+    {
+      "kind": "same",
+      "text": "Compliance and risk management activities for business-to-business relationships, for example:"
+    },
+    {
+      "kind": "change",
+      "before": "complying with laws and regulations",
+      "after": "complying with laws, regulations, industry standards and our contractual requirements",
+      "words": [
+        [
+          "=",
+          "complying with laws"
+        ],
+        [
+          "+",
+          ", regulations, industry standards"
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "regulations"
+        ],
+        [
+          "+",
+          "our contractual requirements"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "managing third party and other risks to our business"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Service Providers : We engage vendors to perform business purposes on our behalf and may provide data from any of the categories of information we collect to them to enable them to provide us with such business purposes, including research and analytics, hosting, transaction and payment processing, artificial intelligence tools to perform our business functions (e.g., analytics, customer service), promotion administration, fraud prevention, identity management, acquisition and other services. Service providers may use such information for their operational purposes in order to provide their services to us."
+    },
+    {
+      "kind": "change",
+      "before": "Advertisers, Advertising Technology Providers, Analytics Vendors, and Related Third Parties : Versant may disclose personal data about you and your device(s) (which may be considered a \"sale,\" \"sharing,\" or use of your data for \"targeted advertising\"), including how use the Versant Services and interact with content or ads, to better tailor services and products, and for marketing and advertising on our Services and on third-party services for the benefit of Versant and/or for the benefit of other third parties.",
+      "after": "Advertisers, Advertising Technology Providers, Analytics Vendors, and Related Third Parties : Versant may disclose personal data about you and your device(s) (which may be considered a \"sale,\" \"sharing,\" or use of your data for \"targeted advertising\"), including how you use the Versant Services and interact with content or ads, to better tailor services and products, and for marketing and advertising on our Services and on third-party services for the benefit of Versant and/or for the benefit of other third parties.",
+      "words": [
+        [
+          "=",
+          "Advertisers, Advertising Technology Providers, Analytics Vendors, and Related Third Parties : Versant may disclose personal data about you and your device(s) (which may be considered a \"sale,\" \"sharing,\" or use of your data for \"targeted advertising\"), including how "
+        ],
+        [
+          "+",
+          "you "
+        ],
+        [
+          "=",
+          "use the Versant Services and interact with content or ads, to better tailor services and products, and for marketing and advertising on our Services and on third-party services for the benefit of Versant and/or for the benefit of other third parties."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "To enable these purposes, we may share certain contact and account registration information, demographics and interest information, user-generated content, device information and identifiers, connection and usage data, geolocation data, transactional data, public and commercial information, and social media information with these third parties."
+    },
+    {
+      "kind": "change",
+      "before": "These third parties may use their own tracking technologies, including but not limited to cookies, pixels, beacons, software development kits (\"Cookies\") to collect or request information about you, please see our Cookie Notice for more details. The disclosure of this information is considered a sale of personal data or share for targeted ads under certain laws as described in \" Opt Out of Sale of Personal Data and Processing for Targeted Ads \" section below.",
+      "after": "These third parties may use their own tracking technologies, including but not limited to cookies, pixels, beacons, software development kits (\"Cookies\") to collect or request information about you, please see our Cookie Notice for more details. The disclosure of this information may be considered a sale of personal data or share for targeted ads under certain laws as described in \" Opt Out of Sale of Personal Data and Processing for Targeted Ads \" section below.",
+      "words": [
+        [
+          "=",
+          "These third parties may use their own tracking technologies, including but not limited to cookies, pixels, beacons, software development kits (\"Cookies\") to collect or request information about you, please see our Cookie Notice for more details. The disclosure of this information "
+        ],
+        [
+          "-",
+          "is"
+        ],
+        [
+          "+",
+          "may be"
+        ],
+        [
+          "=",
+          " considered a sale of personal data or share for targeted ads under certain laws as described in \" Opt Out of Sale of Personal Data and Processing for Targeted Ads \" section below."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Versant Partners : Versant may disclose your personal data to certain third-party partners. These partners may include one or more of business partners, loyalty program partners, former related companies like NBCUniversal and its brands, advertisers, marketplaces, licensees, and commercial data resellers (collectively \"Data Partners\")."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "When you book travel packages with us that include goods or services provided by third-party partners, such as airlines, ground transportation providers, third-party hotels, and travel insurance providers, we will provide your information to those partners to provide you such packages."
+    },
+    {
+      "kind": "change",
+      "before": "If you access Versant content through our Services by using a third party, such as your cable provider or a device partner, we may disclose certain data to those third parties, including for service authentication, reporting, and to enable advertising.",
+      "after": "If you access Versant content through our Services by using a third party, such as your cable provider or a device partner, we may disclose certain data to those third parties, for purposes such as service authentication, reporting, and advertising.",
+      "words": [
+        [
+          "=",
+          "If you access Versant content through our Services by using a third party, such as your cable provider or a device partner, we may disclose certain data to those third parties, "
+        ],
+        [
+          "-",
+          "including"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "purposes such as"
+        ],
+        [
+          "=",
+          " service authentication, reporting, and "
+        ],
+        [
+          "-",
+          "to enable "
+        ],
+        [
+          "=",
+          "advertising."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you purchase a third-party product in one of our online shops, we may disclose the information you provide in relation to that purchase to allow for the fulfillment of that order.",
+      "after": "If you purchase a third-party product in one of our online shops, we may disclose the information you provide to allow for the fulfillment of that order.",
+      "words": [
+        [
+          "=",
+          "If you purchase a third-party product in one of our online shops, we may disclose the information you provide "
+        ],
+        [
+          "-",
+          "in relation to that purchase "
+        ],
+        [
+          "=",
+          "to allow for the fulfillment of that order."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We also disclose such information to Data Partners to use for their own purposes, including marketing and advertising purposes. The disclosure of this information may be considered a \"sale\" of personal data or share for targeted ads under certain privacy laws as described in \" Opt Out of Sale of Personal data and Processing for Targeted Ads \" section below."
+    },
+    {
+      "kind": "change",
+      "before": "Social Media Platforms: Versant may disclose personal data to social media platforms (e.g., Meta, Tik Tok) acting in that capacity, for example, if you click on a Facebook \"like\" button on a Versant Service, the \"like\" may appear on your Facebook account. Or you may choose to provide information directly on these platforms using sharing plug-ins. To control this disclosure of information, please review and adjust your privacy settings for the relevant social network. Depending on your privacy settings and actions on such network, we may disclose contact information, identification and demographic and interest information, user-generated content, device information and identifiers, connection and usage data, and social media information. If you are located in the EU or UK, social media platforms may be Joint Controllers of your personal data. Further information (including about the lawful basis upon which such controllers rely and how you may exercise your data subject rights) can be found in their privacy policies.",
+      "after": "Social Media Platforms: Versant may disclose personal data to social media platforms (e.g., Meta, Tik Tok) acting in that capacity, for example, if you click on a Facebook \"like\" button on a Versant Service, the \"like\" may appear on your Facebook account. Or you may choose to provide information directly on these platforms using sharing plug-ins. To control this disclosure of information, please review and adjust your privacy settings for the relevant social network. Depending on your privacy settings and actions on such network, we may disclose contact information, identification and demographic and interest information, user-generated content, device information and identifiers, connection and usage data, and social media information. If you are located in the EU or UK, social media platforms may be Joint Controllers of your personal data. Further information (including the lawful basis upon which such controllers rely and how you may exercise your data subject rights) can be found in the social media platform privacy policies.",
+      "words": [
+        [
+          "=",
+          "Social Media Platforms: Versant may disclose personal data to social media platforms (e.g., Meta, Tik Tok) acting in that capacity, for example, if you click on a Facebook \"like\" button on a Versant Service, the \"like\" may appear on your Facebook account. Or you may choose to provide information directly on these platforms using sharing plug-ins. To control this disclosure of information, please review and adjust your privacy settings for the relevant social network. Depending on your privacy settings and actions on such network, we may disclose contact information, identification and demographic and interest information, user-generated content, device information and identifiers, connection and usage data, and social media information. If you are located in the EU or UK, social media platforms may be Joint Controllers of your personal data. Further information (including "
+        ],
+        [
+          "-",
+          "about "
+        ],
+        [
+          "=",
+          "the lawful basis upon which such controllers rely and how you may exercise your data subject rights) can be found in "
+        ],
+        [
+          "-",
+          "their"
+        ],
+        [
+          "+",
+          "the social media platform"
+        ],
+        [
+          "=",
+          " privacy policies."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Research and Measurement Companies: We provide information about content you view on the Versant Services with video measurement services such as Nielsen TV Ratings, as well as other analytics providers. See Your Rights and Your Choices sections for more information."
+    },
+    {
+      "kind": "change",
+      "before": "Other Users or Consumers: Depending on the Versant Service, you may be able to engage with other members of the Service or the public. This may make the name and photo associated with your profile and any comments or user-generated content you provide visible to other members of that Service or the general public. If the information is available to the general public, it may also be searchable by search engines.",
+      "after": "Other Users or Consumers: Depending on the Versant Service, you may be able to engage with other members of the Service or the public. This may make the name and photo associated with your profile and any comments or user-generated content you provide publicly visible.",
+      "words": [
+        [
+          "=",
+          "Other Users or Consumers: Depending on the Versant Service, you may be able to engage with other members of the Service or the public. This may make the name and photo associated with your profile and any comments or user-generated content you provide "
+        ],
+        [
+          "+",
+          "publicly "
+        ],
+        [
+          "=",
+          "visible"
+        ],
+        [
+          "-",
+          " to other members of that Service or the general public"
+        ],
+        [
+          "=",
+          "."
+        ],
+        [
+          "-",
+          " If the information is available to the general public, it may also be searchable by search engines."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Law Enforcement, Regulators, Anti-fraud Coalitions, and other groups : Versant discloses personal data as appropriate, with these third parties in order to: protect and enforce the legal rights, privacy, and safety of ourselves and our visitors; protect against possible fraud or other illegal activity; respond to requests from government and other authorities; and otherwise comply with legal process.",
+      "after": "Law Enforcement, Regulators, Anti-fraud Coalitions, and Other Organizations : Versant may disclose personal data, as appropriate, to protect and enforce the legal rights or versant, our users, and visitors; protect their privacy and safety; guard against potential fraud or other unlawful activity; respond to requests from government agencies and other authorities; or otherwise comply with legal process.",
+      "words": [
+        [
+          "=",
+          "Law Enforcement, Regulators, Anti-fraud Coalitions, and "
+        ],
+        [
+          "-",
+          "other"
+        ],
+        [
+          "+",
+          "Other"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "groups"
+        ],
+        [
+          "+",
+          "Organizations"
+        ],
+        [
+          "=",
+          " : Versant "
+        ],
+        [
+          "-",
+          "discloses"
+        ],
+        [
+          "+",
+          "may disclose"
+        ],
+        [
+          "=",
+          " personal data"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " as appropriate, "
+        ],
+        [
+          "-",
+          "with these third parties in order "
+        ],
+        [
+          "=",
+          "to"
+        ],
+        [
+          "-",
+          ":"
+        ],
+        [
+          "=",
+          " protect and enforce the legal rights"
+        ],
+        [
+          "+",
+          " or versant"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "privacy"
+        ],
+        [
+          "+",
+          "our users"
+        ],
+        [
+          "=",
+          ", and"
+        ],
+        [
+          "-",
+          " safety of ourselves and our"
+        ],
+        [
+          "=",
+          " visitors; protect "
+        ],
+        [
+          "+",
+          "their privacy and safety; guard "
+        ],
+        [
+          "=",
+          "against "
+        ],
+        [
+          "-",
+          "possible"
+        ],
+        [
+          "+",
+          "potential"
+        ],
+        [
+          "=",
+          " fraud or other "
+        ],
+        [
+          "-",
+          "illegal"
+        ],
+        [
+          "+",
+          "unlawful"
+        ],
+        [
+          "=",
+          " activity; respond to requests from government "
+        ],
+        [
+          "+",
+          "agencies "
+        ],
+        [
+          "=",
+          "and other authorities; "
+        ],
+        [
+          "-",
+          "and"
+        ],
+        [
+          "+",
+          "or"
+        ],
+        [
+          "=",
+          " otherwise comply with legal process."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Relevant Third Parties As Part of Corporate Transaction: In the event of a reorganization, merger, sale, joint venture, assignment, transfer, or other disposition of all or any portion of our business, assets, or stock (including in connection with a bankruptcy or similar proceeding), we may disclose or transfer your Personal Information to certain third parties, such as the acquiring entity and its advisers."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Other Disclosures"
+    },
+    {
+      "kind": "change",
+      "before": "With your appropriate consent when required, and consistent with applicable law, we may disclose your video viewing behavior with third parties including service providers, advertising companies, analytic partners, and social media sites.",
+      "after": "We may disclose your video viewing behavior with third parties including service providers, advertising companies, analytic partners, and social media sites, in accordance with applicable law.",
+      "words": [
+        [
+          "-",
+          "With your appropriate consent when required, and consistent with applicable law, we"
+        ],
+        [
+          "+",
+          "We"
+        ],
+        [
+          "=",
+          " may disclose your video viewing behavior with third parties including service providers, advertising companies, analytic partners, and social media sites"
+        ],
+        [
+          "+",
+          ", in accordance with applicable law"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Sale or transfer of all or part of our business or assets"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "With consent: we may ask for your consent to process your personal data in a certain way. Where we rely on this basis, you have the right to withdraw your consent at any time - please see the Your Rights and Your Choices sections below to do this."
+    },
+    {
+      "kind": "change",
+      "before": "Most of the Versant Services are intended for users of over the age of 18. If you are a parent or guardian and believe your child under 18 provided us with personal data, please contact us at [email protected] .",
+      "after": "Most Versant Services are intended for users of over the age of 18. If you are a parent or guardian and believe your child under 18 provided us with personal data, please contact us at [email protected] .",
+      "words": [
+        [
+          "=",
+          "Most"
+        ],
+        [
+          "-",
+          " of the"
+        ],
+        [
+          "=",
+          " Versant Services are intended for users of over the age of 18. If you are a parent or guardian and believe your child under 18 provided us with personal data, please contact us at [email protected] ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Depending on where you live, you may have certain rights with respect to your personal data."
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Rights"
+    },
+    {
+      "kind": "change",
+      "before": "California, Colorado, Connecticut, Delaware, Iowa, Indiana, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia residents, or residents of any U.S. state with an applicable privacy law, in addition to residents of Canada, EEA, UK, or Switzerland, may have the following rights.The exact scope of these rights may vary based on jurisdiction. Residents of certain other countries may be able to request one or more of the below under applicable law.",
+      "after": "California, Colorado, Connecticut, Delaware, Iowa, Indiana, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia residents, or residents of any U.S. state with an applicable privacy law, in addition to residents of Canada, EEA, UK, or Switzerland, may have the following rights.The exact scope of these rights may vary based on jurisdiction. Residents of certain other countries may be able to request one or more of the below under applicable law.",
+      "words": [
+        [
+          "=",
+          "California, Colorado, Connecticut, Delaware, Iowa, Indiana, Kentucky"
+        ],
+        [
+          "+",
+          ", Louisiana"
+        ],
+        [
+          "=",
+          ", Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey"
+        ],
+        [
+          "+",
+          ", Oklahoma"
+        ],
+        [
+          "=",
+          ", Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia residents, or residents of any U.S. state with an applicable privacy law, in addition to residents of Canada, EEA, UK, or Switzerland, may have the following rights.The exact scope of these rights may vary based on jurisdiction. Residents of certain other countries may be able to request one or more of the below under applicable law."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Specific pieces of personal data we maintain about you."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you have any unresolved concerns, you may have the right to complain to your data protection authority."
+    },
+    {
+      "kind": "change",
+      "before": "Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, and Virginia residents may appeal the denial of a request here .",
+      "after": "Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, and Virginia residents may appeal the denial of a request here .",
+      "words": [
+        [
+          "=",
+          "Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky"
+        ],
+        [
+          "+",
+          ", Louisiana"
+        ],
+        [
+          "=",
+          ", Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey"
+        ],
+        [
+          "+",
+          ", Oklahoma"
+        ],
+        [
+          "=",
+          ", Oregon, Rhode Island, Tennessee, Texas, and Virginia residents may appeal the denial of a request here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Opt Out of Sale of Personal Data and Processing for Targeted Ads"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You may appoint an authorized agent to exercise your right to opt out, but we reserve the right to require additional information to confirm the agent has the proper authority to act on your behalf."
+    },
+    {
+      "kind": "add",
+      "after": "Please note, if we do not detect that you are in California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah,Virginia or any U.S. state with an applicable privacy law, the opt out of sale or sharing/processing for targeted advertising data choices may not apply even if you take the actions described above.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Additional Information for Nevada Residents"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We maintain organizational, technical, and physical safeguards to help protect the personal data we collect and use. These safeguards vary depending upon a variety of factors including the sensitivity of the information we collect and use. Despite all reasonable practices, no security method is infallible."
+    },
+    {
+      "kind": "change",
+      "before": "We will keep your personal data only for as long as it is necessary to fulfill the purposes described above, unless a longer retention is required or permitted by law. In determining how long to retain such data, we consider the amount, nature and sensitivity of the information, the potential risk of harm from unauthorized use or disclosure of the information, the purposes for which we process the information, applicable legal requirements, and our legitimate interests. The purposes for which we process information (as well as the other factors listed above) may dictate different retention periods for the same types of information. For example, we retain your email address as an authentication credential (where applicable) as long as you have an account with us and an additional period of time after that for our legitimate interests and for our fraud and legal compliance purposes. If you opt out of email marketing, we maintain your email on our suppression list for an extended time to comply with your request.",
+      "after": "We will keep your personal data only for as long as it is necessary to fulfill the purposes described above, unless a longer retention is required or permitted by law. In determining how long to retain such data, we consider the amount, nature and sensitivity of the information, the potential risk of harm from unauthorized use or disclosure of the information, the purposes for which we process the information, applicable legal requirements, and our legitimate interests. The purposes for which we process information (as well as the other factors listed above) may dictate different retention periods for the same types of information. For example, we retain your email address as an authentication credential (where applicable) as long as you have an account with us and an additional period of time after that for our legitimate interests and for our fraud and legal compliance purposes. If you opt out of email marketing, we maintain your email on our suppression list to comply with your request.",
+      "words": [
+        [
+          "=",
+          "We will keep your personal data only for as long as it is necessary to fulfill the purposes described above, unless a longer retention is required or permitted by law. In determining how long to retain such data, we consider the amount, nature and sensitivity of the information, the potential risk of harm from unauthorized use or disclosure of the information, the purposes for which we process the information, applicable legal requirements, and our legitimate interests. The purposes for which we process information (as well as the other factors listed above) may dictate different retention periods for the same types of information. For example, we retain your email address as an authentication credential (where applicable) as long as you have an account with us and an additional period of time after that for our legitimate interests and for our fraud and legal compliance purposes. If you opt out of email marketing, we maintain your email on our suppression list "
+        ],
+        [
+          "-",
+          "for an extended time "
+        ],
+        [
+          "=",
+          "to comply with your request."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may delete or de-identify your personal data sooner if we receive a verifiable deletion request, subject to exemptions under applicable law. The retention period that applies to your personal data may vary depending on the Versant Services you use and how you interact with them. Some Versant Services may provide additional details on their data retention practices, so we encourage you to consult their website and/or FAQs. In addition, in the event you have an account that holds credits, point balances, or other entitlements, we may continue to hold the account to allow you to obtain the benefit in accordance with the relevant terms and conditions.",
+      "after": "We may delete or de-identify your personal data sooner if we receive a verifiable deletion request, subject to exemptions under applicable law. The retention period that applies to your personal data may vary depending on the Versant Services you use and how you interact with them. Some Versant Services may provide additional details on their data retention practices, so we encourage you to consult their website and/or FAQs. In the event you have an account that holds credits, point balances, or other entitlements, we may continue to hold the account to allow you to obtain the benefit in accordance with the relevant terms and conditions.",
+      "words": [
+        [
+          "=",
+          "We may delete or de-identify your personal data sooner if we receive a verifiable deletion request, subject to exemptions under applicable law. The retention period that applies to your personal data may vary depending on the Versant Services you use and how you interact with them. Some Versant Services may provide additional details on their data retention practices, so we encourage you to consult their website and/or FAQs. In "
+        ],
+        [
+          "-",
+          "addition, in "
+        ],
+        [
+          "=",
+          "the event you have an account that holds credits, point balances, or other entitlements, we may continue to hold the account to allow you to obtain the benefit in accordance with the relevant terms and conditions."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Versant is a global company and has its headquarters in the United States. We may transfer your personal data to Affiliates, service providers, and other third parties located outside of your country of residence, including in the United States. This is necessary to provide our Services and for the purposes outlined in this Privacy Policy. Data privacy laws vary from country to country and may not be equivalent to, or as protective as, the laws in your home country. We take steps to ensure that reasonable safeguards are in place with aim to ensure an appropriate level of protection for your personal data, in accordance with applicable law. These measures include data transfer agreements. By providing us with your personal data, you acknowledge any such transfer, storage or use."
+    }
+  ]
+}

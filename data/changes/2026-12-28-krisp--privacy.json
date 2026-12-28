@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-28-krisp--privacy",
+  "app_id": "krisp",
+  "app_name": "Krisp",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://krisp.ai/privacy-policy/",
+  "detected_at": "2026-12-28T21:04:26Z",
+  "previous_check": "2026-12-27",
+  "wayback_url": "https://web.archive.org/web/20261228210426/https://krisp.ai/privacy-policy/",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "2 paragraphs added.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 2,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "add",
+      "after": "Log in",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Get Krisp",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Privacy Policy"
+    }
+  ]
+}
