@@ -10206,6 +10206,46 @@
         "verified": false
       },
       "verified": false
+    },
+    {
+      "id": "etsy",
+      "name": "Etsy",
+      "company": "Etsy",
+      "category": "consumer",
+      "homepage": "https://www.etsy.com",
+      "documents": [
+        {
+          "type": "tos",
+          "label": "Terms of Use",
+          "url": "https://www.etsy.com/legal/terms-of-use",
+          "active": true
+        },
+        {
+          "type": "privacy",
+          "label": "Privacy Policy",
+          "url": "https://www.etsy.com/legal/privacy/",
+          "active": true
+        }
+      ],
+      "optout": {
+        "friction": 5,
+        "method": "No opt-out (the terms point to one the privacy policy doesn't describe)",
+        "url": "https://www.etsy.com/legal/terms-of-use",
+        "steps": [
+          "Etsy's Terms of Use (in effect since December 16, 2026) let Etsy and its third-party partners and vendors use Your Content to develop, train, test and improve AI and machine learning technologies.",
+          "That right is \"subject to any applicable opt-out rights described in our Privacy Policy\", but the Privacy Policy doesn't mention AI training or describe any opt-out for it.",
+          "In the EEA and UK you can object to processing based on legitimate interests through Etsy's privacy request options. Etsy doesn't say whether that covers AI training.",
+          "Otherwise Etsy's only answer for users who disagree with its terms is to close the account."
+        ],
+        "default": "Opted in",
+        "regions": "All",
+        "retroactive": "Unknown",
+        "source": "https://www.etsy.com/legal/terms-of-use",
+        "notes": "Covers listing photos, descriptions and other uploads. The terms were published October 26, 2026.",
+        "last_verified": "2026-12-29",
+        "verified": false
+      },
+      "verified": false
     }
   ]
 }
