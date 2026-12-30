@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-30-crisp--privacy",
+  "app_id": "crisp",
+  "app_name": "Crisp",
+  "category": "workplace",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://crisp.chat/en/privacy/",
+  "detected_at": "2026-12-30T18:09:43Z",
+  "previous_check": "2026-12-28",
+  "wayback_url": "https://web.archive.org/web/20261230180943/https://crisp.chat/en/privacy/",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph added.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Whenever \"no data held\" is mentioned, the aforementioned sub-processor is usually being used to pass data along over the network, without holding it on its permanent storage."
+    },
+    {
+      "kind": "add",
+      "after": "Mobile numbers and text messages (SMS). We do not share your mobile number or your text message consent with third parties or affiliates for marketing or promotional purposes. This applies regardless of any other data sharing described in this policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If Crisp is held to share data based on a legal obligation to an official authority, we will inform you, unless law or authorities prohibit us from doing so."
+    }
+  ]
+}

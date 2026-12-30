@@ -1,9 +1,9 @@
 {
-  "started": "2026-12-28T20:51:10Z",
-  "checked": 407,
-  "unchanged": 326,
+  "started": "2026-12-30T17:42:15Z",
+  "checked": 409,
+  "unchanged": 322,
   "changed": 7,
-  "ai_flagged": 5,
+  "ai_flagged": 2,
   "baseline": 0,
   "problems": [
     {
@@ -29,6 +29,22 @@
       "url": "https://x.com/en/privacy",
       "status": "robots_blocked",
       "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "snapchat",
+      "app_name": "Snapchat",
+      "doc": "Privacy Policy",
+      "url": "https://values.snap.com/privacy/privacy-policy",
+      "status": "too_short",
+      "detail": "Only 159 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "snapchat",
+      "app_name": "Snapchat",
+      "doc": "Terms of Service",
+      "url": "https://snap.com/en-US/terms",
+      "status": "too_short",
+      "detail": "Only 161 characters of text found; the page may need JavaScript or have moved."
     },
     {
       "app_id": "reddit",
@@ -157,6 +173,14 @@
       "url": "https://edpuzzle.com/privacy",
       "status": "bot_check",
       "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
+    },
+    {
+      "app_id": "codecademy",
+      "app_name": "Codecademy",
+      "doc": "Privacy Policy",
+      "url": "https://www.codecademy.com/policy",
+      "status": "http_error",
+      "detail": "The page returned HTTP 503. The URL may have moved; check it in apps.json."
     },
     {
       "app_id": "brainly",
@@ -359,6 +383,14 @@
       "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
     },
     {
+      "app_id": "etsy",
+      "app_name": "Etsy",
+      "doc": "Terms of Use",
+      "url": "https://www.etsy.com/legal/terms-of-use",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
       "app_id": "facebook",
       "app_name": "Facebook",
       "doc": "Terms of Service",
@@ -495,6 +527,14 @@
       "detail": "The site showed a bot check or 'access denied' page. Skipped, not bypassed."
     },
     {
+      "app_id": "codecademy",
+      "app_name": "Codecademy",
+      "doc": "Terms of Service",
+      "url": "https://www.codecademy.com/terms",
+      "status": "http_error",
+      "detail": "The page returned HTTP 503. The URL may have moved; check it in apps.json."
+    },
+    {
       "app_id": "deepl",
       "app_name": "DeepL",
       "doc": "Free Services Terms of Use",
@@ -539,6 +579,14 @@
       "app_name": "Roblox",
       "doc": "Terms of Use",
       "url": "https://en.help.roblox.com/hc/en-us/articles/115004647846",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
+    },
+    {
+      "app_id": "etsy",
+      "app_name": "Etsy",
+      "doc": "Privacy Policy",
+      "url": "https://www.etsy.com/legal/privacy/",
       "status": "http_error",
       "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
     },
@@ -599,5 +647,5 @@
       "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
     }
   ],
-  "finished": "2026-12-28T21:26:38Z"
+  "finished": "2026-12-30T18:18:59Z"
 }

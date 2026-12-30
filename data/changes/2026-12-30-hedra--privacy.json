@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-30-hedra--privacy",
+  "app_id": "hedra",
+  "app_name": "Hedra",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://www.hedra.com/privacy",
+  "detected_at": "2026-12-30T18:07:48Z",
+  "previous_check": "2026-12-28",
+  "wayback_url": "https://web.archive.org/web/20261230180748/https://www.hedra.com/privacy",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 0,
+    "edited": 1
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Opt-out of communications. You may opt-out of marketing-related emails by following the opt-out or unsubscribe instructions at the bottom of the email, or by contacting us ."
+    },
+    {
+      "kind": "change",
+      "before": "Cookies and other technologies. Most browsers let you remove or reject cookies. For more information about how Hedra uses cookies and how to manage your preferences, see our Cookie Notice .",
+      "after": "Cookies and other technologies. Use Change Cookie Preferences to review or withdraw your choices. Most browsers let you remove or reject cookies. For more information about how Hedra uses cookies and how to manage your preferences, see our Cookie Notice .",
+      "words": [
+        [
+          "=",
+          "Cookies and other technologies"
+        ],
+        [
+          "+",
+          ". Use Change Cookie Preferences to review or withdraw your choices"
+        ],
+        [
+          "=",
+          ". Most browsers let you remove or reject cookies. For more information about how Hedra uses cookies and how to manage your preferences, see our Cookie Notice ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Other sites and services"
+    }
+  ]
+}
