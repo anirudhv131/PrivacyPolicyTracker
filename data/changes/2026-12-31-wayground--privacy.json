@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-31-wayground--privacy",
+  "app_id": "wayground",
+  "app_name": "Wayground (Quizizz)",
+  "category": "edtech",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://wayground.com/privacy",
+  "detected_at": "2026-12-31T18:15:07Z",
+  "previous_check": "2026-12-30",
+  "wayback_url": "https://web.archive.org/web/20261231181507/https://wayground.com/privacy",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "3 paragraphs added.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 3,
+    "removed": 0,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "If you have any questions about Wayground security practices, you can contact us at privacy@quizizz.com. Wayground reserves the right not to disclose our policies, procedures and the technologies and methods we employ to advance the security of your data to safeguard our practices."
+    },
+    {
+      "kind": "add",
+      "after": "Section 13. Cookies and Web Beacons",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "A cookie is a string of information that a website stores on a visitor's computer, and that the visitor's browser provides to the website each time the visitor returns. We use cookies to test new features and to help Wayground identify and track visitors, their usage of the Wayground website, and their website access preferences. Wayground visitors who do not wish to have cookies placed on their computers should set their browsers to refuse cookies, but some of the Wayground website's features may not function properly without the aid of cookies.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "To learn more about \"How Websites and Apps Collect and Use Your Information\" including controlling cookies, please visit this link . You may also learn more about controlling flash cookies here .",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Section 14. Compliance With Laws. Policy Incorporates by Reference."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-31-indeed--privacy",
+  "app_id": "indeed",
+  "app_name": "Indeed",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Privacy Policy",
+  "url": "https://hrtechprivacy.com/brands/indeed",
+  "detected_at": "2026-12-31T18:35:09Z",
+  "previous_check": "2026-12-30",
+  "wayback_url": "https://web.archive.org/web/20261231183509/https://hrtechprivacy.com/brands/indeed",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "1 paragraph added, 2 paragraphs edited.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 1,
+    "removed": 0,
+    "edited": 2
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Japan: For Japan users, the Site is only for use by those who meet the permitted minimum age under Japanese law for Indeed to lawfully provide you with use of the Site."
+    },
+    {
+      "kind": "change",
+      "before": "EEA, Switzerland, UK, Turkey, and Ukraine: As of 1 February 2024, access to the Site in the EEA, as well as Switzerland, UK, Turkey, and Ukraine, is restricted to individuals who are 18 years of age or older.",
+      "after": "EEA, Switzerland, UK, Turkey, and Ukraine : As of 1 February 2024, access to the Site in the EEA, as well as Switzerland, UK, Turkey, and Ukraine, is restricted to individuals who are 18 years of age or older.",
+      "words": [
+        [
+          "=",
+          "EEA, Switzerland, UK, Turkey, and Ukraine"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          ": As of 1 February 2024, access to the Site in the EEA, as well as Switzerland, UK, Turkey, and Ukraine, is restricted to individuals who are 18 years of age or older."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Alabama, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Louisiana, Maryland, Minnesota, Mississippi, Montana, Nebraska, New Jersey, New York, South Carolina, Texas, Utah, and Vermont: Access to the Site in these US states is restricted to individuals who are 18 years of age or older.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "In addition to the main Privacy Policy, the Japan Annex applies to Japan users (including users who apply to jobs posted by employers in Japan). Please also see the Japan Annex here . If there is a discrepancy between the Privacy Policy and the Japan Annex, the Japan Annex takes precedence for Japan users."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You may also exercise these opt out rights by broadcasting the Global Privacy Control (GPC) on the browsers and/or browser extensions that support such a signal. If you have the GPC signal turned on, you should see a pop up banner at the bottom of the browser page directing you to our Privacy Rights page to manually adjust your settings associated with your account. This is required to connect the browser identifier with your Indeed account. If you do not have an Indeed account or if you are not logged into your Indeed account at the time you click on the banner, your request to opt out of sale/sharing will be linked to the email address you manually enter into the form at the time of the request."
+    },
+    {
+      "kind": "change",
+      "before": "In accordance with our Terms, the Site is only for use by people aged 16 or over. Indeed has no actual knowledge that it sells or shares the personal data of consumers under 16 years old. For more information on the categories of personal data we collect and use for these purposes, please see here .",
+      "after": "In accordance with our Terms, the Site is only for use by people aged 16 or over (18 or over in the US states listed in our Terms). Indeed has no actual knowledge that it sells or shares the personal data of consumers under 16 years old. For more information on the categories of personal data we collect and use for these purposes, please see here .",
+      "words": [
+        [
+          "=",
+          "In accordance with our Terms, the Site is only for use by people aged 16 or over"
+        ],
+        [
+          "+",
+          " (18 or over in the US states listed in our Terms)"
+        ],
+        [
+          "=",
+          ". Indeed has no actual knowledge that it sells or shares the personal data of consumers under 16 years old. For more information on the categories of personal data we collect and use for these purposes, please see here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "The Right to Opt Out of Profiling in Furtherance of a Legal or Similarly Significant Effect"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "started": "2026-12-30T17:42:15Z",
+  "started": "2026-12-31T17:56:41Z",
   "checked": 409,
-  "unchanged": 322,
-  "changed": 7,
-  "ai_flagged": 2,
-  "baseline": 0,
+  "unchanged": 319,
+  "changed": 9,
+  "ai_flagged": 3,
+  "baseline": 5,
   "problems": [
     {
       "app_id": "youtube",
@@ -31,22 +31,6 @@
       "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
     },
     {
-      "app_id": "snapchat",
-      "app_name": "Snapchat",
-      "doc": "Privacy Policy",
-      "url": "https://values.snap.com/privacy/privacy-policy",
-      "status": "too_short",
-      "detail": "Only 159 characters of text found; the page may need JavaScript or have moved."
-    },
-    {
-      "app_id": "snapchat",
-      "app_name": "Snapchat",
-      "doc": "Terms of Service",
-      "url": "https://snap.com/en-US/terms",
-      "status": "too_short",
-      "detail": "Only 161 characters of text found; the page may need JavaScript or have moved."
-    },
-    {
       "app_id": "reddit",
       "app_name": "Reddit",
       "doc": "Privacy Policy",
@@ -63,26 +47,10 @@
       "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
     },
     {
-      "app_id": "substack",
-      "app_name": "Substack",
-      "doc": "Privacy Policy",
-      "url": "https://substack.com/privacy",
-      "status": "http_error",
-      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
-    },
-    {
       "app_id": "quora",
       "app_name": "Quora",
       "doc": "Privacy Policy",
       "url": "https://www.quora.com/about/privacy",
-      "status": "http_error",
-      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
-    },
-    {
-      "app_id": "deviantart",
-      "app_name": "DeviantArt",
-      "doc": "Privacy Policy",
-      "url": "https://www.deviantart.com/about/policy/privacy/",
       "status": "http_error",
       "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
     },
@@ -197,6 +165,14 @@
       "url": "https://web.seesaw.me/privacy-policy",
       "status": "too_short",
       "detail": "Only 299 characters of text found; the page may need JavaScript or have moved."
+    },
+    {
+      "app_id": "prodigy",
+      "app_name": "Prodigy",
+      "doc": "Privacy Policy",
+      "url": "https://www.prodigygame.com/main-en/privacy-policy/",
+      "status": "http_error",
+      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
     },
     {
       "app_id": "newsela",
@@ -335,12 +311,28 @@
       "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
     },
     {
+      "app_id": "packback",
+      "app_name": "Packback",
+      "doc": "Privacy Policy",
+      "url": "https://www.packback.co/privacy-policy",
+      "status": "fetch_error",
+      "detail": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
       "app_id": "linktree",
       "app_name": "Linktree",
       "doc": "Privacy Notice",
       "url": "https://linktr.ee/s/privacy",
       "status": "robots_blocked",
       "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
+    },
+    {
+      "app_id": "winston-ai",
+      "app_name": "Winston AI",
+      "doc": "Privacy Policy",
+      "url": "https://gowinston.ai/privacy-policy/",
+      "status": "too_short",
+      "detail": "Only 51 characters of text found; the page may need JavaScript or have moved."
     },
     {
       "app_id": "hims",
@@ -375,14 +367,6 @@
       "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
     },
     {
-      "app_id": "thumbtack",
-      "app_name": "Thumbtack",
-      "doc": "Privacy Policy",
-      "url": "https://www.thumbtack.com/privacy",
-      "status": "too_short",
-      "detail": "Only 0 characters of text found; the page may need JavaScript or have moved."
-    },
-    {
       "app_id": "etsy",
       "app_name": "Etsy",
       "doc": "Terms of Use",
@@ -415,26 +399,10 @@
       "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
     },
     {
-      "app_id": "substack",
-      "app_name": "Substack",
-      "doc": "Terms of Service",
-      "url": "https://substack.com/tos",
-      "status": "http_error",
-      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
-    },
-    {
       "app_id": "quora",
       "app_name": "Quora",
       "doc": "Terms of Service",
       "url": "https://www.quora.com/about/tos",
-      "status": "http_error",
-      "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
-    },
-    {
-      "app_id": "deviantart",
-      "app_name": "DeviantArt",
-      "doc": "Terms of Service",
-      "url": "https://www.deviantart.com/about/policy/service/",
       "status": "http_error",
       "detail": "The page returned HTTP 403. The URL may have moved; check it in apps.json."
     },
@@ -647,5 +615,5 @@
       "detail": "This site's robots.txt asks bots not to fetch this page. Skipped."
     }
   ],
-  "finished": "2026-12-30T18:18:59Z"
+  "finished": "2026-12-31T18:37:09Z"
 }

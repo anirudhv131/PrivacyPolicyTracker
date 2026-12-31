@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-31-threads--privacy",
+  "app_id": "threads",
+  "app_name": "Threads",
+  "category": "consumer",
+  "doc_type": "privacy",
+  "doc_label": "Threads Supplemental Privacy Policy",
+  "url": "https://help.instagram.com/515230437301944",
+  "detected_at": "2026-12-31T18:31:26Z",
+  "previous_check": "2026-12-30",
+  "wayback_url": "https://web.archive.org/web/20261231183126/https://help.instagram.com/515230437301944",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "2 paragraphs removed.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 0,
+    "removed": 2,
+    "edited": 0
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Contact Us"
+    },
+    {
+      "kind": "remove",
+      "before": "Was this helpful?",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Related Articles"
+    },
+    {
+      "kind": "remove",
+      "before": "Other ways to get help",
+      "ai_terms": []
+    }
+  ]
+}
