@@ -1,0 +1,617 @@
+{
+  "id": "2027-01-01-dropbox--tos",
+  "app_id": "dropbox",
+  "app_name": "Dropbox",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://www.dropbox.com/terms",
+  "detected_at": "2027-01-01T18:51:52Z",
+  "previous_check": "2026-12-31",
+  "wayback_url": "https://web.archive.org/web/20270101185152/https://www.dropbox.com/terms",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": false,
+  "severity": "Info",
+  "direction": "no AI language",
+  "ai_terms": [],
+  "summary": "5 paragraphs added, 11 paragraphs edited, 2 paragraphs removed.",
+  "excerpt": null,
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 5,
+    "removed": 2,
+    "edited": 11
+  },
+  "blocks": [
+    {
+      "kind": "remove",
+      "before": "Dropbox's Terms of Service will be changing effective January 1, 2027. Click here to review the new terms.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "For users with a separate DocSend or Dropbox Sign account, the DocSend Terms of Service can be found here , and the Dropbox Sign Terms of Service can be found here ."
+    },
+    {
+      "kind": "same",
+      "text": "Dropbox Terms of Service"
+    },
+    {
+      "kind": "change",
+      "before": "Posted: January 7, 2025",
+      "after": "Posted: September 1, 2026",
+      "words": [
+        [
+          "=",
+          "Posted: "
+        ],
+        [
+          "-",
+          "January"
+        ],
+        [
+          "+",
+          "September"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "7"
+        ],
+        [
+          "+",
+          "1"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "2025"
+        ],
+        [
+          "+",
+          "2026"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can see your previous Terms here ."
+    },
+    {
+      "kind": "same",
+      "text": "Thanks for using Dropbox! Our mission is to create a more enlightened way of working, and help you and those you work with stay coordinated. We do so by providing an intuitive, unified platform and suite of apps and services that keep your content safe, accessible and in sync. These terms of service (\" Terms \") cover your use and access to our services, client software and websites (\" Services \"). If you reside outside of the United States of America, Canada and Mexico (\" North America \") your agreement is with Dropbox International Unlimited Company. If you reside in North America your agreement is with Dropbox, Inc. Our Privacy Policy explains how we collect and use your information while our Acceptable Use Policy outlines your responsibilities when using our Services. If you are a member of a paid multi-user team (or a trial of a paid multi-user team) where an admin has control of your account (\"Dropbox Team\"), your team will also be bound to the Dropbox Services Agreement or another agreement between Dropbox and your team, and you will continue to remain subject to these Terms. By using our Services, you're agreeing to be bound by these Terms, our Privacy Policy , and Acceptable Use Policy ."
+    },
+    {
+      "kind": "add",
+      "after": "Your Accounts",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You may need to register for an account to access the Services, and we may create an account for you so that you can interact with the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You may also choose to join or access multiple Dropbox Teams and/or non-Dropbox Team plans, which we may refer to as workspaces, using the same email address. For purposes of these Terms, each Dropbox Team or non-Dropbox Team workspace you join will be considered its own account. Your use of each account will be governed by the respective legal agreement applicable to that account type as set forth above.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Actions taken on one account, including suspension, deletion, termination, or removal from a Dropbox Team, may impact your access to or use of the Services. For example, if your Admin removes you from their team and deletes your account on that team, you may be unable to access your other accounts until you change the email address for those accounts.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Your Stuff & Your Permissions"
+    },
+    {
+      "kind": "same",
+      "text": "When you use our Services, you provide us with things like your files, content, messages, contacts, connected services, and so on (\" Your Stuff \"). Your Stuff is yours. These Terms don't give us any rights to Your Stuff except for the limited rights that enable us to offer the Services."
+    },
+    {
+      "kind": "remove",
+      "before": "You may need to register for an account to access the Services, and we may create an account for you so that you can interact with the Services.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Our Services include a suite of apps and websites. To help you stay productive, when you use the same account to access different parts of the suite, Your Stuff may come with you."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Help us keep Your Stuff protected. Safeguard your password to the Services, and keep your account information current. Don't share your account credentials or give others access to your account."
+    },
+    {
+      "kind": "change",
+      "before": "You may use our Services only as permitted by applicable law, including export control laws and regulations. Finally, to use our Services, you must be at least 13 if you reside in the United States, and 16 if you reside anywhere else. If the law where you reside requires that you must be older in order for Dropbox to lawfully provide the Services to you without parental consent (including use of your personal data), then you must be that older age.",
+      "after": "You may use our Services only as permitted by applicable law, including export control laws and regulations. Finally, to use our Services, you must be at least 18. Dropbox may use and rely on information from third parties, including age signals from app stores, for the purpose of enforcing this restriction.",
+      "words": [
+        [
+          "=",
+          "You may use our Services only as permitted by applicable law, including export control laws and regulations. Finally, to use our Services, you must be at least "
+        ],
+        [
+          "-",
+          "13"
+        ],
+        [
+          "+",
+          "18."
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "if"
+        ],
+        [
+          "+",
+          "Dropbox"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "you"
+        ],
+        [
+          "+",
+          "may"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "reside"
+        ],
+        [
+          "+",
+          "use"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "and rely on information from third parties, including age signals from app stores, for"
+        ],
+        [
+          "=",
+          " the "
+        ],
+        [
+          "-",
+          "United States, and 16 if you reside anywhere else. If the law where you reside requires that you must be older in order for Dropbox to lawfully provide the Services to you without parental consent (including use"
+        ],
+        [
+          "+",
+          "purpose"
+        ],
+        [
+          "=",
+          " of "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "enforcing"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "personal"
+        ],
+        [
+          "+",
+          "this"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "data), then you must be that older age"
+        ],
+        [
+          "+",
+          "restriction"
+        ],
+        [
+          "=",
+          "."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Software"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Templates and Forms"
+    },
+    {
+      "kind": "change",
+      "before": "The Services may include sample templates and forms (\"Templates\"). Templates are for informational purposes only. We are not attorneys or a law firm, and our Templates are not a substitute for the advice or services of an attorney. You acknowledge that Dropbox is not providing you with legal advice or acting as your attorney or agent, and you assume full responsibility for any outcomes or costs associated with your use of our Templates.",
+      "after": "The Services may include sample templates and forms (\" Templates \"). Templates are for informational purposes only. We are not attorneys or a law firm, and our Templates are not a substitute for the advice or services of an attorney. You acknowledge that Dropbox is not providing you with legal advice or acting as your attorney or agent, and you assume full responsibility for any outcomes or costs associated with your use of our Templates.",
+      "words": [
+        [
+          "=",
+          "The Services may include sample templates and forms (\""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Templates"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\"). Templates are for informational purposes only. We are not attorneys or a law firm, and our Templates are not a substitute for the advice or services of an attorney. You acknowledge that Dropbox is not providing you with legal advice or acting as your attorney or agent, and you assume full responsibility for any outcomes or costs associated with your use of our Templates."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Dropbox does not claim that documents based on the Templates are complete and suitable for use in all situations and jurisdictions. You should consult with an attorney about your specific situation before relying on the Templates for any contract, agreement or transaction. You hereby acknowledge that Dropbox is not a party to any agreement that you enter into as a result of the use of any document that you create or use through the Services. Use of the Services and any document (including any document based on the Templates) does not constitute an attorney-client relationship, joint venture or partnership between Dropbox and any user or third party. Communications between you and Dropbox are governed by these Terms and our Privacy Policy but are not protected by the attorney-client privilege or as work product."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We respect the intellectual property of others and ask that you do too. We respond to notices of alleged copyright infringement if they comply with the law, and such notices should be reported using our Copyright Policy . We reserve the right to delete or disable content alleged to be infringing and terminate accounts of repeat infringers. Copyright infringement claims should be submitted using our Copyright Complaint Form or submitted to our designated agent for our Services at:"
+    },
+    {
+      "kind": "change",
+      "before": "Copyright Agent Dropbox, Inc. 1800 Owens St San Francisco, CA 94158 copyright@dropbox.com",
+      "after": "Copyright Agent Dropbox, Inc. 50 Hawthorne St. San Francisco, CA 94105 copyright@dropbox.com",
+      "words": [
+        [
+          "=",
+          "Copyright Agent Dropbox, Inc. "
+        ],
+        [
+          "-",
+          "1800"
+        ],
+        [
+          "+",
+          "50"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "Owens"
+        ],
+        [
+          "+",
+          "Hawthorne"
+        ],
+        [
+          "=",
+          " St"
+        ],
+        [
+          "+",
+          "."
+        ],
+        [
+          "=",
+          " San Francisco, CA "
+        ],
+        [
+          "-",
+          "94158"
+        ],
+        [
+          "+",
+          "94105"
+        ],
+        [
+          "=",
+          " copyright@dropbox.com"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Paid Accounts"
+    },
+    {
+      "kind": "change",
+      "before": "Billing. You can increase your storage space and add paid features to your account (turning your account into a \"Paid Account\"). We'll automatically bill you from the date you convert to a Paid Account and on each periodic renewal until cancellation. If you're on an annual plan, we'll send you a notice email reminding you that your plan is about to renew within a reasonable period of time prior to the renewal date. You're responsible for all applicable taxes, and we'll charge tax when required to do so. Some countries have mandatory local laws regarding your cancellation rights, and this paragraph doesn't override these laws.",
+      "after": "Billing. You can increase your storage space and add paid features to your account (turning your account into a \" Paid Account \"). We'll automatically bill you from the date you convert to a Paid Account and on each periodic renewal until cancellation. If you're on an annual plan, we'll send you a notice email reminding you that your plan is about to renew within a reasonable period of time prior to the renewal date. You're responsible for all applicable taxes, and we'll charge tax when required to do so. Some countries have mandatory local laws regarding your cancellation rights, and this paragraph doesn't override these laws.",
+      "words": [
+        [
+          "=",
+          "Billing. You can increase your storage space and add paid features to your account (turning your account into a \""
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "Paid Account"
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "\"). We'll automatically bill you from the date you convert to a Paid Account and on each periodic renewal until cancellation. If you're on an annual plan, we'll send you a notice email reminding you that your plan is about to renew within a reasonable period of time prior to the renewal date. You're responsible for all applicable taxes, and we'll charge tax when required to do so. Some countries have mandatory local laws regarding your cancellation rights, and this paragraph doesn't override these laws."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Cancellation. You may cancel your Paid Account at any time. Refunds are only issued if required by law . For example, users living in the European Union have the right to cancel their Paid Account subscriptions and obtain a refund within 14 days of signing up for, upgrading to, or renewing a Paid Account by clicking here .",
+      "after": "Cancellation. You may cancel your Paid Account at any time. Refunds are only issued in limited circumstances or if required by law . For example, users living in the European Union have the right to cancel their Paid Account subscriptions and obtain a refund within 14 days of signing up for, upgrading to, or renewing a Paid Account by clicking here .",
+      "words": [
+        [
+          "=",
+          "Cancellation. You may cancel your Paid Account at any time. Refunds are only issued"
+        ],
+        [
+          "+",
+          " in limited circumstances or"
+        ],
+        [
+          "=",
+          " if required by law . For example, users living in the European Union have the right to cancel their Paid Account subscriptions and obtain a refund within 14 days of signing up for, upgrading to, or renewing a Paid Account by clicking here ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Downgrades. Your Paid Account will remain in effect until it's cancelled or terminated under these Terms. If you're on a Dropbox Family plan, the Family manager may be able to downgrade your account at any time. If you don't pay for your Paid Account on time, we reserve the right to suspend it or remove Paid Account features."
+    },
+    {
+      "kind": "change",
+      "before": "Changes. We may change the fees in effect on renewal of your subscription, to reflect factors such as changes to our product offerings, changes to our business, or changes in economic conditions. We'll give you no less than 30 days' advance notice of these changes via a message to the email address associated with your account and you'll have the opportunity to cancel your subscription before the new fee comes into effect.",
+      "after": "Changes. We may change the fees in effect on renewal of your subscription, to reflect factors such as changes to our product offerings, changes to our business, or changes in economic conditions. Unless a shorter notice period is necessitated by applicable law, we'll give you no less than 30 days' advance notice of these changes via a message to the email address associated with your account and you'll have the opportunity to cancel your subscription before the new fee comes into effect.",
+      "words": [
+        [
+          "=",
+          "Changes. We may change the fees in effect on renewal of your subscription, to reflect factors such as changes to our product offerings, changes to our business, or changes in economic conditions. "
+        ],
+        [
+          "-",
+          "We'll"
+        ],
+        [
+          "+",
+          "Unless a shorter notice period is necessitated by applicable law, we'll"
+        ],
+        [
+          "=",
+          " give you no less than 30 days' advance notice of these changes via a message to the email address associated with your account and you'll have the opportunity to cancel your subscription before the new fee comes into effect."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Dropbox Teams"
+    },
+    {
+      "kind": "change",
+      "before": "Email address. If you sign up for a Dropbox account with an email address provisioned by your organization, your organization may be able to block your use of Dropbox until you transition to an account on a Dropbox Team or you associate your Dropbox account with a personal email address.",
+      "after": "Email address. If you sign up for a Dropbox account with an email address provisioned by your organization, your organization may be able to block your use of Dropbox until you transition to an account on a Dropbox Team or you associate your Dropbox account with a personal email address. In addition, even if your organization does not block your use of Dropbox, we may block your use of Dropbox and require you to transition to an account on a Dropbox Team or associate your Dropbox account with a personal email address to continue using Dropbox. If you have multiple accounts associated with the same email address, and the email address was provisioned by your organization, you may be required to transition all of the accounts to a Dropbox Team or change the email address associated with those accounts.",
+      "words": [
+        [
+          "=",
+          "Email address. If you sign up for a Dropbox account with an email address provisioned by your organization, your organization may be able to block your use of Dropbox until you transition to an account on a Dropbox Team or you associate your Dropbox account with a personal email address."
+        ],
+        [
+          "+",
+          " In addition, even if your organization does not block your use of Dropbox, we may block your use of Dropbox and require you to transition to an account on a Dropbox Team or associate your Dropbox account with a personal email address to continue using Dropbox. If you have multiple accounts associated with the same email address, and the email address was provisioned by your organization, you may be required to transition all of the accounts to a Dropbox Team or change the email address associated with those accounts."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Using Dropbox Teams. If you join a Dropbox Team, you must use it in compliance with your organization's terms and policies. Please note that Dropbox Team accounts are subject to your organization's control. Your administrators may be able to access, disclose, restrict, or remove information in or from your Dropbox Team account. They may also be able to restrict or terminate your access to a Dropbox Team account. If you convert an existing Dropbox account into part of a Dropbox Team, your administrators may prevent you from later disassociating your account from the Dropbox Team."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "your use of the Services would cause a real risk of harm or loss to us or other users, or"
+    },
+    {
+      "kind": "change",
+      "before": "you don't have a Paid Account and haven't accessed our Services for 12 consecutive months.",
+      "after": "you don't have a Paid Account and haven't accessed our Services for 6 consecutive months.",
+      "words": [
+        [
+          "=",
+          "you don't have a Paid Account and haven't accessed our Services for "
+        ],
+        [
+          "-",
+          "12"
+        ],
+        [
+          "+",
+          "6"
+        ],
+        [
+          "=",
+          " consecutive months."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "We'll provide you with reasonable advance notice via the email address associated with your account to remedy the activity that prompted us to contact you and give you the opportunity to export Your Stuff from our Services. If after such notice you fail to take the steps we ask of you, we'll terminate or suspend your access to the Services."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "we're prohibited from doing so by law."
+    },
+    {
+      "kind": "add",
+      "after": "If you have multiple accounts associated with the same email address, and we suspend or terminate your access to the Services, that action may apply to all associated accounts.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Once we suspend or terminate your access to the Services, you will not be able to access or export Your Stuff. Dropbox does not provide refunds if we suspend or terminate your access to the Services, unless required by law."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Resolving Disputes"
+    },
+    {
+      "kind": "change",
+      "before": "Let's Try to Sort Things Out First. We want to address your concerns without needing a formal legal case. Before filing a claim against Dropbox, you agree to try to resolve the dispute informally by sending us a written Notice of Dispute at dispute-notice@dropbox.com that includes your name, a detailed description of the dispute, and the relief you seek. We'll try to resolve the dispute informally by contacting you via email. If a dispute is not resolved within 60 days after submission, you or Dropbox may bring a formal proceeding. If you reside in the EU, the European Commission provides for an online dispute resolution platform, which you can access here: https://ec.europa.eu/consumers/odr .",
+      "after": "Let's Try to Sort Things Out First. We want to address your concerns without needing a formal legal case. Before filing a claim against Dropbox, you agree to try to resolve the dispute informally by sending us a written Notice of Dispute at dispute-notice@dropbox.com that includes your name, a detailed description of the dispute, and the relief you seek. We'll try to resolve the dispute informally by contacting you via email. If a dispute is not resolved within 60 days after submission, you or Dropbox may bring a formal proceeding.",
+      "words": [
+        [
+          "=",
+          "Let's Try to Sort Things Out First. We want to address your concerns without needing a formal legal case. Before filing a claim against Dropbox, you agree to try to resolve the dispute informally by sending us a written Notice of Dispute at dispute-notice@dropbox.com that includes your name, a detailed description of the dispute, and the relief you seek. We'll try to resolve the dispute informally by contacting you via email. If a dispute is not resolved within 60 days after submission, you or Dropbox may bring a formal proceeding."
+        ],
+        [
+          "-",
+          " If you reside in the EU, the European Commission provides for an online dispute resolution platform, which you can access here: https://ec.europa.eu/consumers/odr ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Judicial Forum for Disputes. You and Dropbox agree that any judicial proceeding to resolve claims relating to these Terms or the Services will be brought in the federal or state courts of San Francisco County, California, subject to the mandatory arbitration provisions below. Both you and Dropbox consent to venue and personal jurisdiction in such courts. If you reside in a country (for example, a member state of the European Union) with laws that give consumers the right to bring disputes in their local courts, this paragraph doesn't affect those requirements. The venue and exclusive jurisdiction provision above does not apply to North Carolina consumers with respect to claims relating to or arising out of use of the Templates."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If an update affects your use of the Services or your legal rights as a user of our Services, we'll notify you prior to the update's effective date by sending an email to the email address associated with your account or via an in-product notification. These updated terms will be effective no less than 30 days from when we notify you."
+    },
+    {
+      "kind": "change",
+      "before": "If you don't agree to the updates we make, please cancel your account and stop using the Services before the updated Terms become effective. Where applicable, we'll offer you a prorated refund based on the amounts you have prepaid for Services and your account cancellation date. By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.",
+      "after": "If you don't agree to the updates we make, please cancel and delete your account before the updated Terms become effective. Where applicable, we'll offer you a prorated refund based on the amounts you have prepaid for Services and your account cancellation date. By maintaining an account after the updates come into effect, you agree to be bound by the revised Terms.",
+      "words": [
+        [
+          "=",
+          "If you don't agree to the updates we make, please cancel "
+        ],
+        [
+          "+",
+          "and delete "
+        ],
+        [
+          "=",
+          "your account"
+        ],
+        [
+          "-",
+          " and stop using the Services"
+        ],
+        [
+          "=",
+          " before the updated Terms become effective. Where applicable, we'll offer you a prorated refund based on the amounts you have prepaid for Services and your account cancellation date. By "
+        ],
+        [
+          "-",
+          "continuing"
+        ],
+        [
+          "+",
+          "maintaining"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "to"
+        ],
+        [
+          "+",
+          "an"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "use or access the Services"
+        ],
+        [
+          "+",
+          "account"
+        ],
+        [
+          "=",
+          " after the updates come into effect, you agree to be bound by the revised Terms."
+        ]
+      ],
+      "ai_terms": []
+    }
+  ]
+}

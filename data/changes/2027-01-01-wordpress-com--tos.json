@@ -1,0 +1,1238 @@
+{
+  "id": "2027-01-01-wordpress-com--tos",
+  "app_id": "wordpress-com",
+  "app_name": "WordPress.com",
+  "category": "consumer",
+  "doc_type": "tos",
+  "doc_label": "Terms of Service",
+  "url": "https://wordpress.com/tos/",
+  "detected_at": "2027-01-01T18:18:47Z",
+  "previous_check": "2026-12-31",
+  "wayback_url": "https://web.archive.org/web/20270101181847/https://wordpress.com/tos/",
+  "reviewed": false,
+  "reviewer_note": "",
+  "ai_related": true,
+  "severity": "Medium",
+  "direction": "adds AI language",
+  "ai_terms": [
+    "AI",
+    "AI partners"
+  ],
+  "summary": "24 paragraphs added, 22 paragraphs edited, 1 paragraph removed. Changed wording mentions “AI”, “AI partners”.",
+  "excerpt": "AI Credits.",
+  "mentions_opt_out": false,
+  "removed_promise": false,
+  "stats": {
+    "added": 24,
+    "removed": 1,
+    "edited": 22
+  },
+  "blocks": [
+    {
+      "kind": "same",
+      "text": "Terms of Service"
+    },
+    {
+      "kind": "change",
+      "before": "These Terms govern your access to and use of the software, applications, extensions, and other products and services we provide through or for WordPress.com , WooCommerce.com , WooPay , Jetpack.com , Gravatar.com , VaultPress.com , Happy.Tools , Jetpack CRM , MailPoet , WPScan.com , Studio , WordPress.com Courses , BlazePro.com , QuickForget.com , Beeper , and Spacefast (our \"Services\"). Please note that Woo-related products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer.",
+      "after": "These Terms govern your access to and use of the software, applications, extensions, and other products and services we provide through or for WordPress.com , WooCommerce.com , WooPay , Jetpack.com , Gravatar.com , VaultPress.com , Jetpack CRM , MailPoet , WPScan.com , WordPress Studio , WordPress.com Courses , Blaze-Ads.com , QuickForget.com , Beeper , and Spacefast (our \"Services\"). Please note that Woo-related products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer.",
+      "words": [
+        [
+          "=",
+          "These Terms govern your access to and use of the software, applications, extensions, and other products and services we provide through or for WordPress.com , WooCommerce.com , WooPay , Jetpack.com , Gravatar.com , VaultPress.com , "
+        ],
+        [
+          "-",
+          "Happy.Tools , "
+        ],
+        [
+          "=",
+          "Jetpack CRM , MailPoet , WPScan.com , "
+        ],
+        [
+          "+",
+          "WordPress "
+        ],
+        [
+          "=",
+          "Studio , WordPress.com Courses , "
+        ],
+        [
+          "-",
+          "BlazePro"
+        ],
+        [
+          "+",
+          "Blaze-Ads"
+        ],
+        [
+          "=",
+          ".com , QuickForget.com , Beeper , and Spacefast (our \"Services\"). Please note that Woo-related products and services are intended for commercial use and you acknowledge that your use is that of a representative of a business (as defined by applicable law) and not that of a consumer."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "These Terms also govern visitors' access to and use of any websites that use our Services, like the websites that our users create on WordPress.com. Please note though that the operators of those websites may also have their own separate terms of use."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Woo Services"
+    },
+    {
+      "kind": "change",
+      "before": "Woo services include WooCommerce, WooPayments, WooCommerce Shipping, WooCommerce Tax, MailPoet, and other products or services available at WooCommerce.com. (Please note that for the use of Third-Party Services - as defined below - additional terms may govern).",
+      "after": "Woo services include WooCommerce, WooPayments, WooCommerce Shipping, WooCommerce Tax, WooAds, MailPoet, and other products or services available at WooCommerce.com. (Please note that for the use of Third-Party Services - as defined below - additional terms may govern).",
+      "words": [
+        [
+          "=",
+          "Woo services include WooCommerce, WooPayments, WooCommerce Shipping, WooCommerce Tax"
+        ],
+        [
+          "+",
+          ", WooAds"
+        ],
+        [
+          "=",
+          ", MailPoet, and other products or services available at WooCommerce.com. (Please note that for the use of Third-Party Services - as defined below - additional terms may govern)."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "If you reside outside of the Designated Countries: WooCommerce, Inc."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may limit your access to our Services until we're able to verify your account information, like your email address."
+    },
+    {
+      "kind": "change",
+      "before": "When you create a WordPress.com account, we consider that to be an inquiry about our products and services, which means that we may also contact you to share more details about what we have to offer (i.e., marketing). Don't worry - if you aren't interested, you can opt out of the marketing communications, whether it's an email, phone call, or text message.",
+      "after": "When you create an account on any of our Services, we consider that to be an inquiry about our products and services, which means that we may also contact you to share more details about what we have to offer (i.e., marketing). Don't worry - if you aren't interested, you can opt out of the marketing communications, whether it's an email, phone call, or text message.",
+      "words": [
+        [
+          "=",
+          "When you create "
+        ],
+        [
+          "-",
+          "a WordPress.com"
+        ],
+        [
+          "+",
+          "an"
+        ],
+        [
+          "=",
+          " account"
+        ],
+        [
+          "+",
+          " on any of our Services"
+        ],
+        [
+          "=",
+          ", we consider that to be an inquiry about our products and services, which means that we may also contact you to share more details about what we have to offer (i.e., marketing). Don't worry - if you aren't interested, you can opt out of the marketing communications, whether it's an email, phone call, or text message."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You're solely responsible and liable for your use of our Services and all activity under your account. You're also fully responsible for using our Services securely and maintaining the security of your account as well as the security of any physical hardware or connected devices (which, among other things, includes keeping your password secure and your devices and apps up to date). We're not liable for any acts or omissions by you, including any damages of any kind incurred as a result of your acts or omissions. If you get fired because of a blog post you write about your boss, that's on you."
+    },
+    {
+      "kind": "same",
+      "text": "Don't share or misuse your access credentials. And notify us immediately of any unauthorized uses of your account, store, or website, or of any other breach of security. If we believe your account has been compromised, we may suspend or disable it."
+    },
+    {
+      "kind": "change",
+      "before": "If you'd like to learn about how we handle the information you provide us, please refer to our Privacy Policy .",
+      "after": "If you'd like to learn about how we handle the data we collect about you, please refer to our Privacy Policy .",
+      "words": [
+        [
+          "=",
+          "If you'd like to learn about how we handle the "
+        ],
+        [
+          "-",
+          "information"
+        ],
+        [
+          "+",
+          "data we collect about"
+        ],
+        [
+          "=",
+          " you"
+        ],
+        [
+          "-",
+          " provide us"
+        ],
+        [
+          "=",
+          ", please refer to our Privacy Policy ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "3. Minimum Age Requirements"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Geographic Pricing. Fees for some Paid Services may vary based on the billing country associated with your payment method. The price shown while browsing is an estimate based on your detected location; your final price is confirmed at checkout based on your billing country. If we offer a market-specific price in a particular country or region, that price applies only for the applicable promotional period or for as long as we make it available."
+    },
+    {
+      "kind": "change",
+      "before": "Automatic Renewal. By enrolling in a subscription, you authorize us to automatically charge the then-applicable fees and Taxes for each subsequent subscription period until the subscription is canceled. If you received a discount, used a coupon code, or subscribed during a free trial or promotion, your subscription will automatically renew for the full price of the subscription at the end of the discount period. This means that unless you cancel a subscription, it'll automatically renew and we'll charge your payment method(s). You must cancel at least one month before the scheduled end date of any annual subscription and at least 24 hours before the end of any shorter subscription period. The date for the automatic renewal is based on the date of the original purchase and cannot be changed. If you've purchased access to multiple services, you may have multiple renewal dates.",
+      "after": "Automatic Renewal. By enrolling in a subscription, you authorize us to automatically charge the then-applicable fees and Taxes for each subsequent subscription period until the subscription is canceled. If you received a discount, used a coupon code, or subscribed during a free trial or promotion, your subscription will automatically renew at the relevant full price of the subscription at the end of the discount period. This means that unless you cancel a subscription, it'll automatically renew and we'll charge your payment method(s). You must cancel at least one month before the scheduled end date of any annual subscription and at least 24 hours before the end of any shorter subscription period. The date for the automatic renewal is based on the date of the original purchase and cannot be changed. If you've purchased access to multiple services, you may have multiple renewal dates.",
+      "words": [
+        [
+          "=",
+          "Automatic Renewal. By enrolling in a subscription, you authorize us to automatically charge the then-applicable fees and Taxes for each subsequent subscription period until the subscription is canceled. If you received a discount, used a coupon code, or subscribed during a free trial or promotion, your subscription will automatically renew "
+        ],
+        [
+          "-",
+          "for"
+        ],
+        [
+          "+",
+          "at"
+        ],
+        [
+          "=",
+          " the"
+        ],
+        [
+          "+",
+          " relevant"
+        ],
+        [
+          "=",
+          " full price of the subscription at the end of the discount period. This means that unless you cancel a subscription, it'll automatically renew and we'll charge your payment method(s). You must cancel at least one month before the scheduled end date of any annual subscription and at least 24 hours before the end of any shorter subscription period. The date for the automatic renewal is based on the date of the original purchase and cannot be changed. If you've purchased access to multiple services, you may have multiple renewal dates."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "You can view your renewal date(s), cancel, or manage subscriptions in your settings (for example, WordPress.com's Manage Purchases page or Woo's My Subscriptions page ) or by contacting the support team.",
+      "after": "You can view your renewal date(s), cancel, or manage subscriptions in the relevant settings page or dashboard (for example, WordPress.com's Manage Purchases page or Woo's My Subscriptions page ) or by contacting the support team.",
+      "words": [
+        [
+          "=",
+          "You can view your renewal date(s), cancel, or manage subscriptions in "
+        ],
+        [
+          "-",
+          "your"
+        ],
+        [
+          "+",
+          "the relevant"
+        ],
+        [
+          "=",
+          " settings"
+        ],
+        [
+          "+",
+          " page or dashboard"
+        ],
+        [
+          "=",
+          " (for example, WordPress.com's Manage Purchases page or Woo's My Subscriptions page ) or by contacting the support team."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Fees and Changes. We may change our fees at any time in accordance with these Terms and requirements under applicable law. This means that we may change our fees going forward, start charging fees for Services that were previously free, or remove or update features or functionality that were previously included in the fees. If you don't agree with the changes, you must cancel your Paid Service."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You may exercise your right to withdrawal by sending a clear, written request to: Aut O'Mattic A8C Ireland Ltd., 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland or by using this model form ."
+    },
+    {
+      "kind": "add",
+      "after": "AI Credits.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Some AI features in our Services use AI Credits. WordPress Studio and WordPress.com each have their own, separate AI Credits. On WordPress.com, AI credits are used by the WordPress Agent and AI image generation and editing tools.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "What AI Credits are. AI Credits work only in the product you got them for. WordPress.com AI Credits belong to a specific WordPress.com site and work only on that site. WordPress Studio AI Credits belong to your WordPress Studio account and work only in WordPress Studio. Unless the law requires otherwise, AI Credits aren't money and you can't exchange them for cash. How far AI Credits go depends on the feature, your request, and our AI providers' costs.",
+      "ai_terms": [
+        "AI",
+        "AI partners"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Allowance credits. Some Paid Services, like paid WordPress.com plans, include a monthly allowance of AI Credits. It refreshes each month on the same day of the month your plan started, and allowance credits you don't use by then don't carry over. Some Services, like WordPress Studio, may offer an allowance without a paid plan.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Top-up credits. You can buy more AI Credits at checkout (\"Top-up Credits\"). Top-up Credits are used only after your monthly allowance runs out. Top-up Credits don't expire, and later changes to AI Credits won't reduce Top-up Credits you've already bought.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "What happens to AI Credits if your plan changes. If you downgrade, cancel, or let your plan lapse, unused allowance credits end, but Top-up Credits stay on the site or account they belong to. If you're no longer on a plan that includes the AI features, you won't be able to use your Top-up Credits until you move back to an eligible plan. If you delete the site or close your account, or if we end your access to AI Credits for a reason other than misuse, we'll handle any unused Top-up Credits as required by law.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Refunds. If you're a European User, your right to withdraw described above applies to Top-up Credits you haven't used.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "No transfers. You can't sell, share, transfer, or gift AI Credits to another site, user, account, or product. If ownership of a site moves to another WordPress.com account through our site transfer tools, the site's Top-up Credits move with it.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "Misuse. If we believe someone is misusing AI Credits, for example by creating sites to claim extra allowances or by getting around usage limits, we may limit or suspend AI Credits on the site or account involved, and remove any allowance credits.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "b. Fees Collected by Website Owners"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "100-Year Plan or Domain. If you purchase a 100-Year Plan or a 100-Year Domain , you understand the details of the Service , including feature changes that could occur during the life of your plan. When you register a 100-Year Domain, \"Century Proxy\" will be listed as the domain registrant (that's us!) and you agree to the Century Proxy Terms of Service . This allows us to administer the domain for you to ensure that it continues to be registered for 100 years, even when you're busy. You still ultimately control and are liable for the domain."
+    },
+    {
+      "kind": "add",
+      "after": "Gifts. You can buy a WordPress.com plan or domain as a gift for someone else. A gift is a one-time purchase and doesn't automatically renew unless the recipient turns on automatic renewal. If they do, we'll charge the recipient's payment method. A gifted plan starts when the recipient claims it, not when you buy it, and renewals are based on that date. Gifts don't expire. Anyone with the gift link or email can claim the gift, so only share it with the person it's meant for. Once claimed, the gift belongs to the recipient's account. Gift refunds follow our refund policy.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Gravatar"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Extensions. The software in the extensions available in the Woo Marketplace is licensed under the GNU General Public License (\"GPL\"). Extensions may have their own requirements (like requiring a connection to their servers in order to provide their services) and terms that apply."
+    },
+    {
+      "kind": "change",
+      "before": "Compatibility, access, updates, and support. When you purchase Paid Services from WooCommerce.com, you'll receive access to any necessary downloads along with updates and support (as described in our Support Policy ) for those Paid Services for a period of one year, starting on the date of your purchase. Once your year is up, you'll need to renew your subscription if you'd like continued access to updates or support, or if you need to download any files again.When you purchase Woo Paid Services as part of a Jetpack subscription or bundle, you'll have access to them as long as you have an active Jetpack plan.",
+      "after": "Compatibility, access, updates, and support. When you purchase Paid Services from WooCommerce.com, you'll receive access to any necessary downloads along with updates and support (as described in our Support Policy ) for those Paid Services for a period of one year, starting on the date of your purchase. Once your year is up, you'll need to renew your subscription if you'd like continued access to updates or support, or if you need to download any files again. When you purchase Woo Paid Services as part of a Jetpack subscription or bundle, you'll have access to them as long as you have an active Jetpack plan.",
+      "words": [
+        [
+          "=",
+          "Compatibility, access, updates, and support. When you purchase Paid Services from WooCommerce.com, you'll receive access to any necessary downloads along with updates and support (as described in our Support Policy ) for those Paid Services for a period of one year, starting on the date of your purchase. Once your year is up, you'll need to renew your subscription if you'd like continued access to updates or support, or if you need to download any files again."
+        ],
+        [
+          "+",
+          " "
+        ],
+        [
+          "=",
+          "When you purchase Woo Paid Services as part of a Jetpack subscription or bundle, you'll have access to them as long as you have an active Jetpack plan."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Please note that extensions and themes are purchased and handled separately, and may function independently. While many work well in tandem, that may not always be the case."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "Ecommerce Services"
+    },
+    {
+      "kind": "change",
+      "before": "We offer Services via Woo , WordPress.com , and Jetpack that enable you to sell items (goods, content, services, etc.), receive payments on your website, or otherwise earn money, like WooPayments , WooPay , and the Payments feature (collectively, \"Ecommerce Services\").",
+      "after": "We offer Services via Woo , WordPress.com , and Jetpack that enable you to create online stores, sell items (goods, content, services, etc.), receive payments on your website, or otherwise earn money - including hosting a store on WooCommerce.com or WordPress.com (each, a \"Hosted Store\"), WooPayments , WooPay , and the Payments block (collectively, \"Ecommerce Services\").",
+      "words": [
+        [
+          "=",
+          "We offer Services via Woo , WordPress.com , and Jetpack that enable you to"
+        ],
+        [
+          "+",
+          " create online stores,"
+        ],
+        [
+          "=",
+          " sell items (goods, content, services, etc.), receive payments on your website, or otherwise earn money"
+        ],
+        [
+          "+",
+          " - including hosting a store on WooCommerce.com or WordPress.com (each"
+        ],
+        [
+          "=",
+          ", "
+        ],
+        [
+          "-",
+          "like"
+        ],
+        [
+          "+",
+          "a \"Hosted Store\"),"
+        ],
+        [
+          "=",
+          " WooPayments , WooPay , and the Payments "
+        ],
+        [
+          "-",
+          "feature"
+        ],
+        [
+          "+",
+          "block"
+        ],
+        [
+          "=",
+          " (collectively, \"Ecommerce Services\")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "If you use Ecommerce Services, the terms in this subsection apply, along with the terms for any underlying Service that you use.",
+      "after": "If you operate a Hosted Store or otherwise use any Ecommerce Services, the terms in this subsection apply, along with the terms for any underlying Service that you use.",
+      "words": [
+        [
+          "=",
+          "If you "
+        ],
+        [
+          "+",
+          "operate a Hosted Store or otherwise "
+        ],
+        [
+          "=",
+          "use"
+        ],
+        [
+          "+",
+          " any"
+        ],
+        [
+          "=",
+          " Ecommerce Services, the terms in this subsection apply, along with the terms for any underlying Service that you use."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Your responsibilities. You have control over your store, and with great power comes great responsibility. We're not involved in your relationships or transactions with any customer or potential customer, and you're solely responsible for all of your ecommerce activities. Among other things, this means that you:",
+      "after": "Your responsibilities. You control your store and are responsible for it. We're not a party to your transactions with your customers (meaning your actual and potential customers and subscribers), and you're solely responsible for all of your ecommerce activities. We have no obligation to monitor your store or your transactions. Any rights we have under Prohibited Uses exist to protect us, our payment partners, and the Services, and they don't create any duty to you or your customers. Among other things, this means that you:",
+      "words": [
+        [
+          "=",
+          "Your responsibilities. You "
+        ],
+        [
+          "-",
+          "have "
+        ],
+        [
+          "=",
+          "control"
+        ],
+        [
+          "-",
+          " over"
+        ],
+        [
+          "=",
+          " your store"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "=",
+          " and "
+        ],
+        [
+          "-",
+          "with"
+        ],
+        [
+          "+",
+          "are"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "great"
+        ],
+        [
+          "+",
+          "responsible"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "power"
+        ],
+        [
+          "+",
+          "for"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "comes great responsibility"
+        ],
+        [
+          "+",
+          "it"
+        ],
+        [
+          "=",
+          ". We're not "
+        ],
+        [
+          "-",
+          "involved"
+        ],
+        [
+          "+",
+          "a"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "in"
+        ],
+        [
+          "+",
+          "party to"
+        ],
+        [
+          "=",
+          " your"
+        ],
+        [
+          "-",
+          " relationships or"
+        ],
+        [
+          "=",
+          " transactions with "
+        ],
+        [
+          "-",
+          "any"
+        ],
+        [
+          "+",
+          "your"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "customer"
+        ],
+        [
+          "+",
+          "customers"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "or"
+        ],
+        [
+          "+",
+          "(meaning your actual and"
+        ],
+        [
+          "=",
+          " potential "
+        ],
+        [
+          "-",
+          "customer"
+        ],
+        [
+          "+",
+          "customers and subscribers)"
+        ],
+        [
+          "=",
+          ", and you're solely responsible for all of your ecommerce activities. "
+        ],
+        [
+          "+",
+          "We have no obligation to monitor your store or your transactions. Any rights we have under Prohibited Uses exist to protect us, our payment partners, and the Services, and they don't create any duty to you or your customers. "
+        ],
+        [
+          "=",
+          "Among other things, this means that you:"
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "may only use Ecommerce Services for legitimate transactions with your customers."
+    },
+    {
+      "kind": "change",
+      "before": "must comply with all applicable laws (such as those relating to automatic renewal, providing consumer disclosures, issuing the appropriate receipts, etc.) and agree not to engage in unfair, deceptive, or abusive acts or practices.",
+      "after": "must comply with all applicable laws (such as those relating to automatic renewal, providing consumer disclosures and privacy notices, issuing the appropriate receipts, etc.) and must not engage in unfair, deceptive, or abusive acts or practices.",
+      "words": [
+        [
+          "=",
+          "must comply with all applicable laws (such as those relating to automatic renewal, providing consumer disclosures"
+        ],
+        [
+          "+",
+          " and privacy notices"
+        ],
+        [
+          "=",
+          ", issuing the appropriate receipts, etc.) and "
+        ],
+        [
+          "-",
+          "agree"
+        ],
+        [
+          "+",
+          "must"
+        ],
+        [
+          "=",
+          " not"
+        ],
+        [
+          "-",
+          " to"
+        ],
+        [
+          "=",
+          " engage in unfair, deceptive, or abusive acts or practices."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "are responsible for all products and services you provide, including delivery, support, refunds, returns, providing any appropriate warnings, and ensuring all information you provide is accurate, complete, and current."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "must promptly notify us via email if you receive any inquiry or action from a government or regulatory agency (such as the Federal Trade Commission or a state Attorney General) that's related to your use of Ecommerce Services."
+    },
+    {
+      "kind": "add",
+      "after": "These responsibilities are in addition to the Prohibited Uses section below, which describes actions we may take regarding your store.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Prohibited Uses. You may not use Ecommerce Services:",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "for any unlawful purpose or in furtherance of illegal activities;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "for transactions that are not legitimate;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "in a manner that is unfair, deceptive, or abusive;",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "in a manner that exposes us, our payment partners, your customers, or other users of our Services to unreasonable risks; or",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "without disclosing important terms of a transaction to your customers in advance.",
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "Among other things, this means that:",
+      "ai_terms": []
+    },
+    {
+      "kind": "remove",
+      "before": "Prohibited Uses. You may not use Ecommerce Services for any unlawful purposes; in furtherance of illegal activities; or in a manner that is unfair, deceptive, exposes us or customers to unreasonable risks, or does not disclose important terms of a transaction in advance. Among other things, this means that:",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Ecommerce Services cannot be used in, from, by, or for the benefit of a country, organization, entity, or person embargoed or blocked by any government, including those on sanctions lists identified by the United States Office of Foreign Asset Control (OFAC) ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If you're using Ecommerce Services to sell CBD and other hemp-derived products using Woo, you must follow the Woo Guidelines for CBD and Other Hemp-Derived Products ."
+    },
+    {
+      "kind": "change",
+      "before": "We may terminate your access to our Services or force refunds (where possible) to your subscribers and customers without notice to you if we determine (in our sole discretion) that your use violates the Agreement, or if a payment processor or regulatory authority requires it.",
+      "after": "We may terminate your access to our Services, or force refunds (where possible) to your customers, without notice to you if we determine (in our sole discretion) that your use violates the Agreement, or if a payment processor or regulatory authority requires it. We may take these actions even if your conduct is not unlawful. Where applicable law requires us to give you notice or reasons, we will do so.",
+      "words": [
+        [
+          "=",
+          "We may terminate your access to our Services"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or force refunds (where possible) to your "
+        ],
+        [
+          "-",
+          "subscribers and "
+        ],
+        [
+          "=",
+          "customers"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " without notice to you if we determine (in our sole discretion) that your use violates the Agreement, or if a payment processor or regulatory authority requires it."
+        ],
+        [
+          "+",
+          " We may take these actions even if your conduct is not unlawful. Where applicable law requires us to give you notice or reasons, we will do so."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "add",
+      "after": "You're responsible for any refunds we issue under this section, and you authorize us to recover those amounts from your account balance or payouts.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Fees and Negative Balances. In some cases, you pay us fees relating to the Ecommerce Services you use. For example, the fee for the Payments feature is a percentage (which depends on your plan) of the revenue your website generates through the Payment feature, and when you use the feature, you authorize Stripe to direct payment of that percentage to us. As another example, if you use WooPayments, there are transaction fees and dispute fees . Please note that we have no obligation to reimburse or refund these revenue-based fees when you issue refunds to your subscribers or customers."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "If we're obligated to pay or collect Taxes on your ecommerce activities or your use of Ecommerce Services, you're responsible for these Taxes, and we may collect payment for them from you."
+    },
+    {
+      "kind": "add",
+      "after": "Fraud Prevention. As part of our e-commerce infrastructure, we process transaction data from all Hosted Stores for the purpose of detecting and preventing fraudulent transactions. You authorize us to process transaction data for fraud detection and prevention purposes; please refer to our privacy policy for details on how we otherwise collect, use, and disclose data made available to us.",
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Third-Party Services. You may decide to use third-party services, like Stripe or PayPal to collect payment or EasyPost to manage shipping. Please note that WooPayments is powered by Stripe. If you use WooPayments or any third-party services, some of your - and your customers' - data may be submitted directly to or passed to the respective third party, and the respective third party's terms of service, privacy policy, and other policies may apply. For example, Payments requires a Stripe account to manage payments, and when you use Stripe, you agree to their terms and policies . Please note that third-party services may also charge you fees to use or access their services, as Stripe does for Payments ."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "You may not under any circumstances sell, assign, or transfer (including but not limited to, through third party billing) the benefit of pricing to any other party."
+    },
+    {
+      "kind": "change",
+      "before": "You acknowledge and agree that your identity, contact information, account information and FedEx shipping information and data may be provided by FedEx to Easyship and by Easyship to FedEx. FedEx shall use the aforementioned information in accordance with the FedEx Data Privacy Notice .",
+      "after": "You acknowledge and agree that your identity, contact information, account information and FedEx shipping information and data may be provided by FedEx to EasyPost and by EasyPost to FedEx. FedEx shall use the aforementioned information in accordance with the FedEx Data Privacy Notice .",
+      "words": [
+        [
+          "=",
+          "You acknowledge and agree that your identity, contact information, account information and FedEx shipping information and data may be provided by FedEx to "
+        ],
+        [
+          "-",
+          "Easyship"
+        ],
+        [
+          "+",
+          "EasyPost"
+        ],
+        [
+          "=",
+          " and by "
+        ],
+        [
+          "-",
+          "Easyship"
+        ],
+        [
+          "+",
+          "EasyPost"
+        ],
+        [
+          "=",
+          " to FedEx. FedEx shall use the aforementioned information in accordance with the FedEx Data Privacy Notice ."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Claims for loss, damage, misdelivery, non-delivery, misinformation, non-information or processing of a package transported via FedEx pursuant to this agreement, must be filed with FedEx directly and solely by Easyship, and will be paid directly and solely to Easyship, in accordance with the FedEx Service Guide. FedEx shall have no liability to you for any claims.",
+      "after": "Claims for loss, damage, misdelivery, non-delivery, misinformation, non-information or processing of a package transported via FedEx pursuant to this agreement, must be filed with FedEx directly and solely by EasyPost, and will be paid directly and solely to EasyPost, in accordance with the FedEx Service Guide. FedEx shall have no liability to you for any claims.",
+      "words": [
+        [
+          "=",
+          "Claims for loss, damage, misdelivery, non-delivery, misinformation, non-information or processing of a package transported via FedEx pursuant to this agreement, must be filed with FedEx directly and solely by "
+        ],
+        [
+          "-",
+          "Easyship"
+        ],
+        [
+          "+",
+          "EasyPost"
+        ],
+        [
+          "=",
+          ", and will be paid directly and solely to "
+        ],
+        [
+          "-",
+          "Easyship"
+        ],
+        [
+          "+",
+          "EasyPost"
+        ],
+        [
+          "=",
+          ", in accordance with the FedEx Service Guide. FedEx shall have no liability to you for any claims."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You cannot ship alcohol, firearms, or other items or commodities that may be prohibited by law. Such commodities require a separate agreement."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "We may offer features that incorporate artificial intelligence (AI) that enable you to use AI to help set up or operate your website or store."
+    },
+    {
+      "kind": "change",
+      "before": "As between you and Automattic, and to the extent permitted by law, you own or have the rights to any content you input into AI features (\"Input\") and anything generated by the AI features (\"Output\").",
+      "after": "As between you and Automattic, and to the extent permitted by law, you own or have the rights to any content you input into AI features (\"Input\") and anything generated or suggested by the AI features (\"Output\").",
+      "words": [
+        [
+          "=",
+          "As between you and Automattic, and to the extent permitted by law, you own or have the rights to any content you input into AI features (\"Input\") and anything generated "
+        ],
+        [
+          "+",
+          "or suggested "
+        ],
+        [
+          "=",
+          "by the AI features (\"Output\")."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "You're responsible for your Input, the use of any Output, and for complying with any applicable laws, so you must review all Output before using or publishing it. AI may occasionally generate Output that's inaccurate, irrelevant, offensive, harmful, or similar to others' content. Please see our AI Guidelines for the policies you must comply with when you use AI features, details about the third-party providers we use to provide AI features, and helpful information about AI generally."
+    },
+    {
+      "kind": "add",
+      "after": "You may connect a third-party AI service to your account using Model Context Protocol (\"MCP\") or similar standards, or one of our connectors (for example, as described at wordpress.com/support/mcp). By doing so, you authorize that AI service to access data from your account and sites and to take actions on your behalf, within the permissions and settings you choose. Broad permissions may let an AI service take any available action, including deleting or resetting a site. A connected AI service is a Third-Party Service (see \"Third-Party Services\" below), and you can disconnect it at any time in your account settings.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "You are responsible for reviewing the permissions an AI service requests before you connect it. If you give it access to others' personal data, you must comply with all laws that apply to that data. We may require you to confirm certain actions with us before they take effect, and we may change which actions require confirmation, or limit or block actions, at any time. Otherwise, we treat instructions and approvals we receive from a connected AI service, within the permissions you've set, as coming from you, even if you didn't personally review them.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "add",
+      "after": "You're responsible for actions taken and outputs generated through a connected AI service, or any other AI tool you let act in your account, just as you are for other activity under your account. This doesn't apply to the extent the action was caused by our own breach of this Agreement or a failure of our security. Nothing in this Section limits any rights you have under applicable consumer protection laws. Some actions can't be undone, or can be undone only for a limited time, and we may not be able to restore what's lost.",
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "Beta Services"
+    },
+    {
+      "kind": "change",
+      "before": "We may offer services or features identified as beta, preview, early access, or a similar designation (each, a \"Beta\").",
+      "after": "We may offer features or services labeled beta, preview, early access, or something similar (each, a \"Beta\").",
+      "words": [
+        [
+          "=",
+          "We may offer "
+        ],
+        [
+          "-",
+          "services"
+        ],
+        [
+          "+",
+          "features"
+        ],
+        [
+          "=",
+          " or "
+        ],
+        [
+          "-",
+          "features"
+        ],
+        [
+          "+",
+          "services"
+        ],
+        [
+          "=",
+          " "
+        ],
+        [
+          "-",
+          "identified as"
+        ],
+        [
+          "+",
+          "labeled"
+        ],
+        [
+          "=",
+          " beta, preview, early access, or "
+        ],
+        [
+          "-",
+          "a"
+        ],
+        [
+          "+",
+          "something"
+        ],
+        [
+          "=",
+          " similar"
+        ],
+        [
+          "-",
+          " designation"
+        ],
+        [
+          "=",
+          " (each, a \"Beta\")."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "Beta Nature. Betas are provided for testing and feedback and may contain errors, be unavailable, or provide inaccurate, incomplete, or outdated information. We may modify, suspend, or discontinue a Beta or your access to it at any time, with or without notice. You are responsible for evaluating any reports, estimates, projections, recommendations, or other information provided through a Beta and for decisions you make based on them. We don't guarantee any particular result or outcome. We have no obligation to support or continue a Beta, make it generally available, or commit to any pricing, features, or timeline.",
+      "after": "Beta Nature. Betas are for testing and feedback and may contain errors or be unavailable. We have no obligation to support or continue a Beta, make it generally available, or commit to any pricing, features, or timeline.",
+      "words": [
+        [
+          "=",
+          "Beta Nature. Betas are"
+        ],
+        [
+          "-",
+          " provided"
+        ],
+        [
+          "=",
+          " for testing and feedback and may contain errors"
+        ],
+        [
+          "-",
+          ","
+        ],
+        [
+          "+",
+          " or"
+        ],
+        [
+          "=",
+          " be unavailable"
+        ],
+        [
+          "-",
+          ", or provide inaccurate, incomplete, or outdated information. We may modify, suspend, or discontinue a Beta or your access to it at any time, with or without notice. You are responsible for evaluating any reports, estimates, projections, recommendations, or other information provided through a Beta and for decisions you make based on them. We don't guarantee any particular result or outcome"
+        ],
+        [
+          "=",
+          ". We have no obligation to support or continue a Beta, make it generally available, or commit to any pricing, features, or timeline."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "Confidentiality. Unless we indicate otherwise, any non-public Beta is confidential. You must keep confidential any non-public information about it, including its existence, features, and performance, and use that information only to participate in the Beta. You may share it only with your personnel and contractors who need it for that purpose and are bound by similar confidentiality obligations. These duties don't apply to information that becomes public through no breach of these Terms, that you already lawfully knew without restriction, that you independently developed without using the confidential information, or that you lawfully received from another source without restriction. You may disclose information if legally required, with prior notice to us where permitted. These duties continue for three years after your participation in the Beta ends."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "10. Intellectual Property"
+    },
+    {
+      "kind": "change",
+      "before": "The Agreement doesn't transfer any Automattic or third-party intellectual property to you, and all right, title, and interest in and to such property remains (as between Automattic and you) solely with Automattic. Automattic, WordPress, WordPress.com, Woo, Jetpack, VaultPress, Happy Tools, Jetpack CRM, MailPoet, and all other trademarks, service marks, graphics, and logos used in connection with our websites or Services are trademarks or registered trademarks of Automattic (or Automattic's licensors). Other trademarks, service marks, graphics, and logos used in connection with our Services may be the trademarks of other third parties. Using our Services doesn't grant you any right or license to reproduce or otherwise use any Automattic or third-party trademarks.",
+      "after": "The Agreement doesn't transfer any Automattic or third-party intellectual property to you, and all right, title, and interest in and to such property remains (as between Automattic and you) solely with Automattic. Automattic, WordPress, WordPress.com, Woo, Jetpack, VaultPress, Jetpack CRM, MailPoet, and all other trademarks, service marks, graphics, and logos used in connection with our websites or Services are trademarks or registered trademarks of Automattic (or Automattic's licensors). Other trademarks, service marks, graphics, and logos used in connection with our Services may be the trademarks of other third parties. Using our Services doesn't grant you any right or license to reproduce or otherwise use any Automattic or third-party trademarks.",
+      "words": [
+        [
+          "=",
+          "The Agreement doesn't transfer any Automattic or third-party intellectual property to you, and all right, title, and interest in and to such property remains (as between Automattic and you) solely with Automattic. Automattic, WordPress, WordPress.com, Woo, Jetpack, VaultPress"
+        ],
+        [
+          "-",
+          ", Happy Tools"
+        ],
+        [
+          "=",
+          ", Jetpack CRM, MailPoet, and all other trademarks, service marks, graphics, and logos used in connection with our websites or Services are trademarks or registered trademarks of Automattic (or Automattic's licensors). Other trademarks, service marks, graphics, and logos used in connection with our Services may be the trademarks of other third parties. Using our Services doesn't grant you any right or license to reproduce or otherwise use any Automattic or third-party trademarks."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "11. Third-Party Services"
+    },
+    {
+      "kind": "change",
+      "before": "While using the Services, you may enable, use, or purchase services, products, software, embeds, or applications (like themes, extensions, plugins, blocks, or point-of-sale terminals) provided or manufactured by a third party or yourself (\"Third-Party Services\"). Certain Third-Party Services will indicate that they are sold or licensed by Automattic with support provided by Automattic.",
+      "after": "While using the Services, you may enable, use, or purchase services, products, software, embeds, or applications (like themes, extensions, plugins, blocks, or point-of-sale terminals, or AI clients you connect to your site via MCP or similar integration standards) provided or manufactured by a third party or yourself (\"Third-Party Services\"). Certain Third-Party Services will indicate that they are sold or licensed by Automattic with support provided by Automattic.",
+      "words": [
+        [
+          "=",
+          "While using the Services, you may enable, use, or purchase services, products, software, embeds, or applications (like themes, extensions, plugins, blocks, or point-of-sale terminals"
+        ],
+        [
+          "+",
+          ", or AI clients you connect to your site via MCP or similar integration standards"
+        ],
+        [
+          "=",
+          ") provided or manufactured by a third party or yourself (\"Third-Party Services\"). Certain Third-Party Services will indicate that they are sold or licensed by Automattic with support provided by Automattic."
+        ]
+      ],
+      "ai_terms": [
+        "AI"
+      ]
+    },
+    {
+      "kind": "same",
+      "text": "If you use any Third-Party Services, you understand and agree that:"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "same",
+      "text": "12. Changes"
+    },
+    {
+      "kind": "add",
+      "after": "We may add, change, limit, suspend, or discontinue any feature or Service at any time. If we discontinue a Paid Service generally before the end of a period for which you prepaid, we'll provide reasonable advance notice where practicable and any refund required by law.",
+      "ai_terms": []
+    },
+    {
+      "kind": "change",
+      "before": "We may modify the Terms from time to time, for example, to reflect changes to our Services (e.g., adding new features or benefits to our Services or retiring certain features of certain Services) or for legal, regulatory, or security reasons. If we do this, we'll provide notice of the changes, such as by posting the amended Terms and updating the \"Last Updated\" date or, if the changes, in our sole discretion, are material, we may notify you through our Services or other communications. Any changes will apply on a going-forward basis, and, unless we say otherwise, the amended Terms will be effective immediately. By continuing to use our Services after we've notified you, you agree to be bound by the new Terms. You have the right to object to any changes at any time by ceasing your use of our Services and canceling any subscription you have.",
+      "after": "We may also modify the Terms from time to time, for example, to reflect changes to our Services (e.g., adding new features or benefits to our Services or retiring certain features of certain Services) or for legal, regulatory, or security reasons. If we do this, we'll provide notice of the changes, such as by posting the amended Terms and updating the \"Last Updated\" date or, if the changes, in our sole discretion, are material, we may notify you through our Services or other communications. Any changes will apply on a going-forward basis, and, unless we say otherwise, the amended Terms will be effective immediately. By continuing to use our Services after we've notified you, you agree to be bound by the new Terms. You have the right to object to any changes at any time by ceasing your use of our Services and canceling any subscription you have.",
+      "words": [
+        [
+          "=",
+          "We may"
+        ],
+        [
+          "+",
+          " also"
+        ],
+        [
+          "=",
+          " modify the Terms from time to time, for example, to reflect changes to our Services (e.g., adding new features or benefits to our Services or retiring certain features of certain Services) or for legal, regulatory, or security reasons. If we do this, we'll provide notice of the changes, such as by posting the amended Terms and updating the \"Last Updated\" date or, if the changes, in our sole discretion, are material, we may notify you through our Services or other communications. Any changes will apply on a going-forward basis, and, unless we say otherwise, the amended Terms will be effective immediately. By continuing to use our Services after we've notified you, you agree to be bound by the new Terms. You have the right to object to any changes at any time by ceasing your use of our Services and canceling any subscription you have."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "13. Termination"
+    },
+    {
+      "kind": "change",
+      "before": "We may terminate your access to all or any part of our Services at any time, with or without cause or notice, effective immediately, including if we believe, in our sole discretion, that you have violated this Agreement, any service guidelines, or other applicable terms. We have the right (though not the obligation) to (i) reclaim your username or website's URL due to prolonged inactivity, (ii) refuse or remove any content that, in our reasonable opinion, violates any part of this Agreement or any Automattic policy, or is in any way harmful or objectionable, (iii) ask you to make adjustments, restrict the resources your website uses, or terminate your access to the Services, if we believe your website's storage or bandwidth usage burdens our systems (which is rare and typically only occurs when a website is used for file sharing or storage), or (iv) terminate or deny access to and use of any of our Services to any individual or entity for any reason. We will have no obligation to provide a refund of any fees previously paid.",
+      "after": "We may terminate your access to all or any part of our Services at any time, with or without cause or notice, effective immediately, including if we believe, in our sole discretion, that you have violated this Agreement, any service guidelines, or other applicable terms. We have the right (though not the obligation) to (i) reclaim your username or website's URL due to prolonged inactivity, (ii) address, refuse, or remove any content or conduct that, in our reasonable opinion, violates any part of this Agreement or any Automattic policy, or is in any way harmful or objectionable, (iii) ask you to make adjustments, restrict the resources your website uses, or terminate your access to the Services, if we believe your website's storage or bandwidth usage burdens our systems (which is rare and typically only occurs when a website is used for file sharing or storage), or (iv) terminate or deny access to and use of any of our Services to any individual or entity for any reason. We will have no obligation to provide a refund of any fees previously paid.",
+      "words": [
+        [
+          "=",
+          "We may terminate your access to all or any part of our Services at any time, with or without cause or notice, effective immediately, including if we believe, in our sole discretion, that you have violated this Agreement, any service guidelines, or other applicable terms. We have the right (though not the obligation) to (i) reclaim your username or website's URL due to prolonged inactivity, (ii) "
+        ],
+        [
+          "+",
+          "address, "
+        ],
+        [
+          "=",
+          "refuse"
+        ],
+        [
+          "+",
+          ","
+        ],
+        [
+          "=",
+          " or remove any content"
+        ],
+        [
+          "+",
+          " or conduct"
+        ],
+        [
+          "=",
+          " that, in our reasonable opinion, violates any part of this Agreement or any Automattic policy, or is in any way harmful or objectionable, (iii) ask you to make adjustments, restrict the resources your website uses, or terminate your access to the Services, if we believe your website's storage or bandwidth usage burdens our systems (which is rare and typically only occurs when a website is used for file sharing or storage), or (iv) terminate or deny access to and use of any of our Services to any individual or entity for any reason. We will have no obligation to provide a refund of any fees previously paid."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "You can stop using our Services at any time, or, if you use a Paid Service, you can cancel at any time, subject to the Fees, Payment, and Renewal section of these Terms."
+    },
+    {
+      "kind": "same",
+      "text": "14. Disclaimers"
+    },
+    {
+      "kind": "change",
+      "before": "Our Services are provided \"as is.\" Automattic and its suppliers and licensors hereby disclaim all warranties of any kind, express or implied, to the maximum extent allowed by applicable law, including, without limitation, the warranties of merchantability, fitness for a particular purpose and non-infringement. Neither Automattic, nor its suppliers and licensors, makes any warranty that our Services will be error free or that access thereto will be continuous or uninterrupted. If you're reading this, here's a treat . You understand that you download from, or otherwise obtain content or services through, our Services at your own discretion and risk.",
+      "after": "Our Services are provided \"as is.\" We don't guarantee any particular result from using our Services. Reports, estimates, projections, recommendations, and other informational outputs we provide may be inaccurate, incomplete, or outdated. You're responsible for evaluating them and for decisions you make based on them. Automattic and its suppliers and licensors hereby disclaim all warranties of any kind, express or implied, to the maximum extent allowed by applicable law, including, without limitation, the warranties of merchantability, fitness for a particular purpose and non-infringement. Neither Automattic, nor its suppliers and licensors, makes any warranty that our Services will be error free or that access thereto will be continuous or uninterrupted. If you're reading this, here's a treat . You understand that you download from, or otherwise obtain content or services through, our Services at your own discretion and risk.",
+      "words": [
+        [
+          "=",
+          "Our Services are provided \"as is.\""
+        ],
+        [
+          "+",
+          " We don't guarantee any particular result from using our Services. Reports, estimates, projections, recommendations, and other informational outputs we provide may be inaccurate, incomplete, or outdated. You're responsible for evaluating them and for decisions you make based on them."
+        ],
+        [
+          "=",
+          " Automattic and its suppliers and licensors hereby disclaim all warranties of any kind, express or implied, to the maximum extent allowed by applicable law, including, without limitation, the warranties of merchantability, fitness for a particular purpose and non-infringement. Neither Automattic, nor its suppliers and licensors, makes any warranty that our Services will be error free or that access thereto will be continuous or uninterrupted. If you're reading this, here's a treat . You understand that you download from, or otherwise obtain content or services through, our Services at your own discretion and risk."
+        ]
+      ],
+      "ai_terms": []
+    },
+    {
+      "kind": "same",
+      "text": "15. Jurisdiction and Applicable Law"
+    }
+  ]
+}
